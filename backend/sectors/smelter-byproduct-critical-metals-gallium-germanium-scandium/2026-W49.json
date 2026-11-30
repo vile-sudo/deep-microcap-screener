@@ -1,0 +1,746 @@
+{
+ "slug": "smelter-byproduct-critical-metals-gallium-germanium-scandium",
+ "name": "Smelter & Refinery By-Product Critical Metals: Gallium, Germanium, Scandium",
+ "icon": "chip",
+ "edition": "2026-W49",
+ "updated": "2026-11-30",
+ "scope": "India's attempt to recover gallium (Bayer liquor), scandium (red mud) and germanium (zinc tailings) as by-products at NALCO and Hindustan Zinc, the policy support behind it, adjacent listed users and refiners, and whether any of it matters to earnings yet.",
+ "summary": {
+  "one_line": "A real but tiny option: NALCO's first gallium pilot is due imminently, already one to two months late, with a 10 tpa commercial target. Its scandium work is at MoU and pilot stage. Hindustan Zinc's germanium-bearing tailings plant is still choosing technology. None of it is visible in earnings or in how the stocks have traded.",
+  "key_points": [
+   "China supplies about 98% of primary gallium and about 77% of refined germanium (USGS, June 2026). The result is a split market: in October 2026, 99.99% gallium sold above US$1,800/kg in the West against about US$245/kg in China, and germanium ingot fetched US$17,000-20,000/kg in Rotterdam against about US$3,838/kg in China (S8).",
+   "On 24 Nov 2026 China extended, to 27 Jan 2027, its suspension of the December 2024 clause banning gallium, germanium and antimony exports to the US. Worldwide licensing and the ban on US military end users stay in force (S9, S8).",
+   "NALCO's gallium pilot at Damanjodi, built with BARC and the Heavy Water Board, was due for commissioning in November 2026. The CMD said it had slipped one to two months because imported spares and consumables were hard to get (S1). In Aug 2025 NALCO said the prototype would be ready in 8-9 months, followed by about a year of testing, and targeted a 10 tpa commercial plant (S3).",
+   "Scandium is at study stage. NALCO signed with CSIR-NML (Jan 2026) to scale a red-mud process from 200 kg to a 10 tonne-per-day pilot at Damanjodi (S4), and an exploratory MoU with RUSAL on 17 Nov 2026 with no commercial terms disclosed (S5). NALCO also plans Rs 2,000 crore to extract critical and high-value minerals from red mud and fly ash (S1).",
+   "Hindustan Zinc's board approved a 10 MTPA tailings reprocessing plant at Rampura Agucha in Aug 2025 for up to Rs 3,823 crore, focused on zinc and silver (S7). In Oct 2026 the CEO said it would also target germanium and could run in about two years, but the technology and final investment outlay are not yet fixed (S6).",
+   "Policy support is broad rather than targeted. It comprises the National Critical Mineral Mission (Rs 34,300 crore including PSU investment, approved Jan 2025) (S13), a Rs 1,500 crore recycling incentive (Sep 2025) (S14) and the Rs 2,814 crore capex scheme for critical mineral processing approved on 4 Nov 2026. The processing scheme covers all 24 critical minerals, but its named plants are for lithium and nickel (S12).",
+   "Neither stock is trading the theme. NALCO's CMD tied the Q1-to-Q2 FY27 profit fall to lower aluminium prices (S1), and a broker note on NALCO's Q2 does not mention gallium (S17). Hindustan Zinc's Q2 FY27 was driven by silver and zinc (S18).",
+   "On our calculation, 10 tpa of gallium is worth about US$2.5m a year at Chinese prices and about US$18m at Western prices (S3, S8). That compares with NALCO's Q2 FY27 revenue of Rs 5,419 crore (S17), so it is not material."
+  ],
+  "for_investors": [
+   {
+    "title": "Who benefits",
+    "tone": "good",
+    "points": [
+     "NALCO has the most concrete programme: a gallium pilot with BARC and the Heavy Water Board, a 10 tpa commercial target, and two scandium tracks with CSIR-NML and RUSAL (S1, S3, S4, S5).",
+     "Hindustan Zinc's tailings plant earns its return mainly on zinc and silver, so germanium is a free option on capex already approved (S6, S7).",
+     "Domestic users of gallium and germanium would gain an alternative to Chinese supply if NALCO and Hindustan Zinc reach the needed purity. These include fibre-preform makers (STL, HFCL), since GeCl4 is 100% imported (S16, S24), and GaN device developers such as Cyient's semiconductor unit (S23)."
+    ]
+   },
+   {
+    "title": "Who is hurt / risks",
+    "tone": "bad",
+    "points": [
+     "The gallium pilot has already slipped. It was meant to be ready about 8-9 months after Aug 2025 and was still not commissioned as of mid-Nov 2026 (S3, S1).",
+     "India lacks commercial ultra-high-purity zone refining, so early output may be low grade and miss the semiconductor price premium (S15).",
+     "Prices are set by Chinese policy. Gallium sells for roughly seven times as much outside China as inside it, and that premium could compress if China eases controls further (S8, S9).",
+     "Hindustan Zinc's spending figures conflict: Rs 3,823 crore was approved in Aug 2025 (S7), yet in Oct 2026 the outlay was described as not finalised and dependent on technology (S6)."
+    ]
+   },
+   {
+    "title": "What to watch",
+    "tone": "watch",
+    "points": [
+     "The date the Damanjodi gallium pilot is actually commissioned, its first output and its purity (S1).",
+     "Whether China's US-specific export suspension is extended or lapses on 27 Jan 2027 (S9).",
+     "Guidelines for the Rs 2,814 crore processing scheme, and whether gallium, germanium or scandium projects qualify (S12).",
+     "Hindustan Zinc's technology selection and final investment decision for the 10 MTPA tailings plant (S6).",
+     "Construction start of NALCO's 10 tonne-per-day CSIR-NML scandium pilot, and any follow-on agreement with RUSAL (S4, S5)."
+    ]
+   }
+  ]
+ },
+ "kpis": [
+  {
+   "label": "China share of primary gallium",
+   "value": "~98%",
+   "sub": "USGS, June 2026 (S8)"
+  },
+  {
+   "label": "Gallium 4N: West vs China",
+   "value": ">US$1,800 vs ~US$245/kg",
+   "sub": "Oct 2026 (S8)"
+  },
+  {
+   "label": "Germanium ingot: Rotterdam vs China",
+   "value": "US$17-20k vs ~US$3.8k/kg",
+   "sub": "Oct 2026 (S8)"
+  },
+  {
+   "label": "Global Ga + Ge market",
+   "value": "US$1.34bn",
+   "sub": "2025, GMI; 9.4% CAGR 2026-35 (S10)"
+  },
+  {
+   "label": "NALCO gallium target",
+   "value": "10 tpa",
+   "sub": "Commercial plant after pilot (S3)"
+  },
+  {
+   "label": "HZL tailings plant",
+   "value": "10 MTPA / up to Rs 3,823 cr",
+   "sub": "Board approval Aug 2025 (S7)"
+  },
+  {
+   "label": "Processing capex scheme",
+   "value": "Rs 2,814 cr",
+   "sub": "FY27-FY31, approved 4 Nov 2026 (S12)"
+  }
+ ],
+ "sections": [
+  {
+   "id": "theme_explainer",
+   "title": "Theme explainer: what these metals are and why supply is strategic",
+   "subsections": [
+    {
+     "title": "Uses and market size",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Global Market Insights (Sept 2026) puts the combined gallium and germanium market at US$1.34bn in 2025. It forecasts US$3.4bn by 2035, a 9.4% CAGR over 2026-35. Gallium is about US$0.87bn of the 2025 total, germanium about US$0.33bn and recycled or secondary material about US$0.14bn (S10). Semiconductors and ICs (GaN power and RF, GaAs) are about 47.5% of demand. The rest is fibre optics, IR optics, solar and LEDs (S10)."
+      },
+      {
+       "type": "table",
+       "caption": "Gallium + germanium demand by application, GMI estimates (US$ m)",
+       "columns": [
+        "Application",
+        "2025",
+        "2035F",
+        "CAGR"
+       ],
+       "rows": [
+        [
+         "Semiconductors & ICs",
+         "637",
+         "1,771",
+         "10.6%"
+        ],
+        [
+         "LEDs & optoelectronics",
+         "174",
+         "365",
+         "7.0%"
+        ],
+        [
+         "Fiber optics",
+         "161",
+         "443",
+         "10.4%"
+        ],
+        [
+         "IR optics",
+         "147",
+         "361",
+         "9.0%"
+        ],
+        [
+         "Solar cells & PV",
+         "147",
+         "292",
+         "6.4%"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Scandium goes mainly into solid-oxide fuel cells and aluminium-scandium aerospace alloys. Market estimates vary widely. IMARC puts the 2025 market at US$667.0m, reaching US$1,127.9m by 2034, about 5.8% CAGR (S11). Treat these as indicative, because publishers define scope differently (oxide vs metal)."
+      },
+      {
+       "type": "chart",
+       "title": "Gallium + germanium market forecast (GMI)",
+       "unit": "US$ bn",
+       "series": [
+        {
+         "name": "Ga + Ge market",
+         "points": [
+          [
+           "2025",
+           1.34
+          ],
+          [
+           "2026",
+           1.52
+          ],
+          [
+           "2035F",
+           3.4
+          ]
+         ]
+        }
+       ],
+       "source": "Source: Global Market Insights (S10)"
+      }
+     ]
+    },
+    {
+     "title": "China's controls, prices and India's dependence",
+     "blocks": [
+      {
+       "type": "bullets",
+       "items": [
+        "From 1 Aug 2023 China required licences for gallium and germanium exports to all destinations. On 3 Dec 2024 it added a US-only ban, which was suspended on 9 Nov 2025 until 27 Nov 2026 (S8).",
+        "On 24 Nov 2026 MOFCOM extended that suspension by two months, to 27 Jan 2027. The ban on exports to US military end users remains (S9).",
+        "Oct 2026 prices: gallium 99.99% above US$1,800/kg in the West against about US$245/kg in China. Germanium ingot US$17,000-20,000/kg in Rotterdam against about US$3,838/kg in China (S8).",
+        "India depends almost entirely on imports for refined gallium compounds and several germanium products. In 2024 it imported more than US$36m of germanium-oxide-related products, nearly 40% of them from China (S15).",
+        "India has no commercial-scale ultra-high-purity zone refining for semiconductor-grade gallium or germanium (S15). Germanium tetrachloride for fibre preforms is 100% imported (S16)."
+       ]
+      },
+      {
+       "type": "callout",
+       "tone": "info",
+       "text": "The price gap between Western and Chinese markets is what makes non-Chinese by-product recovery pay. That gap is itself set by Chinese policy (S8, S9)."
+      }
+     ]
+    },
+    {
+     "title": "How they are recovered",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "By-product routes relevant to Indian listed companies",
+       "columns": [
+        "Metal",
+        "Feedstock",
+        "Indian project",
+        "Status"
+       ],
+       "rows": [
+        [
+         "Gallium",
+         "Alumina refinery process liquor (Bayer)",
+         "NALCO Damanjodi pilot with BARC and the Heavy Water Board",
+         "Pilot due Nov 2026, slipped 1-2 months (S1, S3)"
+        ],
+        [
+         "Scandium (+ REE, TiO2, iron, alumina)",
+         "Red mud (bauxite residue)",
+         "NALCO with CSIR-NML (10 tpd pilot), RUSAL MoU",
+         "Pilot agreement and study MoU (S4, S5)"
+        ],
+        [
+         "Germanium",
+         "Zinc mine tailings",
+         "HZL 10 MTPA tailings plant, Rampura Agucha",
+         "Conceptual design done; technology not selected (S6)"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Red mud is plentiful: India generates over 5 million tonnes a year with 45-70 ppm scandium, according to coverage of the CSIR-NML deal (S4). Producing semiconductor-grade metal takes refining beyond primary recovery, and India currently lacks that zone-refining capacity (S15)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "policy_and_capex",
+   "title": "Policy and capex",
+   "subsections": [
+    {
+     "title": "Government schemes",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "Central support relevant to by-product critical metals",
+       "columns": [
+        "Measure",
+        "Size",
+        "Approved",
+        "Relevance"
+       ],
+       "rows": [
+        [
+         "National Critical Mineral Mission",
+         "Rs 34,300 cr (Rs 16,300 cr govt + Rs 18,000 cr PSUs/others)",
+         "29 Jan 2025",
+         "Explicitly promotes recovery from overburden and tailings (S13)"
+        ],
+        [
+         "Critical mineral recycling incentive",
+         "Rs 1,500 cr",
+         "3 Sep 2025",
+         "Recycling of battery and e-waste; rewards actual extraction (S14)"
+        ],
+        [
+         "Capex Support Scheme for Critical Mineral Processing",
+         "Rs 2,814 cr, FY27-FY31",
+         "4 Nov 2026",
+         "All 24 critical minerals; named plants are 2 lithium and 2 nickel (S12)"
+        ]
+       ]
+      },
+      {
+       "type": "callout",
+       "tone": "warn",
+       "text": "None of these measures earmarks money for gallium, germanium or scandium. Whether NALCO's or HZL's by-product projects qualify for the processing scheme depends on guidelines not yet published (S12)."
+      }
+     ]
+    },
+    {
+     "title": "Company capex",
+     "blocks": [
+      {
+       "type": "bullets",
+       "items": [
+        "NALCO plans Rs 2,000 crore to extract critical and high-value minerals from red mud and fly ash commercially (S1). Its bigger bets are a 0.5 Mt Angul smelter expansion (Rs 30,000 crore, by Dec 2030) and taking the refinery from 2.1 to 3.1 Mtpa (S1, S2).",
+        "HZL approved up to Rs 3,823 crore for the 10 MTPA tailings plant, with a 28-month build, as part of its capacity-doubling plan (S7). In Oct 2026 management said the investment outlay was still not finalised (S6).",
+        "Demand-side capex is under way. HFCL approved a preform facility of about Rs 580 crore and 300 MT a year of preform capacity (S24). Preforms use imported GeCl4 as a dopant (S16)."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "listed_company_impact",
+   "title": "Listed company impact",
+   "subsections": [
+    {
+     "title": "Materiality versus the core business",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "By-product option versus core earnings",
+       "columns": [
+        "Company",
+        "By-product",
+        "Disclosed volume",
+        "Core business scale"
+       ],
+       "rows": [
+        [
+         "NALCO",
+         "Gallium; scandium (study)",
+         "10 tpa gallium target; no scandium volume (S3, S5)",
+         "Q2 FY27 revenue Rs 5,419 cr, PAT Rs 1,835 cr (S17)"
+        ],
+        [
+         "Hindustan Zinc",
+         "Germanium (planned)",
+         "None disclosed (S6)",
+         "Q2 FY27 revenue Rs 15,093 cr, PAT Rs 6,412 cr (S18)"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Our illustrative calculation: 10 tpa of gallium at Oct 2026 prices of about US$245/kg (China) to above US$1,800/kg (West) comes to roughly US$2.5m-18m of annual revenue (S3, S8). That is a rounding error against NALCO's quarterly revenue of Rs 5,419 crore (S17). For HZL, no germanium volume has been disclosed, so materiality cannot be estimated. Its earnings are driven by silver and zinc: Q2 FY27 silver revenue was Rs 4,111 crore and zinc revenue Rs 8,224 crore (S18)."
+      },
+      {
+       "type": "callout",
+       "tone": "bad",
+       "text": "We found no filing or company statement that HZL recovers germanium or indium commercially today. Treat that as unconfirmed."
+      }
+     ]
+    },
+    {
+     "title": "Stock performance and what drove it",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "Price snapshot, 27 Nov 2026",
+       "columns": [
+        "Stock",
+        "Price (Rs)",
+        "52-wk high / low (Rs)",
+        "1-yr return",
+        "Note"
+       ],
+       "rows": [
+        [
+         "NATIONALUM",
+         "304.55",
+         "445.15 / 259.30",
+         "~16.5%",
+         "Mcap ~Rs 55,935 cr; P/E ~7.8 (S20)"
+        ],
+        [
+         "HINDZINC",
+         "545.00",
+         "733.00 / 472.65",
+         "+14.84% (6-month -16.0%)",
+         "Mcap ~Rs 2,30,280 cr (S19)"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Both stocks are well off their 52-week highs (S19, S20). NALCO's CMD attributed the sequential Q2 FY27 profit decline to lower aluminium prices. He put LME aluminium at about US$3,600-3,700/t in Q1 and expects about US$3,100/t in Q3-Q4 (S1). Ventura's Q2 FY27 note discusses aluminium mix, alumina realisations and costs, with no mention of gallium or critical minerals (S17). On this evidence the market has not priced the by-product theme."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "research_house_views",
+   "title": "Research house views",
+   "subsections": [
+    {
+     "title": "Broker and research coverage",
+     "blocks": [
+      {
+       "type": "bullets",
+       "items": [
+        "Ventura Securities (Vinit Bolinjkar, 4 Nov 2026) says NALCO's earnings base is 'more concentrated in Aluminium while costs and the Chemicals business reduced the cushion'. It notes segment profit falling 54.8% in chemicals, which includes alumina. The note does not mention gallium (S17).",
+        "Market-research houses disagree on size and growth. GMI puts Ga + Ge at US$1.34bn in 2025 with a 9.4% CAGR (S10), and IMARC puts scandium at US$667m in 2025 with about 5.8% CAGR (S11).",
+        "NCAER flags measurement risk: these materials sit inside broad HS trade codes, which makes India's import dependence hard to quantify precisely (S15)."
+       ]
+      },
+      {
+       "type": "callout",
+       "tone": "info",
+       "text": "Critical-metals coverage of the two names comes almost entirely from news reports of company events: the CMD media briefing, the MoU signings and the tailings plant. We found no broker report that values gallium, germanium or scandium for NALCO or HZL."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "risks_and_catalysts",
+   "title": "Risks and catalysts",
+   "subsections": [
+    {
+     "title": "Risks",
+     "blocks": [
+      {
+       "type": "bullets",
+       "items": [
+        "Scale-up and timelines: the gallium pilot already lags its Aug 2025 schedule of 8-9 months to prototype plus a year of testing (S3, S1). Imported spares are a bottleneck (S1).",
+        "Purity: without domestic zone refining, output may not reach semiconductor grade (S15).",
+        "Prices: the Western premium depends on Chinese controls, which have been suspended in stages and now run to 27 Jan 2027 (S9, S8).",
+        "PSU capital allocation: NALCO's Rs 30,000 crore smelter expansion and lithium exploration in Argentina compete for management attention and capital (S1, S2).",
+        "Ambiguous project scope at HZL: germanium appears in 2026 commentary (S6) but not in the Aug 2025 board approval, which covered zinc and silver (S7)."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Catalysts and milestones",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "Dated milestones",
+       "columns": [
+        "Milestone",
+        "Expected",
+        "Source"
+       ],
+       "rows": [
+        [
+         "NALCO gallium pilot commissioning",
+         "Nov 2026, slipped 1-2 months",
+         "S1"
+        ],
+        [
+         "China US-specific export ban suspension expiry",
+         "27 Jan 2027",
+         "S9"
+        ],
+        [
+         "HZL tailings plant operational",
+         "~2 years from Oct 2026",
+         "S6"
+        ],
+        [
+         "NALCO commercial gallium (10 tpa)",
+         "After about 1 year of pilot testing",
+         "S3"
+        ],
+        [
+         "Processing scheme operating period",
+         "FY27-FY31",
+         "S12"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "companies": [
+  {
+   "name": "National Aluminium Company (NALCO)",
+   "nse": "NATIONALUM",
+   "bse": null,
+   "bucket": "alumina_gallium_scandium",
+   "role": "Navratna PSU alumina refiner and aluminium smelter. It is building India's first gallium recovery pilot at the Damanjodi refinery with BARC and the Heavy Water Board, and runs red-mud scandium work with CSIR-NML and RUSAL (S1, S4, S5).",
+   "impact": "It holds the most advanced by-product option in India, with a 10 tpa gallium target (S3). Revenue from it would be negligible against quarterly revenue of Rs 5,419 crore (S17), and the stock trades on aluminium prices (S1)."
+  },
+  {
+   "name": "Hindustan Zinc",
+   "nse": "HINDZINC",
+   "bse": "500188",
+   "bucket": "zinc_germanium",
+   "role": "India's integrated zinc-lead-silver miner and smelter (Vedanta group). It is planning a 10 MTPA tailings reprocessing plant at Rampura Agucha that would also target germanium (S6, S7).",
+   "impact": "Germanium is an upside option on capex justified by zinc and silver (S7). No germanium volume or technology has been disclosed, and earnings depend on silver and zinc (S6, S18)."
+  },
+  {
+   "name": "Vedanta",
+   "nse": "VEDL",
+   "bse": null,
+   "bucket": "alumina_gallium_scandium",
+   "role": "Runs the Lanjigarh alumina refinery. In Mar 2025 it signed a non-binding 12-month MoU with Flash Metals USA to test red-mud recycling for scandium, gallium, REEs, titanium and iron, using Lanjigarh feedstock (S21).",
+   "impact": "This is adjacency only. The work is prototype testing under a non-binding MoU, and we found no company-stated commercial gallium or scandium plan (S21)."
+  },
+  {
+   "name": "Hindalco Industries",
+   "nse": "HINDALCO",
+   "bse": null,
+   "bucket": "alumina_gallium_scandium",
+   "role": "Alumina and aluminium producer. The Indian Bureau of Mines records that its Renukoot unit, like NALCO's Damanjodi, recovered gallium in the past (S22).",
+   "impact": "Unconfirmed. We found no current company statement of gallium or scandium recovery plans (S22)."
+  },
+  {
+   "name": "Hindustan Copper",
+   "nse": "HINDCOPPER",
+   "bse": null,
+   "bucket": "other",
+   "role": "PSU copper miner whose output historically includes by-products such as selenium and tellurium (S25).",
+   "impact": "Treat as unconfirmed. We found no filing describing a tellurium or other minor-metal recovery expansion (S25)."
+  },
+  {
+   "name": "Sterlite Technologies (STL)",
+   "nse": "STLTECH",
+   "bse": null,
+   "bucket": "other",
+   "role": "Leading domestic optical-fibre preform maker. The preform stage uses germanium tetrachloride, which India imports 100% (S16).",
+   "impact": "A demand-side user exposed to germanium supply and prices. Domestic germanium from HZL could eventually diversify its supply (S16, S6)."
+  },
+  {
+   "name": "HFCL",
+   "nse": "HFCL",
+   "bse": null,
+   "bucket": "other",
+   "role": "Optical fibre and cable maker adding about 300 MT a year of preform capacity through a roughly Rs 580 crore facility (S24). Preforms use imported GeCl4 dopant (S16).",
+   "impact": "Its new preform capacity adds to India's germanium demand, so it is exposed to Chinese controls on germanium (S24, S8)."
+  },
+  {
+   "name": "Cyient",
+   "nse": "CYIENT",
+   "bse": null,
+   "bucket": "other",
+   "role": "Its subsidiary Cyient Semiconductors launched seven 650V GaN power ICs using licensed Navitas technology, sampling from June 2026 (S23).",
+   "impact": "An early demand-side link to gallium-based power devices. It is fabless and licensed, so it buys devices or wafers rather than gallium metal (S23)."
+  }
+ ],
+ "sources": [
+  {
+   "id": "S1",
+   "publisher": "OdishaTV",
+   "title": "Nalco to commission India's first gallium recovery plant in Odisha soon",
+   "url": "https://odishatv.in/odisha/nalco-to-commission-indias-first-gallium-recovery-plant-in-odisha-soon-12810886",
+   "date": "2026-11-15",
+   "kind": "news"
+  },
+  {
+   "id": "S2",
+   "publisher": "ETV Bharat",
+   "title": "NALCO to expand its alumina refinery, bauxite mines and smelter: CMD",
+   "url": "https://www.etvbharat.com/en/business/nalco-to-expand-its-alumina-refinery-bauxite-mines-and-smelter-cmd-enn26111305780",
+   "date": "2026-11-13",
+   "kind": "news"
+  },
+  {
+   "id": "S3",
+   "publisher": "AL Circle",
+   "title": "Nalco set to pioneer gallium production, the first in India",
+   "url": "https://www.alcircle.com/news/nalco-set-to-pioneer-gallium-production-the-first-in-india-115168",
+   "date": "2025-08-21",
+   "kind": "news"
+  },
+  {
+   "id": "S4",
+   "publisher": "AL Circle",
+   "title": "NALCO and CSIR-NML collaborate on the first-ever scandium recovery initiative from red mud recycling",
+   "url": "https://www.alcircle.com/news/nalco-and-csir-nml-collaborate-on-the-first-ever-scandium-recovery-initiative-from-red-mud-recycling-116861",
+   "date": "2026-01-06",
+   "kind": "news"
+  },
+  {
+   "id": "S5",
+   "publisher": "BigMint",
+   "title": "India: NALCO, RUSAL sign MoU to explore scandium recovery from red mud",
+   "url": "https://www.bigmint.co/insights/detail/india-nalco-rusal-sign-mou-to-explore-scandium-recovery-from-red-mud-810579",
+   "date": "2026-11-17",
+   "kind": "news"
+  },
+  {
+   "id": "S6",
+   "publisher": "Chemical Industry Digest",
+   "title": "Hindustan Zinc planning 10-MTPA tailings facility to recover zinc and critical minerals",
+   "url": "https://chemindigest.com/hindustan-zinc-planning-10-mtpa-tailings-facility-to-recover-zinc-and-critical-minerals/",
+   "date": "2026-10-21",
+   "kind": "news"
+  },
+  {
+   "id": "S7",
+   "publisher": "PSU Watch",
+   "title": "Hindustan Zinc gets board nod for 10 MTPA tailings reprocessing plant worth Rs 3,823 crore",
+   "url": "https://psuwatch.com/corporatewatch/hindustan-zinc-gets-board-nod-for-10-mtpa-tailings-reprocessing-plant-worth-rs-3823-crore",
+   "date": "2025-08-19",
+   "kind": "news"
+  },
+  {
+   "id": "S8",
+   "publisher": "Materials Dispatch",
+   "title": "China's November 2026 export-control cliff (October 2026 update), citing USGS and Rare Earth Exchanges",
+   "url": "https://www.materialsdispatch.com/en/blog/china-november-2026-export-control-cliff",
+   "date": "2026-10-27",
+   "kind": "research"
+  },
+  {
+   "id": "S9",
+   "publisher": "Seoul Economic Daily",
+   "title": "China extends suspension of gallium export curbs ahead of Xi's U.S. trip",
+   "url": "https://en.sedaily.com/world/2026/11/24/china-extends-suspension-of-gallium-export-curbs-ahead-of",
+   "date": "2026-11-24",
+   "kind": "news"
+  },
+  {
+   "id": "S10",
+   "publisher": "Global Market Insights",
+   "title": "Gallium and Germanium Market report",
+   "url": "https://www.gminsights.com/industry-analysis/gallium-and-germanium-market",
+   "date": "2026-09-01",
+   "kind": "research"
+  },
+  {
+   "id": "S11",
+   "publisher": "IMARC Group",
+   "title": "Scandium market report",
+   "url": "https://imarcgroup.com/scandium-market",
+   "date": "2026-11-30",
+   "kind": "research"
+  },
+  {
+   "id": "S12",
+   "publisher": "Business Standard",
+   "title": "Cabinet approves five-year Rs 2,814 cr push for critical mineral processing",
+   "url": "https://www.business-standard.com/economy/news/cabinet-approves-five-year-2-814-cr-push-for-critical-mineral-processing-126110401052_1.html",
+   "date": "2026-11-04",
+   "kind": "news"
+  },
+  {
+   "id": "S13",
+   "publisher": "The Tribune (ANI)",
+   "title": "Cabinet approves National Critical Mineral Mission with an outlay of Rs 34,300 cr over seven years",
+   "url": "https://www.tribuneindia.com/news/business/cabinet-approves-national-critical-mineral-mission-to-build-a-resilient-value-chain-with-an-outlay-of-rs-34300-cr-over-seven-years",
+   "date": "2025-01-29",
+   "kind": "news"
+  },
+  {
+   "id": "S14",
+   "publisher": "PM India (Government of India)",
+   "title": "Cabinet approves Rs 1,500 crore incentive scheme to promote critical mineral recycling in the country",
+   "url": "https://www.pmindia.gov.in/en/news_updates/cabinet-approves-rs-1500-crore-incentive-scheme-to-promote-critical-mineral-recycling-in-the-country/",
+   "date": "2025-09-03",
+   "kind": "primary"
+  },
+  {
+   "id": "S15",
+   "publisher": "NCAER",
+   "title": "Invisible inputs, visible risks",
+   "url": "https://ncaer.org/publication/invisible-inputs-visible-risks/",
+   "date": "2026-11-30",
+   "kind": "research"
+  },
+  {
+   "id": "S16",
+   "publisher": "IIFT Centre for WTO Studies",
+   "title": "Brief: Optical fibre cable supply chain",
+   "url": "https://wtocentre.iift.ac.in/Brief/Breif_OFC.pdf",
+   "date": "2026-11-30",
+   "kind": "research"
+  },
+  {
+   "id": "S17",
+   "publisher": "Ventura Securities",
+   "title": "NALCO (NATIONALUM) Q2 FY27 results: record H1 profit, but margin compression exposes the mix risk",
+   "url": "https://www.venturasecurities.com/?p=66413",
+   "date": "2026-11-04",
+   "kind": "research"
+  },
+  {
+   "id": "S18",
+   "publisher": "PSU Connect",
+   "title": "Hindustan Zinc Q2 profit surges 142% to record Rs 6,412 cr",
+   "url": "https://www.psuconnect.in/financial/hindustan-zinc-q2-profit-surges-142-to-record-6-412-cr",
+   "date": "2026-11-30",
+   "kind": "news"
+  },
+  {
+   "id": "S19",
+   "publisher": "Bajaj Broking",
+   "title": "Hindustan Zinc Ltd share price",
+   "url": "https://www.bajajbroking.in/stock/hindustan-zinc-limited-share-price",
+   "date": "2026-11-27",
+   "kind": "other"
+  },
+  {
+   "id": "S20",
+   "publisher": "Kotak Neo",
+   "title": "NALCO share price today",
+   "url": "https://www.kotakneo.com/stocks/national-aluminium-share-price/",
+   "date": "2026-11-27",
+   "kind": "other"
+  },
+  {
+   "id": "S21",
+   "publisher": "Flash Metals USA (MTM Critical Metals)",
+   "title": "New partner with major mining leader Vedanta",
+   "url": "https://www.flashmetalsusa.com/new-partner-with-major-mining-leader-vedanta",
+   "date": "2025-03-13",
+   "kind": "company"
+  },
+  {
+   "id": "S22",
+   "publisher": "Indian Bureau of Mines",
+   "title": "Indian Minerals Yearbook 2016: Gallium",
+   "url": "https://ibm.gov.in/writereaddata/files/05222018175221Gallium2016.pdf",
+   "date": "2018-05-22",
+   "kind": "primary"
+  },
+  {
+   "id": "S23",
+   "publisher": "Analytics India Magazine",
+   "title": "Cyient Semiconductors launches India-made GaN power chip family",
+   "url": "https://analyticsindiamag.com/ai-news/cyient-semiconductors-launches-india-made-gan-power-chip-family/",
+   "date": "2026-05-11",
+   "kind": "news"
+  },
+  {
+   "id": "S24",
+   "publisher": "Entrepreneur India",
+   "title": "HFCL invests additional INR 820 crore for OFC expansion",
+   "url": "https://india.entrepreneur.com/business-news/hfcl-invests-additional-inr-820-crore-for-ofc-expansion",
+   "date": "2026-11-30",
+   "kind": "news"
+  },
+  {
+   "id": "S25",
+   "publisher": "Wikipedia",
+   "title": "Hindustan Copper",
+   "url": "https://en.wikipedia.org/wiki/Hindustan_Copper",
+   "date": "2026-11-30",
+   "kind": "other"
+  }
+ ],
+ "method": "First edition, researched on 2026-11-30 with web search and page fetches. Primary and company pages were used where they were reachable; several, including USGS, PIB-linked and Business Standard pages, blocked fetching, so some figures rely on search-result snippets or on secondary pages citing them, as attributed. Where a source's publication date could not be confirmed, its date field shows the access date (2026-11-30). Conflicting figures are shown side by side, notably HZL's Rs 3,823 crore approval versus its later statement that the outlay was not finalised. The gallium revenue range is the analyst's own illustrative arithmetic from cited capacity and prices. Small-cap check: we found no listed small-cap company with a company-stated gallium, germanium or scandium recovery plan. Hindalco, Vedanta and Hindustan Copper are included as unconfirmed or adjacent, and STL, HFCL and Cyient as demand-side users. numbers.json was not present in the folder. No ratings or price targets.",
+ "bucket_labels": {
+  "alumina_gallium_scandium": [
+   "Alumina Refinery Gallium & Scandium",
+   "Aluminium producers recovering gallium from Bayer liquor and scandium and rare earths from red mud"
+  ],
+  "zinc_germanium": [
+   "Zinc Residue & Tailings Germanium",
+   "Zinc miners planning to recover germanium and other minor metals from tailings and residues"
+  ],
+  "other": [
+   "Other",
+   ""
+  ]
+ },
+ "kind": "theme"
+}

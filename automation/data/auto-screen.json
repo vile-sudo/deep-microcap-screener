@@ -14832,6 +14832,15 @@
    "on": "2026-11-27",
    "result": "added",
    "detail": "VGL"
+  },
+  "INE294B20019": {
+   "on": "2026-11-30",
+   "result": "not on screener"
+  },
+  "INE00M901026": {
+   "on": "2026-11-30",
+   "result": "known to the public",
+   "detail": "61,731 shareholders -- already public knowledge, over the 25,000 limit"
   }
  },
  "runs": [
@@ -15326,6 +15335,13 @@
   {
    "on": "2026-11-29",
    "fetched": 0,
+   "added_codes": []
+  },
+  {
+   "on": "2026-11-30",
+   "fetched": 2,
+   "not on screener": 1,
+   "known to the public": 1,
    "added_codes": []
   }
  ]
