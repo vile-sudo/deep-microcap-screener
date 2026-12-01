@@ -1,0 +1,1051 @@
+{
+ "symbol": "MATANGI",
+ "company": "Matangi Rubber Limited",
+ "board": "mainboard",
+ "summary": {
+  "one_line": "A small Delhi-based contract maker of tyre flaps and tubes that depends almost entirely on JK Tyre, raising Rs.125.16 crore (Rs.99.10 crore fresh, Rs.26.06 crore OFS), mostly to repay debt. Reported profit has grown sharply, but very little of it has turned into operating cash, and there is no visible moat (S2, S4, S5).",
+  "bull_points": [
+   "Reported growth is real at the revenue and profit line. Revenue from operations rose from Rs.90.11 crore in FY24 to Rs.129.76 crore in FY26, and PAT rose from Rs.4.81 crore to Rs.22.33 crore (S5, S4).",
+   "Rs.45 crore of the fresh issue goes to debt repayment. Debt-to-equity has already fallen from 1.54x in FY24 to 0.85x in FY26 (S2, S4).",
+   "The plants run well utilised and sit close to customers: the Selaqui flap plant ran at 80.75% in FY26 and the Bhind tube plant at 90.45% (S3).",
+   "Revenue in the June 2026 quarter alone was Rs.47.74 crore, a much higher run-rate than FY26's Rs.129.76 crore, helped by a new 2W/3W tyre line commissioned in December 2025 (S4, S12)."
+  ],
+  "bear_points": [
+   "JK Tyre's share of revenue climbed from 41.19% in FY25 to 59.56% in FY26 and 88.67% in the June 2026 quarter. The top ten customers make up 96-99% of revenue (S4).",
+   "Cash conversion is very weak: operating cash flow was Rs.3.3 crore in FY26 against PAT of Rs.22.33 crore. Over FY24-26, investing outflows of about Rs.127 crore were funded by borrowing and equity (S5).",
+   "The margin jump from an 11.52% EBITDA margin in FY24 to 30.49% in FY25 coincides with a shift towards job work, where the client supplies the raw material. Cost of materials fell from 67% to 44% of revenue. This looks like a change in revenue mix, not pricing power (S4, S6).",
+   "About 21% of the issue (Rs.26.06 crore) is an offer for sale, Rs.23.44 crore of it by promoter entity Vandana Rubber & Chemicals, so that money does not reach the company (S2)."
+  ],
+  "watch_points": [
+   "Whether JK Tyre's share of revenue stays near 89% or the new tyre line brings in other customers (S4).",
+   "Operating cash flow against reported PAT in the next two annual reports (S5).",
+   "Whether the Rs.27.5 crore of unappraised Bhind capex for recycling and solid tyres is executed on time; deployment is scheduled across FY27-FY28 (S6).",
+   "The final day-3 subscription numbers. Day-1 figures are partial and conflict between sources (S14, S5)."
+  ]
+ },
+ "verdict": {
+  "call": "avoid",
+  "reasoning": [
+   "Most of the money does not build anything. Of the Rs.125.16 crore raised, Rs.26.06 crore is OFS, Rs.45 crore repays loans, and only about Rs.27.5 crore goes to two small, unappraised greenfield units at Bhind. The fresh capital mainly repairs a balance sheet that was stretched by debt-funded capex (S2, S6).",
+   "There is no real moat. The core business is contract manufacturing of flaps to a client's specification and job-work conversion of client-supplied rubber. JK Tyre makes flaps itself, and the customer, not Matangi, owns the brand and the end market (S5, S6, S23).",
+   "Customer concentration is extreme and getting worse. JK Tyre was 88.67% of revenue in the June 2026 quarter, and JK Tyre is the only customer with a long-term agreement. Losing or repricing that one relationship would change the whole business (S3, S4).",
+   "The quality of earnings is doubtful. FY26 operating cash flow of Rs.3.3 crore covers less than one-sixth of reported PAT of Rs.22.33 crore, and the FY25 margin step-up lines up with a mix shift to job work and an inventory build, not a durable improvement (S5, S6).",
+   "There are several governance yellow flags. The company changed auditors twice in about 16 months, the RHP discloses delays in paying statutory dues, the related-party ledger records loan transactions with promoter-director Mohit Gupta of Rs.7.52 crore in FY26, and tax cases against directors total Rs.12.28 crore (S4, S6, S12).",
+   "A track call would make sense only if JK Tyre's share falls meaningfully and cash conversion normalises over 2-3 reported years. Neither can be verified at the IPO stage, because the latest quarter shows concentration at its highest and FY26 cash conversion at its weakest (S4, S5)."
+  ]
+ },
+ "sections": [
+  {
+   "id": "business_overview",
+   "title": "Business overview",
+   "subsections": [
+    {
+     "title": "What Matangi makes and how it earns revenue",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Matangi Rubber Limited was incorporated in Delhi on 23 June 2004 and became a public company on 26 November 2024. It makes tyre flaps, tyre tubes, 2W/3W tyres and rubber compound (S5, S13). Flaps and tubes go mainly into trucks and buses. Tyres serve two- and three-wheelers, and commercial production of tyres only began in December 2025 (S12). It also trades rubber materials and provides support services to JK Tyre & Industries (S9)."
+      },
+      {
+       "type": "p",
+       "text": "The company earns revenue in three ways. (1) Contract manufacturing: Matangi buys the raw material and makes customised tyre flaps that carry the client's logo. (2) Job work: the client supplies the raw material, and Matangi earns only conversion charges. (3) A small own-brand business (S5, S6). This matters for reading the financials. Job work books only a conversion fee, so as its share rises, revenue looks smaller and margins look higher, even if the underlying economics have not changed (S6)."
+      },
+      {
+       "type": "table",
+       "caption": "Revenue mix by business model (% of revenue from operations)",
+       "columns": [
+        "Stream",
+        "FY24",
+        "FY25",
+        "FY26"
+       ],
+       "rows": [
+        [
+         "Contract manufacturing of tyre flaps",
+         "89.15%",
+         "86.23%",
+         "73.43%"
+        ],
+        [
+         "Job work",
+         "n/a",
+         "n/a",
+         "21.22%"
+        ],
+        [
+         "Own manufacturing & sales",
+         "n/a",
+         "n/a",
+         "2.48%"
+        ],
+        [
+         "Other operating revenue",
+         "n/a",
+         "n/a",
+         "2.87%"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Source for the table: S3. The FY26 split is disclosed in full; for earlier years only the contract-manufacturing share was available in the sources reviewed. Kotak Neo's report of the DRHP gives a similar picture for the nine months to December 2025: contract manufacturing of flaps at 75% and job work at 21% (S8)."
+      },
+      {
+       "type": "callout",
+       "tone": "warn",
+       "text": "In plain terms, Matangi is an outsourced conversion shop for a large tyre maker. It is not a tyre brand. The own-brand business is under 3% of revenue (S3)."
+      }
+     ]
+    },
+    {
+     "title": "Plants, capacity and utilisation",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "The company runs five plants in three states: two at Selaqui (Dehradun, Uttarakhand), two at Bhind/Malanpur (Madhya Pradesh) and one at Gummidipoondi (Tamil Nadu). Tube manufacturing sits in subsidiary MG Industries Ltd (S3, S5). Matangi bought 64.23% of MG Industries for cash in October 2024 and another 33.51% through a share swap in December 2024, taking its stake to 97.74% (S3). The company had 285 employees at 30 June 2026 (S2)."
+      },
+      {
+       "type": "table",
+       "caption": "Installed capacity and FY26 utilisation (as reported by secondary summaries of the RHP)",
+       "columns": [
+        "Plant",
+        "Product",
+        "Annual capacity",
+        "FY26 utilisation"
+       ],
+       "rows": [
+        [
+         "Plant I, Selaqui (UK)",
+         "Tyre flaps, rubber compound",
+         "32,40,000 flaps",
+         "80.75%"
+        ],
+        [
+         "Plant II, Gummidipoondi (TN)",
+         "Tyre flaps, rubber compound",
+         "10,80,000 flaps",
+         "73.04%"
+        ],
+        [
+         "Plant III, Malanpur, Bhind (MP)",
+         "2W/3W tyres",
+         "7,11,000 tyres per S4",
+         "36.90%"
+        ],
+        [
+         "Plant VI, Bhind (MG Industries)",
+         "Tyre tubes",
+         "25,00,000 tubes",
+         "90.45%"
+        ],
+        [
+         "Plant VII, Selaqui (MG Industries)",
+         "Tyre tubes",
+         "not confirmed",
+         "not confirmed"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Sources for the table: S3, S4. One aggregator gives total capacity as 43.20 lakh flaps, 34 lakh tubes and 27 lakh tyres (S13). Its tyre figure conflicts with the 7.11 lakh tyres reported by S4, and the RHP itself could not be opened to settle it. The flap capacity of 43.2 lakh units is consistent across sources."
+      },
+      {
+       "type": "p",
+       "text": "The flap and tube plants are well loaded. The new tyre line ran at 36.90% in its first part-year, so it is the main source of near-term volume headroom (S3, S13)."
+      }
+     ]
+    },
+    {
+     "title": "Customers, suppliers and the supply chain",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "The customers are tyre makers. JK Tyre & Industries is by far the largest and is the only customer with a long-term agreement (S3). The concentration has worsened sharply, not improved (S4)."
+      },
+      {
+       "type": "table",
+       "caption": "Customer concentration",
+       "columns": [
+        "Period",
+        "Largest customer (JK Tyre) share",
+        "Top 10 customers share"
+       ],
+       "rows": [
+        [
+         "FY24",
+         "44.84% (largest customer, not named)",
+         "98.24%"
+        ],
+        [
+         "FY25",
+         "41.19%",
+         "99.51%"
+        ],
+        [
+         "FY26",
+         "59.56%",
+         "96.04%"
+        ],
+        [
+         "Q1 FY27 (Apr-Jun 2026)",
+         "88.67%",
+         "99.13%"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Source for the table: S4, cross-checked with S3 and S12. On the supply side, raw materials are natural rubber, synthetic rubber, carbon black and chemicals (S9). The top five suppliers accounted for 59.62% of FY26 purchases and the top ten for 73.69%, mostly without long-term contracts (S3, S5). Sales are entirely domestic and concentrated geographically: Uttarakhand 39.08%, Rajasthan 25.05% and Madhya Pradesh 21.36% of FY26 revenue (S3, S5). These are the states where the customers' tyre plants sit."
+      },
+      {
+       "type": "callout",
+       "tone": "bad",
+       "text": "One customer accounted for 88.67% of revenue in the latest quarter. In practice the business is an extension of JK Tyre's supply chain, and its volumes and pricing are set by JK Tyre's sourcing decisions (S4)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "industry_and_competitive_position",
+   "title": "Industry and competitive position",
+   "subsections": [
+    {
+     "title": "The market it sells into",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Matangi sells components and conversion services to the Indian tyre industry. Crisil Ratings sized that industry at about Rs.1 lakh crore of revenue and forecast 7-8% revenue growth for FY26. Replacement demand is about half of sales, and the top six makers hold roughly 85% of revenue (S19). Crisil expected replacement demand to grow 6-7% and OEM demand 3-4% (S19). Reported FY26 standalone revenue growth was 15.5% at CEAT, 10.8% at MRF and 9.0% at Apollo (S20)."
+      },
+      {
+       "type": "p",
+       "text": "The near-term cost environment is worsening. Equirus Securities, as reported by Autocar Professional in July 2026, flagged returning input-cost pressure for FY27. Domestic natural rubber had risen to about Rs.280/kg from above Rs.220/kg, crude was above USD 100/bbl, and the rupee had weakened to about Rs.94/USD (S20). For a contract manufacturer that buys its own rubber, this is a margin risk unless pass-through clauses are tight. The pass-through terms were not visible in the sources reviewed."
+      },
+      {
+       "type": "callout",
+       "tone": "info",
+       "text": "None of the sources reviewed carries a separate market size for tyre flaps or tubes. Flaps and tubes are mature accessories used mainly with bias-ply truck tyres, and the reader should not assume Matangi grows at the rate of the overall tyre industry."
+      }
+     ]
+    },
+    {
+     "title": "Competitors",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "The listed peers named in the offer document are CEAT, TVS Srichakra and Tolins Tyres (S4, S7). These are tyre makers many times Matangi's size. In flaps and tubes, the real competition is the large tyre makers' own in-house production plus many small unlisted rubber-products units; JK Tyre itself makes tyres, tubes and flaps (S23). In 2W/3W tyres, Matangi is a new entrant whose line started in December 2025 (S12), against TVS Srichakra and the major brands."
+      },
+      {
+       "type": "bullets",
+       "items": [
+        "CEAT, TVS Srichakra, Tolins Tyres: named listed peers (S4).",
+        "JK Tyre & Industries: Matangi's main customer and also a maker of flaps and tubes, so it is a potential competitor through insourcing (S23).",
+        "Unlisted flap/tube makers: Whalesbook notes the company is trying to move away from competing with many small SME-scale players (S11)."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Is there a moat?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "No meaningful moat could be identified. The company makes no import-substitution claim, no market-share claim, and does not claim to be one of only a few Indian makers of anything in the sources reviewed. The strengths it lists are generic: plants near customers, two decades of experience, and long relationships (S5)."
+      },
+      {
+       "type": "p",
+       "text": "The one real asset is a qualified-vendor relationship with JK Tyre and plants located next to the customers' tyre plants (S5). That creates some switching friction, but the bargaining power runs towards the customer. Matangi makes products to the customer's design and under the customer's logo, and in job work it does not even own the raw material (S6)."
+      },
+      {
+       "type": "callout",
+       "tone": "bad",
+       "text": "There is no real moat. This is a captive supplier relationship, and the customer holds the bargaining power."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "financials",
+   "title": "Financials",
+   "subsections": [
+    {
+     "title": "Three-year restated P&L",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "Restated financials, Rs. crore (FY24 standalone; FY25 onward consolidated including MG Industries)",
+       "columns": [
+        "Metric",
+        "FY24",
+        "FY25",
+        "FY26",
+        "Q1 FY27 (3M to Jun-26)"
+       ],
+       "rows": [
+        [
+         "Revenue from operations",
+         "90.11",
+         "101.32",
+         "129.76",
+         "47.74"
+        ],
+        [
+         "Total income",
+         "91.26",
+         "106.30",
+         "132.22",
+         "47.93"
+        ],
+        [
+         "EBITDA",
+         "10.38",
+         "30.89",
+         "35.06",
+         "10.71"
+        ],
+        [
+         "EBITDA margin",
+         "11.52%",
+         "30.49%",
+         "27.02%",
+         "22.43%"
+        ],
+        [
+         "Profit before tax",
+         "6.29",
+         "28.20",
+         "31.15",
+         "n/a"
+        ],
+        [
+         "PAT",
+         "4.81",
+         "20.03",
+         "22.33",
+         "6.42"
+        ],
+        [
+         "PAT margin",
+         "5.27%",
+         "18.84%",
+         "16.89%",
+         "13.39%"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Sources for the table: S4, S5, cross-checked with S2 and S15. Revenue grew 12% in FY25 and 28% in FY26. Profit roughly quadrupled in FY25 and grew 11% in FY26 (S2). The June 2026 quarter shows a much higher revenue run-rate, but the EBITDA margin has slid three quarters in a row from the FY25 peak: 30.49%, then 27.02%, then 22.43% (S4)."
+      },
+      {
+       "type": "p",
+       "text": "The FY25 step-change needs explaining. Cost of materials fell from 67.03% of revenue in FY24 to 43.98% in FY25 and 39.75% in the nine months to December 2025 (S6). An independent DRHP analysis attributes this to a mix shift towards job work, where the client supplies the material; to the consolidation of MG Industries from FY25; and to an FY25 inventory build (S6). FY25 other income of Rs.4.99 crore also included a possible Rs.1.93 crore gain on a property sale (S6). Margins this high for a commodity converter are unlikely to reflect pricing power."
+      },
+      {
+       "type": "callout",
+       "tone": "warn",
+       "text": "The restated numbers have moved between filings. The September 2025 SME DRHP showed FY25 PAT of Rs.18.98 crore (S10), the May 2026 DRHP as reported by Kotak showed Rs.19.66 crore (S8), and the RHP shows Rs.20.03 crore (S4). The changes are modest but worth knowing about."
+      }
+     ]
+    },
+    {
+     "title": "Cash flow: the profit-to-cash gap",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "Cash flows, Rs. crore",
+       "columns": [
+        "Item",
+        "FY24",
+        "FY25",
+        "FY26",
+        "9M to Dec-25 (DRHP)"
+       ],
+       "rows": [
+        [
+         "PAT",
+         "4.81",
+         "20.03",
+         "22.33",
+         "16.80"
+        ],
+        [
+         "Cash from operations",
+         "2.03",
+         "18.39",
+         "3.30",
+         "2.71"
+        ],
+        [
+         "Cash from investing",
+         "(39.68)",
+         "(55.43)",
+         "(31.76)",
+         "(22.31)"
+        ],
+        [
+         "Cash from financing",
+         "37.40",
+         "41.17",
+         "29.39",
+         "16.27"
+        ],
+        [
+         "Closing cash",
+         "0.36",
+         "4.76",
+         "5.68",
+         "n/a"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Sources for the table: S5 for FY24-26 and S6 for 9M Dec-25. Over FY24-FY26, cumulative reported PAT was about Rs.47.2 crore, while cumulative operating cash flow was only about Rs.23.7 crore. In FY26 alone, Rs.22.33 crore of profit produced Rs.3.3 crore of operating cash (S5). Working capital is absorbing the cash: inventories rose from Rs.23.6 crore in FY24 to Rs.44.6 crore at December 2025, and receivables from Rs.13.1 crore to Rs.24.1 crore (S6)."
+      },
+      {
+       "type": "callout",
+       "tone": "bad",
+       "text": "This is the most important red flag in the financials. Reported profits are not converting into cash, and roughly Rs.127 crore of capex and acquisitions over three years was funded almost entirely by new debt and equity (S5)."
+      }
+     ]
+    },
+    {
+     "title": "Balance sheet and leverage",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "Balance sheet, Rs. crore",
+       "columns": [
+        "Item",
+        "FY24",
+        "FY25",
+        "FY26",
+        "Jun-26"
+       ],
+       "rows": [
+        [
+         "Total assets",
+         "120.12",
+         "206.11",
+         "276.89",
+         "289.23"
+        ],
+        [
+         "Net worth",
+         "40.20",
+         "85.16",
+         "127.75",
+         "134.12"
+        ],
+        [
+         "Total borrowings",
+         "61.86",
+         "93.68",
+         "108.91",
+         "106.98"
+        ],
+        [
+         "Debt/Equity (x)",
+         "1.54",
+         "1.10",
+         "0.85",
+         "0.80"
+        ],
+        [
+         "ROCE",
+         "9.65%",
+         "18.22%",
+         "15.41%",
+         "4.34% (not annualised)"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Sources for the table: S2, S4. Net worth tripled in two years. Part of this came from earnings and part from equity issued, including the December 2024 share-swap acquisition of MG Industries and a 3.4 lakh-share private placement (S3, S6). Borrowings also rose steadily. At December 2025, short-term borrowings of Rs.65.1 crore were all repayable on demand, and capital work-in-progress of about Rs.60.7 crore was almost as large as net fixed assets (S6). Goodwill of Rs.6.47 crore arose from the MG Industries deal (S6)."
+      },
+      {
+       "type": "p",
+       "text": "After the Rs.45 crore repayment, roughly Rs.62-70 crore of debt would remain, depending on the reference date (S6, S2). External credit quality is modest: Acuité upgraded the company to BBB (Stable) / A3+ on Rs.86.15 crore of bank facilities in April 2025 (S18)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "issue_details",
+   "title": "Issue details and objects of the issue",
+   "subsections": [
+    {
+     "title": "Issue structure",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "Offer structure at the Rs.172 upper band",
+       "columns": [
+        "Component",
+        "Shares",
+        "Amount (Rs. crore)"
+       ],
+       "rows": [
+        [
+         "Fresh issue",
+         "57,61,831",
+         "99.10"
+        ],
+        [
+         "Offer for sale",
+         "15,15,150",
+         "26.06"
+        ],
+        [
+         "Total",
+         "72,76,981",
+         "125.16"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Source for the table: S2. The issue is a book-built mainboard IPO on BSE and NSE with a price band of Rs.163-172, face value Rs.10 and a lot of 87 shares (Rs.14,964 at the upper band). It is open 1-3 December 2026, with allotment on 4 December and listing on or about 8 December 2026 (S2, S5). The reservation is 50% QIB (30% of the issue to anchors), 15% NII and 35% retail (S2). The book-running lead manager is Sarthi Capital Advisors and the registrar is Bigshare Services (S2)."
+      },
+      {
+       "type": "p",
+       "text": "The fresh issue raises the share count from 2,28,55,450 to 2,86,17,281, about 20% dilution. Promoter holding falls from 81.11% to 60.01% (S2)."
+      },
+      {
+       "type": "callout",
+       "tone": "info",
+       "text": "This issue is a resized version of an earlier plan. In September 2025 the company filed for a much smaller, fresh-only BSE SME issue of 37,09,600 shares, earmarking Rs.25 crore for debt repayment and Rs.7 crore for the solid-tyre unit (S10). It then refiled for the mainboard in May 2026, added an OFS and raised the debt-repayment object to Rs.45 crore (S7, S11)."
+      }
+     ]
+    },
+    {
+     "title": "Objects of the issue",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "Use of fresh-issue proceeds (Rs. crore)",
+       "columns": [
+        "Object",
+        "Amount",
+        "Deployment"
+       ],
+       "rows": [
+        [
+         "Repayment/prepayment of certain borrowings",
+         "45.00",
+         "FY27"
+        ],
+        [
+         "Greenfield rubber recycling products facility, Bhind (MP), about 3,910 MTPA",
+         "19.06",
+         "FY27: 14.29 / FY28: 4.76"
+        ],
+        [
+         "Greenfield solid tyres facility, Bhind (MP), about 603 MTPA",
+         "8.44",
+         "FY27: 5.48 / FY28: 2.95"
+        ],
+        [
+         "General corporate purposes",
+         "Up to 25% of gross fresh proceeds",
+         "-"
+        ],
+        [
+         "Identified objects subtotal",
+         "72.50",
+         ""
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Sources for the table: S2, S3, S6. Capacities are from S3 and S10. The roughly Rs.26.6 crore gap between the Rs.99.10 crore gross fresh issue and the Rs.72.50 crore of identified objects covers general corporate purposes and issue expenses. The exact split could not be confirmed because the RHP itself was not readable (S13). Neither Bhind facility has been appraised by a bank or financial institution (S6)."
+      },
+      {
+       "type": "bullets",
+       "items": [
+        "About 36% of the total issue (Rs.45 crore) repays debt. This reduces interest cost but does not add capacity (S2).",
+        "Only about 22% (Rs.27.5 crore) goes to new capacity, in two adjacent product areas, recycled rubber and solid tyres, where the company has no track record (S2, S6).",
+        "Rs.26.06 crore (about 21%) is OFS, and Rs.23.44 crore of that goes to promoter entity Vandana Rubber & Chemicals. None of it reaches the company (S2)."
+       ]
+      },
+      {
+       "type": "callout",
+       "tone": "warn",
+       "text": "Most of the money repays debt or goes to selling shareholders, so it repairs the balance sheet rather than funding growth. The growth projects are small, unappraised and outside the core business."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "promoters_and_governance",
+   "title": "Promoters, management and governance",
+   "subsections": [
+    {
+     "title": "Promoters and management",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "The promoters are Radhika Gupta (43.15% pre-issue), Mohit Gupta (14.02%), Manju Gupta (12.01%) and Vandana Rubber & Chemicals Pvt Ltd (11.93%), for 81.11% together (S3, S4). Mohit Gupta is Chairman and Managing Director with about 20 years in the rubber and tyre industry. Radhika Gupta is Joint Managing Director and Manju Gupta is an Executive Director (S3). Sunil Kumar Gupta is CFO and Vijay Kumar Sharma is Company Secretary (S3)."
+      },
+      {
+       "type": "p",
+       "text": "The independent directors are Sanjeev Bhatia, described as a former CFO of PC Jewellers, Ajit Kumar Upadhyay and Sunil Kumar Singh (S3). Beyond running this company since 2004, none of the sources reviewed documents the promoters' track record in other ventures, and none carries detailed biographies."
+      },
+      {
+       "type": "bullets",
+       "items": [
+        "Promoter entity Vandana Rubber & Chemicals is selling 13.63 lakh of its shares (S2). Its own business is not described in the sources reviewed (S6).",
+        "Mohit Gupta, the managing director, is not selling. Radhika Gupta is selling a token 2,150 shares (S2)."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Related-party transactions",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "Notable related-party items disclosed (Rs. lakh)",
+       "columns": [
+        "Counterparty",
+        "Relationship",
+        "Nature",
+        "Amount"
+       ],
+       "rows": [
+        [
+         "Mohit Gupta",
+         "Promoter, CMD",
+         "Loan transactions",
+         "752.42 (FY26); 184.13 (Q1 FY27)"
+        ],
+        [
+         "Manju Gupta",
+         "Promoter, ED",
+         "Loan transactions",
+         "58.14 (FY26); 20.40 (Q1 FY27)"
+        ],
+        [
+         "Qualimax Electronics Pvt Ltd",
+         "KMP-influenced entity",
+         "Sale of goods/services",
+         "97.95 (FY26)"
+        ],
+        [
+         "M G Industries Ltd (pre-acquisition)",
+         "Now 97.74% subsidiary",
+         "Purchases / sales / fixed assets bought",
+         "163.36 / 170.27 / 135.35 (FY24)"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Source for the table: S4. The secondary summary labels the promoter items as loans to promoter-directors, but the direction (lent to them or borrowed from them) and the outstanding balances could not be confirmed against the RHP itself. A Rs.7.5 crore loan flow with the managing director in a single year is large next to FY26 operating cash flow of Rs.3.3 crore (S4, S5), and investors should read the RPT note in the RHP before bidding. The Qualimax sales are small. Before the acquisition, MG Industries was a related-party trading counterparty, which is now consolidated (S4)."
+      },
+      {
+       "type": "callout",
+       "tone": "warn",
+       "text": "The RPTs are not routine in scale. The promoter loan flows are material relative to the company's cash generation and need checking in the RHP."
+      }
+     ]
+    },
+    {
+     "title": "Litigation and compliance history",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "Outstanding litigation (to the extent quantifiable)",
+       "columns": [
+        "Against",
+        "Cases",
+        "Amount (Rs. lakh)"
+       ],
+       "rows": [
+        [
+         "Company: tax (19) and material civil (1)",
+         "20",
+         "622.40"
+        ],
+        [
+         "Directors: tax",
+         "13",
+         "1,228.39"
+        ],
+        [
+         "Promoters: tax",
+         "3",
+         "14.23"
+        ],
+        [
+         "Criminal / regulatory",
+         "Nil",
+         "Nil"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Source for the table: S4. There are no criminal or regulatory proceedings. The total quantifiable exposure is about Rs.18.65 crore, and most of it sits with directors personally (S4). Contingent liabilities at December 2025 were Rs.6.73 crore, including Rs.4.29 crore of legal matters unchanged since FY23 and rising GST/sales-tax demands (S6)."
+      },
+      {
+       "type": "bullets",
+       "items": [
+        "The offer documents flag delays in paying certain statutory dues, and some licence renewals are pending (S12).",
+        "Statutory auditors changed twice in a short span: Kanhaiyalal & Co was replaced by Ashwani & Associates in September 2024, and G B S G & Associates was appointed in January 2026 to fill a casual vacancy (S6).",
+        "The FY25 restated PAT has been revised across three successive filings (S10, S8, S4)."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "risk_factors",
+   "title": "Risk factors that matter",
+   "subsections": [
+    {
+     "title": "Business and financial risks",
+     "blocks": [
+      {
+       "type": "bullets",
+       "items": [
+        "Single-customer dependence. JK Tyre was 88.67% of revenue in Q1 FY27 and is the only customer with a long-term contract. A cut in volume, a price renegotiation, or JK Tyre moving the work in-house would hit revenue directly (S3, S4, S23).",
+        "Cash conversion. Operating cash flow was Rs.3.3 crore against PAT of Rs.22.33 crore in FY26, and working capital keeps rising. Reported profit may overstate cash earnings (S5, S6).",
+        "Margin sustainability. The FY25 margin jump is tied to mix (job work) and other one-offs, and the EBITDA margin has already slid from 30.49% to 22.43% (S4, S6).",
+        "Raw-material inflation. Natural rubber, synthetic rubber and carbon black are volatile, and industry analysts expect cost pressure in FY27. Supplier concentration is also high, with the top 10 at 73.69% of purchases (S5, S20)."
+       ]
+      },
+      {
+       "type": "callout",
+       "tone": "bad",
+       "text": "The concentration risk is not a boilerplate disclosure. It has risen from 41% to 89% in five quarters (S4)."
+      }
+     ]
+    },
+    {
+     "title": "Execution, balance-sheet and governance risks",
+     "blocks": [
+      {
+       "type": "bullets",
+       "items": [
+        "Execution of new lines. The 2W/3W tyre plant ran at 36.90% in its first part-year, and the recycling and solid-tyre units are new product areas with unappraised capex (S3, S6).",
+        "Demand-repayable debt. At December 2025, Rs.65.1 crore of short-term borrowing was repayable on demand, and roughly Rs.60 crore or more of debt remains after the IPO repayment (S6).",
+        "Governance. There have been two auditor changes, statutory-due delays, Rs.18.65 crore of tax/civil litigation largely against directors, and material loan transactions with the managing director (S4, S6, S12).",
+        "Geographic and operational concentration. 85.49% of revenue comes from three states, and rubber plants carry fire and accident risk (S5, S6)."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Generic risks such as macroeconomic slowdown and dilution are left out deliberately. The risks above are the ones that could change the investment case on their own."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "forward_outlook",
+   "title": "Forward outlook",
+   "subsections": [
+    {
+     "title": "What management has actually said",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Management's forward-looking commitments, as visible in the sources reviewed, are limited to what the offer document sets out. The plan is to deploy the Bhind recycling (about 3,910 MTPA) and solid-tyre (about 603 MTPA) units over FY27-FY28, with commercial operations targeted by 2027, and to repay Rs.45 crore of debt in FY27 (S6, S10)."
+      },
+      {
+       "type": "p",
+       "text": "Coverage of the refiling describes the strategy as moving from an SME listing towards competing with larger established players, including devulcanisation/recycling and more 2W/3W tyre capacity at Bhind (S11). No revenue, margin or customer-diversification guidance, investor call or management interview was found."
+      },
+      {
+       "type": "callout",
+       "tone": "info",
+       "text": "Management has not said anything concrete beyond the objects of the issue. Nothing in the sources gives a growth target, so any outlook beyond the stated capex would be inference from history."
+      }
+     ]
+    },
+    {
+     "title": "What the numbers imply",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Q1 FY27 revenue of Rs.47.74 crore is well above the quarterly average of FY26, which suggests the new tyre line and higher JK Tyre volumes are adding revenue (S4, S12). The same quarter, however, shows a lower 22.43% EBITDA margin and JK Tyre's share rising to 88.67% (S4). So far the growth is deepening the dependence on JK Tyre rather than diversifying the business."
+      },
+      {
+       "type": "p",
+       "text": "The industry backdrop is positive but moderate: Crisil's 7-8% FY26 growth forecast, with FY27 input-cost pressure flagged by Equirus (S19, S20). Matangi's growth will depend more on JK Tyre's outsourcing decisions than on the overall industry."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "subscription_demand",
+   "title": "Subscription and demand",
+   "subsections": [
+    {
+     "title": "Day-1 subscription, anchors and grey market",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "Day-1 subscription (1 Dec 2026, partial: the issue closes 3 Dec)",
+       "columns": [
+        "Category",
+        "Shares offered",
+        "Times subscribed (4:59 PM)"
+       ],
+       "rows": [
+        [
+         "QIB (ex-anchor)",
+         "14,55,401",
+         "10.52x"
+        ],
+        [
+         "NII",
+         "10,91,547",
+         "11.39x"
+        ],
+        [
+         "  bNII",
+         "7,27,698",
+         "10.07x"
+        ],
+        [
+         "  sNII",
+         "3,63,849",
+         "14.03x"
+        ],
+        [
+         "Retail",
+         "25,46,943",
+         "8.33x"
+        ],
+        [
+         "Total",
+         "50,93,891",
+         "9.61x"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Source for the table: S14. Other snapshots from the same day are broadly consistent. Business Standard reported the issue fully subscribed within an hour and at 2.9x by 11 AM (S21). Univest reported 4.55x at 11:34 AM (S12), IIFL 8.93x at 4:11 PM (S15), and ipoindex 9.68x at 6:10 PM (S13). Kotak Neo's page showed 4.98x as of 5:15 PM, which conflicts with the others (S5). These are day-1 intraday figures only, not final demand."
+      },
+      {
+       "type": "p",
+       "text": "Anchor book: Rs.37.55 crore was raised from five anchors on 30 November 2026 at Rs.172 for 21,83,090 shares. FPIs took 66.71% and AIFs 33.29% (S2, S16). Named anchors include Craft Emerging Market Fund PCC (two schemes), Arrow Emerging Opportunities Fund, Tiger Strategies Fund-I and Neomile India Opportunity Fund (S5). None is a large domestic mutual fund. Lock-in: 50% until 3 January 2027 and the rest until 4 March 2027 (S2)."
+      },
+      {
+       "type": "p",
+       "text": "Grey market premium (unofficial): about Rs.34 on 1 December 2026, up from Rs.21.5 on 23 November (S17, S15). GMP is an unregulated, unofficial indicator and is not used in this report's verdict. No broker reviews were recorded on Chittorgarh's review page (S22)."
+      },
+      {
+       "type": "callout",
+       "tone": "warn",
+       "text": "Strong day-1 demand and a positive GMP say nothing about the customer concentration or the cash-conversion problem. They are excluded from the investment call."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "S1",
+   "publisher": "SEBI",
+   "title": "Matangi Rubber Limited - DRHP (filings, public issues)",
+   "url": "https://www.sebi.gov.in/filings/public-issues/jun-2026/matangi-rubber-limited-drhp_101764.html",
+   "date": "2026-06-02",
+   "kind": "regulator"
+  },
+  {
+   "id": "S2",
+   "publisher": "Chittorgarh",
+   "title": "Matangi Rubber IPO Details",
+   "url": "https://www.chittorgarh.com/ipo/matangi-rubber-ipo/3136/",
+   "date": "2026-12-01",
+   "kind": "research"
+  },
+  {
+   "id": "S3",
+   "publisher": "IndiaIPO",
+   "title": "Matangi Rubber IPO",
+   "url": "https://www.indiaipo.in/ipo-blogs/matangi-rubber-ipo",
+   "date": "2026-12-01",
+   "kind": "research"
+  },
+  {
+   "id": "S4",
+   "publisher": "Transique Advisors",
+   "title": "Matangi Rubber IPO: Fact Sheet, Price Band Rs.163-172 (restating RHP dated 20 Nov 2026)",
+   "url": "https://www.transiqueadvisors.com/ipo-benchmarking/matangi-rubber-ipo/",
+   "date": "2026-11-30",
+   "kind": "research"
+  },
+  {
+   "id": "S5",
+   "publisher": "Kotak Neo",
+   "title": "Matangi Rubber IPO Details",
+   "url": "https://www.kotakneo.com/ipo/matangi-rubber-ltd-ipo/",
+   "date": "2026-12-01",
+   "kind": "research"
+  },
+  {
+   "id": "S6",
+   "publisher": "Equity Research India",
+   "title": "Matangi Rubber IPO DRHP analysis",
+   "url": "https://www.equityresearchindia.com/post/matangi-rubber-ipo-dhrp-analysis",
+   "date": "2026-08-11",
+   "kind": "research"
+  },
+  {
+   "id": "S7",
+   "publisher": "Kotak Neo",
+   "title": "Matangi Rubber Files IPO Papers With SEBI To Raise Funds For Expansion And Debt Repayment",
+   "url": "https://www.kotakneo.com/news/ipos/matangi-rubber-ipo-sebi-drhp-expansion-debt-repayment-2026/",
+   "date": "2026-05-27",
+   "kind": "news"
+  },
+  {
+   "id": "S8",
+   "publisher": "Kotak Neo",
+   "title": "Matangi Rubber IPO Gets SEBI Nod For 72.76 Lakh-Share Issue",
+   "url": "https://www.kotakneo.com/news/ipos/matangi-rubber-ipo-sebi-nod-72-76-lakh-share-issue/",
+   "date": "2026-10-01",
+   "kind": "news"
+  },
+  {
+   "id": "S9",
+   "publisher": "Angel One",
+   "title": "Matangi Rubber Files DRHP For IPO To Fund Expansion And Debt Repayment",
+   "url": "https://www.angelone.in/news/ipos/matangi-rubber-files-drhp-for-ipo-to-fund-expansion-and-debt-repayment",
+   "date": "2026-05-27",
+   "kind": "news"
+  },
+  {
+   "id": "S10",
+   "publisher": "Angel One",
+   "title": "Matangi Rubber files DRHP with SEBI for 37 lakh equity share IPO (BSE SME)",
+   "url": "https://www.angelone.in/news/ipos/matangi-rubber-files-drhp-with-sebi-for-37-lakh-equity-share-ipo",
+   "date": "2025-09-23",
+   "kind": "news"
+  },
+  {
+   "id": "S11",
+   "publisher": "Whalesbook",
+   "title": "Matangi Rubber Refiles IPO Draft with Debt Reduction and Expansion Plans",
+   "url": "https://www.whalesbook.com/news/English/ipo/Matangi-Rubber-Refiles-IPO-Draft-with-Debt-Reduction-and-Expansion-Plans/6a15a95ab979113840cb9b5f",
+   "date": "2026-05-26",
+   "kind": "news"
+  },
+  {
+   "id": "S12",
+   "publisher": "Univest",
+   "title": "Matangi Rubber IPO Review: Day 1 Subscription, Financials, Risks",
+   "url": "https://univest.in/blogs/matangi-rubber-initial-public-offering-review-day-1-subscription-should-you-apply",
+   "date": "2026-12-01",
+   "kind": "research"
+  },
+  {
+   "id": "S13",
+   "publisher": "IPO Index",
+   "title": "Matangi Rubber IPO Details, Financials, Allotment & Review",
+   "url": "https://ipoindex.in/ipo/matangi-rubber-ipo/",
+   "date": "2026-12-01",
+   "kind": "research"
+  },
+  {
+   "id": "S14",
+   "publisher": "HDFC Sky",
+   "title": "Matangi Rubber IPO Subscription Status: Subscribed 9.61 Times",
+   "url": "https://hdfcsky.com/news/matangi-rubber-ipo-subscription-status-day-1",
+   "date": "2026-12-01",
+   "kind": "news"
+  },
+  {
+   "id": "S15",
+   "publisher": "IIFL (IndiaInfoline)",
+   "title": "Matangi Rubber IPO: 8.93 Times Subscribed on Day 1",
+   "url": "https://www.indiainfoline.com/news/ipo/matangi-rubber-ipo-8-93-times-subscribed-on-day-1-check-price-band-gmp-financials-and-key-dates",
+   "date": "2026-12-01",
+   "kind": "news"
+  },
+  {
+   "id": "S16",
+   "publisher": "Chittorgarh",
+   "title": "Matangi Rubber IPO Raises Rs 37.55 crore from Anchor Investors",
+   "url": "https://www.chittorgarh.com/news-detail/ipo/confirmed-ipo/matangi-rubber-ipo/27406/",
+   "date": "2026-11-30",
+   "kind": "news"
+  },
+  {
+   "id": "S17",
+   "publisher": "InvestorGain",
+   "title": "Matangi Rubber IPO GMP Today & History",
+   "url": "https://www.investorgain.com/gmp/matangi-rubber-ipo-gmp/2290/",
+   "date": "2026-12-01",
+   "kind": "other"
+  },
+  {
+   "id": "S18",
+   "publisher": "Acuite Ratings",
+   "title": "Matangi Rubber Limited rating rationale (upgrade to ACUITE BBB/A3+), seen in search results",
+   "url": "https://www.acuite.in/documents/ratings/revised/19043-RR-20250404.pdf",
+   "date": "2025-04-04",
+   "kind": "research"
+  },
+  {
+   "id": "S19",
+   "publisher": "Autocar Professional",
+   "title": "Replacement Demand to Power 7-8% Growth in Tyre Sector: Crisil Ratings",
+   "url": "https://www.autocarpro.in/news/replacement-demand-to-power-7-8-growth-in-tyre-sector-crisil-ratings-127597",
+   "date": "2025-07-18",
+   "kind": "news"
+  },
+  {
+   "id": "S20",
+   "publisher": "Autocar Professional",
+   "title": "Indian tyre makers face FY27 margin pressure and higher capex outlay: report",
+   "url": "https://www.autocarpro.in/news/indian-tyre-makers-face-fy27-margin-pressure-and-higher-capex-outlay-report-133783",
+   "date": "2026-07-29",
+   "kind": "news"
+  },
+  {
+   "id": "S21",
+   "publisher": "Business Standard",
+   "title": "Matangi Rubber IPO fully subscribed within an hour; should you bid? (seen in search results)",
+   "url": "https://www.business-standard.com/markets/news/matangi-rubber-ipo-fully-subscribed-within-an-hour-should-you-bid-126120100342_1.html",
+   "date": "2026-12-01",
+   "kind": "news"
+  },
+  {
+   "id": "S22",
+   "publisher": "Chittorgarh",
+   "title": "Matangi Rubber IPO Review & Recommendations",
+   "url": "https://www.chittorgarh.com/ipo-recommendation/matangi-rubber-ipo/3136/",
+   "date": "2026-12-01",
+   "kind": "research"
+  },
+  {
+   "id": "S23",
+   "publisher": "Bajaj Finserv",
+   "title": "JK Tyre share price / company profile (seen in search results)",
+   "url": "https://www.bajajfinserv.in/investments/JKTYRE-share-price",
+   "date": "2026-12-01",
+   "kind": "other"
+  }
+ ],
+ "method": "Researched on 2026-12-01 using web search and page fetches. The SEBI public-issues page for the DRHP (S1) was located and opened, but the only document linked there, the draft abridged prospectus PDF, came back as compressed binary that could not be text-extracted in this environment. The full DRHP/RHP was therefore NOT read directly. Instead, the figures were cross-verified across several secondary sources that restate the DRHP/RHP: a fact sheet restating the 20 Nov 2026 RHP (S4), broker and aggregator IPO pages (S2, S3, S5, S13), an independent DRHP analysis (S6), and news reports of the DRHP filing and SEBI approval (S7-S11). Core numbers (revenue, EBITDA, PAT, borrowings, net worth, objects, OFS sellers, customer concentration) matched across at least two sources. Known conflicts are flagged in the text: 2W/3W tyre capacity (7.11 lakh vs 27 lakh), day-1 subscription snapshots (Kotak's 4.98x vs others at about 9.6x), and restated FY25 PAT across successive filings. Some details depend on single secondary sources and should be checked in the RHP: the direction and balances of the promoter loan transactions in the RPT note, the exact amount set aside for general corporate purposes versus issue expenses, and the statutory-due delays. The Acuité rating, the Business Standard day-1 report and JK Tyre's own flap production are cited from search-result snippets only. Valuation metrics were deliberately excluded.",
+ "open_date": "2026-12-01",
+ "close_date": "2026-12-03",
+ "price_band": "Rs.163 to Rs.172",
+ "generated_at": "2026-12-01T19:18:29.194414+05:30"
+}
