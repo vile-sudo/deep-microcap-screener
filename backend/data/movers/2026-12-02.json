@@ -1,7 +1,7 @@
 {
  "trade_date": "2026-12-02",
  "threshold_percent": 4.0,
- "generated_at": "2026-12-03T04:48:42+05:30",
+ "generated_at": "2026-12-03T09:47:14+05:30",
  "stats": {
   "scanned": 3443,
   "flagged": 303,
@@ -1445,29 +1445,15 @@
    "raw_pct_change": 5.07,
    "corporate_action": null,
    "why": {
-    "headline": "Order Win (Scanx)",
-    "confidence": "low",
+    "headline": "Fundraise Or Deal (Business Upturn)",
+    "confidence": "medium",
     "evidence": [
      {
       "tier": "news",
-      "kind": "order win",
-      "detail": "Veegaland Developers receives ₹4.26 crore property attachment order",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZTRaRGlDZVBpQS0tSl9rZzJpQ3UzcDQ4djJMWjlQd184Qkp2ZkMtZlZJY1gtYVFQb25QWWpHTktsUzR1SUp1dDlINzR5YW50Wm1iclFzTjFZeDR5Tmwzbm5udFlFa3JfQThGV2Y4enFFc25KMW53OTVoUE5tXy16MjhYLVNvOFNCTE5zcDFCYTUtUFJDTkotWkY2N2JqR213SHg3aHRNRE5jbkJBVEtCYzdkRVA0ODNUSW1tdGMzQU8?oc=5",
-      "source": "Scanx"
-     },
-     {
-      "tier": "news",
-      "kind": "operations",
-      "detail": "Veegaland Developers seeks approval for Dr. George Sleeba as WTD",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRWdZdjcydEp4bmFhTnNSZVV2U3FXcjNnSy1YT1F0MnBoWVZhVjBJMTU0b2dkanF4amdUMHJfeTZRTkI3a1pXY3MtdnpBdF91QUtwVVpLYWhQWlE3cXRDdkVCazZhTnBLZVlIME5DZEZval9OMENXcnFJZkNLLU1LVWNUUUMwQUNrQi1UV2E5RVdiQXRzeEIzRlR6bHNGamxoTEdEbmY3Y3c4d0hmTkF3cnZyRQ?oc=5",
-      "source": "Scanx"
-     },
-     {
-      "tier": "news",
-      "kind": "operations",
-      "detail": "Veegaland Developers launches premium residential project in Kozhikode",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUWdKSm1uMWpLcXUtUkk0cExhZXNkSUtUemM5TjNJQ2JBWmMzcXJ2OWdxc2hnMFREYWZKTHhMeHNaT2Y1SUFvaFhCZ0VObTQ2UjJsUjBldEY5RFlIaktTMWlBX2VXUzV2X2ctRUxiRFRiVTNEdHpqNFFadG1GWnFLcTNlNEtqOFRwQzJvVTVrel9sdVcyVVN2dUxnYWRJRm5PLUJROWprRGVqS3AzSkl5cEpyU19zWjNLcndwUWcxZUJjZ0xQ?oc=5",
-      "source": "Scanx"
+      "kind": "fundraise or deal",
+      "detail": "Veegaland Developers share price: Equism Capital buys shares, ₹677.66 crore block deals",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNb2JMUUVhMVZraGdtZ1lTMVlDTmdya2lsSjRBcTNWYVNVVTN1N1VKeUJyZVZkVHYzR1JnOTI1QlJhSnRHeGNHU28zWDhDeHdOVFljeVZnZFhyRzRUV1l4bldZQVRKbzVWTDJNRWNTa2ROLVR5WUZxRUdpeldhWTNuSEFncGhBRHo2TnNOSXg5WFhkZFUyaGppWi1OVkZJMUViSC1Bd3VOdno2a2g3aWpsTi1uVTc5dlpsZWl4RVh5R1B1aklaT3NnM0ZacUlBQ09mY1BaM2NXQVYyUVdQamF0elRGNDl2SVJ6bWR2Q1dkWHh3MGJoVkwxUDlZbktYdw?oc=5",
+      "source": "Business Upturn"
      },
      {
       "tier": "deal",
@@ -2729,7 +2715,7 @@
    "raw_pct_change": 4.83,
    "corporate_action": null,
    "why": {
-    "headline": "Regulatory Or Legal, reported by Scanx",
+    "headline": "Regulatory Or Legal disclosed to the exchange",
     "confidence": "high",
     "evidence": [
      {
@@ -2738,13 +2724,6 @@
       "detail": "Disclosure Pursuant To Regulation 7(2) Of SEBI PIT Regulations, 2015 And Regulation 31A(6) Of SEBI LODR Regulations, 2015",
       "url": "https://nsearchives.nseindia.in/corporate/NEOGEN_01122026183354_Charulata_Dhurv_01122026.pdf",
       "source": "01 Dec 18:34"
-     },
-     {
-      "tier": "news",
-      "kind": "results",
-      "detail": "Neogen Chemicals raises FY27 revenue guidance to ₹950-1,050 crore",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWEI0cklBaWo1R0RvVUIxMUkyMFBEUmN2Znpaa2g2X3NsQzZaeV82c3FycFB3amRjTTJwb3dTNEtuSENOTmQ4c3ZXOFVzVUhRSTlwSlBUTFU1TGZwSnhPbzJOTmIwaGh3aDlrdlNjd0pERW8tR3R0eTF5YTRhTi1aN0s0dE5PZlVIQzlROXE4a3g4ek12Y3RhMmNpdVI3elhlYVpPbXBvUlVTT0hXUlRVVGhJaVJpTXlIMHpYRTBlRXU?oc=5",
-      "source": "Scanx"
      }
     ]
    },
@@ -3288,17 +3267,9 @@
    "raw_pct_change": 4.48,
    "corporate_action": null,
    "why": {
-    "headline": "Results (Scanx)",
-    "confidence": "low",
-    "evidence": [
-     {
-      "tier": "news",
-      "kind": "results",
-      "detail": "Fermenta Biotech FY26 Results: Revenue hits record ₹548 crore",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOc0ZMT1NqMUx2VUNlWnBJNnM1VjR1a3NvZk8zSGx5Y2JlSXYyZG9YZnBoQzJxakg1WmpjeG5Ka2VSbjBfRnphRVprV2lwNUZXSHNhZzZtYnEzTmRhS2FOVnJZbmN6bnVVemp6cUUxM2dLWjBXTEFOUUFyRFk1b2h0UHVmSTVZRDA3ZUJJZXJfOWhOMHB6Uy1yU29NODlIYnd4cFRuakVxb2VxYmlUcW8zTTM4VzVSQzA?oc=5",
-      "source": "Scanx"
-     }
-    ]
+    "headline": "No disclosed reason",
+    "confidence": "none",
+    "evidence": []
    },
    "news_checked": true
   },
@@ -3475,9 +3446,17 @@
    "raw_pct_change": 4.29,
    "corporate_action": null,
    "why": {
-    "headline": "No disclosed reason",
-    "confidence": "none",
-    "evidence": []
+    "headline": "M&A Or Stake (Scanx)",
+    "confidence": "low",
+    "evidence": [
+     {
+      "tier": "news",
+      "kind": "M&A or stake",
+      "detail": "NDL Ventures sets July 30 EGM to approve HLFL merger",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRmtBcGNyRlhFdTBhVGl5NU9pOUU1NllydkVpbU9TSk5LZGExR2pMMGhKM0NtTWVGeW5SZkRmWnF1cU9yQWdUTFgzcHh4YkVKeDc3bzQ5YnJYWlp5NEJCaFNjbklJRWdhOGRWVHN6emFFZnhsUUJIS3pPM3ZCMVNTbFBfZTlPLVdoN0RwMWNkdkdZQ0M3WnVRYzIyUkdOY3prQk05WnU5WkFRMmxjU0JNTjRBSWY?oc=5",
+      "source": "Scanx"
+     }
+    ]
    },
    "news_checked": true
   },
@@ -5134,17 +5113,9 @@
    "raw_pct_change": -4.92,
    "corporate_action": null,
    "why": {
-    "headline": "Order Win (Scanx)",
-    "confidence": "low",
-    "evidence": [
-     {
-      "tier": "news",
-      "kind": "order win",
-      "detail": "Konstelec Engineers secures Rs 58.48 crore order from Numaligarh Refinery for NREP instrumentation works",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZkVwOEdpcU9PSnN2ME1PbHZDM0VaSnJHNGREaU9IU3pNUGRKZkVOLWQ3ak1idU9OcUhZTHNHSk1HX3FKZDJ0d0hWaURHQk51QXM5MGJIaGdTb29BbktES1EzUTJ3bTh4NXF5bzdPQmxveEpLdWhwR2VuMENDUGkxTnFvOEJOZEdzRk94ZXVWN2MwdzQ3V0VUdFFJVW11YkdMUzZUeVJ6MVp5QVVVTmpwTFhGckVYcV9ZcjY0Z2hqYjR1Nmxqb05kZTFEYw?oc=5",
-      "source": "Scanx"
-     }
-    ]
+    "headline": "No disclosed reason",
+    "confidence": "none",
+    "evidence": []
    },
    "news_checked": true
   },
@@ -5350,17 +5321,9 @@
    "raw_pct_change": -4.97,
    "corporate_action": null,
    "why": {
-    "headline": "Operations (Investing.com)",
-    "confidence": "medium",
-    "evidence": [
-     {
-      "tier": "news",
-      "kind": "operations",
-      "detail": "Kshitij Polyline: May fly amid UAE expansion & scale ₹10-20 by 2027-28",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWU45bXltdk5ab3lwajRhN1RJOGtKWG5ZQjRSLU84UktaNEdTVXo2bU1KNFlvbWlubVBMODVFc2FEdzFLRTdHYnlBZjVVZ2tldVlobmtjeWxpOU5zbkpFdWtYNDZPTXF0MDA5SzZrYXBfZHVKX3hpTDB1bUdXT1JOZTEtc2pvbFNEZWJ1MTRkVGEtLWpVQXkzTEZ1VVIzTWczWi1fN19JX0FBNnp0SEE?oc=5",
-      "source": "Investing.com"
-     }
-    ]
+    "headline": "No disclosed reason",
+    "confidence": "none",
+    "evidence": []
    },
    "news_checked": true
   },
