@@ -1,28 +1,50 @@
 {
- "updated": "2026-12-02T22:08+05:30",
+ "updated": "2026-12-04T02:50+05:30",
  "figures": [
   {
    "label": "Brent crude",
-   "value": "$94.79/bbl",
-   "as_of": "2026-12-01",
-   "note": "+4.81% on the day (+$4.35)",
+   "value": "$95.87/bbl",
+   "as_of": "2026-12-03",
+   "note": "+0.56% on the day, third straight gain; settled $95.33 on 2 Dec",
    "source": {
-    "publisher": "BigGo Finance",
-    "url": "https://finance.biggo.com/news/08db528a-8479-451f-b629-f851b93995ac"
+    "publisher": "Wisevoter",
+    "url": "https://wisevoter.com/world/2026/12/03/oil-rises-us-iran-hormuz-tensions"
    }
   },
   {
    "label": "WTI crude",
-   "value": "$86.41/bbl",
-   "as_of": "2026-12-01",
-   "note": "+4.87% on the day (+$4.01)",
+   "value": "$86.99/bbl",
+   "as_of": "2026-12-02",
+   "note": "settle, +58 cents",
    "source": {
-    "publisher": "BigGo Finance",
-    "url": "https://finance.biggo.com/news/08db528a-8479-451f-b629-f851b93995ac"
+    "publisher": "CNBC",
+    "url": "https://cnbc.com/2026/12/02/oil-price-shipping-hormuz-wti-brent.html"
    }
   }
  ],
  "items": [
+  {
+   "date": "2026-12-02",
+   "title": "Brent settles $95.33 on more Hormuz tanker mine strikes; US crude stocks rise 3.3 mb",
+   "text": "Brent settled at $95.33/bbl, up 54 cents, and WTI at $86.99, up 58 cents, after gaining more than $4 the previous session. Two tankers caught fire after hitting sea mines in the Strait of Hormuz on Tuesday night, and Iran's armed forces chief said Tehran would target regional energy infrastructure if its own were attacked. US crude stocks rose 3.3 million barrels against an expected 363,000-barrel rise, and ING said it does not expect significantly higher prices and sees a growing supply surplus in 2027. Higher crude supports realisations for upstream producers such as ONGC and Oil India, while it raises the import bill and squeezes marketing margins for IOC, BPCL and HINDPETRO.",
+   "tone": "watch",
+   "companies": [
+    "ONGC",
+    "OIL",
+    "IOC",
+    "BPCL",
+    "HINDPETRO"
+   ],
+   "sources": [
+    {
+     "publisher": "CNBC",
+     "title": "Oil extends rally as mounting attacks on Gulf shipping raise supply concerns",
+     "url": "https://cnbc.com/2026/12/02/oil-price-shipping-hormuz-wti-brent.html",
+     "date": "2026-12-02"
+    }
+   ],
+   "added": "2026-12-04"
+  },
   {
    "date": "2026-12-01",
    "title": "Brent jumps 4.81% to $94.79 as tankers hit mines in Hormuz; Houthis escalate on Saudi sites",
