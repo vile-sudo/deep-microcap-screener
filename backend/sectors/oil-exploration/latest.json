@@ -1,28 +1,76 @@
 {
- "updated": "2026-12-04T02:50+05:30",
+ "updated": "2026-12-05T08:10+05:30",
  "figures": [
   {
    "label": "Brent crude",
-   "value": "$95.87/bbl",
-   "as_of": "2026-12-03",
-   "note": "+0.56% on the day, third straight gain; settled $95.33 on 2 Dec",
+   "value": "$91.63/bbl",
+   "as_of": "2026-12-04",
+   "note": "-1.4% on the day; about -4% on the week",
    "source": {
-    "publisher": "Wisevoter",
-    "url": "https://wisevoter.com/world/2026/12/03/oil-rises-us-iran-hormuz-tensions"
+    "publisher": "CNBC",
+    "url": "https://cnbc.com/2026/12/04/oil-prices-brent-wti.html"
    }
   },
   {
    "label": "WTI crude",
-   "value": "$86.99/bbl",
-   "as_of": "2026-12-02",
-   "note": "settle, +58 cents",
+   "value": "$83.15/bbl",
+   "as_of": "2026-12-04",
+   "note": "-1.43% on the day",
    "source": {
     "publisher": "CNBC",
-    "url": "https://cnbc.com/2026/12/02/oil-price-shipping-hormuz-wti-brent.html"
+    "url": "https://cnbc.com/2026/12/04/oil-prices-brent-wti.html"
+   }
+  },
+  {
+   "label": "Hormuz clearances",
+   "value": "~9 mb/d",
+   "as_of": "2026-12-02",
+   "note": "week to 1-2 Dec; about 52-53% of pre-war 17.1 mb/d",
+   "source": {
+    "publisher": "The National",
+    "url": "https://www.thenationalnews.com/business/energy/2026/12/04/oil-prices-edge-lower-as-rising-us-supply-offsets-hormuz-disruption/"
    }
   }
  ],
  "items": [
+  {
+   "date": "2026-12-04",
+   "title": "Brent settles $91.63 after weak US jobs data and crude stock build; down about 4% on week",
+   "text": "Brent settled at $91.63/bbl on 4 December, down $1.31 (1.4%) after a 2.5% fall on 3 December; WTI closed at $83.15. A US payrolls fall of 6,000 in November (against an expected rise of 90,000) and higher US crude inventories outweighed continued tanker attacks in the Strait of Hormuz and on Saudi energy sites. BMI Research said prices could rise in coming months if attacks keep constraining Gulf export capacity. Lower crude helps India's import bill and OMC margins, but trims realisations for producers such as ONGC and Oil India.",
+   "tone": "info",
+   "companies": [
+    "ONGC",
+    "OIL",
+    "IOC",
+    "BPCL",
+    "HINDPETRO"
+   ],
+   "sources": [
+    {
+     "publisher": "CNBC",
+     "title": "Oil falls after US employment declines, crude inventories build",
+     "url": "https://cnbc.com/2026/12/04/oil-prices-brent-wti.html",
+     "date": "2026-12-04"
+    }
+   ],
+   "added": "2026-12-05"
+  },
+  {
+   "date": "2026-12-04",
+   "title": "IEA sees first supply surplus since war began; Hormuz clearances about 9 mb/d, around half of pre-war",
+   "text": "The IEA said global supply outpaced demand for the first time since the conflict began, with crude inventories rising 1.7 mb/d in October. Hormuz clearances averaged about 9 mb/d in the week to 1-2 December, roughly 52-53% of the pre-war 17.1 mb/d, and a tanker was reportedly hit by a naval mine on 3 December. For India, a surplus eases import-cost pressure, while the route risk keeps price volatility high for upstream earnings.",
+   "tone": "watch",
+   "companies": [],
+   "sources": [
+    {
+     "publisher": "The National",
+     "title": "Oil prices edge lower as rising US supply offsets Strait of Hormuz disruption",
+     "url": "https://www.thenationalnews.com/business/energy/2026/12/04/oil-prices-edge-lower-as-rising-us-supply-offsets-hormuz-disruption/",
+     "date": "2026-12-04"
+    }
+   ],
+   "added": "2026-12-05"
+  },
   {
    "date": "2026-12-02",
    "title": "Brent settles $95.33 on more Hormuz tanker mine strikes; US crude stocks rise 3.3 mb",
