@@ -14849,30 +14849,14 @@
   "INE1NVJ01026": {
    "on": "2026-12-02",
    "result": "not on screener"
+  },
+  "INE2DGI01010": {
+   "on": "2026-12-06",
+   "result": "sector",
+   "detail": "no sector"
   }
  },
  "runs": [
-  {
-   "on": "2026-09-13",
-   "fetched": 400,
-   "added": 10,
-   "gates": 337,
-   "no moat evidence": 35,
-   "sector": 17,
-   "passed, not added today": 1,
-   "added_codes": [
-    "513502",
-    "514470",
-    "AUTOAXLES",
-    "BUTTERFLY",
-    "FMGOETZE",
-    "IVP",
-    "MODINATUR",
-    "ORBTEXP",
-    "RAMAPHO",
-    "WANBURY"
-   ]
-  },
   {
    "on": "2026-09-14",
    "fetched": 400,
@@ -15372,6 +15356,12 @@
   {
    "on": "2026-12-05",
    "fetched": 0,
+   "added_codes": []
+  },
+  {
+   "on": "2026-12-06",
+   "fetched": 1,
+   "sector": 1,
    "added_codes": []
   }
  ]

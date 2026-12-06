@@ -147999,7 +147999,7 @@
      ]
     }
    },
-   "profiled_on": "2026-12-05"
+   "profiled_on": "2026-12-06"
   }
  },
  {
@@ -148262,7 +148262,7 @@
      ]
     }
    },
-   "profiled_on": "2026-12-05"
+   "profiled_on": "2026-12-06"
   }
  },
  {
@@ -154988,7 +154988,7 @@
      ]
     }
    },
-   "profiled_on": "2026-12-05"
+   "profiled_on": "2026-12-06"
   }
  },
  {
@@ -182311,5 +182311,270 @@
   "source": "new-listing",
   "moat_signal": null,
   "moat_evidence": null
+ },
+ {
+  "sym": "AIRPRO",
+  "name": "Airpro Technology India Limited",
+  "board": "SME",
+  "isin": "INE2DGI01010",
+  "listed": "04-Dec-26",
+  "hint": null,
+  "why": "sector unknown, SME platform",
+  "plausible": true,
+  "verdict": null,
+  "seen_on": "2026-12-06",
+  "source": "new-listing",
+  "moat_signal": true,
+  "moat_evidence": [
+   "import substitution: \"The proposed facility forms an important part of our strategy to strengthen domestic manufacturing capabilities, increase value addition and support the Make in India initiative.\" (prospectus, company-stated)",
+   "import substitution: \"Incorporated on February 17, 2014, and headquartered in Jaipur, Rajasthan, the Company operates with a vision of building a globally competitive Indian networking brand aligned with the Government of India's \"Make in India\" initiative.\" (prospectus, company-stated)",
+   "import substitution: \"The Company’s positioning is further supported by its alignment with the Government of India’s Make in India initiative.\" (prospectus, company-stated)"
+  ],
+  "profile": {
+   "symbol": "AIRPRO",
+   "company": "Airpro Technology India Limited",
+   "isin": "INE2DGI01010",
+   "board": "SME",
+   "source": {
+    "document": "draft prospectus",
+    "url": "https://nsearchives.nseindia.in/emerge/corporates/content/AD_IPO_7212_12102026201718.zip",
+    "filed": "29-Jun-2026",
+    "pdf_bytes": 12047184,
+    "extracted_chars": 1183520
+   },
+   "grade": "company-stated",
+   "verified_against": null,
+   "claims": {
+    "accreditation": {
+     "count": 1,
+     "dropped_as_industry_commentary": 11,
+     "terms": [
+      "ISO 9001"
+     ],
+     "evidence": [
+      {
+       "match": "ISO 9001",
+       "sentence": "We have obtained quality and environmental management certifications, including ISO 9001:2015 and ISO 14001:2015, reflecting our commitment to quality standards and environmental compliance."
+      }
+     ]
+    },
+    "import_substitution": {
+     "count": 6,
+     "dropped_as_industry_commentary": 5,
+     "terms": [
+      "Make in India"
+     ],
+     "evidence": [
+      {
+       "match": "Make in India",
+       "sentence": "The proposed facility forms an important part of our strategy to strengthen domestic manufacturing capabilities, increase value addition and support the Make in India initiative."
+      },
+      {
+       "match": "Make in India",
+       "sentence": "Incorporated on February 17, 2014, and headquartered in Jaipur, Rajasthan, the Company operates with a vision of building a globally competitive Indian networking brand aligned with the Government of India's \"Make in India\" initiative."
+      },
+      {
+       "match": "Make in India",
+       "sentence": "The Company’s positioning is further supported by its alignment with the Government of India’s Make in India initiative."
+      }
+     ]
+    }
+   },
+   "risk_factors": {
+    "customer_concentration": {
+     "count": 14,
+     "dropped_as_industry_commentary": 0,
+     "terms": [
+      "Top 10 Customers",
+      "Top 3 Customers",
+      "Top 5 Customers",
+      "top 10 customers",
+      "Top Ten Customers",
+      "Top Ten customers",
+      "Top five customers"
+     ],
+     "evidence": [
+      {
+       "match": "Top 10 Customers",
+       "sentence": "The table below sets forth revenue contribution from our top customers during the periods indicated: Particulars Period ended December 31, 2025 Fiscal 2025 Fiscal 2024 Fiscal 2023 Revenue from Top 10 Customers (₹ in lakhs) 1,998."
+      },
+      {
+       "match": "Top 3 Customers",
+       "sentence": "39% Top 3 Customers (%) 46."
+      },
+      {
+       "match": "Top 5 Customers",
+       "sentence": "82% Top 5 Customers (%) 59."
+      }
+     ]
+    },
+    "promoter_litigation": {
+     "count": 10,
+     "dropped_as_industry_commentary": 0,
+     "terms": [
+      "Criminal Proceedings",
+      "criminal cases",
+      "criminal proceedings",
+      "Criminal proceedings"
+     ],
+     "evidence": [
+      {
+       "match": "Criminal Proceedings",
+       "sentence": "of Criminal Proceedings No."
+      },
+      {
+       "match": "criminal cases",
+       "sentence": "In respect of the track record of the directors, there have been no criminal cases filed or investigations being undertaken with regard to alleged commission of any offence by any of our directors and none of our directors 187 have been charge- sheeted with serious crimes like murder, rape, forgery, economic offence."
+      },
+      {
+       "match": "criminal proceedings",
+       "sentence": "(The remainder of this page has been intentionally left blank) 220 SECTION IX - LEGAL AND OTHER INFORMATION OUTSTANDING LITIGATION AND MATERIAL DEVELOPMENTS Except as stated in this section, there are no (i) outstanding criminal proceedings (ii) outstanding actions taken by statutory and/or regulatory authorities; (iii) outstanding claims related to direct or indirect taxes; (iv) other pending litigation/ arbitration"
+      }
+     ]
+    },
+    "related_party": {
+     "count": 19,
+     "dropped_as_industry_commentary": 0,
+     "terms": [
+      "RELATED PARTY TRANSACTIONS",
+      "related party transactions",
+      "Related party transactions",
+      "Related Party Transactions"
+     ],
+     "evidence": [
+      {
+       "match": "RELATED PARTY TRANSACTIONS",
+       "sentence": "58 SUMMARY OF RELATED PARTY TRANSACTIONS ."
+      },
+      {
+       "match": "related party transactions",
+       "sentence": "General Index Registry Number Group Companies as defined under Regulation 2(1)(t) of the SEBI (ICDR) Regulations, 2018, Group companies shall include such companies (other than our Promoter and Subsidiary) with which there were related party transactions as disclosed in the Restated Financial Statements as covered under the applicable accounting standards, and as disclosed under section titled “Our Group Companies” on page 203."
+      },
+      {
+       "match": "related party transactions",
+       "sentence": "Our Statutory Auditors have certified that the related party transactions disclosed in the Restated Financial Statements constitute legitimate business transactions and, unless otherwise disclosed, have been entered into on an arm's length basis."
+      }
+     ]
+    }
+   },
+   "objects_of_the_issue": {
+    "offer_for_sale": {
+     "count": 23,
+     "dropped_as_industry_commentary": 0,
+     "terms": [
+      "Offer for Sale",
+      "OFFER FOR SALE",
+      "offer for sale",
+      "Offer for sale",
+      "Offer For Sale"
+     ],
+     "evidence": [
+      {
+       "match": "Offer for Sale",
+       "sentence": ": +91 9833154409 Rajasthan- 302001 Goregaon East, Mumbai, Mumbai Suburban, Compliance Officer Maharashtra, 400063 THE PROMOTERS OF OUR COMPANY ARE DEEPAK JAIN, RAJESH HASMUKH VAKHARIA, PANKAJ BHANSALI AND ROOPALI BHANSALI DETAILS OF THE OFFER TYPE FRESH OFFER SIZE OFS SIZE TOTAL OFFER SIZE ELIGIBILITY Fresh Offer & Offer for Sale Up to 29,20,000 Equity Shares of Up to 6,80,000 Equity Shares of Up to 36,00,000 Equity Shares of The Offer is being made pursuant to Regulation 229(2) face value of ₹ 10 each (“Equity face value of ₹10 each face value of ₹10 each aggregating of SEBI (ICDR) Regulation 2018 as amended."
+      },
+      {
+       "match": "OFFER FOR SALE",
+       "sentence": "Lakhs (“Offer”) DETAILS OF OFFER FOR SALE, SELLING SHAREHOLDERS AND THEIR AVERAGE COST OF ACQUISITION PER EQUITY SHARE NAME OF THE SELLING TYPE NO."
+      },
+      {
+       "match": "OFFER FOR SALE",
+       "sentence": "ING A PREMIUM OF ₹ [•]/- PER EQUITY SHARE) (“OFFER PRICE”) AGGREGATING TO ₹ [•] LAKHS COMPRISING OF FRESH OFFER OF 29,20,000 EQUITY SHARES (“THE OFFER”) AND AN OFFER FOR SALE OF UP TO ₹ 6,80,000 EQUITY SHARES OF FACE VALUE OF ₹ 10 EACH AGGREGATING UP TO ₹ [•] LAKHS BY DEEPAK JAIN, DEEPAK JAIN HUF, PANKAJ BHANSALI HUF, ROOPALI BHANSALI AND NANDINI BHANSALI (T"
+      }
+     ]
+    },
+    "fresh_issue": {
+     "count": 4,
+     "dropped_as_industry_commentary": 0,
+     "terms": [
+      "Fresh Issue",
+      "fresh issue"
+     ],
+     "evidence": [
+      {
+       "match": "Fresh Issue",
+       "sentence": "The Offer excluding the Market Maker Reservation Portion of [●] Equity Shares of Face Value of ₹ 10/- each fully paid for cash at a price of ₹ [●] Equity Share aggregating ₹ [●] Lakhs by our Company The proceeds from the Fresh Issue less the Offer related expenses applicable to the Fresh Offer, for further details please refer chapter titled “Objects of the Offer” on page 87."
+      },
+      {
+       "match": "Fresh Issue",
+       "sentence": "Means of finance of the project Since, the entire fund requirement is to be funded from the proceeds of the Fresh Issue and existing identifiable internal accruals, and bridge financing, there is no requirement to make firm arrangements of finance under Regulation 230(1)(e) of the SEBI ICDR Regulations through verifiable means towards at least 75% of the stated means of finance."
+      },
+      {
+       "match": "Fresh Issue",
+       "sentence": "In case of a shortfall in the Proceeds from the Fresh Issue or any increase in the actual utilization of funds earmarked for the Objects, our Company may explore a range of options including utilizing our internal accruals and/or seeking additional debt from existing and/or other lenders."
+      }
+     ]
+    },
+    "capital_expenditure": {
+     "count": 17,
+     "dropped_as_industry_commentary": 0,
+     "terms": [
+      "capital expenditure",
+      "Capital Expenditure"
+     ],
+     "evidence": [
+      {
+       "match": "capital expenditure",
+       "sentence": "Any delay or inability in obtaining the requisite statutory approvals, licenses, permits and registrations for the proposed capital expenditure may adversely affect the implementation of our expansion plans and result in a delay in the utilization of the Net Proceeds from the Offer."
+      },
+      {
+       "match": "capital expenditure",
+       "sentence": "Our proposed capital expenditure is subject to obtaining various statutory approvals, licenses, permits, registrations and other regulatory clearances from the relevant governmental and regulatory authorities."
+      },
+      {
+       "match": "capital expenditure",
+       "sentence": "In the event that there is any delay in obtaining the requisite approvals or licenses, or if such approvals are denied, suspended or granted subject to onerous conditions, the implementation of our proposed capital expenditure may be delayed or modified."
+      }
+     ]
+    },
+    "working_capital": {
+     "count": 26,
+     "dropped_as_industry_commentary": 0,
+     "terms": [
+      "working capital requirements",
+      "Working Capital requirement",
+      "working capital requirement"
+     ],
+     "evidence": [
+      {
+       "match": "working capital requirements",
+       "sentence": "Any delay in receiving payments from such channel partners may adversely affect our liquidity position, increase our working capital requirements and affect our ability to fund day-to-day operations."
+      },
+      {
+       "match": "working capital requirements",
+       "sentence": "Any increase in receivable days, delayed collections, requests for extended credit periods or payment defaults may adversely affect our operating cash flows, liquidity position and working capital requirements and may increase our dependence on external financing."
+      },
+      {
+       "match": "working capital requirements",
+       "sentence": "Our business requires significant working capital, and any inability to efficiently manage our working capital requirements may adversely affect our business, results of operations and financial condition."
+      }
+     ]
+    },
+    "general_corporate": {
+     "count": 9,
+     "dropped_as_industry_commentary": 0,
+     "terms": [
+      "General Corporate Purposes",
+      "General corporate purposes",
+      "general corporate purposes"
+     ],
+     "evidence": [
+      {
+       "match": "General Corporate Purposes",
+       "sentence": "General Corporate Purposes."
+      },
+      {
+       "match": "General corporate purposes",
+       "sentence": "General corporate purposes (1)(2) [•] (1) To be finalized on determination of the Offer Price and updated in the Prospectus prior to filing with the ROC."
+      },
+      {
+       "match": "general corporate purposes",
+       "sentence": "The amount to be utilised for general corporate purposes shall not exceed 15% of the Gross Proceeds of the Offer or ₹ 10."
+      }
+     ]
+    }
+   },
+   "profiled_on": "2026-12-06"
+  }
  }
 ]

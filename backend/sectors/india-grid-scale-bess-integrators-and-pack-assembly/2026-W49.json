@@ -1,0 +1,786 @@
+{
+ "slug": "india-grid-scale-bess-integrators-and-pack-assembly",
+ "name": "Grid-Scale Battery Storage (BESS): Indian Integrators, Pack Assemblers & EPC Winners",
+ "icon": "chip",
+ "edition": "2026-W49",
+ "updated": "2026-12-06",
+ "scope": "India's grid-scale BESS build-out and the listed small/mid caps moving into BESS pack/container assembly, integration and EPC while cells remain largely imported.",
+ "summary": {
+  "one_line": "NTPC Green's 40.58 GWh container-plus-PCS tender (bids due 8 Dec 2026) and a 22-bid stationary-cell PLI are pulling listed integrators and EPC players into BESS, but cells are still mostly imported, landed prices have risen and the smaller names have not re-rated.",
+  "key_points": [
+   "NTPC Green Energy's tender for LFP containerised batteries with grid-forming PCS covers 40.58 GWh in seven blocks across three phases. It includes a 15-year service agreement, and bids are due at 3:00 PM on 8 Dec 2026 (S1).",
+   "The Ministry of Heavy Industries opened 22 technical bids on 11 Nov 2026 for 10 GWh of grid-scale stationary-cell capacity under the Rs 18,100 cr ACC PLI. Bidders include Lineage Power (Pace Digitek), Waaree ESS, Vikram Solar, Amara Raja and Exide Energy Solutions (S3).",
+   "CEA's draft rules would require co-located storage equal to 10% of capacity for new ground-mounted solar and onshore wind from 1 Jul 2027. At least 15% of renewable-plant inverters, and every BESS PCS, would need grid-forming control (S4).",
+   "Mercom puts India's operational downstream battery manufacturing (packs, containers, systems) at about 86 GWh, with cells only 8% of operational capacity. Assembly has scaled well ahead of cells (S18).",
+   "Ambit says BESS prices have risen to about US$80/kWh, roughly US$15/kWh higher than before, delaying procurement (S21). It expects only ~5 GWh of incremental installations in FY27, against a CEA target of 23 GWh cumulative (S22).",
+   "Pace Digitek had an executable order book of Rs 10,735 cr at 30 Sep 2026, 79.4% of it energy (S6). That is about 3x its ~Rs 3,545 cr market cap, yet the stock is down 22.4% over one year at Rs 164.50 (S7).",
+   "Several EPC small caps now carry utility BESS orders that are large relative to their books. Examples are SPML Infra's Rs 1,128 cr NTPC Barauni 1 GWh order against a ~Rs 5,000 cr order book (S8, S9) and Solarworld's Rs 1,138 cr BESS book within Rs 3,856 cr (S11)."
+  ],
+  "for_investors": [
+   {
+    "title": "Who benefits",
+    "tone": "good",
+    "points": [
+     "Pack/container assemblers with capacity already running: Pace Digitek has 5 GWh with 10 GWh targeted by Dec 2026 (S6), and Waaree ESS has a 5.15 GWh container facility at Rola (S13). These are the most direct bidders for NTPC Green's container-plus-PCS supply tender (S1).",
+     "EPC small caps whose BESS orders are a large share of their books: SPML Infra (S8, S9), Solarworld (S11) and Bondada Engineering, where BESS is 21.2% of the order book (S24).",
+     "Cell and BMS localisers (Amara Raja, Exide, Waaree, Vikram, Lineage Power) gain if the 10 GWh stationary-cell PLI awards (S3) and tighter domestic-content rules arrive. The VGF already requires 20% local content including an indigenous EMS (S19), and Ambit reports 40-50% DCR proposed for a further 40 GWh (S22)."
+    ]
+   },
+   {
+    "title": "Who is hurt / risks",
+    "tone": "bad",
+    "points": [
+     "Integrators that buy imported cells face rising landed costs, about US$80/kWh per Ambit (S21), and fixed-price tender bids. Ambit flags aggressive bidding and degradation risk (S22).",
+     "Margins are thin: Solarworld cut its FY27 gross-margin target to 6-7% (S11), and Pace's H1 FY27 EBITDA margin slipped to 17.9% from 19.3% (S6).",
+     "Execution and timing: Ambit expects FY27 installations of ~5 GWh against much larger tendered volumes (S22). The CEA mandate is still a draft (S4)."
+    ]
+   },
+   {
+    "title": "What to watch",
+    "tone": "watch",
+    "points": [
+     "Bid opening for NTPC Green's 40.58 GWh tender on 8 Dec 2026 (S1).",
+     "MHI's selection of winners from the 22 bids for 10 GWh of stationary cells (S3).",
+     "The final CEA storage and grid-forming regulation (S4), and whether the Rs 13,000 cr battery-component scheme is approved (S20).",
+     "Plant start-ups: Pace Line 3 in Dec 2026 (S6), Amara Raja 10 GWh in Q3 FY27 (S16), Vikram's Oragadam plant (inauguration Jan 2027, commercial operations Apr 2027) (S14) and Premier's 6 GWh in June 2027 (S15)."
+    ]
+   }
+  ]
+ },
+ "kpis": [
+  {
+   "label": "NTPC Green BESS supply tender",
+   "value": "40.58 GWh",
+   "sub": "Bids due 8 Dec 2026 (S1)"
+  },
+  {
+   "label": "Bids for 10 GWh stationary-cell PLI",
+   "value": "22",
+   "sub": "Opened 11 Nov 2026 (S3)"
+  },
+  {
+   "label": "BESS price (Ambit)",
+   "value": "~US$80/kWh",
+   "sub": "Up ~US$15/kWh, Jul 2026 (S21)"
+  },
+  {
+   "label": "India downstream battery mfg capacity",
+   "value": "~86 GWh",
+   "sub": "Cells only 8% of operational capacity, Oct 2026 (S18)"
+  },
+  {
+   "label": "Pace Digitek order book",
+   "value": "Rs 10,735 cr",
+   "sub": "30 Sep 2026, 79.4% energy (S6)"
+  },
+  {
+   "label": "Pace Digitek 1-year return",
+   "value": "-22.4%",
+   "sub": "Rs 164.50 on 4 Dec 2026 (S7)"
+  }
+ ],
+ "sections": [
+  {
+   "id": "theme_explainer",
+   "title": "What grid-scale BESS is and where value sits",
+   "subsections": [
+    {
+     "title": "The stack: cells, containers, PCS, EMS, EPC",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Utility BESS in India is being procured as LFP-based containerised battery systems paired with power conversion systems (PCS), now increasingly grid-forming. NTPC Green's latest tender asks for exactly this package, plus installation supervision up to the PCS output terminals and a 15-year long-term service agreement (S1). Separate balance-of-system/EPC packages cover civil works, installation and commissioning. SPML Infra's NTPC Barauni contract spans design, supply, civil work, installation and commissioning (S8)."
+      },
+      {
+       "type": "table",
+       "caption": "BESS value chain: Indian position and import dependence",
+       "columns": [
+        "Step",
+        "Indian status",
+        "Evidence"
+       ],
+       "rows": [
+        [
+         "Cells (LFP)",
+         "Mostly imported; cells are 8% of India's operational battery manufacturing capacity",
+         "Mercom (S18)"
+        ],
+        [
+         "Cell materials (cathode, anode, electrolyte, separator, foil)",
+         "Fully import-dependent; cathode+anode ~70% of cell material cost; Rs 13,000 cr scheme under consideration",
+         "Business Today (S20)"
+        ],
+        [
+         "Packs / containers",
+         "~86 GWh downstream capacity operational; fastest-scaling step",
+         "Mercom (S18); Pace (S6), Waaree (S13)"
+        ],
+        [
+         "BMS / EMS",
+         "VGF requires an indigenously developed EMS; HV BMS localisation at MoU stage",
+         "pv magazine (S19); Amara Raja-Nuvation (S17)"
+        ],
+        [
+         "PCS (grid-forming)",
+         "Required in all BESS PCS under the CEA draft; bundled into NTPC Green supply scope",
+         "CEA draft (S4); NTPC Green (S1)"
+        ],
+        [
+         "EPC / O&M",
+         "Domestic EPC firms win NTPC thermal-station BESS packages with 11-15 year O&M",
+         "Energetica (S10); SPML (S8)"
+        ]
+       ]
+      },
+      {
+       "type": "callout",
+       "tone": "info",
+       "text": "Cell imports set the cost base for integrators and EPC players. Their margins depend on cell price at the time of bid versus delivery. Ambit's ~US$15/kWh price rise (S21) is the key swing variable."
+      }
+     ]
+    },
+    {
+     "title": "How this differs from adjacent backlog themes",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "This theme covers system assembly, integration and project EPC. Cell-material themes (cathode/anode, electrolyte, separators, copper foil) are what the proposed Rs 13,000 cr component scheme targets (S20), and they are kept separate here. The overlap is in names that straddle both. Waaree is building 3.5 GWh of cells alongside BESS packs (S13), Vikram plans 7.5 GWh of cells from 2028 (S14), and Amara Raja is building a separate NMC cell plant starting at 2 GWh (S16). All three, plus Exide Energy Solutions, bid for the stationary-cell PLI (S3). Waaree, Vikram and Premier also appear in solar-module/BOM themes."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "policy_and_capex",
+   "title": "Demand drivers, policy and capex",
+   "subsections": [
+    {
+     "title": "Tenders and mandates",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "Key demand and policy events",
+       "columns": [
+        "Event",
+        "Date",
+        "Size / rule",
+        "Source"
+       ],
+       "rows": [
+        [
+         "NTPC Green LFP container + grid-forming PCS supply tender",
+         "Issued Nov 2026; bids due 8 Dec 2026",
+         "40.58 GWh in 7 blocks (Ph1 17.42, Ph2 4.56, Ph3 18.60 GWh); bid security Rs 50-200 cr",
+         "S1"
+        ],
+        [
+         "L&T Khavda BESS order (Renewables + LTEPS)",
+         "26 Nov 2026",
+         "300 MW / 900 MWh, liquid-cooled",
+         "S2"
+        ],
+        [
+         "MHI ACC PLI: 10 GWh grid-scale stationary cells",
+         "Technical bids opened 11 Nov 2026",
+         "22 bids; QCBS two-stage selection",
+         "S3"
+        ],
+        [
+         "CEA draft co-located storage and grid-forming rules",
+         "Draft Sep 2026; applies from 1 Jul 2027",
+         "10% storage for new solar/wind (4-hour from Jul 2029); >=15% GFM inverters; all BESS PCS GFM",
+         "S4"
+        ],
+        [
+         "VGF domestic content",
+         "Dec 2025",
+         ">=20% local content of project cost incl. indigenous EMS",
+         "S19"
+        ],
+        [
+         "Proposed battery-component incentive",
+         "Reported Aug 2026",
+         "Up to Rs 13,000 cr; not yet approved",
+         "S20"
+        ],
+        [
+         "MSEDCL standalone BESS awards to Oriana Power",
+         "Sep 2026",
+         "900 MW / 1,800 MWh",
+         "S23"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Realistic pipeline: Ambit expects only about 5 GWh of incremental installations in FY27, taking cumulative capacity to roughly 13-15 GWh against the CEA target of 23 GWh. It notes the government is evaluating VGF for a further 40 GWh with proposed 40-50% domestic content (S22). Tendered volumes therefore far exceed near-term commissioning. This report does not make an FY28-FY29 GWh forecast because no source we opened gives one."
+      }
+     ]
+    },
+    {
+     "title": "Listed-company BESS manufacturing capex",
+     "blocks": [
+      {
+       "type": "chart",
+       "title": "Announced BESS pack/container capacity by listed group (GWh, current or first-phase target)",
+       "unit": "GWh",
+       "series": [
+        {
+         "name": "Capacity",
+         "points": [
+          [
+           "Pace Digitek (target Dec 2026)",
+           10
+          ],
+          [
+           "Amara Raja (Q3 FY27)",
+           10
+          ],
+          [
+           "Vikram Solar (Apr 2027)",
+           7.5
+          ],
+          [
+           "Premier Energies (Jun 2027)",
+           6
+          ],
+          [
+           "Waaree ESS (operating)",
+           5.15
+          ]
+         ]
+        }
+       ],
+       "source": "Source: PowerPeak Digest (S6), Autocar Pro (S16), pv magazine India (S14, S13), Energetica (S15)"
+      },
+      {
+       "type": "bullets",
+       "items": [
+        "Pace Digitek: 5 GWh installed; Line 3 (+5 GWh) targeted for Dec 2026 to reach 10 GWh; H1 FY27 output 844 MWh (S6).",
+        "Waaree ESS: 5.15 GWh BESS container facility at Rola, Gujarat; FY28 plan cites 5 GWh pack/container plus 3.5 GWh cells (S13).",
+        "Vikram Solar (VSL PowerHive): 7.5 GWh at Oragadam, inauguration Jan 2027 and commercial operations Apr 2027, scalable to 15 GWh; 30 GWh battery target by 2030 (S14).",
+        "Premier Energies: 12 GWh JV with RCT India in Telangana; first 6 GWh targeted for June 2027 (S15).",
+        "Amara Raja: 10 GWh BESS gigafactory under construction, operations expected Q3 FY27; Rs 1,900 cr invested in its cell subsidiary so far (S16); HV BMS (up to 1,500V) localisation MoU with Nuvation (S17)."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "listed_company_impact",
+   "title": "Listed company impact",
+   "subsections": [
+    {
+     "title": "Integrators and pack assemblers",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Pace Digitek is the purest listed play. Its order book is Rs 10,735 cr (energy Rs 8,528 cr) (S6), against a market cap of about Rs 3,545 cr (S7). Its H1 FY27 EBITDA margin fell to 17.9% from 19.3% (S6). Its subsidiary Lineage Power also bid for the stationary-cell PLI (S3). The sources reviewed do not disclose its cell supplier. For Waaree, BESS remains small next to a Rs 59,200 cr order book that is 89% solar modules (S13). The share of group revenue from BESS is not disclosed for Waaree, Vikram, Premier or Amara Raja."
+      }
+     ]
+    },
+    {
+     "title": "EPC order winners: order size vs book",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "Confirmed BESS orders vs company order books",
+       "columns": [
+        "Company",
+        "BESS order(s)",
+        "Total order book",
+        "Source"
+       ],
+       "rows": [
+        [
+         "SPML Infra",
+         "Rs 1,128 cr, NTPC Barauni 250 MW/1,000 MWh, 18 months + 15-yr O&M",
+         "~Rs 5,000 cr (ex-JV), Q2 FY27",
+         "S8, S9"
+        ],
+        [
+         "Solarworld Energy",
+         "Rs 314.26 cr NTPC Solapur 132 MW/264 MWh; BESS book Rs 1,138 cr",
+         "Rs 3,856 cr (31 Oct 2026)",
+         "S10, S11"
+        ],
+        [
+         "Enviro Infra Engineers",
+         "Rs 664.33 cr NTPC Kudgi + Ramagundam, 18 months + 11-yr maintenance",
+         "Not confirmed",
+         "S10"
+        ],
+        [
+         "G R Infraprojects",
+         "Rs 413.37 cr NTPC Mouda Lot-1, 15 months",
+         "Not confirmed",
+         "S10"
+        ],
+        [
+         "Bondada Engineering",
+         "BESS inflow Rs 971 cr in H1 FY27; BESS 21.2% of book",
+         "~Rs 10,446 cr (31 Oct 2026)",
+         "S24"
+        ],
+        [
+         "Sterling & Wilson RE",
+         "600 MWh BESS in Gujarat within >Rs 2,050 cr of orders",
+         "Not confirmed",
+         "S12"
+        ],
+        [
+         "Larsen & Toubro",
+         "300 MW/900 MWh Khavda BESS",
+         "Small vs group",
+         "S2"
+        ],
+        [
+         "Oriana Power",
+         "900 MW/1,800 MWh MSEDCL BESS LoAs",
+         "Not confirmed",
+         "S23"
+        ]
+       ]
+      },
+      {
+       "type": "callout",
+       "tone": "warn",
+       "text": "SPML says it does not bid below 10% margin or without price-variation clauses, and that it has bid for more than Rs 8,000 cr of BESS work (S9). Solarworld, by contrast, cut its FY27 gross-margin target to 6-7% (S11). Margin discipline varies widely across EPC names."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "research_house_views",
+   "title": "Research house and media views",
+   "subsections": [
+    {
+     "title": "Brokers and coverage",
+     "blocks": [
+      {
+       "type": "bullets",
+       "items": [
+        "Ambit Capital (Jul 2026) says the BESS market is in a 'reset phase'. It names NTPC as its preferred pick and points to prices of ~US$80/kWh (S21). It flags aggressive bids, degradation and PLI delays, and the possibility of stricter CEA qualification norms (S22). None of the integrator/EPC small caps in this report appear in its stock list (S22).",
+        "Retail lists such as 5paisa's 'Top BESS Stocks in India 2026' lean on large caps such as Exide and Amara Raja (S25).",
+        "Least covered: Pace Digitek, SPML Infra, Solarworld, Enviro Infra and Bondada are tracked mainly through concall summaries and news (S6, S9, S11, S24) rather than broker initiations in the sources we found."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Price performance: Pace Digitek is at Rs 164.50, -2.0% over 3 months and -22.4% over 1 year, with a 52-week range of Rs 134.36-219.94 (S7). The 6-month return was not shown. numbers.json was not present in the workspace, so 3/6/12-month returns for the other names could not be confirmed and are left out."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "risks_and_catalysts",
+   "title": "Risks and catalysts",
+   "subsections": [
+    {
+     "title": "Risks",
+     "blocks": [
+      {
+       "type": "bullets",
+       "items": [
+        "Cell cost: imported cell prices have risen ~US$15/kWh to ~US$80/kWh (S21). Fixed-price contracts expose integrators and EPC firms.",
+        "Domestic-content tightening: 20% VGF local content today (S19) and 40-50% proposed for the next 40 GWh (S22). This helps localisers but raises costs for importers.",
+        "Pace Digitek's H1 FY27 EBITDA and PAT margins declined year on year (S6). Solarworld's Q2 margins fell, and it guides to FY27 gross margins of 6-7% (S11).",
+        "Execution: Ambit expects only ~5 GWh of FY27 installations and flags supply-chain and infrastructure delays (S22)."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Catalyst calendar",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "Near-term monitorables",
+       "columns": [
+        "Date",
+        "Event",
+        "Source"
+       ],
+       "rows": [
+        [
+         "8 Dec 2026",
+         "NTPC Green 40.58 GWh bid submission and techno-commercial opening",
+         "S1"
+        ],
+        [
+         "Dec 2026",
+         "Pace Digitek Line 3 (+5 GWh) commissioning target",
+         "S6"
+        ],
+        [
+         "Q3 FY27",
+         "Amara Raja 10 GWh BESS facility start",
+         "S16"
+        ],
+        [
+         "Jan / Apr 2027",
+         "Vikram Oragadam inauguration / commercial operations",
+         "S14"
+        ],
+        [
+         "Jun 2027",
+         "Premier Energies first 6 GWh phase",
+         "S15"
+        ],
+        [
+         "1 Jul 2027",
+         "Proposed CEA co-located storage and grid-forming mandate start",
+         "S4"
+        ],
+        [
+         "TBD",
+         "MHI 10 GWh stationary-cell PLI award; Rs 13,000 cr component scheme decision",
+         "S3, S20"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "companies": [
+  {
+   "name": "Pace Digitek",
+   "nse": "PACEDIGITK",
+   "bse": "544550",
+   "bucket": "integrators_pack_assembly",
+   "role": "BESS manufacturing via Lineage Power: 5 GWh installed, 10 GWh targeted Dec 2026; telecom/energy EPC (S6).",
+   "impact": "Order book Rs 10,735 cr is ~3x market cap (S6, S7), but margins slipped and the stock is -22.4% over 1 year (S7). Lineage Power bid for the cell PLI (S3)."
+  },
+  {
+   "name": "Waaree Energies",
+   "nse": "WAAREEENER",
+   "bse": null,
+   "bucket": "integrators_pack_assembly",
+   "role": "5.15 GWh BESS container facility at Rola via Waaree ESS; 3.5 GWh cells planned (S13).",
+   "impact": "BESS is small next to a Rs 59,200 cr, 89%-module order book (S13). Waaree ESS bid for the stationary-cell PLI (S3)."
+  },
+  {
+   "name": "Vikram Solar",
+   "nse": "VIKRAMSOLR",
+   "bse": null,
+   "bucket": "integrators_pack_assembly",
+   "role": "VSL PowerHive 7.5 GWh BESS assembly at Oragadam, commercial operations Apr 2027 (S14).",
+   "impact": "Pre-revenue in BESS; 30 GWh target by 2030 and cells from 2028 (S14); PLI bidder (S3)."
+  },
+  {
+   "name": "Premier Energies",
+   "nse": "PREMIERENE",
+   "bse": null,
+   "bucket": "integrators_pack_assembly",
+   "role": "12 GWh BESS JV with RCT India in Telangana (S15).",
+   "impact": "First 6 GWh targeted June 2027 (S15); BESS revenue a FY28+ story."
+  },
+  {
+   "name": "SPML Infra",
+   "nse": "SPMLINFRA",
+   "bse": null,
+   "bucket": "bess_epc_and_orders",
+   "role": "EPC for NTPC Barauni 250 MW/1,000 MWh BESS, Rs 1,128 cr, with Energy Vault (S8).",
+   "impact": "The order is ~22% of a ~Rs 5,000 cr order book. SPML has bid for more than Rs 8,000 cr of BESS work (S9)."
+  },
+  {
+   "name": "Enviro Infra Engineers",
+   "nse": "EIEL",
+   "bse": null,
+   "bucket": "bess_epc_and_orders",
+   "role": "NTPC BESS EPC at Kudgi and Ramagundam, Rs 664.33 cr (S10).",
+   "impact": "Diversifies a water-EPC business into BESS; 11-year maintenance tail (S10)."
+  },
+  {
+   "name": "Solarworld Energy Solutions",
+   "nse": "SOLARWORLD",
+   "bse": null,
+   "bucket": "bess_epc_and_orders",
+   "role": "NTPC Solapur 132 MW/264 MWh BESS EPC, Rs 314.26 cr (S10).",
+   "impact": "BESS book Rs 1,138 cr of Rs 3,856 cr; management expects BESS to be ~50% of FY28 revenue but cut FY27 margins (S11)."
+  },
+  {
+   "name": "G R Infraprojects",
+   "nse": "GRINFRA",
+   "bse": null,
+   "bucket": "bess_epc_and_orders",
+   "role": "NTPC Mouda Lot-1 BESS, Rs 413.37 cr (S10).",
+   "impact": "Small relative to a road-EPC group; a diversification signal more than an earnings driver (S10)."
+  },
+  {
+   "name": "Sterling and Wilson Renewable Energy",
+   "nse": "SWSOLAR",
+   "bse": null,
+   "bucket": "bess_epc_and_orders",
+   "role": "Solar and BESS EPC; 600 MWh Gujarat BESS order in Nov 2026 (S12).",
+   "impact": "BESS adds to its EPC pipeline; order values disclosed only in bundles (S12)."
+  },
+  {
+   "name": "Larsen & Toubro",
+   "nse": "LT",
+   "bse": "500510",
+   "bucket": "bess_epc_and_orders",
+   "role": "300 MW/900 MWh liquid-cooled BESS at Khavda via L&T Renewables and LTEPS (S2).",
+   "impact": "Large-cap competitor for EPC packages; immaterial to group earnings (S2)."
+  },
+  {
+   "name": "Oriana Power",
+   "nse": "ORIANA",
+   "bse": null,
+   "bucket": "bess_epc_and_orders",
+   "role": "Developer/EPC with 900 MW/1,800 MWh MSEDCL BESS LoAs (S23).",
+   "impact": "Large BESS backlog for a small cap; execution and funding are key (S23)."
+  },
+  {
+   "name": "Bondada Engineering",
+   "nse": "BONDADA",
+   "bse": null,
+   "bucket": "bess_epc_and_orders",
+   "role": "Renewables/BESS EPC; BESS 21.2% of ~Rs 10,446 cr order book (S24).",
+   "impact": "Rs 971 cr BESS inflow in H1 FY27 (S24); little mainstream coverage."
+  },
+  {
+   "name": "Amara Raja Energy & Mobility",
+   "nse": "ARE&M",
+   "bse": "500008",
+   "bucket": "cell_and_bms_localisers",
+   "role": "10 GWh BESS gigafactory (Q3 FY27) and NMC cell plant (S16); HV BMS localisation MoU (S17).",
+   "impact": "Direct beneficiary if domestic-content rules tighten; PLI bidder (S3, S16)."
+  },
+  {
+   "name": "Exide Industries",
+   "nse": "EXIDEIND",
+   "bse": "500086",
+   "bucket": "cell_and_bms_localisers",
+   "role": "Subsidiary Exide Energy Solutions bid for the 10 GWh stationary-cell PLI (S3).",
+   "impact": "Featured in retail BESS lists (S25); a stationary-cell award would add a grid-storage leg (S3)."
+  }
+ ],
+ "sources": [
+  {
+   "id": "S1",
+   "publisher": "Energetica India",
+   "title": "NTPC Green Energy invites bids for battery containers and PCS supply for 40 GWh BESS projects",
+   "url": "https://www.energetica-india.net/news/ntpc-green-energy-invites-bids-for-battery-containers-and-pcs-supply-for-40-gwh-bess-projects",
+   "date": "2026-11-10",
+   "kind": "news"
+  },
+  {
+   "id": "S2",
+   "publisher": "Energetica India",
+   "title": "L&T wins 300 MW/900 MWh BESS order for Khavda project",
+   "url": "https://www.energetica-india.net/news/lt-wins-300-mw-900-mwh-bess-order-for-khavda-project",
+   "date": "2026-11-26",
+   "kind": "news"
+  },
+  {
+   "id": "S3",
+   "publisher": "Autocar Pro",
+   "title": "Ministry of Heavy Industries receives 22 bids for 10 GWh ACC battery manufacturing capacity",
+   "url": "https://www.autocarpro.in/news/ministry-of-heavy-industries-receives-22-bids-for-10-gwh-acc-battery-manufacturing-capacity-135939",
+   "date": "2026-11-12",
+   "kind": "news"
+  },
+  {
+   "id": "S4",
+   "publisher": "pv magazine India",
+   "title": "India's CEA proposes mandatory co-located storage for new solar, wind projects",
+   "url": "https://www.pv-magazine-india.com/2026/09/07/indias-cea-proposes-mandatory-co-located-storage-for-new-solar-wind-projects/",
+   "date": "2026-09-07",
+   "kind": "news"
+  },
+  {
+   "id": "S5",
+   "publisher": "pv magazine India",
+   "title": "Pace Digitek to reach 10 GWh BESS manufacturing capacity by December",
+   "url": "https://www.pv-magazine-india.com/2026/06/22/pace-digitek-to-reach-10-gwh-bess-manufacturing-capacity-by-december/",
+   "date": "2026-06-22",
+   "kind": "news"
+  },
+  {
+   "id": "S6",
+   "publisher": "PowerPeak Digest",
+   "title": "Pace Digitek H1 revenue rises 51.4% to Rs 1,364 crore",
+   "url": "https://powerpeakdigest.com/pace-digitek-h1-fy27-results-bess-expansion/",
+   "date": "2026-11-02",
+   "kind": "news"
+  },
+  {
+   "id": "S7",
+   "publisher": "Rupeezy",
+   "title": "Pace Digitek Ltd stock page",
+   "url": "https://rupeezy.in/stocks/pace-digitek-ltd",
+   "date": "2026-12-04",
+   "kind": "other"
+  },
+  {
+   "id": "S8",
+   "publisher": "pv magazine India",
+   "title": "SPML Infra secures 1 GWh battery energy storage project from NTPC",
+   "url": "https://www.pv-magazine-india.com/2026/05/06/spml-infra-secures-1-gwh-battery-energy-storage-project-from-ntpc/",
+   "date": "2026-05-06",
+   "kind": "news"
+  },
+  {
+   "id": "S9",
+   "publisher": "Sovrenn",
+   "title": "SPML Infra Q2 FY27 Concall: 5,000 Cr Order Book & Outlook",
+   "url": "https://www.sovrenn.com/concall-summary/spml-infra/spml-infra-q2-fy27-concall-5-000-cr-order-book-outlook",
+   "date": "2026-11-13",
+   "kind": "research"
+  },
+  {
+   "id": "S10",
+   "publisher": "Energetica India",
+   "title": "Enviro Infra, Solarworld, GR Infraprojects win NTPC BESS EPC contracts worth over INR 1,391 Cr",
+   "url": "https://www.energetica-india.net/news/enviro-infra-solarworld-gr-infraprojects-win-ntpc-bess-epc-contracts-worth-over-inr-1391-cr",
+   "date": "2026-03-31",
+   "kind": "news"
+  },
+  {
+   "id": "S11",
+   "publisher": "Sovrenn",
+   "title": "Solarworld Energy Solutions Q2 FY27 Concall: Rs 3,856 Cr Order Book & Outlook",
+   "url": "https://www.sovrenn.com/concall-summary/solarworld-energy-solutions/solarworld-energy-solutions-q2-fy27-concall-rs-3-856-cr-order-book-outlook",
+   "date": "2026-11-13",
+   "kind": "research"
+  },
+  {
+   "id": "S12",
+   "publisher": "Energetica India",
+   "title": "Sterling and Wilson Renewable Energy bags orders and L1 bid worth over INR 2,050 crore",
+   "url": "https://www.energetica-india.net/news/sterling-and-wilson-renewable-energy-bags-orders-and-l1-bid-worth-over-inr-2050-crore",
+   "date": "2026-11-23",
+   "kind": "news"
+  },
+  {
+   "id": "S13",
+   "publisher": "pv magazine India",
+   "title": "Waaree Energies reports INR 59,200 crore order book",
+   "url": "https://www.pv-magazine-india.com/2026/10/28/waaree-energies-reports-inr-59200-crore-order-book/",
+   "date": "2026-10-28",
+   "kind": "news"
+  },
+  {
+   "id": "S14",
+   "publisher": "pv magazine India",
+   "title": "VSL PowerHive to set up 7.5 GWh BESS assembly plant in Tamil Nadu",
+   "url": "https://www.pv-magazine-india.com/2026/10/13/vsl-powerhive-to-set-up-7-5-gwh-bess-assembly-plant-in-tamil-nadu/",
+   "date": "2026-10-13",
+   "kind": "news"
+  },
+  {
+   "id": "S15",
+   "publisher": "Energetica India",
+   "title": "Premier Energies targets June 2027 for first BESS phase",
+   "url": "https://www.energetica-india.net/news/premier-energies-targets-june-2027-for-first-bess-phase",
+   "date": "2026-09-22",
+   "kind": "news"
+  },
+  {
+   "id": "S16",
+   "publisher": "Autocar Pro",
+   "title": "Amara Raja to participate in cell manufacturing PLI tender for grid-scale storage",
+   "url": "https://www.autocarpro.in/news/amara-raja-to-participate-in-cell-manufacturing-pli-tender-for-grid-scale-storage-134037",
+   "date": "2026-08-11",
+   "kind": "news"
+  },
+  {
+   "id": "S17",
+   "publisher": "pv magazine India",
+   "title": "Amara Raja partners with Nuvation Energy to localize high-voltage battery management system technology in India",
+   "url": "https://www.pv-magazine-india.com/2026/07/10/amara-raja-partners-with-nuvation-energy-to-localize-high-voltage-battery-management-system-technology-in-india/",
+   "date": "2026-07-10",
+   "kind": "news"
+  },
+  {
+   "id": "S18",
+   "publisher": "pv magazine India (Mercom data)",
+   "title": "India's downstream battery storage manufacturing capacity reaches 86 GWh: Mercom",
+   "url": "https://www.pv-magazine-india.com/2026/10/23/indias-downstream-battery-storage-manufacturing-capacity-reaches-86-gwh-mercom/",
+   "date": "2026-10-23",
+   "kind": "research"
+  },
+  {
+   "id": "S19",
+   "publisher": "pv magazine India",
+   "title": "India mandates 20% domestic content in battery storage projects",
+   "url": "https://www.pv-magazine-india.com/2025/12/31/india-mandates-20-domestic-content-in-battery-storage-projects",
+   "date": "2025-12-31",
+   "kind": "news"
+  },
+  {
+   "id": "S20",
+   "publisher": "Business Today",
+   "title": "India eyes Rs 13,000 crore battery component push to reduce reliance on China: report",
+   "url": "https://www.businesstoday.in/latest/corporate/story/india-eyes-rs13000-crore-battery-component-push-to-reduce-reliance-on-china-report-551890-2026-08-27",
+   "date": "2026-08-27",
+   "kind": "news"
+  },
+  {
+   "id": "S21",
+   "publisher": "Business Standard",
+   "title": "BESS market enters reset phase; Ambit prefers NTPC, sees 16% upside",
+   "url": "https://www.business-standard.com/markets/news/bess-market-enters-reset-phase-ambit-capital-prefers-ntpc-sees-16-upside-126071500189_1.html",
+   "date": "2026-07-15",
+   "kind": "research"
+  },
+  {
+   "id": "S22",
+   "publisher": "Smart Investment",
+   "title": "India's BESS Market Enters Reset Phase: Rising Costs and Execution Challenges Put Energy Storage Boom Under Pressure",
+   "url": "https://api.smartinvestment.in/news/2027",
+   "date": "2026-07-15",
+   "kind": "research"
+  },
+  {
+   "id": "S23",
+   "publisher": "pv magazine India",
+   "title": "TrueRE Oriana Power wins 900 MW/1,800 MWh BESS projects in Maharashtra",
+   "url": "https://www.pv-magazine-india.com/2026/09/21/truere-oriana-power-wins-900-mw-1800-mwh-bess-projects-in-maharashtra/",
+   "date": "2026-09-21",
+   "kind": "news"
+  },
+  {
+   "id": "S24",
+   "publisher": "pv magazine India",
+   "title": "Bondada Engineering secures INR 51,208 million in new orders in H1 FY27, with renewables and BESS accounting for 95.2%",
+   "url": "https://www.pv-magazine-india.com/2026/11/16/bondada-engineering-secures-inr-51208-million-in-new-orders-in-h1-fy27-with-renewables-and-bess-accounting-for-95-2/",
+   "date": "2026-11-16",
+   "kind": "news"
+  },
+  {
+   "id": "S25",
+   "publisher": "5paisa",
+   "title": "Top BESS Stocks in India 2026: Battery Energy Storage Leaders to Watch",
+   "url": "https://www.5paisa.com/blog/top-bess-stocks-in-india-2026-battery-energy-storage-leaders-to-watch",
+   "date": "2026-04-22",
+   "kind": "other"
+  }
+ ],
+ "method": "First edition, researched on 6 Dec 2026 using web searches and page fetches of trade press (Energetica, pv magazine India, Autocar Pro), concall summaries (Sovrenn), broker coverage (Ambit via Business Standard / Smart Investment) and stock pages. Figures were taken only from pages opened or shown in search results. Where sources conflicted (for example Pace Digitek's order book of Rs 11,338 cr in Jun 2026 (S5) vs Rs 10,735 cr at 30 Sep 2026 (S6)), the latest dated figure is used. numbers.json was not in the workspace, so returns are given only for Pace Digitek. Items that could not be confirmed were left out: Pace's specific Chinese cell supplier, FY28-29 GWh pipeline forecasts, BESS revenue share for the solar/battery groups, and EIEL/GR Infra/S&W order books. Small/micro-cap EPC names (Oriana, Bondada) were added from our own research. No buy/sell ratings or targets are given.",
+ "bucket_labels": {
+  "integrators_pack_assembly": [
+   "BESS integrators & pack/container assemblers",
+   "Listed firms that have commissioned or announced BESS pack/container/integration capacity and mostly buy cells from China"
+  ],
+  "bess_epc_and_orders": [
+   "BESS EPC & project-order winners",
+   "Listed EPC/infra names with confirmed utility BESS contracts (NTPC and others); earlier-stage and execution-driven"
+  ],
+  "cell_and_bms_localisers": [
+   "Battery makers & BMS localisers",
+   "Listed battery makers building BESS lines or localising high-voltage BMS and cells for stationary storage"
+  ],
+  "other": [
+   "Other",
+   ""
+  ]
+ },
+ "kind": "theme"
+}

@@ -1,0 +1,53 @@
+{
+ "slug": "india-grid-scale-bess-integrators-and-pack-assembly",
+ "name": "Grid-Scale Battery Storage (BESS): Indian Integrators, Pack Assemblers & EPC Winners",
+ "icon": "chip",
+ "scope": "India's grid-scale BESS build-out (NTPC Green 10 GW/40 GWh tender on 9 Nov 2026, L&T 300 MW/900 MWh Khavda win on 26 Nov 2026, MHI 10 GWh stationary-cell PLI tender with 22 bids on 11 Nov 2026, CEA draft co-located storage mandate from Jul 2027 with grid-forming inverters) is pulling listed small/mid caps into BESS integration, pack/container assembly and EPC, with the cells still largely imported (no more than 3 GWh of Indian cell capacity operating mid-2026). It is PARTLY DISCOVERED: generic 'BESS stocks' listicles (5paisa, Rupeezy, Equitymaster, Tradebrains) and Ambit notes already exist, but the smaller integrators have not re-rated (Pace Digitek ~-27% over 1 year, ~Rs 164 vs ~Rs 219 in Nov 2025). Ambit flags BESS landed prices up ~US$15/kWh to ~US$80/kWh and slowing procurement, so execution and margin risk are real. It is not an undiscovered theme, but the integrator/EPC small caps are earlier than the solar-OEM large caps.",
+ "questions": [
+  "What is grid-scale BESS in India (containerised LFP systems, PCS, BMS, EMS, EPC) and how do the value-chain steps (cells, packs/containers, integration, EPC/O&M) differ in margin and import dependence?",
+  "What is the current demand driver and size: NTPC Green 10 GW/40 GWh tender (9 Nov 2026), VGF-backed state tenders, SECI/NHPC/DVC/BSES awards, the CEA draft storage and grid-forming mandate (comments closed Oct 2026), and the 10 GWh MHI stationary-cell PLI tender? What is the realistic FY27-FY29 GWh pipeline?",
+  "How far has Pace Digitek (Lineage Power) got: installed BESS capacity (5 GWh commissioned Aug 2026, 10 GWh targeted), the Rs ~11,300 cr order book, execution record, cell supply dependence on a Chinese supplier, and working-capital/margin profile?",
+  "What are Waaree Energies (Waaree ESS 5.15 GWh pack line, 20 GWh plan), Vikram Solar (7.5 GWh Oragadam plant, Jan-Apr 2027), Premier Energies (6 GWh Telangana plant with RCT) and Amara Raja (10 GWh BESS facility, BMS localisation MoU) actually spending, and what share of group revenue could BESS become?",
+  "Which listed EPC/integration small and mid caps hold confirmed BESS orders (SPML Infra Rs 1,128 cr NTPC Barauni 1 GWh; Enviro Infra, Solarworld, GR Infraprojects NTPC awards of ~Rs 1,391 cr; Sterling & Wilson; L&T), and how do order sizes compare with their total order books and balance sheets?",
+  "How import-dependent is the BESS stack (cells, fuses, PCBs, HVAC, connectors, PCS controls), what domestic-content rules apply (VGF >=20% local content, the pending ~Rs 13,000 cr component scheme, a possible ALMM-style battery certification), and who among listed names benefits if localisation rules tighten?",
+  "Has the market already priced this in? Give 3-, 6- and 12-month returns for each name, and list what mainstream and retail finance media or brokers have published (5paisa, Equitymaster, Tradebrains, Ambit, Business Today), and which names remain least covered.",
+  "What are the economics and risks: Chinese cell price swings (~US$80/kWh landed per Ambit), customs duty and ALMM changes, tender cancellations and delayed PPAs/PSAs, execution slippage, receivable days, and thin integrator margins as Chinese and global OEMs compete?",
+  "How does this differ from the existing backlog themes (sodium-ion, Li-ion cell materials, separators, additives, battery foils, recycling, solar BOM) so the write-up avoids overlap, and which companies appear in both?",
+  "What near-term catalysts and monitorables exist (NTPC Green BESS bid deadline 8 Dec 2026, MHI 10 GWh PLI winners, final CEA storage regulation, Vikram and Premier plant start-ups in 2027, quarterly order inflows)?"
+ ],
+ "bucket_labels": {
+  "integrators_pack_assembly": [
+   "BESS integrators & pack/container assemblers",
+   "Listed firms that have commissioned or announced BESS pack/container/integration capacity and mostly buy cells from China"
+  ],
+  "bess_epc_and_orders": [
+   "BESS EPC & project-order winners",
+   "Listed EPC/infra names with confirmed utility BESS contracts (NTPC and others); earlier-stage and execution-driven"
+  ],
+  "cell_and_bms_localisers": [
+   "Battery makers & BMS localisers",
+   "Listed battery makers building BESS lines or localising high-voltage BMS and cells for stationary storage"
+  ]
+ },
+ "universe": {
+  "integrators_pack_assembly": [
+   "PACEDIGITK",
+   "WAAREEENER",
+   "VIKRAMSOLR",
+   "PREMIERENE"
+  ],
+  "bess_epc_and_orders": [
+   "SPMLINFRA",
+   "EIEL",
+   "SOLARWORLD",
+   "GRINFRA",
+   "SWSOLAR",
+   "LT"
+  ],
+  "cell_and_bms_localisers": [
+   "ARE&M"
+  ]
+ },
+ "refresh": "weekly",
+ "kind": "theme"
+}
