@@ -14854,26 +14854,19 @@
    "on": "2026-12-06",
    "result": "sector",
    "detail": "no sector"
+  },
+  "INE1DHT01017": {
+   "on": "2026-12-08",
+   "result": "sector",
+   "detail": "no sector"
+  },
+  "INE0HTK01014": {
+   "on": "2026-12-08",
+   "result": "sector",
+   "detail": "no sector"
   }
  },
  "runs": [
-  {
-   "on": "2026-09-15",
-   "fetched": 400,
-   "gates": 314,
-   "no moat evidence": 36,
-   "sector": 43,
-   "added": 7,
-   "added_codes": [
-    "BORANA",
-    "544383",
-    "RITCO",
-    "544451",
-    "MALLCOM",
-    "SGRL",
-    "AARTECH"
-   ]
-  },
   {
    "on": "2026-09-16",
    "fetched": 400,
@@ -15347,6 +15340,12 @@
   {
    "on": "2026-12-07",
    "fetched": 0,
+   "added_codes": []
+  },
+  {
+   "on": "2026-12-08",
+   "fetched": 2,
+   "sector": 2,
    "added_codes": []
   }
  ]
