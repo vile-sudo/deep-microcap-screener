@@ -14864,28 +14864,19 @@
    "on": "2026-12-08",
    "result": "sector",
    "detail": "no sector"
+  },
+  "INE1WHW01011": {
+   "on": "2026-12-09",
+   "result": "sector",
+   "detail": "no sector"
+  },
+  "INE1CDT01026": {
+   "on": "2026-12-09",
+   "result": "sector",
+   "detail": "no sector"
   }
  },
  "runs": [
-  {
-   "on": "2026-09-16",
-   "fetched": 400,
-   "gates": 248,
-   "sector": 51,
-   "no moat evidence": 92,
-   "not on screener": 1,
-   "added": 8,
-   "added_codes": [
-    "PRIZOR",
-    "544641",
-    "SHETHJI",
-    "SHRIAHIMSA",
-    "SOLEX",
-    "MEGATHERM",
-    "DURLAX",
-    "UTSSAV"
-   ]
-  },
   {
    "on": "2026-09-16",
    "fetched": 198,
@@ -15344,6 +15335,12 @@
   },
   {
    "on": "2026-12-08",
+   "fetched": 2,
+   "sector": 2,
+   "added_codes": []
+  },
+  {
+   "on": "2026-12-09",
    "fetched": 2,
    "sector": 2,
    "added_codes": []

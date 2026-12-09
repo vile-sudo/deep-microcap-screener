@@ -11309,7 +11309,7 @@
      ]
     }
    },
-   "profiled_on": "2026-12-08"
+   "profiled_on": "2026-12-09"
   }
  },
  {
@@ -26396,6 +26396,336 @@
     }
    },
    "profiled_on": "2026-12-06"
+  }
+ },
+ {
+  "sym": "SWARA",
+  "name": "Swara Baby Products Limited",
+  "board": "NSE",
+  "isin": "INE1CDT01026",
+  "listed": "09-DEC-2026",
+  "hint": null,
+  "why": "sector unknown, SME platform",
+  "plausible": false,
+  "verdict": null,
+  "seen_on": "2026-12-09",
+  "source": "new-listing",
+  "moat_signal": true,
+  "moat_evidence": [
+   "monopoly claim: \"Part-financing the capital expenditure towards setting up the Project According to the TKC Report, we are the largest contract manufacturer by value in Fiscal 2025 in the fast-growing hygiene manufacturing industry in India, including baby diapers, adult diapers and sanitary napkins.\" (prospectus, company-stated)",
+   "monopoly claim: \"Further, we as the largest contract manufacturer of baby diapers in India, in terms of revenue for Fiscal 2025 held a market share of 37% by value in Fiscal 2025.\" (prospectus, company-stated)",
+   "monopoly claim: \"Within the adult diaper Contract Manufacturing market, we, as the largest adult diaper manufacturer in India in terms of revenue in Fiscal 2025, held an estimated 36% market share by value.\" (prospectus, company-stated)",
+   "import substitution: \"desh Incorporated Swara Hygiene Private Limited as a wholly owned subsidiary One of our Subsidiaries, Swara Hygiene Private Limited, secured approval under the PLI scheme Acquired land measuring 93,032.\" (prospectus, company-stated)",
+   "import substitution: \"cheme (Capital/ Revenue) Capital MPIDC MPIDC Interest Subsidy (2) Revenue MPIDC TUFS Capital Ministry of Textiles, Government of India MPIDC Capital Subsidy(1) PLI Scheme Production linked incentive Issuing Authority Ministry of Textiles, Government of India Key Eligibility Conditions Compliance Status as on the date of the DRHP Total tenure Eligible We have\" (prospectus, company-stated)",
+   "import substitution: \"tal/ Revenue) Capital MPIDC MPIDC Interest Subsidy (2) Revenue MPIDC TUFS Capital Ministry of Textiles, Government of India MPIDC Capital Subsidy(1) PLI Scheme Production linked incentive Issuing Authority Ministry of Textiles, Government of India Key Eligibility Conditions Compliance Status as on the date of the DRHP Total tenure Eligible We have complied 7\" (prospectus, company-stated)"
+  ],
+  "profile": {
+   "symbol": "SWARA",
+   "company": "Swara Baby Products Limited",
+   "isin": "INE1CDT01026",
+   "board": "NSE",
+   "source": {
+    "document": "final prospectus",
+    "url": "https://nsearchives.nseindia.in/corporate/FP_INE1CDT01026_07DEC2026.pdf",
+    "filed": "07-Dec-2026",
+    "pdf_bytes": 6684915,
+    "extracted_chars": 2146702
+   },
+   "grade": "company-stated",
+   "verified_against": null,
+   "claims": {
+    "accreditation": {
+     "count": 7,
+     "dropped_as_industry_commentary": 44,
+     "terms": [
+      "BIS",
+      "ISO 9001",
+      "ISO 13485"
+     ],
+     "evidence": [
+      {
+       "match": "BIS",
+       "sentence": "For example, we are required to obtain and maintain licenses and approvals under central and state specific tax laws, labour and employment laws, environmental laws, fire no objection certificates, legal metrology certifications, BIS certifications, factory licenses, electrical safety certificates, building safety certificates, free sale and commerce certificates, registration cum membership certificates, trade licenses and import export codes, among others."
+      },
+      {
+       "match": "BIS",
+       "sentence": "Our Company was the first Indian manufacturer to receive the Bureau of Indian Standards (BIS) certification for disposable baby diapers under Indian Standard (IS) 17509:2021 in Fiscal 2024 (Source: TKC Report), and our products are certified free from harmful chemicals by OEKO-TEX."
+      },
+      {
+       "match": "BIS",
+       "sentence": "Our products and processes adhere to stringent quality and safety standards, as evidenced by multiple certifications and testing protocols, as of the date of this Prospectus, as set forth below: • Our Company was the first Indian manufacturer to receive the Bureau of Indian Standards (BIS) certification for disposable baby diapers in accordance with Indian Standard (IS) 17509:2021 in Fiscal 2024, according to the TKC Report, ensuring compliance with defined quality and safety parameters."
+      }
+     ]
+    },
+    "monopoly_claim": {
+     "count": 16,
+     "dropped_as_industry_commentary": 4,
+     "terms": [
+      "largest contract manufacturer",
+      "largest adult diaper manufacturer",
+      "Largest contract manufacturer"
+     ],
+     "evidence": [
+      {
+       "match": "largest contract manufacturer",
+       "sentence": "Part-financing the capital expenditure towards setting up the Project According to the TKC Report, we are the largest contract manufacturer by value in Fiscal 2025 in the fast-growing hygiene manufacturing industry in India, including baby diapers, adult diapers and sanitary napkins."
+      },
+      {
+       "match": "largest contract manufacturer",
+       "sentence": "Further, we as the largest contract manufacturer of baby diapers in India, in terms of revenue for Fiscal 2025 held a market share of 37% by value in Fiscal 2025."
+      },
+      {
+       "match": "largest adult diaper manufacturer",
+       "sentence": "Within the adult diaper Contract Manufacturing market, we, as the largest adult diaper manufacturer in India in terms of revenue in Fiscal 2025, held an estimated 36% market share by value."
+      }
+     ]
+    },
+    "import_substitution": {
+     "count": 4,
+     "dropped_as_industry_commentary": 10,
+     "terms": [
+      "PLI scheme",
+      "PLI Scheme",
+      "Production linked incentive",
+      "production linked incentive"
+     ],
+     "evidence": [
+      {
+       "match": "PLI scheme",
+       "sentence": "desh Incorporated Swara Hygiene Private Limited as a wholly owned subsidiary One of our Subsidiaries, Swara Hygiene Private Limited, secured approval under the PLI scheme Acquired land measuring 93,032."
+      },
+      {
+       "match": "PLI Scheme",
+       "sentence": "cheme (Capital/ Revenue) Capital MPIDC MPIDC Interest Subsidy (2) Revenue MPIDC TUFS Capital Ministry of Textiles, Government of India MPIDC Capital Subsidy(1) PLI Scheme Production linked incentive Issuing Authority Ministry of Textiles, Government of India Key Eligibility Conditions Compliance Status as on the date of the DRHP Total tenure Eligible We have"
+      },
+      {
+       "match": "Production linked incentive",
+       "sentence": "tal/ Revenue) Capital MPIDC MPIDC Interest Subsidy (2) Revenue MPIDC TUFS Capital Ministry of Textiles, Government of India MPIDC Capital Subsidy(1) PLI Scheme Production linked incentive Issuing Authority Ministry of Textiles, Government of India Key Eligibility Conditions Compliance Status as on the date of the DRHP Total tenure Eligible We have complied 7"
+      }
+     ]
+    },
+    "ip": {
+     "count": 16,
+     "dropped_as_industry_commentary": 17,
+     "terms": [
+      "patents",
+      "patent",
+      "patented",
+      "trademarks",
+      "trademark",
+      "Trademarks",
+      "Patents"
+     ],
+     "evidence": [
+      {
+       "match": "patents",
+       "sentence": "We possess certain technical knowledge about our products, including technical knowledge relating to process technology and patents that we have filed."
+      },
+      {
+       "match": "patent",
+       "sentence": "Our technical knowledge is one of our key assets, which may not be adequately protected by intellectual property rights such as patent registration."
+      },
+      {
+       "match": "patented",
+       "sentence": "The potential damage from such disclosure is heightened as many of our designs and products are not patented, and thus we may have no recourse against copies of our products and designs that enter the market subsequent to such leakages."
+      }
+     ]
+    }
+   },
+   "risk_factors": {
+    "customer_concentration": {
+     "count": 22,
+     "dropped_as_industry_commentary": 0,
+     "terms": [
+      "top 10 customers",
+      "top ten customers",
+      "customer concentration",
+      "top five customers"
+     ],
+     "evidence": [
+      {
+       "match": "top 10 customers",
+       "sentence": "Revenue from our top 10 customers comprises a significant portion of our revenue from operations (72."
+      },
+      {
+       "match": "top ten customers",
+       "sentence": "We derive a significant portion of our revenue from operations from our top ten customers."
+      },
+      {
+       "match": "top ten customers",
+       "sentence": "The following table sets forth the revenue from operations derived from our top ten customers for the years/period indicated: Customers Brainbees Solutions Limited Customer 2 Customer 3 Customer 1 Customer 12 Customer 4 K."
+      }
+     ]
+    },
+    "promoter_litigation": {
+     "count": 19,
+     "dropped_as_industry_commentary": 0,
+     "terms": [
+      "Criminal proceedings",
+      "criminal proceedings",
+      "criminal complaint",
+      "proceedings against our Promoters"
+     ],
+     "evidence": [
+      {
+       "match": "Criminal proceedings",
+       "sentence": "is set out below: Category of individuals/ entities Company By Company Against Company Subsidiaries By Subsidiaries Against Subsidiaries Directors By Directors Criminal proceedings Tax proceedings Statutory or regulatory actions Disciplinary actions including penalty by the SEBI or Stock Exchanges against our Promoters in the last five years, including outst"
+      },
+      {
+       "match": "Criminal proceedings",
+       "sentence": "Nil Nil 33 Category of individuals/ entities * Criminal proceedings Tax proceedings Statutory or regulatory actions Material civil litigations as per the Materiality Policy Aggregate amount involved* (in ₹ million) Nil Disciplinary actions including penalty by the SEBI or Stock Exchanges against our Promoters in the last five years, including outstanding actions N."
+      },
+      {
+       "match": "criminal proceedings",
+       "sentence": "480 SECTION VI – LEGAL AND OTHER INFORMATION OUTSTANDING LITIGATION AND OTHER MATERIAL DEVELOPMENTS Except as disclosed in this section, as on the date of this Prospectus, there are no outstanding (i) criminal proceedings (including first information reports whether or not cognizance has been taken by any court or judicial authority); (ii) actions (including any outstanding penalties, show cause no"
+      }
+     ]
+    },
+    "related_party": {
+     "count": 33,
+     "dropped_as_industry_commentary": 0,
+     "terms": [
+      "RELATED PARTY TRANSACTIONS",
+      "related party transactions",
+      "related party transaction",
+      "Related Party Transactions",
+      "Related party transactions"
+     ],
+     "evidence": [
+      {
+       "match": "RELATED PARTY TRANSACTIONS",
+       "sentence": "91 SUMMARY OF RELATED PARTY TRANSACTIONS ."
+      },
+      {
+       "match": "related party transactions",
+       "sentence": "See “Our Management” on page 318 Unless otherwise stated, the equity shares of our Company bearing face value of ₹ 2 each Swara Baby Products - Employee Stock Option Scheme 2026 The companies (other than our Corporate Promoters and Subsidiaries) with which there were related party transactions during the period as covered by the Restated Consolidated Financial Information, as covered under relevant accounting standards (i."
+      },
+      {
+       "match": "related party transactions",
+       "sentence": "For risks in relation to related party transactions, please see “We have entered into and may continue to enter into related party transactions."
+      }
+     ]
+    }
+   },
+   "objects_of_the_issue": {
+    "offer_for_sale": {
+     "count": 39,
+     "dropped_as_industry_commentary": 0,
+     "terms": [
+      "OFFER FOR SALE",
+      "Offer for Sale",
+      "offer for sale"
+     ],
+     "evidence": [
+      {
+       "match": "OFFER FOR SALE",
+       "sentence": "^ DETAILS OF THE PROMOTER SELLING SHAREHOLDERS, OFFER FOR SALE AND WEIGHTED AVERAGE COST OF ACQUISITION Name of the Promoter Type of Selling Number of Equity Shares Offered Weighted Average Cost of Selling Shareholders Shareholders / Amount Acquisi"
+      },
+      {
+       "match": "OFFER FOR SALE",
+       "sentence": "00 MILLION* ( “FRESH ISSUE”) AND AN OFFER FOR SALE OF 16,368,313* EQUITY SHARES OF FACE VALUE OF ₹ 2 EACH AGGREGATING TO ₹ 1,816."
+      },
+      {
+       "match": "OFFER FOR SALE",
+       "sentence": "88 MILLION* (“OFFER FOR SALE”) COMPRISING AN OFFER FOR SALE OF 8,184,157* EQUITY SHARES OF FACE VALUE OF ₹ 2 EACH AGGREGATING TO ₹ 908."
+      }
+     ]
+    },
+    "fresh_issue": {
+     "count": 46,
+     "dropped_as_industry_commentary": 0,
+     "terms": [
+      "Fresh Issue",
+      "FRESH ISSUE",
+      "fresh issue"
+     ],
+     "evidence": [
+      {
+       "match": "Fresh Issue",
+       "sentence": "servation among Qualified Institutional Bidders, NonIssue size Sale size Offer size Institutional Investors, Retail Individual Investors and Eligible Employees Fresh Issue 40,551,691* 16,368,313* 56,920,004 This Offer was made pursuant to Regulation 6(1) of the Securities and and Offer ^ Equity Equity Shares *^ Equity Exchange Board of India (Issue of Capita"
+      },
+      {
+       "match": "FRESH ISSUE",
+       "sentence": "88 MILLION* ( “OFFER”) COMPRISING A FRESH ISSUE OF 40,551,691* EQUITY SHARES OF FACE VALUE OF ₹ 2 EACH AGGREGATING TO ₹ 4,500."
+      },
+      {
+       "match": "FRESH ISSUE",
+       "sentence": "00 MILLION* ( “FRESH ISSUE”) AND AN OFFER FOR SALE OF 16,368,313* EQUITY SHARES OF FACE VALUE OF ₹ 2 EACH AGGREGATING TO ₹ 1,816."
+      }
+     ]
+    },
+    "capital_expenditure": {
+     "count": 67,
+     "dropped_as_industry_commentary": 0,
+     "terms": [
+      "capital expenditure",
+      "setting up of",
+      "Capital expenditure",
+      "expansion of our",
+      "purchase of plant",
+      "Setting up of"
+     ],
+     "evidence": [
+      {
+       "match": "capital expenditure",
+       "sentence": "00 million The detailed project report dated December 5, 2026, prepared by Khyati Enterprises (acting through its proprietor, Pradeep Kumar, Chartered Engineer) on the proposed capital expenditure for setting up of the Project Together, the Individual Promoters and the Corporate Promoters The individuals and entities constituting promoter group of our Company in terms of Regulation 2(1)(pp) of the SEBI ICDR Regulations."
+      },
+      {
+       "match": "capital expenditure",
+       "sentence": "We propose to utilize a significant portion of the Net Proceeds towards funding our capital expenditure requirements."
+      },
+      {
+       "match": "capital expenditure",
+       "sentence": "We intend to use the Net Proceeds of the Offer for the purposes described in “Objects of the Offer” on page 135 including towards part-financing the capital expenditure towards setting up of the Project."
+      }
+     ]
+    },
+    "working_capital": {
+     "count": 15,
+     "dropped_as_industry_commentary": 0,
+     "terms": [
+      "working capital requirements",
+      "Working capital requirements"
+     ],
+     "evidence": [
+      {
+       "match": "working capital requirements",
+       "sentence": "The table below sets forth our working capital requirements for the relevant Fiscals/period: Particulars(4) Net Working Capital (₹ million) Net Working Capital Days (1) Inventory Days (number of days)(2) Payable Days (numbers of days) (3) Receivables days (number of days)(4) (1) (2) As at June 30, 2026 1,931."
+      },
+      {
+       "match": "working capital requirements",
+       "sentence": "Our working capital requirements may increase if payment terms in our arrangements lead to reduced advance payments from our customers or longer payment schedules, and we may need to raise additional capital from time to time to meet these requirements."
+      },
+      {
+       "match": "working capital requirements",
+       "sentence": "Our ability to pay dividends in the future will depend upon various factors including our future earnings, financial condition, profit after tax available for distribution, cash flows, working capital requirements and capital expenditure and the terms of our financing arrangements."
+      }
+     ]
+    },
+    "general_corporate": {
+     "count": 21,
+     "dropped_as_industry_commentary": 0,
+     "terms": [
+      "general corporate purposes",
+      "General corporate purposes"
+     ],
+     "evidence": [
+      {
+       "match": "general corporate purposes",
+       "sentence": "We propose to utilize a certain amount from the Net Proceeds to undertake inorganic growth through unidentified acquisitions and other strategic initiatives and general corporate purposes, in a manner as approved by our Board from time to time, subject to such amount to be utilised for general corporate purposes and towards unidentified acquisitions and other"
+      },
+      {
+       "match": "general corporate purposes",
+       "sentence": "uisitions and other strategic initiatives not, in aggregate, exceeding 35% of the Gross Proceeds, out of which the amounts to be utilised towards either of (i) general corporate purposes, or (ii) unidentified acquisitions and other strategic initiatives shall not exceed 25% of the Gross Proceeds."
+      },
+      {
+       "match": "general corporate purposes",
+       "sentence": "See “Objects of the Offer – Funding inorganic growth through unidentified acquisition and other strategic initiatives and general corporate purposes” on page 162."
+      }
+     ]
+    }
+   },
+   "profiled_on": "2026-12-09"
   }
  }
 ]
