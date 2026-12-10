@@ -11309,7 +11309,7 @@
      ]
     }
    },
-   "profiled_on": "2026-12-09"
+   "profiled_on": "2026-12-10"
   }
  },
  {
@@ -26726,6 +26726,264 @@
     }
    },
    "profiled_on": "2026-12-09"
+  }
+ },
+ {
+  "sym": "ENCUBE",
+  "name": "Encube Ethicals Limited",
+  "board": "NSE",
+  "isin": "INE302V01026",
+  "listed": "10-DEC-2026",
+  "hint": null,
+  "why": "sector unknown, SME platform",
+  "plausible": false,
+  "verdict": null,
+  "seen_on": "2026-12-10",
+  "source": "new-listing",
+  "moat_signal": true,
+  "moat_evidence": [
+   "monopoly claim: \"Set out below are details of our top suppliers for the periods/years indicated: Particulars Largest supplier Top five suppliers Top ten suppliers Six months period ended September 30, 2026 2026 2025 Amount % of total purchases of Amount % of total purchases of (₹ million) raw materials and (₹ million) raw materials and packaging materials packaging materials 261 7.\" (prospectus, company-stated)",
+   "monopoly claim: \"Within six years of entering the US topical generics market, we have become the second largest player by volume, with a market share of 13.\" (prospectus, company-stated)",
+   "monopoly claim: \"Among the assessed topical focused peers, this makes the company the only player to offer the broadest range of products 29 as of March 31, 2026.\" (prospectus, company-stated)"
+  ],
+  "profile": {
+   "symbol": "ENCUBE",
+   "company": "Encube Ethicals Limited",
+   "isin": "INE302V01026",
+   "board": "NSE",
+   "source": {
+    "document": "final prospectus",
+    "url": "https://nsearchives.nseindia.in/corporate/FP_INE302V01026_08DEC2026.pdf",
+    "filed": "08-Dec-2026",
+    "pdf_bytes": 10109468,
+    "extracted_chars": 2301501
+   },
+   "grade": "company-stated",
+   "verified_against": null,
+   "claims": {
+    "accreditation": {
+     "count": 59,
+     "dropped_as_industry_commentary": 68,
+     "terms": [
+      "WHO-GMP",
+      "USFDA",
+      "CDSCO",
+      "US FDA",
+      "ANVISA",
+      "MHRA"
+     ],
+     "evidence": [
+      {
+       "match": "WHO-GMP",
+       "sentence": "ng objectionable conditions were found and recorded, but USFDA is not taking or recommending regulatory action; the company is expected to fix them voluntarily WHO-GMP Good Manufacturing Practice guidelines published by the World Health Organization."
+      },
+      {
+       "match": "USFDA",
+       "sentence": "In the case of acquired ANDAs, the filing refers to the postapproval supplement and not to the original ANDA, which is required to add the Company's facility as an approved manufacturing site ANDAs approved per year/ period The number of ANDAs approved by the USFDA in the relevant fiscal/ period include (i) in-house ANDAs approved during the fiscal/ period, and (ii) acquired ANDAs in the fiscal/ period in which both (a) technology transfer to our facility"
+      },
+      {
+       "match": "USFDA",
+       "sentence": "approved during the fiscal/ period, and (ii) acquired ANDAs in the fiscal/ period in which both (a) technology transfer to our facility is complete and (b) the USFDA approves the post-approval supplement adding the Company's facility as an approved manufacturing site."
+      }
+     ]
+    },
+    "monopoly_claim": {
+     "count": 5,
+     "dropped_as_industry_commentary": 7,
+     "terms": [
+      "Largest supplier",
+      "largest player",
+      "only player",
+      "sole manufacturer"
+     ],
+     "evidence": [
+      {
+       "match": "Largest supplier",
+       "sentence": "Set out below are details of our top suppliers for the periods/years indicated: Particulars Largest supplier Top five suppliers Top ten suppliers Six months period ended September 30, 2026 2026 2025 Amount % of total purchases of Amount % of total purchases of (₹ million) raw materials and (₹ million) raw materials and packaging materials packaging materials 261 7."
+      },
+      {
+       "match": "largest player",
+       "sentence": "Within six years of entering the US topical generics market, we have become the second largest player by volume, with a market share of 13."
+      },
+      {
+       "match": "only player",
+       "sentence": "Among the assessed topical focused peers, this makes the company the only player to offer the broadest range of products 29 as of March 31, 2026."
+      }
+     ]
+    },
+    "ip": {
+     "count": 38,
+     "dropped_as_industry_commentary": 47,
+     "terms": [
+      "patent",
+      "trademarks",
+      "trademark",
+      "Patent",
+      "patented",
+      "proprietary technologies",
+      "Trademarks",
+      "Patents"
+     ],
+     "evidence": [
+      {
+       "match": "patent",
+       "sentence": "mercial quantities of products in compliance with regulatory requirements; (h) the risk that branded drug product competitors may bring legal action, including patent infringement claims, against our generic drug products; (i) the availability, on commercially reasonable or profitable terms, of raw materials, including active pharmaceutical ingredients (“API"
+      },
+      {
+       "match": "trademarks",
+       "sentence": "Set out below are details of our trademarks, patents, ANDAs and marketing authorizations: Category Trademarks Patents ANDAs Dossiers Details As on date of this Prospectus, our Company has 13 registered trademarks in India (including"
+      },
+      {
+       "match": "trademark",
+       "sentence": "Prospectus, our Company has 13 registered trademarks in India (including the “Soframycin” trademark) and two registered trademarks in the United States and one trademark application is accepted and published in the concerned journal."
+      }
+     ]
+    }
+   },
+   "risk_factors": {
+    "customer_concentration": {
+     "count": 16,
+     "dropped_as_industry_commentary": 0,
+     "terms": [
+      "top 10 customers",
+      "Top five customers",
+      "top five customers",
+      "top ten customers"
+     ],
+     "evidence": [
+      {
+       "match": "top 10 customers",
+       "sentence": "We depend on certain key customers for a significant portion of our revenue from operations (our top 10 customers contributed to 60."
+      },
+      {
+       "match": "top 10 customers",
+       "sentence": "Our top 10 customers were associated with us for an average term of 10 years, 10 years, nine years and 11 years as of September 30, 2026, March 31, 2026, March 31, 2025 and March 31, 2024, respectively."
+      },
+      {
+       "match": "Top five customers",
+       "sentence": "Set out below are details of revenue contribution by our top customers for the periods/years indicated: Particulars Largest customer Top five customers Top ten customers Six months period ended September 30, 2026 2025 Amount % of total revenue from Amount % of total revenue from (₹ million) operations (₹ million) operations 1,442 13."
+      }
+     ]
+    },
+    "promoter_litigation": {
+     "count": 5,
+     "dropped_as_industry_commentary": 0,
+     "terms": [
+      "Criminal proceedings",
+      "criminal proceedings"
+     ],
+     "evidence": [
+      {
+       "match": "Criminal proceedings",
+       "sentence": "opments” on page 462, in accordance with the SEBI ICDR Regulations and the Materiality Policy as of the date of this Prospectus, is provided below: Particulars Criminal proceedings Tax proceedings Actions Statutory regulatory authorities Company By our Company Nil NA N."
+      },
+      {
+       "match": "criminal proceedings",
+       "sentence": "Our Independent Director, Sudarshan Jain, and our Chief Financial Officer, Chinnadharavaram Sundaresan Muralidharan, are 41 involved in certain criminal proceedings relating to their respective former roles at other entities."
+      },
+      {
+       "match": "criminal proceedings",
+       "sentence": "461 SECTION VI: LEGAL AND OTHER INFORMATION OUTSTANDING LITIGATION AND MATERIAL DEVELOPMENTS Except as disclosed in this section, there are no outstanding (i) criminal proceedings (including first information reports and police complaints even if no cognizance has been taken by any court or judicial authority); (ii) actions (including outstanding penalties,"
+      }
+     ]
+    },
+    "related_party": {
+     "count": 35,
+     "dropped_as_industry_commentary": 0,
+     "terms": [
+      "RELATED PARTY TRANSACTIONS",
+      "related party transactions",
+      "Related Party Transactions",
+      "Related party transactions"
+     ],
+     "evidence": [
+      {
+       "match": "RELATED PARTY TRANSACTIONS",
+       "sentence": "92 SUMMARY OF RELATED PARTY TRANSACTIONS ."
+      },
+      {
+       "match": "related party transactions",
+       "sentence": "We have in the past entered into related party transactions and will continue to do so in the future."
+      },
+      {
+       "match": "related party transactions",
+       "sentence": "Set out below are details of our related party transactions for periods/years indicated: Particulars Total related party transactions Six months period ended September 30, 2026 2025 Amount % of total Amount % of total (₹ million) revenue from (₹ million) revenue from operations operations 117 1."
+      }
+     ]
+    }
+   },
+   "objects_of_the_issue": {
+    "offer_for_sale": {
+     "count": 49,
+     "dropped_as_industry_commentary": 0,
+     "terms": [
+      "OFFER FOR SALE",
+      "Offer for Sale",
+      "offer for sale"
+     ],
+     "evidence": [
+      {
+       "match": "OFFER FOR SALE",
+       "sentence": "TYPE Promoter Selling Shareholder Investor Selling Shareholder DETAILS OF THE OFFER FOR SALE NUMBER OF EQUITY SHARES WEIGHTED AVERAGE COST OF ACQUISITION PER OFFERED/ AMOUNT (IN ₹ EQUITY SHARE OF FACE VALUE OF ₹1 EACH (IN MILLION) ₹)* # 27,861,690 Equity Shares of face 0."
+      },
+      {
+       "match": "Offer for Sale",
+       "sentence": "lder, in this Prospectus, in relation to the extent of information specifically pertaining to itself and its respective portion of the Offered Shares under the Offer for Sale and assumes responsibility and confirms that such statements are true and correct in all material respects and are not misleading in any material respect."
+      },
+      {
+       "match": "OFFER FOR SALE",
+       "sentence": "PRICE OF ₹657* PER EQUITY SHARE (INCLUDING A SHARE PREMIUM OF ₹656 PER EQUITY SHARE) (“OFFER PRICE”) AGGREGATING TO ₹28,300 MILLION^* (THE “OFFER”) THROUGH AN OFFER FOR SALE OF 27,861,690^ EQUITY SHARES OF FACE VALUE OF ₹1 EACH AGGREGATING TO ₹18,300 MILLION^* BY MEHUL MADHUSUDAN SHAH (THE “PROMOTER SELLING SHAREHOLDER”) AND 15,224,904^ EQUITY SHARES OF FACE VALUE OF ₹1 EACH AGGREGATING TO ₹10,000 MILLION^* BY FRONTIER INVESTMENT HOLDINGS PTE."
+      }
+     ]
+    },
+    "capital_expenditure": {
+     "count": 38,
+     "dropped_as_industry_commentary": 0,
+     "terms": [
+      "Capital expenditure",
+      "capital expenditure",
+      "Capital Expenditure",
+      "expansion of our"
+     ],
+     "evidence": [
+      {
+       "match": "Capital expenditure",
+       "sentence": "estated Consolidated Financial Information R&D expenses/ revenue R&D expenses/ revenue is calculated as R&D expenses as a percentage of revenue from operations Capital expenditure Capital expenditure is the aggregate of additions to property, plant and equipment, additions to intangible assets, additions to right of use assets, net additions to capital work in progress (CWIP) and net additions to intangible assets under development for the relevant fiscal/ period."
+      },
+      {
+       "match": "Capital expenditure",
+       "sentence": "Financial Information R&D expenses/ revenue R&D expenses/ revenue is calculated as R&D expenses as a percentage of revenue from operations Capital expenditure Capital expenditure is the aggregate of additions to property, plant and equipment, additions to intangible assets, additions to right of use assets, net additions to capital work in progress (CWIP) and net additions to intangible assets under development for the relevant fiscal/ period."
+      },
+      {
+       "match": "capital expenditure",
+       "sentence": "While our approach of investing in capacity ahead of demand enables us to support new CDMO mandates, product launches and scaling across business verticals, the success of any capacity expansion and expected return on investment on capital expenditure is subject to various factors including the ability to procure requisite regulatory approvals in a timely manner, recruit and ensure satisfactory performance of personnel to further grow our business and the ability to absorb additional infrastructure costs and develop new expertise."
+      }
+     ]
+    },
+    "working_capital": {
+     "count": 21,
+     "dropped_as_industry_commentary": 0,
+     "terms": [
+      "working capital requirements",
+      "working capital requirement"
+     ],
+     "evidence": [
+      {
+       "match": "working capital requirements",
+       "sentence": "Any significant increase in product returns beyond our expectations could result in additional charges, reduction in revenues, inventory write-offs and increased working capital requirements, which could adversely affect our business, results of operations, cash flows and financial condition."
+      },
+      {
+       "match": "working capital requirements",
+       "sentence": "We have significant working capital requirements."
+      },
+      {
+       "match": "working capital requirements",
+       "sentence": "If we experience insufficient cash flows to fund our working capital requirements or if we are unable to provide collateral to obtain letters of credit and bank guarantees in sufficient quantities, there may be an adverse effect on our business, results of operations, cash flows and financial condition."
+      }
+     ]
+    }
+   },
+   "profiled_on": "2026-12-10"
   }
  }
 ]

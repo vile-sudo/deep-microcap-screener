@@ -14874,20 +14874,19 @@
    "on": "2026-12-09",
    "result": "sector",
    "detail": "no sector"
+  },
+  "INE302V01026": {
+   "on": "2026-12-10",
+   "result": "sector",
+   "detail": "no sector"
+  },
+  "INE542Z01036": {
+   "on": "2026-12-10",
+   "result": "sector",
+   "detail": "Commercial Services & Supplies / Diversified Commercial Services"
   }
  },
  "runs": [
-  {
-   "on": "2026-09-16",
-   "fetched": 198,
-   "gates": 160,
-   "no moat evidence": 16,
-   "sector": 21,
-   "added": 1,
-   "added_codes": [
-    "SHEETAL"
-   ]
-  },
   {
    "on": "2026-09-17",
    "fetched": 1,
@@ -15341,6 +15340,12 @@
   },
   {
    "on": "2026-12-09",
+   "fetched": 2,
+   "sector": 2,
+   "added_codes": []
+  },
+  {
+   "on": "2026-12-10",
    "fetched": 2,
    "sector": 2,
    "added_codes": []
