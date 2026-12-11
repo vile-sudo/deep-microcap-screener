@@ -1,28 +1,66 @@
 {
- "updated": "2026-12-10T14:47+05:30",
+ "updated": "2026-12-11T16:21+05:30",
  "figures": [
   {
    "label": "Brent crude",
-   "value": "$89.70/bbl",
-   "as_of": "2026-12-09",
-   "note": "-1.16% on the day; lowest close in over two weeks. Another outlet reported a $90",
+   "value": "$88.07/bbl",
+   "as_of": "2026-12-11",
+   "note": "intraday, down more than $2 since Monday; not a settlement price",
    "source": {
-    "publisher": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/09/oil-wti-brent-prices-hormuz.html"
+    "publisher": "FinScans",
+    "url": "https://finscans.com/news/2026/12/11/brent-slips-to-8807-and-wti-to-7973-on-middle-east-supply"
    }
   },
   {
    "label": "WTI crude",
-   "value": "$82.01/bbl",
-   "as_of": "2026-12-09",
-   "note": "-0.34% on the day",
+   "value": "$79.73/bbl",
+   "as_of": "2026-12-11",
+   "note": "intraday, down more than $3 since Monday",
    "source": {
-    "publisher": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/09/oil-wti-brent-prices-hormuz.html"
+    "publisher": "FinScans",
+    "url": "https://finscans.com/news/2026/12/11/brent-slips-to-8807-and-wti-to-7973-on-middle-east-supply"
+   }
+  },
+  {
+   "label": "EIA 2027 Brent forecast",
+   "value": "$85/b",
+   "as_of": "2026-12-08",
+   "note": "December STEO; 2026 at $96/b, 4Q27 about $77/b",
+   "source": {
+    "publisher": "EIA",
+    "url": "https://www.eia.gov/outlooks/steo/report/global_oil.php"
    }
   }
  ],
  "items": [
+  {
+   "date": "2026-12-11",
+   "title": "Brent slips to about $88 on Gulf export recovery bets and US war-powers vote; WTI near $79.73",
+   "text": "Brent traded at $88.07 and WTI at $79.73 on 11 December, each down more than $2-3 a barrel since Monday, as traders bet on a Middle East supply recovery. US Central Command says volumes leaving the Persian Gulf are running at a record high, and Goldman Sachs expects Middle East exports to reach 98% of the 2025 average this month. Another report cites a narrow 213-208 US House vote on a war-powers resolution on Iran as adding to de-escalation hopes. Lower crude eases India's import bill and helps OMCs (IOC, BPCL, HINDPETRO), but trims realisations for upstream producers such as ONGC and OIL.",
+   "tone": "info",
+   "companies": [
+    "ONGC",
+    "OIL",
+    "IOC",
+    "BPCL",
+    "HINDPETRO"
+   ],
+   "sources": [
+    {
+     "publisher": "FinScans",
+     "title": "Brent Slips to $88.07 and WTI to $79.73 on Middle East Supply Recovery Bets",
+     "url": "https://finscans.com/news/2026/12/11/brent-slips-to-8807-and-wti-to-7973-on-middle-east-supply",
+     "date": "2026-12-11"
+    },
+    {
+     "publisher": "Polyester Time",
+     "title": "US-Iran War Oil Prices: Brent Slips Near $87 as WTI Drops to $79",
+     "url": "https://www.polyestertime.com/us-iran-war-oil-prices-brent-87-wti-79/",
+     "date": "2026-12-11"
+    }
+   ],
+   "added": "2026-12-11"
+  },
   {
    "date": "2026-12-09",
    "title": "Brent settles $89.70, lowest close in over two weeks, on large US stock build and firmer dollar",

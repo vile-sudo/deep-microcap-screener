@@ -14884,15 +14884,34 @@
    "on": "2026-12-10",
    "result": "sector",
    "detail": "Commercial Services & Supplies / Diversified Commercial Services"
+  },
+  "INE05GT01023": {
+   "on": "2026-12-11",
+   "result": "sector",
+   "detail": "no sector"
+  },
+  "INE2S5801018": {
+   "on": "2026-12-11",
+   "result": "sector",
+   "detail": "no sector"
+  },
+  "INE1EKW01013": {
+   "on": "2026-12-11",
+   "result": "sector",
+   "detail": "no sector"
+  },
+  "INE077301021": {
+   "on": "2026-12-11",
+   "result": "sector",
+   "detail": "no sector"
+  },
+  "INE2HP701016": {
+   "on": "2026-12-11",
+   "result": "sector",
+   "detail": "no sector"
   }
  },
  "runs": [
-  {
-   "on": "2026-09-17",
-   "fetched": 1,
-   "gates": 1,
-   "added_codes": []
-  },
   {
    "on": "2026-09-18",
    "fetched": 282,
@@ -15348,6 +15367,12 @@
    "on": "2026-12-10",
    "fetched": 2,
    "sector": 2,
+   "added_codes": []
+  },
+  {
+   "on": "2026-12-11",
+   "fetched": 5,
+   "sector": 5,
    "added_codes": []
   }
  ]

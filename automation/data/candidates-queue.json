@@ -147999,7 +147999,7 @@
      ]
     }
    },
-   "profiled_on": "2026-12-10"
+   "profiled_on": "2026-12-11"
   }
  },
  {
@@ -148262,7 +148262,7 @@
      ]
     }
    },
-   "profiled_on": "2026-12-10"
+   "profiled_on": "2026-12-11"
   }
  },
  {
@@ -154988,7 +154988,7 @@
      ]
     }
    },
-   "profiled_on": "2026-12-10"
+   "profiled_on": "2026-12-11"
   }
  },
  {
@@ -184463,5 +184463,1209 @@
   "source": "sweep",
   "moat_signal": null,
   "moat_evidence": null
+ },
+ {
+  "sym": "SBTAPES",
+  "name": "Shree Balajee Tapes and Packaging Limited",
+  "board": "SME",
+  "isin": "INE2HP701016",
+  "listed": "11-Dec-26",
+  "hint": "packaging & plastics",
+  "why": "sector plausible",
+  "plausible": true,
+  "verdict": null,
+  "seen_on": "2026-12-11",
+  "source": "new-listing",
+  "moat_signal": null,
+  "moat_evidence": null,
+  "profile": {
+   "symbol": "SBTAPES",
+   "company": "Shree Balajee Tapes And Packaging Limited",
+   "isin": "INE2HP701016",
+   "board": "SME",
+   "source": {
+    "document": "draft prospectus",
+    "url": "https://nsearchives.nseindia.in/emerge/corporates/content/AD_IPO_7468_06102026165552.zip",
+    "filed": "24-Aug-2026",
+    "pdf_bytes": 7789394,
+    "extracted_chars": 33208
+   },
+   "grade": "company-stated",
+   "verified_against": null,
+   "claims": {},
+   "risk_factors": {
+    "related_party": {
+     "count": 6,
+     "dropped_as_industry_commentary": 0,
+     "terms": [
+      "related party transactions",
+      "Related Party Transaction"
+     ],
+     "evidence": [
+      {
+       "match": "related party transactions",
+       "sentence": "Our Company has entered into certain related party transactions in the past and may continue to do so in the future."
+      },
+      {
+       "match": "related party transactions",
+       "sentence": "Our Company has entered into several related party transactions with our Promoters, individuals and entities forming a part of our promoter group relating to our operations."
+      },
+      {
+       "match": "related party transactions",
+       "sentence": "However, the related party transactions entered into with Promoters/ Directors/ Promoter Group is in compliance with Section 188 of Companies Act, 2013 and other applicable laws."
+      }
+     ]
+    }
+   },
+   "objects_of_the_issue": {},
+   "profiled_on": "2026-12-11"
+  }
+ },
+ {
+  "sym": "SINGLON",
+  "name": "Singlon Limited",
+  "board": "SME",
+  "isin": "INE01ZJ01015",
+  "listed": "06-Feb-19",
+  "hint": null,
+  "why": "sector unknown, SME platform",
+  "plausible": true,
+  "verdict": null,
+  "seen_on": "2026-12-11",
+  "source": "new-listing",
+  "moat_signal": null,
+  "moat_evidence": null
+ },
+ {
+  "sym": "INTEGRIS",
+  "name": "Integris Medtech Limited",
+  "board": "NSE",
+  "isin": "INE05GT01023",
+  "listed": "11-DEC-2026",
+  "hint": null,
+  "why": "sector unknown, SME platform",
+  "plausible": false,
+  "verdict": null,
+  "seen_on": "2026-12-11",
+  "source": "new-listing",
+  "moat_signal": true,
+  "moat_evidence": [
+   "monopoly claim: \"• • According to the F&S Report, we are India’s second largest coronary stent manufacturer by sales volume for Fiscal 2026, holding an estimated 25.\" (prospectus, company-stated)",
+   "monopoly claim: \"According to the F&S Report, we are India’s second largest coronary stent manufacturer by sales volume for Fiscal 2026, holding an estimated 25.\" (prospectus, company-stated)"
+  ],
+  "profile": {
+   "symbol": "INTEGRIS",
+   "company": "Integris Medtech Limited",
+   "isin": "INE05GT01023",
+   "board": "NSE",
+   "source": {
+    "document": "final prospectus",
+    "url": "https://nsearchives.nseindia.in/corporate/FP_INE05GT01023_09DEC2026.pdf",
+    "filed": "09-Dec-2026",
+    "pdf_bytes": 12400878,
+    "extracted_chars": 2817256
+   },
+   "grade": "company-stated",
+   "verified_against": null,
+   "claims": {
+    "accreditation": {
+     "count": 16,
+     "dropped_as_industry_commentary": 41,
+     "terms": [
+      "CDSCO",
+      "US FDA",
+      "ISO 13485",
+      "CE Mark",
+      "ISO 14971",
+      "ISO 10993",
+      "ISO 2859"
+     ],
+     "evidence": [
+      {
+       "match": "CDSCO",
+       "sentence": ", 2 years) in countries like Australia, Canada, Japan, Europe, or the US are likely to have their foreign trial data accepted by the CDSCO."
+      },
+      {
+       "match": "US FDA",
+       "sentence": ", CE marking and US FDA approval) to enhance their global competitiveness."
+      },
+      {
+       "match": "US FDA",
+       "sentence": "Indian companies are focusing on cost-effective innovations and CE certification approvals to penetrate international markets, while global players prioritize US FDA approvals and breakthrough designations to maintain leadership."
+      }
+     ]
+    },
+    "monopoly_claim": {
+     "count": 2,
+     "dropped_as_industry_commentary": 4,
+     "terms": [
+      "largest coronary stent manufacturer"
+     ],
+     "evidence": [
+      {
+       "match": "largest coronary stent manufacturer",
+       "sentence": "• • According to the F&S Report, we are India’s second largest coronary stent manufacturer by sales volume for Fiscal 2026, holding an estimated 25."
+      },
+      {
+       "match": "largest coronary stent manufacturer",
+       "sentence": "According to the F&S Report, we are India’s second largest coronary stent manufacturer by sales volume for Fiscal 2026, holding an estimated 25."
+      }
+     ]
+    },
+    "ip": {
+     "count": 7,
+     "dropped_as_industry_commentary": 34,
+     "terms": [
+      "proprietary technologies",
+      "patents"
+     ],
+     "evidence": [
+      {
+       "match": "proprietary technologies",
+       "sentence": "Our ability to compete effectively in the medical devices and healthcare industry depends significantly on its proprietary technologies, trademarks, trade secrets, patents, and other intellectual property (collectively “IP”)."
+      },
+      {
+       "match": "patents",
+       "sentence": "The table below sets forth details of our IP across jurisdictions as on the date of this Prospectus: 52 Particulars Number of patents registered Number of patents objected to Pending patents Number of trademarks registered Number of trademarks objected to Pending trademarks Details 4 2 2 70 21 26 There can be no assurance th"
+      },
+      {
+       "match": "proprietary technologies",
+       "sentence": "We have consistently expanded our capabilities and product offerings through strategic acquisitions in Europe and in the laboratory sector, securing proprietary technologies for complex coronary interventions and extending our reach to scientific and clinical laboratories in the countries that we serve."
+      }
+     ]
+    }
+   },
+   "risk_factors": {
+    "customer_concentration": {
+     "count": 5,
+     "dropped_as_industry_commentary": 0,
+     "terms": [
+      "top 10 customers",
+      "top 5 customers"
+     ],
+     "evidence": [
+      {
+       "match": "top 10 customers",
+       "sentence": "64%, of our revenue from operations, respectively, from our top 10 customers for the period ended June 30, 2026 and June 30, 2025 and Fiscals 2026, 2025, and 2024, respectively."
+      },
+      {
+       "match": "top 10 customers",
+       "sentence": "The table below sets forth the proportion of our revenue from operations contributed by top 1, top 5 and top 10 customers for the period ended June 30, 2026 and June 30, 2025 and Fiscals 2026, 2025, and 2024: Particulars Revenue from top 1 customer (₹ million) Revenue from top 5 customers (₹ million) Rev"
+      },
+      {
+       "match": "top 5 customers",
+       "sentence": "illion) Revenue from top 10 customers (₹ million) Revenue from operations (₹ million) Percentage of revenue from top 1 customers (%) Percentage of revenue from top 5 customers (%) Percentage of revenue from top 10 customers (%) Three months ended June 30, 2026 206."
+      }
+     ]
+    },
+    "promoter_litigation": {
+     "count": 8,
+     "dropped_as_industry_commentary": 0,
+     "terms": [
+      "criminal complaint",
+      "Criminal complaint",
+      "criminal proceedings",
+      "Criminal proceedings"
+     ],
+     "evidence": [
+      {
+       "match": "criminal complaint",
+       "sentence": "Translumina GmbH has filed a criminal complaint dated October 5, 2026, against the unidentified persons for offences under Section 263 of the German Criminal Code."
+      },
+      {
+       "match": "Criminal complaint",
+       "sentence": "For further details, see “Outstanding Litigation and Material Developments – Litigation by our Subsidiaries – Criminal Litigation - Criminal complaint filed for recovery proceedings by Translumina GmbH under Section 263 of the German Criminal Code” on page 573."
+      },
+      {
+       "match": "criminal proceedings",
+       "sentence": "sites pending rectification, • Requirements to incur significant unplanned capital or operating expenditures for upgrades or remediation, • Potential civil or criminal proceedings, and • Reputational harm if incidents become public or attract media attention."
+      }
+     ]
+    },
+    "single_site": {
+     "count": 1,
+     "dropped_as_industry_commentary": 0,
+     "terms": [
+      "single unit"
+     ],
+     "evidence": [
+      {
+       "match": "single unit",
+       "sentence": "The quality control process for contract manufactured instruments involves several rigorous steps: • • • Procurement of the initial product is subject to an import permit and is limited to a single unit."
+      }
+     ]
+    },
+    "related_party": {
+     "count": 31,
+     "dropped_as_industry_commentary": 0,
+     "terms": [
+      "RELATED PARTY TRANSACTIONS",
+      "related party transactions",
+      "Related Party Transactions",
+      "related party transaction",
+      "Related party transactions"
+     ],
+     "evidence": [
+      {
+       "match": "RELATED PARTY TRANSACTIONS",
+       "sentence": "94 SUMMARY OF RELATED PARTY TRANSACTIONS ."
+      },
+      {
+       "match": "related party transactions",
+       "sentence": "We may enter into related party transactions in the ordinary course of our business and we cannot assure you that such transactions will not have an adverse effect on our results of operation and financial condition."
+      },
+      {
+       "match": "related party transactions",
+       "sentence": "Our related party transactions include, among others, loans and repayments, purchases and sales of goods, interest income and expenses, management fees, service fees, rent, employee benefits, and investme"
+      }
+     ]
+    }
+   },
+   "objects_of_the_issue": {
+    "offer_for_sale": {
+     "count": 60,
+     "dropped_as_industry_commentary": 0,
+     "terms": [
+      "Offer for Sale",
+      "OFFER FOR SALE",
+      "offer for sale"
+     ],
+     "evidence": [
+      {
+       "match": "Offer for Sale",
+       "sentence": ", GURMIT SINGH CHUGH AND PUNITA SHARMA DETAILS OF THE OFFER TO THE PUBLIC FRESH ISSUE SIZE OF THE TOTAL OFFER TYPE ELIGIBILITY AND RESERVATIONS OFFER FOR SIZE SIZE SALE Fresh Issue and 12,684,989^ 10,837,266^ 23,522,255^ This Offer was made in terms of Regulation 6(2) of the Offer for Sale Equity Shares of Equity Shares of Equity Shares of Securities and Exchange Board of India (Issue of Capital and face value ₹1 each face value ₹1 each face value ₹1 each Disclosure Requi"
+      },
+      {
+       "match": "OFFER FOR SALE",
+       "sentence": "^Subject to finalisation of Basis of Allotment DETAILS OF THE OFFER FOR SALE NAME OF THE TYPE OF NUMBER OF EQUITY SHARES WEIGHTED AVERAGE COST OF ACQUISITION SELLING SELLING OFFERED/ AMOUNT (₹ IN PER EQUITY SHARE (IN ₹)*# SHAREHOLDE SHAREHOLDER MILLION) R Evercure Holdings Promoter Selling 10,837,266^ Equity Shares of face 203."
+      },
+      {
+       "match": "OFFER FOR SALE",
+       "sentence": "00 MILLION (THE “FRESH ISSUE”) AND AN OFFER FOR SALE (THE “OFFER FOR SALE”) OF 10,837,266^ EQUITY SHARES OF FACE VALUE OF ₹1 EACH AGGREGATING TO ₹5,126."
+      }
+     ]
+    },
+    "fresh_issue": {
+     "count": 44,
+     "dropped_as_industry_commentary": 0,
+     "terms": [
+      "FRESH ISSUE",
+      "Fresh Issue",
+      "fresh issue"
+     ],
+     "evidence": [
+      {
+       "match": "FRESH ISSUE",
+       "sentence": ", GURMIT SINGH CHUGH AND PUNITA SHARMA DETAILS OF THE OFFER TO THE PUBLIC FRESH ISSUE SIZE OF THE TOTAL OFFER TYPE ELIGIBILITY AND RESERVATIONS OFFER FOR SIZE SIZE SALE Fresh Issue and 12,684,989^ 10,837,266^ 23,522,255^ This Offer was made in terms of Regulation 6(2) of th"
+      },
+      {
+       "match": "FRESH ISSUE",
+       "sentence": "03 MILLION (THE “OFFER”) COMPRISING A FRESH ISSUE OF 12,684,989^ EQUITY SHARES OF FACE VALUE OF ₹1 EACH AGGREGATING TO ₹6,000."
+      },
+      {
+       "match": "FRESH ISSUE",
+       "sentence": "00 MILLION (THE “FRESH ISSUE”) AND AN OFFER FOR SALE (THE “OFFER FOR SALE”) OF 10,837,266^ EQUITY SHARES OF FACE VALUE OF ₹1 EACH AGGREGATING TO ₹5,126."
+      }
+     ]
+    },
+    "capital_expenditure": {
+     "count": 30,
+     "dropped_as_industry_commentary": 0,
+     "terms": [
+      "expansion of our",
+      "capital expenditure",
+      "Capital expenditure",
+      "Setting up of"
+     ],
+     "evidence": [
+      {
+       "match": "expansion of our",
+       "sentence": "A key driver of our long-term growth is the regular enhancement and expansion of our product portfolio."
+      },
+      {
+       "match": "capital expenditure",
+       "sentence": "We finance certain ongoing operations and capital expenditure through borrowings from banks and financial institutions, both in India and overseas."
+      },
+      {
+       "match": "capital expenditure",
+       "sentence": "Any of these outcomes could adversely affect our liquidity, our ability to fund growth or capital expenditure, and ultimately our results of operations and financial condition."
+      }
+     ]
+    },
+    "working_capital": {
+     "count": 9,
+     "dropped_as_industry_commentary": 0,
+     "terms": [
+      "working capital requirements",
+      "Working capital requirements",
+      "Working Capital Requirement"
+     ],
+     "evidence": [
+      {
+       "match": "working capital requirements",
+       "sentence": "Our ability to pay dividends in the future will depend on our earnings, financial co, working capital requirements, capital expenditures and restrictive covenants of our financing arrangements."
+      },
+      {
+       "match": "working capital requirements",
+       "sentence": "Our ability to pay dividends in the future will depend on a number of factors including our profitability, earnings, financial condition, cash flow, working capital requirements, capital expenditure and restrictive covenants of our financing arrangements."
+      },
+      {
+       "match": "working capital requirements",
+       "sentence": "The net result could include revenue volatility, operational and logistics bottlenecks, increased working capital requirements, inventory obsolescence, and greater uncertainty in both operational planning and financial performance."
+      }
+     ]
+    },
+    "general_corporate": {
+     "count": 9,
+     "dropped_as_industry_commentary": 0,
+     "terms": [
+      "General corporate purposes",
+      "general corporate purposes",
+      "general corporate purpose"
+     ],
+     "evidence": [
+      {
+       "match": "General corporate purposes",
+       "sentence": "General corporate purposes."
+      },
+      {
+       "match": "General corporate purposes",
+       "sentence": "General corporate purposes^* Net Proceeds* Amount (₹ million) 5,098."
+      },
+      {
+       "match": "general corporate purposes",
+       "sentence": "61 ^ The amount to be utilised for general corporate purposes shall not exceed 25% of the Gross Proceeds."
+      }
+     ]
+    }
+   },
+   "profiled_on": "2026-12-11"
+  }
+ },
+ {
+  "sym": "TIERAMET",
+  "name": "Tieramet Limited",
+  "board": "NSE",
+  "isin": "INE2S5801018",
+  "listed": "11-DEC-2026",
+  "hint": null,
+  "why": "sector unknown, SME platform",
+  "plausible": false,
+  "verdict": null,
+  "seen_on": "2026-12-11",
+  "source": "new-listing",
+  "moat_signal": null,
+  "moat_evidence": null
+ },
+ {
+  "sym": "TMCINDIA",
+  "name": "TMC Transformers (India) Limited",
+  "board": "NSE",
+  "isin": "INE1EKW01013",
+  "listed": "11-DEC-2026",
+  "hint": "renewable & power",
+  "why": "sector plausible",
+  "plausible": true,
+  "verdict": null,
+  "seen_on": "2026-12-11",
+  "source": "new-listing",
+  "moat_signal": true,
+  "moat_evidence": [
+   "monopoly claim: \"We are the only transformer manufacturer in India certified by RDSO for all classes of transformers required for 2×25 kV traction substations in India (Source: CRISIL Report).\" (prospectus, company-stated)",
+   "monopoly claim: \"We are also one of only two Indian manufacturers certified by RDSO to manufacture 100 MVA / 220 kV Scott-connected traction transformers, and the first and only manufacturer approved for 100 MVA / 230 kV Scott-connected traction transformers (Source: CRISIL Report).\" (prospectus, company-stated)",
+   "monopoly claim: \"We are one of the few manufacturers in India holding E2, C2 and F1 classifications issued by CESI, Italy (Source: CRISIL Report).\" (prospectus, company-stated)"
+  ],
+  "profile": {
+   "symbol": "TMCINDIA",
+   "company": "TMC Transformers (India) Limited",
+   "isin": "INE1EKW01013",
+   "board": "NSE",
+   "source": {
+    "document": "final prospectus",
+    "url": "https://nsearchives.nseindia.in/corporate/FP_INE1EKW01013_09DEC2026.pdf",
+    "filed": "09-Dec-2026",
+    "pdf_bytes": 10735420,
+    "extracted_chars": 2039253
+   },
+   "grade": "company-stated",
+   "verified_against": null,
+   "claims": {
+    "accreditation": {
+     "count": 10,
+     "dropped_as_industry_commentary": 14,
+     "terms": [
+      "BIS",
+      "NABL",
+      "ISO 9001",
+      "ISO 45001"
+     ],
+     "evidence": [
+      {
+       "match": "BIS",
+       "sentence": "During Fiscal 2024, a substantial portion of our CRGO electrical steel requirements were met through imports; however, in Fiscal 2025, more than 60% of CRGO electrical steel procurement were sourced from domestic suppliers due to limited availability of Bureau of Indian Standards (“BIS”) certified CRGO electrical steel in the international market, resulting in a corresponding reduction in import volumes."
+      },
+      {
+       "match": "NABL",
+       "sentence": "• In-house design and engineering capabilities supported by comprehensive certification and testing infrastructureOur in-house design and engineering capabilities, supported by an integrated NABL-accredited testing laboratory, enable us to design each transformer in accordance with customer-specific technical requirements."
+      },
+      {
+       "match": "NABL",
+       "sentence": "We operate a NABL-accredited in-house testing laboratory, compliant with IS/IEC standards, equipped to undertake Partial Discharge testing for both oil-filled and dry-type transformers in accordance with applicable industry standards."
+      }
+     ]
+    },
+    "monopoly_claim": {
+     "count": 9,
+     "dropped_as_industry_commentary": 4,
+     "terms": [
+      "only transformer manufacturer",
+      "only manufacturer",
+      "one of the few manufacturers",
+      "among the few transformer manufacturers",
+      "one of the few transformer manufacturers",
+      "one of the only two Indian manufacturers"
+     ],
+     "evidence": [
+      {
+       "match": "only transformer manufacturer",
+       "sentence": "We are the only transformer manufacturer in India certified by RDSO for all classes of transformers required for 2×25 kV traction substations in India (Source: CRISIL Report)."
+      },
+      {
+       "match": "only manufacturer",
+       "sentence": "We are also one of only two Indian manufacturers certified by RDSO to manufacture 100 MVA / 220 kV Scott-connected traction transformers, and the first and only manufacturer approved for 100 MVA / 230 kV Scott-connected traction transformers (Source: CRISIL Report)."
+      },
+      {
+       "match": "one of the few manufacturers",
+       "sentence": "We are one of the few manufacturers in India holding E2, C2 and F1 classifications issued by CESI, Italy (Source: CRISIL Report)."
+      }
+     ]
+    },
+    "ip": {
+     "count": 9,
+     "dropped_as_industry_commentary": 6,
+     "terms": [
+      "trademark",
+      "trademarks"
+     ],
+     "evidence": [
+      {
+       "match": "trademark",
+       "sentence": "Our logo has been registered as a trademark under class 9 bearing no."
+      },
+      {
+       "match": "trademark",
+       "sentence": "We rely on our trademark to protect our intellectual property, which is critical to our business."
+      },
+      {
+       "match": "trademark",
+       "sentence": "As of the date of this Prospectus, our Company has following trademark registered in India: Registered trademark Trademark number 3936953 9 Class Validity September 05, 2028 Status Registered Our Company’s name is not currently registered as a wordmark, and we may not be entitled to tradename protection with respect to our Company name."
+      }
+     ]
+    }
+   },
+   "risk_factors": {
+    "customer_concentration": {
+     "count": 19,
+     "dropped_as_industry_commentary": 0,
+     "terms": [
+      "top 10 customers",
+      "top ten customers",
+      "Top 10 customers",
+      "dependence on a limited number of customers",
+      "customer concentration"
+     ],
+     "evidence": [
+      {
+       "match": "top 10 customers",
+       "sentence": "We derive a substantial portion of our revenue from operations from our top 10 customers."
+      },
+      {
+       "match": "top 10 customers",
+       "sentence": "During the three months period ended June 30, 2026 and Fiscal 2026, Fiscal 2025 and Fiscal 2024, our top 10 customers contributed ₹ 1,455."
+      },
+      {
+       "match": "top ten customers",
+       "sentence": "While our top three, top five and top ten customers have not remained the same and have changed across three months period ended June 30, 2026 and Fiscal 2026, Fiscal 2025 and Fiscal 2024, we continue to derive a substantial portion of our revenue from operations from our top 10 customers."
+      }
+     ]
+    },
+    "promoter_litigation": {
+     "count": 14,
+     "dropped_as_industry_commentary": 0,
+     "terms": [
+      "Criminal Proceedings",
+      "criminal proceedings",
+      "Criminal proceedings"
+     ],
+     "evidence": [
+      {
+       "match": "Criminal Proceedings",
+       "sentence": "A summary of outstanding tax demands involving our Directors as on the date of this Prospectus as disclosed in the section titled “Outstanding Litigation and Material Developments” in terms of the SEBI ICDR Regulations and the Materiality Policy is provided below: Particulars Criminal Proceedings Tax Proceedings Statutory or Regulatory Proceeding Company By our Company Nil N."
+      },
+      {
+       "match": "Criminal Proceedings",
+       "sentence": "31 Particulars Criminal Proceedings Tax Proceedings Statutory or Regulatory Proceeding By our Key Nil Managerial Personnel and Senior Management Against our Key Nil Managerial Personnel and Senior Management Subsidiary By our Subsidiary Nil Against our Nil Subsidiary * To the extent quantifiable N."
+      },
+      {
+       "match": "criminal proceedings",
+       "sentence": "430 SECTION VI – LEGAL AND OTHER INFORMATION OUTSTANDING LITIGATION AND MATERIAL DEVELOPMENTS Except as disclosed in this section, there are no outstanding (i) criminal proceedings, including such matters which are at the FIR stage even if no/ some cognizance has been taken by any court or any other judicial authority; (ii) actions (including all penalties a"
+      }
+     ]
+    },
+    "related_party": {
+     "count": 21,
+     "dropped_as_industry_commentary": 0,
+     "terms": [
+      "RELATED PARTY TRANSACTIONS",
+      "related party transactions",
+      "Related Party Transactions"
+     ],
+     "evidence": [
+      {
+       "match": "RELATED PARTY TRANSACTIONS",
+       "sentence": "94 SUMMARY OF RELATED PARTY TRANSACTIONS ."
+      },
+      {
+       "match": "related party transactions",
+       "sentence": "The related party transactions entered between the Company and our Subsidiary are on arm’s length basis."
+      },
+      {
+       "match": "related party transactions",
+       "sentence": "We have in the past entered into related party transactions and may continue to do in the future."
+      }
+     ]
+    }
+   },
+   "objects_of_the_issue": {
+    "offer_for_sale": {
+     "count": 1,
+     "dropped_as_industry_commentary": 0,
+     "terms": [
+      "Offer For Sale"
+     ],
+     "evidence": [
+      {
+       "match": "Offer For Sale",
+       "sentence": "com Taluka Waghodiya, Vadodara-391510, Gujarat, India, OUR PROMOTER: HRIDAY NARAYAN R SHUKLA DETAILS OF THE ISSUE Type Fresh Issue Size Offer For Sale Total Issue size Eligibility and Reservation Size Fresh 8,570,248^ Equity Not applicable 8,570,248^ The Issue was made pursuant to Regulation 6(2) of the Securities Issue Shares of face"
+      }
+     ]
+    },
+    "fresh_issue": {
+     "count": 24,
+     "dropped_as_industry_commentary": 0,
+     "terms": [
+      "Fresh Issue",
+      "fresh issue",
+      "Fresh issue",
+      "fresh Issue"
+     ],
+     "evidence": [
+      {
+       "match": "Fresh Issue",
+       "sentence": "com Taluka Waghodiya, Vadodara-391510, Gujarat, India, OUR PROMOTER: HRIDAY NARAYAN R SHUKLA DETAILS OF THE ISSUE Type Fresh Issue Size Offer For Sale Total Issue size Eligibility and Reservation Size Fresh 8,570,248^ Equity Not applicable 8,570,248^ The Issue was made pursuant to Regulation 6(2) of the Securities Iss"
+      },
+      {
+       "match": "fresh issue",
+       "sentence": "bsites of the Stock Exchanges and the BRLMs The gross proceeds of the Issue that will be available to our Company Intensive Fiscal Services Private Limited The fresh issue of 85,70,248^ Equity Shares of face value of ₹ 10 each for cash at a price of ₹ 642^ per Equity Share (including a premium of ₹ 632^ per Equity Share) aggregating up to ₹ 5,500."
+      },
+      {
+       "match": "Fresh Issue",
+       "sentence": "(6) If (i) our Company does not make the minimum Allotment in the Issue as specified under Rule 19(2)(b) of the SCRR or does not achieve the minimum subscription of 90% of the Fresh Issue on the Bid/ Issue Closing Date; or (ii) subscription level falls below the aforesaid minimum subscription after the Bid/ Issue Closing Date due to withdrawal of Bids, or after technical re"
+      }
+     ]
+    },
+    "capital_expenditure": {
+     "count": 62,
+     "dropped_as_industry_commentary": 0,
+     "terms": [
+      "capital expenditure",
+      "purchase of plant",
+      "Capital expenditure",
+      "setting up of",
+      "expansion of our",
+      "Purchase of plant"
+     ],
+     "evidence": [
+      {
+       "match": "capital expenditure",
+       "sentence": "Any delay in tendering, award and execution of railways projects or any reduction in demand, budgetary allocation, or capital expenditure by the railways sector could adversely affect our business, results of operations, financial condition, and cash flows."
+      },
+      {
+       "match": "capital expenditure",
+       "sentence": "For further details, see “Objects of the Issue -– Details of the Objects - Funding capital expenditure towards setting up a greenfield Extra High Voltage (“EHV”) transformer manufacturing facility with an aggregate installed capacity of 78,000 MVA at Halol, Gujarat."
+      },
+      {
+       "match": "capital expenditure",
+       "sentence": "Further, the transformers with higher MVA may involve higher technical complexity, more stringent design, testing, quality and performance requirements, longer approval and qualification cycles, and increased capital expenditure and working capital requirements."
+      }
+     ]
+    },
+    "working_capital": {
+     "count": 42,
+     "dropped_as_industry_commentary": 0,
+     "terms": [
+      "working capital requirements",
+      "working capital requirement",
+      "Working Capital Requirement"
+     ],
+     "evidence": [
+      {
+       "match": "working capital requirements",
+       "sentence": "52 million of the Net Proceeds towards our working capital requirements for Fiscal 2027 and Fiscal 2028."
+      },
+      {
+       "match": "working capital requirements",
+       "sentence": "As we continue to expand our business, seek to increase the size of our order book and transition into higher MVA class transformers, including manufacturing of EHV transformers our working capital requirements may increase further, including on account of higher absolute value of raw materials, longer production cycles, more stringent technical specifications, enhanced testing and qualification requirements, and increased performance security and bank guarantee obligations."
+      },
+      {
+       "match": "working capital requirements",
+       "sentence": "Delays in customer approvals, inspections, dispatches, project execution or payments may result in elongated receivable cycles and increased working capital requirements."
+      }
+     ]
+    },
+    "general_corporate": {
+     "count": 16,
+     "dropped_as_industry_commentary": 0,
+     "terms": [
+      "general corporate purposes",
+      "General corporate purposes",
+      "general corporate purpose"
+     ],
+     "evidence": [
+      {
+       "match": "general corporate purposes",
+       "sentence": "We intend to utilize the Net Proceeds of the Issue for capital expenditure for setting up the Proposed Facility, funding of the incremental working capital requirements of our Company, and for general corporate purposes."
+      },
+      {
+       "match": "general corporate purposes",
+       "sentence": "We propose to utilise the Net Proceeds towards funding capital expenditure, part funding of our incremental working capital requirements and general corporate purposes."
+      },
+      {
+       "match": "General corporate purposes",
+       "sentence": "General corporate purposes."
+      }
+     ]
+    }
+   },
+   "profiled_on": "2026-12-11"
+  }
+ },
+ {
+  "sym": "TRAVELPLUS",
+  "name": "Travelstack Tech Limited",
+  "board": "NSE",
+  "isin": "INE077301021",
+  "listed": "11-DEC-2026",
+  "hint": null,
+  "why": "sector unknown, SME platform",
+  "plausible": false,
+  "verdict": null,
+  "seen_on": "2026-12-11",
+  "source": "new-listing",
+  "moat_signal": null,
+  "moat_evidence": null,
+  "profile": {
+   "symbol": "TRAVELPLUS",
+   "company": "Travelstack Tech Limited",
+   "isin": "INE077301021",
+   "board": "NSE",
+   "source": {
+    "document": "final prospectus",
+    "url": "https://nsearchives.nseindia.in/corporate/FP_INE077301021_09DEC2026.pdf",
+    "filed": "09-Dec-2026",
+    "pdf_bytes": 20773327,
+    "extracted_chars": 1634269
+   },
+   "grade": "company-stated",
+   "verified_against": null,
+   "claims": {
+    "ip": {
+     "count": 12,
+     "dropped_as_industry_commentary": 6,
+     "terms": [
+      "trademarks",
+      "proprietary technology",
+      "trademark",
+      "Trademarks",
+      "patented"
+     ],
+     "evidence": [
+      {
+       "match": "trademarks",
+       "sentence": "As of the date of this Prospectus, we have registered 14 trademarks under class 39, 42 and 43 with the Registry of Trademarks under the Trade Marks Act, 1999."
+      },
+      {
+       "match": "trademarks",
+       "sentence": "Further, we have applied for, but not yet obtained, registration for one of our trademarks, “TRAVELSTACK”."
+      },
+      {
+       "match": "trademarks",
+       "sentence": "We rely primarily on trademarks and unfair competition laws, as well as other contractual provisions, to protect our intellectual property and other proprietary rights."
+      }
+     ]
+    }
+   },
+   "risk_factors": {
+    "promoter_litigation": {
+     "count": 12,
+     "dropped_as_industry_commentary": 0,
+     "terms": [
+      "criminal proceedings",
+      "Criminal proceedings",
+      "proceedings against our Promoters",
+      "proceedings involving our Promoters"
+     ],
+     "evidence": [
+      {
+       "match": "criminal proceedings",
+       "sentence": "378 SECTION VII: LEGAL AND OTHER INFORMATION OUTSTANDING LITIGATION AND OTHER MATERIAL DEVELOPMENTS Except as stated below there are no outstanding (i) criminal proceedings involving our Company, Directors, or Promoters (the “Relevant Parties”); and (ii) actions taken by statutory or regulatory authorities (including notices) involving the Relevant P"
+      },
+      {
+       "match": "criminal proceedings",
+       "sentence": "Further, except as disclosed in this section, there are no outstanding (i) criminal proceedings; and (ii) actions by regulatory or statutory authorities involving our Key Managerial Personnel and Senior Management Personnel."
+      },
+      {
+       "match": "criminal proceedings",
+       "sentence": "All outstanding litigation, including any litigation involving the Relevant Parties, other than criminal proceedings, actions by regulatory authorities and statutory authorities, and tax matters (direct or indirect): (a) in which the aggregate monetary amount of claim made by or against the enti"
+      }
+     ]
+    },
+    "related_party": {
+     "count": 26,
+     "dropped_as_industry_commentary": 0,
+     "terms": [
+      "RELATED PARTY TRANSACTIONS",
+      "related party transactions",
+      "Related Party Transactions",
+      "Related party transactions"
+     ],
+     "evidence": [
+      {
+       "match": "RELATED PARTY TRANSACTIONS",
+       "sentence": "74 SUMMARY OF RELATED PARTY TRANSACTIONS ."
+      },
+      {
+       "match": "RELATED PARTY TRANSACTIONS",
+       "sentence": "343 RELATED PARTY TRANSACTIONS ."
+      },
+      {
+       "match": "related party transactions",
+       "sentence": "We have in the past entered into related party transactions and may continue to do so in the future, which may potentially involve conflicts of interest with our equity shareholders."
+      }
+     ]
+    }
+   },
+   "objects_of_the_issue": {
+    "offer_for_sale": {
+     "count": 49,
+     "dropped_as_industry_commentary": 0,
+     "terms": [
+      "OFFER FOR SALE",
+      "Offer for Sale",
+      "offer for sale"
+     ],
+     "evidence": [
+      {
+       "match": "OFFER FOR SALE",
+       "sentence": "DETAILS OF THE SELLING SHAREHOLDERS, OFFER FOR SALE AND WEIGHTED AVERAGE COST OF ACQUISITION PER EQUITY SHARE NAME OF THE TYPE NUMBER OF EQUITY SHARES WEIGHTED SELLING OFFERED/ AMOUNT (IN ₹ AVERAGE SHAREHOLDE MILLION) COST OF R ACQUISITI"
+      },
+      {
+       "match": "OFFER FOR SALE",
+       "sentence": "00 MILLION ( “FRESH ISSUE”) AND AN OFFER FOR SALE OF 8,418,097^ EQUITY SHARES OF FACE VALUE OF ₹1 EACH AGGREGATING TO ₹1,473."
+      },
+      {
+       "match": "OFFER FOR SALE",
+       "sentence": "44^ MILLION, BY THE PROMOTER SELLING SHAREHOLDERS AND INVESTOR SELLING SHAREHOLDERS, RESPECTIVELY (AS DEFINED HEREINAFTER) (THE “OFFER FOR SALE”AND SUCH EQUITY SHARES OFFERED FOR SALE BY THE SELLING SHAREHOLDERS, THE “OFFERED SHARES”)."
+      }
+     ]
+    },
+    "fresh_issue": {
+     "count": 45,
+     "dropped_as_industry_commentary": 0,
+     "terms": [
+      "FRESH ISSUE",
+      "Fresh Issue",
+      "fresh issue"
+     ],
+     "evidence": [
+      {
+       "match": "FRESH ISSUE",
+       "sentence": "com Udyog Vihar Phase-1, Company Tel: +91 11 4117 0189 Industrial Secretary Complex and Dundahera, Compliance Gurgaon, Officer Haryana – 122016, India PROMOTERS OF OUR COMPANY: VAIBHAV AGGARWAL AND ADARSSH MNPURIA DETAILS OF THE OFFER TO THE PUBLIC TYPE OF FRESH ISSUE OFFER TOTAL ELIGIBILITY AND SHARE OFFER SIZE FOR SALE OFFER RESERVATION AMONG QIBs, NIBs SIZE SIZE & RIBs Fresh Issue 11,428,571^ 25,580,602^ 37,009,173^ The Offer was made pursuant to Reg"
+      },
+      {
+       "match": "Fresh Issue",
+       "sentence": "ETAILS OF THE OFFER TO THE PUBLIC TYPE OF FRESH ISSUE OFFER TOTAL ELIGIBILITY AND SHARE OFFER SIZE FOR SALE OFFER RESERVATION AMONG QIBs, NIBs SIZE SIZE & RIBs Fresh Issue 11,428,571^ 25,580,602^ 37,009,173^ The Offer was made pursuant to Regulation and Offer for Equity Shares of Equity Equity 6(2) of the Securities and Exchange Board of Sale face value ₹ 1"
+      },
+      {
+       "match": "FRESH ISSUE",
+       "sentence": "61^ MILLION (THE“OFFER”) COMPRISING A FRESH ISSUE OF 11,428,571^ EQUITY SHARES OF FACE VALUE ₹1 EACH BY OUR COMPANY AGGREGATING TO ₹ 2,000."
+      }
+     ]
+    },
+    "capital_expenditure": {
+     "count": 18,
+     "dropped_as_industry_commentary": 0,
+     "terms": [
+      "expansion of our",
+      "capital expenditure",
+      "Capital expenditure",
+      "CAPITAL EXPENDITURE"
+     ],
+     "evidence": [
+      {
+       "match": "expansion of our",
+       "sentence": "Other factors that may affect our quarterly financial results also include, our ability to attract new clients; the amount and timing of operating expenses related to the maintenance and expansion of our business, operations and infrastructure; general economic, political, weather, industry and market conditions; changes in our pricing policies; the timing and success of new services"
+      },
+      {
+       "match": "capital expenditure",
+       "sentence": "Any additional indebtedness we incur may have consequences, including, requiring us to use a significant portion of our cash flow from operations and other available cash to service our indebtedness, thereby reducing the funds available for other purposes, including capital expenditure and reducing our flexibility in planning for or reacting to changes in our business, competition pressures and market conditions."
+      },
+      {
+       "match": "capital expenditure",
+       "sentence": "Our ability to pay dividends in the future will depend upon our future earnings, financial condition, profit after tax available for distribution, cash flows, working capital requirements and capital expenditure and the terms of our financing arrangements."
+      }
+     ]
+    },
+    "working_capital": {
+     "count": 44,
+     "dropped_as_industry_commentary": 0,
+     "terms": [
+      "working capital requirements",
+      "working capital requirement"
+     ],
+     "evidence": [
+      {
+       "match": "working capital requirements",
+       "sentence": "28) Our negative cash flows from operating activities in the three months ended June 30, 2026 and Fiscals 2026, 2025 and 2024 were on account of operating losses in Fiscal 2024 and Fiscal 2025, and an increase in working capital requirements led by a growth in the number of active enterprise clients on the TravelPlus platform."
+      },
+      {
+       "match": "working capital requirements",
+       "sentence": "Further, we have been dependent on equity infusion from investors in previous years to fund our operating losses and working capital requirements."
+      },
+      {
+       "match": "working capital requirements",
+       "sentence": "We cannot assure you that we will be able to secure adequate financing to meet our working capital requirements in the future on acceptable terms or in requisite time."
+      }
+     ]
+    },
+    "general_corporate": {
+     "count": 14,
+     "dropped_as_industry_commentary": 0,
+     "terms": [
+      "general corporate purposes",
+      "General corporate purposes"
+     ],
+     "evidence": [
+      {
+       "match": "general corporate purposes",
+       "sentence": "Further, while our Company intends to utilise the Net Proceeds towards our objects of funding the working capital requirements of our Company, repayment and/ or prepayment, in full or in part, of certain borrowings availed by our Company and general corporate purposes, the exact amounts that will be utilised from the Net Proceeds towards each of these objects will depend upon our current business plans, internal management estimates, other commercial and technical factors which are subject to change in the future."
+      },
+      {
+       "match": "general corporate purposes",
+       "sentence": "However, we will have flexibility in utilizing the balance Net Proceeds, if any, for general corporate purposes, subject to such utilisation not exceeding 25% of the Gross Proceeds from the Fresh Issue in accordance with Regulation 7(2) of the SEBI ICDR Regulations."
+      },
+      {
+       "match": "General corporate purposes",
+       "sentence": "tal long-term working capital requirements of our Company; Repayment and / or prepayment, in full or in part, of certain borrowings availed by our Company; and General corporate purposes (collectively, the “Objects”)."
+      }
+     ]
+    }
+   },
+   "profiled_on": "2026-12-11"
+  }
+ },
+ {
+  "sym": "545049",
+  "name": "Tmc Transformers (India) Ltd",
+  "board": "BSE",
+  "isin": "INE1EKW01013",
+  "listed": null,
+  "hint": "renewable & power",
+  "why": "mid-cap sweep",
+  "mktcap_cr": 5985.72,
+  "plausible": true,
+  "verdict": null,
+  "seen_on": "2026-12-11",
+  "source": "sweep",
+  "moat_signal": true,
+  "moat_evidence": [
+   "monopoly claim: \"We are the only transformer manufacturer in India certified by RDSO for all classes of transformers required for 2×25 kV traction substations in India (Source: CRISIL Report).\" (prospectus, company-stated)",
+   "monopoly claim: \"We are also one of only two Indian manufacturers certified by RDSO to manufacture 100 MVA / 220 kV Scott-connected traction transformers, and the first and only manufacturer approved for 100 MVA / 230 kV Scott-connected traction transformers (Source: CRISIL Report).\" (prospectus, company-stated)",
+   "monopoly claim: \"We are one of the few manufacturers in India holding E2, C2 and F1 classifications issued by CESI, Italy (Source: CRISIL Report).\" (prospectus, company-stated)"
+  ],
+  "profile": {
+   "symbol": "545049",
+   "company": "TMC Transformers (India) Limited",
+   "isin": "INE1EKW01013",
+   "board": "BSE",
+   "source": {
+    "document": "final prospectus",
+    "url": "https://nsearchives.nseindia.in/corporate/FP_INE1EKW01013_09DEC2026.pdf",
+    "filed": "09-Dec-2026",
+    "pdf_bytes": 10735420,
+    "extracted_chars": 2039253
+   },
+   "grade": "company-stated",
+   "verified_against": null,
+   "claims": {
+    "accreditation": {
+     "count": 10,
+     "dropped_as_industry_commentary": 14,
+     "terms": [
+      "BIS",
+      "NABL",
+      "ISO 9001",
+      "ISO 45001"
+     ],
+     "evidence": [
+      {
+       "match": "BIS",
+       "sentence": "During Fiscal 2024, a substantial portion of our CRGO electrical steel requirements were met through imports; however, in Fiscal 2025, more than 60% of CRGO electrical steel procurement were sourced from domestic suppliers due to limited availability of Bureau of Indian Standards (“BIS”) certified CRGO electrical steel in the international market, resulting in a corresponding reduction in import volumes."
+      },
+      {
+       "match": "NABL",
+       "sentence": "• In-house design and engineering capabilities supported by comprehensive certification and testing infrastructureOur in-house design and engineering capabilities, supported by an integrated NABL-accredited testing laboratory, enable us to design each transformer in accordance with customer-specific technical requirements."
+      },
+      {
+       "match": "NABL",
+       "sentence": "We operate a NABL-accredited in-house testing laboratory, compliant with IS/IEC standards, equipped to undertake Partial Discharge testing for both oil-filled and dry-type transformers in accordance with applicable industry standards."
+      }
+     ]
+    },
+    "monopoly_claim": {
+     "count": 9,
+     "dropped_as_industry_commentary": 4,
+     "terms": [
+      "only transformer manufacturer",
+      "only manufacturer",
+      "one of the few manufacturers",
+      "among the few transformer manufacturers",
+      "one of the few transformer manufacturers",
+      "one of the only two Indian manufacturers"
+     ],
+     "evidence": [
+      {
+       "match": "only transformer manufacturer",
+       "sentence": "We are the only transformer manufacturer in India certified by RDSO for all classes of transformers required for 2×25 kV traction substations in India (Source: CRISIL Report)."
+      },
+      {
+       "match": "only manufacturer",
+       "sentence": "We are also one of only two Indian manufacturers certified by RDSO to manufacture 100 MVA / 220 kV Scott-connected traction transformers, and the first and only manufacturer approved for 100 MVA / 230 kV Scott-connected traction transformers (Source: CRISIL Report)."
+      },
+      {
+       "match": "one of the few manufacturers",
+       "sentence": "We are one of the few manufacturers in India holding E2, C2 and F1 classifications issued by CESI, Italy (Source: CRISIL Report)."
+      }
+     ]
+    },
+    "ip": {
+     "count": 9,
+     "dropped_as_industry_commentary": 6,
+     "terms": [
+      "trademark",
+      "trademarks"
+     ],
+     "evidence": [
+      {
+       "match": "trademark",
+       "sentence": "Our logo has been registered as a trademark under class 9 bearing no."
+      },
+      {
+       "match": "trademark",
+       "sentence": "We rely on our trademark to protect our intellectual property, which is critical to our business."
+      },
+      {
+       "match": "trademark",
+       "sentence": "As of the date of this Prospectus, our Company has following trademark registered in India: Registered trademark Trademark number 3936953 9 Class Validity September 05, 2028 Status Registered Our Company’s name is not currently registered as a wordmark, and we may not be entitled to tradename protection with respect to our Company name."
+      }
+     ]
+    }
+   },
+   "risk_factors": {
+    "customer_concentration": {
+     "count": 19,
+     "dropped_as_industry_commentary": 0,
+     "terms": [
+      "top 10 customers",
+      "top ten customers",
+      "Top 10 customers",
+      "dependence on a limited number of customers",
+      "customer concentration"
+     ],
+     "evidence": [
+      {
+       "match": "top 10 customers",
+       "sentence": "We derive a substantial portion of our revenue from operations from our top 10 customers."
+      },
+      {
+       "match": "top 10 customers",
+       "sentence": "During the three months period ended June 30, 2026 and Fiscal 2026, Fiscal 2025 and Fiscal 2024, our top 10 customers contributed ₹ 1,455."
+      },
+      {
+       "match": "top ten customers",
+       "sentence": "While our top three, top five and top ten customers have not remained the same and have changed across three months period ended June 30, 2026 and Fiscal 2026, Fiscal 2025 and Fiscal 2024, we continue to derive a substantial portion of our revenue from operations from our top 10 customers."
+      }
+     ]
+    },
+    "promoter_litigation": {
+     "count": 14,
+     "dropped_as_industry_commentary": 0,
+     "terms": [
+      "Criminal Proceedings",
+      "criminal proceedings",
+      "Criminal proceedings"
+     ],
+     "evidence": [
+      {
+       "match": "Criminal Proceedings",
+       "sentence": "A summary of outstanding tax demands involving our Directors as on the date of this Prospectus as disclosed in the section titled “Outstanding Litigation and Material Developments” in terms of the SEBI ICDR Regulations and the Materiality Policy is provided below: Particulars Criminal Proceedings Tax Proceedings Statutory or Regulatory Proceeding Company By our Company Nil N."
+      },
+      {
+       "match": "Criminal Proceedings",
+       "sentence": "31 Particulars Criminal Proceedings Tax Proceedings Statutory or Regulatory Proceeding By our Key Nil Managerial Personnel and Senior Management Against our Key Nil Managerial Personnel and Senior Management Subsidiary By our Subsidiary Nil Against our Nil Subsidiary * To the extent quantifiable N."
+      },
+      {
+       "match": "criminal proceedings",
+       "sentence": "430 SECTION VI – LEGAL AND OTHER INFORMATION OUTSTANDING LITIGATION AND MATERIAL DEVELOPMENTS Except as disclosed in this section, there are no outstanding (i) criminal proceedings, including such matters which are at the FIR stage even if no/ some cognizance has been taken by any court or any other judicial authority; (ii) actions (including all penalties a"
+      }
+     ]
+    },
+    "related_party": {
+     "count": 21,
+     "dropped_as_industry_commentary": 0,
+     "terms": [
+      "RELATED PARTY TRANSACTIONS",
+      "related party transactions",
+      "Related Party Transactions"
+     ],
+     "evidence": [
+      {
+       "match": "RELATED PARTY TRANSACTIONS",
+       "sentence": "94 SUMMARY OF RELATED PARTY TRANSACTIONS ."
+      },
+      {
+       "match": "related party transactions",
+       "sentence": "The related party transactions entered between the Company and our Subsidiary are on arm’s length basis."
+      },
+      {
+       "match": "related party transactions",
+       "sentence": "We have in the past entered into related party transactions and may continue to do in the future."
+      }
+     ]
+    }
+   },
+   "objects_of_the_issue": {
+    "offer_for_sale": {
+     "count": 1,
+     "dropped_as_industry_commentary": 0,
+     "terms": [
+      "Offer For Sale"
+     ],
+     "evidence": [
+      {
+       "match": "Offer For Sale",
+       "sentence": "com Taluka Waghodiya, Vadodara-391510, Gujarat, India, OUR PROMOTER: HRIDAY NARAYAN R SHUKLA DETAILS OF THE ISSUE Type Fresh Issue Size Offer For Sale Total Issue size Eligibility and Reservation Size Fresh 8,570,248^ Equity Not applicable 8,570,248^ The Issue was made pursuant to Regulation 6(2) of the Securities Issue Shares of face"
+      }
+     ]
+    },
+    "fresh_issue": {
+     "count": 24,
+     "dropped_as_industry_commentary": 0,
+     "terms": [
+      "Fresh Issue",
+      "fresh issue",
+      "Fresh issue",
+      "fresh Issue"
+     ],
+     "evidence": [
+      {
+       "match": "Fresh Issue",
+       "sentence": "com Taluka Waghodiya, Vadodara-391510, Gujarat, India, OUR PROMOTER: HRIDAY NARAYAN R SHUKLA DETAILS OF THE ISSUE Type Fresh Issue Size Offer For Sale Total Issue size Eligibility and Reservation Size Fresh 8,570,248^ Equity Not applicable 8,570,248^ The Issue was made pursuant to Regulation 6(2) of the Securities Iss"
+      },
+      {
+       "match": "fresh issue",
+       "sentence": "bsites of the Stock Exchanges and the BRLMs The gross proceeds of the Issue that will be available to our Company Intensive Fiscal Services Private Limited The fresh issue of 85,70,248^ Equity Shares of face value of ₹ 10 each for cash at a price of ₹ 642^ per Equity Share (including a premium of ₹ 632^ per Equity Share) aggregating up to ₹ 5,500."
+      },
+      {
+       "match": "Fresh Issue",
+       "sentence": "(6) If (i) our Company does not make the minimum Allotment in the Issue as specified under Rule 19(2)(b) of the SCRR or does not achieve the minimum subscription of 90% of the Fresh Issue on the Bid/ Issue Closing Date; or (ii) subscription level falls below the aforesaid minimum subscription after the Bid/ Issue Closing Date due to withdrawal of Bids, or after technical re"
+      }
+     ]
+    },
+    "capital_expenditure": {
+     "count": 62,
+     "dropped_as_industry_commentary": 0,
+     "terms": [
+      "capital expenditure",
+      "purchase of plant",
+      "Capital expenditure",
+      "setting up of",
+      "expansion of our",
+      "Purchase of plant"
+     ],
+     "evidence": [
+      {
+       "match": "capital expenditure",
+       "sentence": "Any delay in tendering, award and execution of railways projects or any reduction in demand, budgetary allocation, or capital expenditure by the railways sector could adversely affect our business, results of operations, financial condition, and cash flows."
+      },
+      {
+       "match": "capital expenditure",
+       "sentence": "For further details, see “Objects of the Issue -– Details of the Objects - Funding capital expenditure towards setting up a greenfield Extra High Voltage (“EHV”) transformer manufacturing facility with an aggregate installed capacity of 78,000 MVA at Halol, Gujarat."
+      },
+      {
+       "match": "capital expenditure",
+       "sentence": "Further, the transformers with higher MVA may involve higher technical complexity, more stringent design, testing, quality and performance requirements, longer approval and qualification cycles, and increased capital expenditure and working capital requirements."
+      }
+     ]
+    },
+    "working_capital": {
+     "count": 42,
+     "dropped_as_industry_commentary": 0,
+     "terms": [
+      "working capital requirements",
+      "working capital requirement",
+      "Working Capital Requirement"
+     ],
+     "evidence": [
+      {
+       "match": "working capital requirements",
+       "sentence": "52 million of the Net Proceeds towards our working capital requirements for Fiscal 2027 and Fiscal 2028."
+      },
+      {
+       "match": "working capital requirements",
+       "sentence": "As we continue to expand our business, seek to increase the size of our order book and transition into higher MVA class transformers, including manufacturing of EHV transformers our working capital requirements may increase further, including on account of higher absolute value of raw materials, longer production cycles, more stringent technical specifications, enhanced testing and qualification requirements, and increased performance security and bank guarantee obligations."
+      },
+      {
+       "match": "working capital requirements",
+       "sentence": "Delays in customer approvals, inspections, dispatches, project execution or payments may result in elongated receivable cycles and increased working capital requirements."
+      }
+     ]
+    },
+    "general_corporate": {
+     "count": 16,
+     "dropped_as_industry_commentary": 0,
+     "terms": [
+      "general corporate purposes",
+      "General corporate purposes",
+      "general corporate purpose"
+     ],
+     "evidence": [
+      {
+       "match": "general corporate purposes",
+       "sentence": "We intend to utilize the Net Proceeds of the Issue for capital expenditure for setting up the Proposed Facility, funding of the incremental working capital requirements of our Company, and for general corporate purposes."
+      },
+      {
+       "match": "general corporate purposes",
+       "sentence": "We propose to utilise the Net Proceeds towards funding capital expenditure, part funding of our incremental working capital requirements and general corporate purposes."
+      },
+      {
+       "match": "General corporate purposes",
+       "sentence": "General corporate purposes."
+      }
+     ]
+    }
+   },
+   "profiled_on": "2026-12-11"
+  }
  }
 ]
