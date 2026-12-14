@@ -1,0 +1,915 @@
+{
+ "slug": "ai-datacentre-liquid-cooling-fluids-components",
+ "name": "AI Data-Centre Liquid Cooling: Fluids, Hoses & Heat Exchangers",
+ "icon": "chip",
+ "edition": "2026-W51",
+ "updated": "2026-12-14",
+ "scope": "Indian listed suppliers of coolants and dielectric fluids, liquid-cooling skids and hoses, and heat exchangers and cooling systems for AI data centres, and how much of the theme the market has already priced in.",
+ "summary": {
+  "one_line": "KRN's data-centre exposure is much larger than the brief's 7-15% suggests: about 31.5% of H1 FY27 revenue. Even so, its stock is down 37% over three months. Aeroflex lost another 6% this month after reaching 15,000 skids of capacity. The fluids names (Savita, Apar) still report no data-centre revenue.",
+  "key_points": [
+   "New this week: KRN made about Rs 180 cr of data-centre revenue in H1 FY27, against about Rs 38 cr a year earlier. That is about 31.5% of H1 revenue and more than 36% of Q2 (S31). Q2 data-centre revenue alone was Rs 116 cr, up from Rs 18 cr (S30). KRN's liquid-cooling product, a brazed-plate heat exchanger used inside CDUs, is not expected to earn revenue until FY29 (S30, S31).",
+   "Aeroflex has had 15,000 liquid-cooling SFN skid assemblies a year of capacity since 1 Dec 2026, up from 12,000 (S27). A Rs 202 cr plan takes skids to 30,000 by March 2028 (S12). Liquid cooling was 24% of its H1 FY27 revenue, and FY27 revenue is guided at Rs 715-725 cr (S12).",
+   "Global forecasts differ widely. MarketsandMarkets has data-centre liquid cooling growing from USD 4.07 bn in 2026 to USD 27.65 bn in 2033, a 31.5% CAGR (S24). IndexBox expects 18.5% a year for direct-to-chip over 2026-2035 (S1) and 15.2% for immersion fluids (S2). IndexBox says air cooling hits its limit above 30 kW per rack (S1).",
+   "India: Crisil expects about 7.5 GW of data-centre capacity by March 2030, backed by more than Rs 3 lakh cr of investment (S26). Mordor sizes India's data-centre cooling market at USD 2.99 bn in 2026, reaching USD 11.38 bn by 2032. Liquid cooling is the fastest-growing technology, at a 26.7% CAGR, but air still holds 65.85% in 2026 (S4).",
+   "Blue Star sizes India's liquid-cooling CDU market at only about Rs 500 cr, against up to Rs 2,000 cr for data-centre chillers. It still has no liquid-cooling technology of its own and is in talks on possible arrangements (S33).",
+   "Returns from Anand Rathi pages updated 14 Dec. Over three months, KRN is down 37.2% and Aeroflex 16.7% (S16, S7). Savita is down 20.5% and Apar 15.6% (S15, S17). Blue Star is the only name up, by 12.9% (S18). Over one year, Aeroflex is still up 170.9% (S7)."
+  ],
+  "for_investors": [
+   {
+    "title": "Who benefits",
+    "tone": "good",
+    "points": [
+     "KRN: data-centre revenue rose about five-fold to roughly Rs 180 cr in H1 FY27 (S31). Its Neemrana plant runs at about 50% utilisation, with a target of 80% in FY28 (S30).",
+     "Aeroflex: its 15,000-unit skid capacity is in place (S27). Liquid cooling is about a quarter of revenue, and its India exclusivity with a large US multinational leaves it free to sell overseas (S12).",
+     "Liquid-cooled capacity is being contracted in India. CoreWeave's 240 MW at AdaniConneX Taloja specifies direct liquid cooling (S28), and Vertiv's 30 MW direct-to-chip deployment at Airoli is in place (S23).",
+     "Fluids optionality: Savita (QuantiCool glycol coolants, ester fluids), Apar (Poweroil DC 10) and Navin (the Chemours two-phase fluid) have products or projects but no disclosed data-centre revenue (S34, S11, S25)."
+    ]
+   },
+   {
+    "title": "Who is hurt / risks",
+    "tone": "bad",
+    "points": [
+     "Aeroflex's Indian liquid-cooling business rests on one unnamed US multinational under an India-only exclusivity, and it expects skid utilisation of only 40-50% by end-FY27 (S12). It is also appealing a Rs 41.76 cr tax demand for AY2018-19 (S5).",
+     "KRN's margin is falling as it scales: its Q2 FY27 EBITDA margin was 15.27%, against 19.90% a year earlier (S30). Its liquid-cooling product is two or more years away from revenue (S30).",
+     "Global OEMs are localising. Vertiv makes SFN skids in India (S23) and supplies CDUs to Netweb (S14). Blue Star has no liquid technology of its own (S33).",
+     "Timing: air still holds 65.85% of India's data-centre cooling market (S4), and Taloja's first phase is not due until mid-2028 (S28)."
+    ]
+   },
+   {
+    "title": "What to watch",
+    "tone": "watch",
+    "points": [
+     "Q3 FY27 results in Jan-Feb 2027: the first quarter of Aeroflex skid volumes on the 15,000-unit base (S27), and whether KRN's data-centre share holds above 30% (S31).",
+     "Navin's Chemours project was targeted for completion by end-Q3 FY27, which is this month, with purchase orders for Q4 delivery (S25). This week's searches found no commissioning announcement.",
+     "A first overseas skid order or second customer for Aeroflex (S12), and a Blue Star liquid-cooling tie-up (S33).",
+     "Any first disclosure of data-centre fluid revenue from Savita or Apar (S34, S11)."
+    ]
+   }
+  ]
+ },
+ "kpis": [
+  {
+   "label": "KRN data-centre revenue",
+   "value": "~Rs 180 cr",
+   "sub": "H1 FY27, ~31.5% of revenue; ~Rs 38 cr in H1 FY26 (S31)"
+  },
+  {
+   "label": "Aeroflex skid capacity",
+   "value": "15,000 units/yr",
+   "sub": "from 1 Dec 2026; 30,000 by Mar 2028 (S27, S12)"
+  },
+  {
+   "label": "Aeroflex liquid-cooling share",
+   "value": "24%",
+   "sub": "of H1 FY27 revenue (S12)"
+  },
+  {
+   "label": "India DC capacity (Crisil)",
+   "value": "~7.5 GW",
+   "sub": "by March 2030; Rs 3 lakh cr+ investment (S26)"
+  },
+  {
+   "label": "India DC cooling market",
+   "value": "USD 2.99 bn to 11.38 bn",
+   "sub": "2026 to 2032E; liquid 26.7% CAGR, air 65.85% share in 2026, Mordor (S4)"
+  },
+  {
+   "label": "India liquid CDU market",
+   "value": "~Rs 500 cr",
+   "sub": "Blue Star management estimate, Nov 2026 (S33)"
+  },
+  {
+   "label": "Global DC liquid cooling",
+   "value": "31.5% CAGR",
+   "sub": "USD 4.07 bn (2026) to USD 27.65 bn (2033E), MarketsandMarkets (S24)"
+  },
+  {
+   "label": "KRN 3-month return",
+   "value": "-37.2%",
+   "sub": "Anand Rathi, updated 14 Dec 2026 (S16)"
+  }
+ ],
+ "sections": [
+  {
+   "id": "theme_explainer",
+   "title": "Theme explainer: why AI is forcing liquid cooling",
+   "subsections": [
+    {
+     "title": "Technologies and growth forecasts",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Direct-to-chip (DTC) systems pump coolant through cold plates mounted on the processors. The coolant is typically a glycol/water mix, such as Savita's ethylene- and propylene-glycol QuantiCool range (S8, S34). Coolant distribution units (CDUs), secondary fluid network (SFN) skids, manifolds and hoses move the coolant around. Heat exchangers then pass the heat on to facility water (S23). In immersion cooling, servers sit in a dielectric fluid. Examples are Apar's single-phase Poweroil DC 10 (S11) and the Chemours two-phase fluid that Navin Fluorine is preparing to make (S25). IndexBox says air cooling hits its physical limit above 30 kW per rack and is no longer viable above 50 kW, while AI/ML racks exceed 100 kW (S1). KRN management argues that liquid cooling does not make its conventional heat exchangers obsolete, because the room and the wider system still need equipment to reject heat (S31)."
+      },
+      {
+       "type": "table",
+       "caption": "Liquid-cooling forecasts (the forecasters' figures, not ours)",
+       "columns": [
+        "Segment",
+        "Forecaster",
+        "Headline",
+        "Detail",
+        "Period"
+       ],
+       "rows": [
+        [
+         "Data-centre liquid cooling (global)",
+         "MarketsandMarkets",
+         "31.5% CAGR",
+         "USD 4.07 bn (2026) to USD 27.65 bn (2033)",
+         "2026-2033 (S24)"
+        ],
+        [
+         "Direct-to-chip (global)",
+         "IndexBox",
+         "18.5% CAGR",
+         "The same page's Market Outlook section gives 12.0%; the two do not reconcile",
+         "2026-2035 (S1)"
+        ],
+        [
+         "Immersion cooling fluids (global)",
+         "IndexBox",
+         "15.2% CAGR",
+         "Data centres account for 45% of 2026 demand",
+         "2026-2035 (S2)"
+        ],
+        [
+         "India data-centre cooling (all)",
+         "Mordor Intelligence",
+         "24.86% CAGR",
+         "USD 2.99 bn (2026) to USD 11.38 bn (2032)",
+         "2027-2032 (S4)"
+        ],
+        [
+         "India liquid-based cooling",
+         "Mordor Intelligence",
+         "26.7% CAGR",
+         "Fastest-growing technology; air holds a 65.85% share in 2026",
+         "2027-2032 (S4)"
+        ],
+        [
+         "India liquid-cooling CDUs",
+         "Blue Star management",
+         "~Rs 500 cr",
+         "Against up to Rs 2,000 cr for data-centre chillers",
+         "Current (S33)"
+        ]
+       ]
+      },
+      {
+       "type": "callout",
+       "tone": "info",
+       "text": "These forecasts are not like-for-like. MarketsandMarkets covers all liquid cooling (S24), while IndexBox covers direct-to-chip only (S1). Data centres are only 45% of IndexBox's immersion-fluid demand (S2), so fluid makers can fill capacity with EV, BESS and transformer uses while data-centre orders build."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "policy_and_capex",
+   "title": "India build-out, capex and local content",
+   "subsections": [
+    {
+     "title": "India data-centre pipeline and the liquid share",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Crisil Ratings (4 Nov 2026) expects India's installed data-centre capacity to rise about five-fold, to roughly 7.5 GW by March 2030. It forecasts more than Rs 3 lakh cr (USD 31.68 bn) of investment over four fiscals, with hyperscalers' share of leased capacity rising from 60-65% in FY26 to 75-80% by FY30 (S26). Blue Star management expects Rs 10,000-12,500 cr of Indian data-centre orders to be finalised this year (S33). The largest named liquid-cooled projects are CoreWeave's 240 MW at AdaniConneX Taloja and Vertiv's 30 MW direct-to-chip deployment at CapitaLand's CLDC Mumbai 01 in Airoli. Taloja is three 80 MW buildings with an option for a further 240 MW, and its first phase is due in mid-2028 (S28). The Airoli deployment is in place (S23)."
+      },
+      {
+       "type": "callout",
+       "tone": "warn",
+       "text": "No source we found states the liquid share of India's cooling spend over the next 3-5 years, and we have not derived one. Mordor gives air 65.85% of the Indian market in 2026 and liquid the fastest growth, at 26.7% (S4). The named liquid projects (30 MW plus 240 MW) are small next to the 7.5 GW forecast for 2030 (S23, S28, S26)."
+      }
+     ]
+    },
+    {
+     "title": "Capex announced and local content",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "Company-confirmed liquid-cooling and data-centre capacity",
+       "columns": [
+        "Company",
+        "What",
+        "Size",
+        "Timing"
+       ],
+       "rows": [
+        [
+         "Aeroflex",
+         "Skids from 12,000 to 15,000 units a year",
+         "3,000 units added (S27)",
+         "Operational 1 Dec 2026 (S27)"
+        ],
+        [
+         "Aeroflex",
+         "Skids to 30,000 units a year, plus hose expansion",
+         "Rs 202 cr: Rs 124 cr for hoses, Rs 78 cr for skids (S12)",
+         "By March 2028 (S12)"
+        ],
+        [
+         "KRN",
+         "KRN HVAC Products plant (heat-exchanger coils)",
+         "~Rs 350 cr, about six-fold capacity; ~50% utilisation (S31, S30)",
+         "Production began May 2025; 80% utilisation targeted for FY28 (S31, S30)"
+        ],
+        [
+         "KRN",
+         "Brazed-plate heat exchanger for liquid-cooling CDUs",
+         "Not disclosed",
+         "Revenue from FY29 (S30)"
+        ],
+        [
+         "Navin Fluorine",
+         "Chemours two-phase immersion fluid",
+         "Not disclosed in source (S25)",
+         "Completion by end-Q3 FY27; POs for Q4 FY27 (S25)"
+        ],
+        [
+         "Savita Oil",
+         "Phase 2 synthetic-ester plant, Mahad (includes data-centre cooling fluids)",
+         "Not disclosed (S10)",
+         "Commissioned 28 Feb 2026 (S10)"
+        ],
+        [
+         "Vertiv (not listed in India)",
+         "Local production of SFN skids",
+         "Not disclosed (S23)",
+         "Supplying CLDC Mumbai 01 (S23)"
+        ]
+       ]
+      },
+      {
+       "type": "bullets",
+       "items": [
+        "Already made in India by listed companies: Aeroflex skids and hoses (S12, S27), KRN coils (S30), and Savita and Apar fluids (S34, S11). Navin's two-phase fluid has not been delivered yet (S25).",
+        "Where local content is rising fastest: global OEMs are localising the same items. Vertiv makes SFN skids in India (S23) and supplies CDUs and chillers for Netweb's systems (S14).",
+        "Gaps: we found no Indian listed company making CDUs or cold plates commercially. KRN's CDU-level heat exchanger is due for FY29 (S30), and Blue Star has no liquid-cooling technology (S33). The brief's figure of a Rs 97.56 cr Aeroflex skid capex could not be confirmed this week. The company-sourced plan we cite is Rs 202 cr (S12)."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "listed_company_impact",
+   "title": "Listed company impact",
+   "subsections": [
+    {
+     "title": "Hoses, skids and heat exchangers: the re-rated leg",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Aeroflex: liquid cooling was 24% of H1 FY27 revenue. Data-centre and related business was about 26-27%, and the Q2 EBITDA margin was 24.27%. FY27 revenue is guided at Rs 715-725 cr (S12). In India it supplies one 'very large U.S. multinational' exclusively, but that exclusivity covers India only, and overseas talks are under way (S12). Its 15,000-unit skid capacity came on line on 1 December, matching the December target (S27, S12). KRN's Q2 FY27 revenue rose 109.86% to Rs 319.14 cr, and H1 revenue rose 113.75% to Rs 571.45 cr (S30). Data-centre revenue was Rs 116 cr in Q2 and about Rs 180 cr in H1, roughly 31.5% of H1 revenue (S30, S31). That is well above the 7-15% mix in the brief. Blue Star guides to data-centre revenue rising from about Rs 2,000 cr to Rs 4,000 cr in three years. It holds roughly Rs 2,000 cr of data-centre orders within a projects order book of about Rs 5,000 cr, all of it air-side and MEP work (S33)."
+      },
+      {
+       "type": "chart",
+       "title": "KRN data-centre revenue",
+       "unit": "Rs cr",
+       "series": [
+        {
+         "name": "Prior year",
+         "points": [
+          [
+           "Q2",
+           18
+          ],
+          [
+           "H1",
+           38
+          ]
+         ]
+        },
+        {
+         "name": "FY27",
+         "points": [
+          [
+           "Q2",
+           116
+          ],
+          [
+           "H1",
+           180
+          ]
+         ]
+        }
+       ],
+       "source": "Source: Investing.com on KRN's Q2 FY27 slides (S30); Trade Brains (S31)"
+      },
+      {
+       "type": "table",
+       "caption": "Data-centre exposure by company (company-reported where available)",
+       "columns": [
+        "Company",
+        "Bucket",
+        "Data-centre product",
+        "DC revenue share / size",
+        "Stage"
+       ],
+       "rows": [
+        [
+         "Aeroflex",
+         "Flow components",
+         "Liquid-cooling SFN skids, SS hoses",
+         "Liquid cooling 24% of H1 FY27 (S12)",
+         "Re-rated, pulling back (S7)"
+        ],
+        [
+         "KRN Heat Exchanger",
+         "Heat exchange",
+         "Coils for DC cooling; CDU heat exchanger from FY29",
+         "~31.5% of H1 FY27; >36% of Q2 (S31)",
+         "Re-rated, now de-rating (S16)"
+        ],
+        [
+         "Blue Star",
+         "Heat exchange",
+         "DC MEP and chillers (air-side)",
+         "~Rs 2,000 cr DC revenue base (S33)",
+         "No liquid technology yet (S33)"
+        ],
+        [
+         "Savita Oil",
+         "Coolant fluids",
+         "QuantiCool glycol DLC coolants; ester immersion fluids",
+         "Not disclosed (S34)",
+         "Early"
+        ],
+        [
+         "Apar Industries",
+         "Coolant fluids",
+         "Poweroil DC 10 immersion fluid",
+         "Not disclosed (S11)",
+         "Early"
+        ],
+        [
+         "Navin Fluorine",
+         "Coolant fluids",
+         "Chemours two-phase immersion fluid",
+         "None yet; POs for Q4 FY27 (S25)",
+         "Plant build"
+        ],
+        [
+         "Castrol India",
+         "Coolant fluids",
+         "Immersion and DTC coolants in OEM tests",
+         "'Not a material part' (S13)",
+         "Early"
+        ],
+        [
+         "Netweb Technologies",
+         "Other",
+         "DTC liquid-cooled GPU racks with Vertiv CDUs",
+         "Liquid-cooled share not disclosed (S14)",
+         "Adjacent"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Fluids leg: products ready, revenue undisclosed",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Savita's Q2 FY27 presentation (12 Nov 2026) lists QuantiCool glycol coolants for direct liquid cooling and presents ester fluids for immersion. It names testing bodies (UL, FM Approved, Intertek, LABORELEC), but discloses no customers, volumes or cooling revenue (S34). Its Phase 2 ester plant at Mahad, commissioned on 28 Feb 2026, includes capacity for data-centre cooling fluids (S10). Apar markets Poweroil DC 10 for single-phase immersion, bundled with its data-centre cables, but discloses no revenue from it (S11). Castrol India calls data-centre cooling 'not a material part' of its business yet (S13). Navin Fluorine targeted completion of its Chemours project by end-Q3 FY27, with purchase orders for Q4 delivery (S25). Our searches this week found no commissioning announcement."
+      },
+      {
+       "type": "callout",
+       "tone": "info",
+       "text": "Coverage by size: quantified data-centre revenue comes only from the small caps Aeroflex and KRN (S12, S31). Savita, also a small cap, has the products but no disclosed revenue (S34). Among the mid and large caps, Blue Star has no liquid technology (S33), Castrol and Netweb are adjacencies (S13, S14), and Apar and Navin have products or projects but no revenue (S11, S25). This is a narrow, early niche, and the gap is real. The Indian CDU makers we found, Refroid and KühlTherm, are unlisted."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "research_house_views",
+   "title": "Research house and media views",
+   "subsections": [
+    {
+     "title": "How much is priced in",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "Returns, market cap and P/E from Anand Rathi quote pages (updated 14 Dec 2026). P/E is the TTM figure in each page's fundamentals section. The pages' FAQs show different P/Es, and the dashboard's screener.in figures also differ",
+       "columns": [
+        "Company",
+        "Price (Rs)",
+        "Mkt cap (Rs cr)",
+        "P/E",
+        "1m",
+        "3m",
+        "6m",
+        "1y",
+        "52w high (Rs)"
+       ],
+       "rows": [
+        [
+         "Aeroflex",
+         "458.45",
+         "6,212",
+         "69.3",
+         "-5.9%",
+         "-16.7%",
+         "+14.8%",
+         "+170.9%",
+         "613.50 (S7)"
+        ],
+        [
+         "KRN",
+         "1,039.00",
+         "6,558",
+         "99.1",
+         "+1.3%",
+         "-37.2%",
+         "-16.7%",
+         "+30.2%",
+         "1,676.25 (S16)"
+        ],
+        [
+         "Savita Oil",
+         "551.00",
+         "3,905",
+         "6.5",
+         "-16.1%",
+         "-20.5%",
+         "+5.1%",
+         "+54.4%",
+         "862.80 (S15)"
+        ],
+        [
+         "Apar",
+         "14,828.85",
+         "61,860",
+         "45.8",
+         "+4.1%",
+         "-15.6%",
+         "+1.5%",
+         "+64.6%",
+         "19,269.20 (S17)"
+        ],
+        [
+         "Blue Star",
+         "1,744.05",
+         "36,220",
+         "115.3",
+         "+11.5%",
+         "+12.9%",
+         "+13.1%",
+         "+0.9%",
+         "2,029.90 (S18)"
+        ]
+       ]
+      },
+      {
+       "type": "chart",
+       "title": "Share-price return: 3 months vs 1 year",
+       "unit": "%",
+       "series": [
+        {
+         "name": "3 months",
+         "points": [
+          [
+           "Aeroflex",
+           -16.73
+          ],
+          [
+           "KRN",
+           -37.22
+          ],
+          [
+           "Savita",
+           -20.47
+          ],
+          [
+           "Apar",
+           -15.57
+          ],
+          [
+           "Blue Star",
+           12.92
+          ]
+         ]
+        },
+        {
+         "name": "1 year",
+         "points": [
+          [
+           "Aeroflex",
+           170.89
+          ],
+          [
+           "KRN",
+           30.15
+          ],
+          [
+           "Savita",
+           54.36
+          ],
+          [
+           "Apar",
+           64.59
+          ],
+          [
+           "Blue Star",
+           0.93
+          ]
+         ]
+        }
+       ],
+       "source": "Source: Anand Rathi quote pages, updated 14 Dec 2026 (S7, S15, S16, S17, S18)"
+      },
+      {
+       "type": "bullets",
+       "items": [
+        "The re-rated leg is unwinding. Aeroflex is still up 170.9% over one year but down 16.7% over three months (S7). KRN is down 37.2% over three months (S16), even as its data-centre share passed 30% (S31). The brief's '+123% in six months' for Aeroflex no longer holds: the six-month return is now +14.8% (S7).",
+        "KRN's P/E depends on the source. Anand Rathi shows 99.1 on TTM (S16), Trade Brains about 56x on Rs 115 cr of TTM profit (S31), and the dashboard's screener.in feed 57.1 (numbers.json).",
+        "The fluids leg is cheap and falling. Savita trades at a P/E of 6.5 and is down 20.5% over three months (S15), with no data-centre revenue disclosed (S34). Blue Star's rise rests on air-side data-centre orders, not liquid cooling (S18, S33).",
+        "Coverage comes mainly from retail and fintech media, not brokers. Examples are Trade Brains, which framed KRN as 'Mukul Agrawal's data centre cooling stock' on 6 Dec (S31), SAHI on Aeroflex (S27), Investing.com transcripts and slides (S12, S30), and Multibagg summaries (S33, S34). We found no named broker initiation this week."
+       ]
+      },
+      {
+       "type": "callout",
+       "tone": "warn",
+       "text": "The Anand Rathi pages are internally inconsistent. Narrative returns and FAQ P/Es differ from the tables; for example, Aeroflex's fundamentals P/E is 69.34 but its FAQ P/E is 58.72 (S7). We use the table values and treat them as indicative."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "risks_and_catalysts",
+   "title": "Risks and catalysts",
+   "subsections": [
+    {
+     "title": "Key risks",
+     "blocks": [
+      {
+       "type": "bullets",
+       "items": [
+        "Single-customer dependence: Aeroflex's Indian liquid-cooling business rests on one unnamed US multinational (S12). KRN is the single source for some domestic customers (S30, S31).",
+        "Utilisation: Aeroflex expects only 40-50% skid utilisation by end-FY27 on the larger 15,000-unit base (S12, S27), while it plans to double capacity by March 2028 (S12).",
+        "Tax dispute: Aeroflex is appealing a Rs 41.76 cr income-tax demand for AY2018-19 (S5).",
+        "Margins: KRN's Q2 EBITDA margin fell to 15.27%, and FY27 guidance is 17-18% (S30).",
+        "OEM localisation and technology standards: Vertiv makes SFN skids locally (S23), and CDU heat exchangers and cold plates are not yet made by Indian listed companies (S30, S33). Two-phase immersion (Navin) and single-phase immersion and DTC (Savita, Apar) compete for the same demand (S25, S34, S11).",
+        "Project timing: air holds 65.85% of the market in 2026 (S4), and Taloja's liquid-cooled first phase is due only in mid-2028 (S28)."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Catalysts and dates",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "Upcoming catalysts",
+       "columns": [
+        "Company",
+        "Catalyst",
+        "Timing"
+       ],
+       "rows": [
+        [
+         "Aeroflex",
+         "First quarter on the 15,000-unit skid base; delivery against Rs 715-725 cr FY27 guidance",
+         "Q3 FY27 results, Jan-Feb 2027 (S27, S12)"
+        ],
+        [
+         "Aeroflex",
+         "First overseas skid order; skids to 30,000 units a year",
+         "No date for the order; capacity by March 2028 (S12)"
+        ],
+        [
+         "KRN",
+         "Data-centre share in Q3; progress toward 80% utilisation",
+         "Q3 FY27; FY28 (S31, S30)"
+        ],
+        [
+         "KRN",
+         "Revenue from the brazed-plate heat exchanger for liquid cooling",
+         "FY29 (S30)"
+        ],
+        [
+         "Navin Fluorine",
+         "Chemours project completion; first deliveries",
+         "End-Q3 FY27 (Dec 2026); Q4 FY27 (S25)"
+        ],
+        [
+         "Blue Star",
+         "Liquid-cooling tie-up; data-centre revenue toward Rs 4,000 cr",
+         "Open; about three years (S33)"
+        ],
+        [
+         "Savita / Apar",
+         "First disclosure of data-centre fluid revenue",
+         "Open (S34, S11)"
+        ],
+        [
+         "Sector",
+         "CoreWeave Taloja 240 MW liquid-cooled first phase",
+         "Mid-2028 (S28)"
+        ],
+        [
+         "Sector",
+         "Capacity build toward ~7.5 GW",
+         "By March 2030 (S26)"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "companies": [
+  {
+   "name": "Aeroflex Industries Ltd",
+   "nse": "AEROFLEX",
+   "bse": "543972",
+   "bucket": "flow_components",
+   "role": "Makes stainless-steel flexible hoses and liquid-cooling SFN skid assemblies, and in India supplies one large US multinational exclusively (S12). Skid capacity has been 15,000 units a year since 1 Dec 2026 (S27).",
+   "impact": "Liquid cooling was 24% of H1 FY27 revenue, and FY27 revenue is guided at Rs 715-725 cr (S12). It depends on one customer and faces a Rs 41.76 cr tax demand (S12, S5). The stock is up 170.9% over one year but down 16.7% over three months (S7)."
+  },
+  {
+   "name": "KRN Heat Exchanger and Refrigeration Ltd",
+   "nse": "KRN",
+   "bse": "544263",
+   "bucket": "heat_exchange_systems",
+   "role": "Makes heat-exchanger coils for HVAC&R, including data-centre cooling, and is developing a brazed-plate heat exchanger for liquid-cooling CDUs (S30, S31).",
+   "impact": "Data-centre revenue was about Rs 180 cr in H1 FY27, around 31.5% of revenue, but the Q2 margin fell to 15.27% (S31, S30). The liquid-cooling product is not expected to earn revenue until FY29 (S30). The stock is down 37.2% over three months (S16)."
+  },
+  {
+   "name": "Blue Star Ltd",
+   "nse": "BLUESTARCO",
+   "bse": "500067",
+   "bucket": "heat_exchange_systems",
+   "role": "Executes data-centre MEP projects and supplies chillers. Data-centre orders make up about Rs 2,000 cr of its roughly Rs 5,000 cr projects order book (S33).",
+   "impact": "It targets data-centre revenue rising from about Rs 2,000 cr to Rs 4,000 cr in three years, but has no liquid-cooling technology yet and is in talks on possible arrangements (S33). The stock is up 12.9% over three months (S18)."
+  },
+  {
+   "name": "Savita Oil Technologies Ltd",
+   "nse": "SAVITAOIL",
+   "bse": "524667",
+   "bucket": "coolant_fluids",
+   "role": "Sells QuantiCool glycol coolants for direct liquid cooling and ester fluids for immersion (S8, S34). It commissioned Phase 2 of its Mahad synthetic-ester plant on 28 Feb 2026 (S10).",
+   "impact": "It discloses no data-centre customers or revenue (S34). The stock trades at a P/E of 6.5 and is down 20.5% over three months (S15)."
+  },
+  {
+   "name": "Apar Industries Ltd",
+   "nse": "APARINDS",
+   "bse": null,
+   "bucket": "coolant_fluids",
+   "role": "Markets Poweroil DC 10, a single-phase immersion dielectric fluid, alongside its data-centre cables (S11).",
+   "impact": "It discloses no data-centre fluid revenue (S11). The stock is down 15.6% over three months and up 64.6% over one year (S17)."
+  },
+  {
+   "name": "Navin Fluorine International Ltd",
+   "nse": "NAVINFLUOR",
+   "bse": null,
+   "bucket": "coolant_fluids",
+   "role": "Is building capacity to make Chemours' two-phase immersion-cooling fluid (S25).",
+   "impact": "Completion was targeted for end-Q3 FY27, with purchase orders for Q4 FY27 delivery. It has no revenue from the fluid yet, and we found no commissioning announcement (S25)."
+  },
+  {
+   "name": "Castrol India Ltd",
+   "nse": "CASTROLIND",
+   "bse": null,
+   "bucket": "coolant_fluids",
+   "role": "Has immersion and direct-to-chip coolants in tests with OEMs (S13).",
+   "impact": "Management says data-centre cooling is not yet material, so no near-term earnings effect is expected (S13)."
+  },
+  {
+   "name": "Netweb Technologies India Ltd",
+   "nse": "NETWEB",
+   "bse": null,
+   "bucket": "other",
+   "role": "Indian server OEM building direct-to-chip liquid-cooled GPU racks with Vertiv CDUs and chillers (S14).",
+   "impact": "A downstream adjacency: its liquid-cooled racks pull through CDUs, skids and coolant, but it discloses no liquid-cooled revenue share (S14)."
+  }
+ ],
+ "sources": [
+  {
+   "id": "S1",
+   "publisher": "IndexBox",
+   "title": "Direct To Chip Liquid Cooling Market Forecast to Accelerate by 2035, Driven by AI Rack Power Density",
+   "url": "https://www.indexbox.io/blog/direct-to-chip-liquid-cooling-market-forecast-to-accelerate-by-2035-driven-by-ai-rack-power-density/",
+   "date": "2026-09-23",
+   "kind": "research"
+  },
+  {
+   "id": "S2",
+   "publisher": "IndexBox",
+   "title": "Immersion Cooling Fluids Market To 2035: AI Data Center Demand Drives Growth",
+   "url": "https://www.indexbox.io/blog/immersion-cooling-fluids-market-forecast-to-2035-ai-data-center-demand-drives-growth/",
+   "date": "2026-10-01",
+   "kind": "research"
+  },
+  {
+   "id": "S4",
+   "publisher": "Mordor Intelligence",
+   "title": "India Data Center Cooling Market Size & Forecast 2032",
+   "url": "https://www.mordorintelligence.com/industry-reports/india-data-center-cooling-market",
+   "date": "2026-10-23",
+   "kind": "research"
+  },
+  {
+   "id": "S5",
+   "publisher": "Whalesbook",
+   "title": "Aeroflex Industries to Appeal Rs 41.76 Cr Tax Demand, Sees No Material Impact",
+   "url": "https://www.whalesbook.com/corporate-news/English/industrial-goodsservices/Aeroflex-Industries-to-Appeal-indian-rupee4176-Cr-Tax-Demand-Sees-No-Material-Impact/69c64bd563d6db8f4b534903",
+   "date": "2026-03-27",
+   "kind": "news"
+  },
+  {
+   "id": "S7",
+   "publisher": "Anand Rathi",
+   "title": "Aeroflex Industries Ltd share price today",
+   "url": "https://anandrathi.com/stocks/aeroflex-industries-ltd/share-price-today",
+   "date": "2026-12-14",
+   "kind": "other"
+  },
+  {
+   "id": "S8",
+   "publisher": "Savita Oil Technologies",
+   "title": "Data Centers - QuantiCool coolants for direct liquid cooling",
+   "url": "https://savita.com/applications/data-digital-infrastructure/data-centers/",
+   "date": "2026-10-12",
+   "kind": "company"
+  },
+  {
+   "id": "S10",
+   "publisher": "Savita Oil Technologies (NSE filing)",
+   "title": "Commissioning of Phase 2 Synthetic Ester plant",
+   "url": "https://nsearchives.nseindia.com/corporate/SOTL_28022026175226_phase2esterplant.pdf",
+   "date": "2026-02-28",
+   "kind": "primary"
+  },
+  {
+   "id": "S11",
+   "publisher": "APAR Industries",
+   "title": "Future-Proof Data Centres with APAR Cables, Connectivity and Cooling",
+   "url": "https://apar.com/future-proof-data-centres-with-apar-cables-connectivity-cooling/",
+   "date": "2025-12-19",
+   "kind": "company"
+  },
+  {
+   "id": "S12",
+   "publisher": "Investing.com",
+   "title": "Earnings call transcript: Aeroflex Industries jumps on record Q2 2026 growth",
+   "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-aeroflex-industries-jumps-on-record-q2-2026-growth-93CH-4981571",
+   "date": "2026-10-29",
+   "kind": "company"
+  },
+  {
+   "id": "S13",
+   "publisher": "Trade Brains",
+   "title": "Castrol India: Can Its 40% Data-Centre Cooling Opportunity Become a New Business?",
+   "url": "https://tradebrains.in/indian-markets/castrol-india-can-its-40-data-centre-cooling-opportunity-become-a-new-business-12459036",
+   "date": "2026-08-31",
+   "kind": "news"
+  },
+  {
+   "id": "S14",
+   "publisher": "TimesTech",
+   "title": "Vertiv & Netweb Deliver Liquid Cooling for AI Data Centers",
+   "url": "https://timestech.in/vertiv-netweb-deliver-liquid-cooling-for-ai-data-centers/",
+   "date": "2026-02-26",
+   "kind": "news"
+  },
+  {
+   "id": "S15",
+   "publisher": "Anand Rathi",
+   "title": "Savita Oil Technologies Ltd share price today",
+   "url": "https://anandrathi.com/stocks/savita-oil-technologies-ltd/share-price-today",
+   "date": "2026-12-14",
+   "kind": "other"
+  },
+  {
+   "id": "S16",
+   "publisher": "Anand Rathi",
+   "title": "KRN Heat Exchanger and Refrigeration Ltd share price today",
+   "url": "https://anandrathi.com/stocks/krn-heat-exchanger-and-refrigeration-ltd/share-price-today",
+   "date": "2026-12-14",
+   "kind": "other"
+  },
+  {
+   "id": "S17",
+   "publisher": "Anand Rathi",
+   "title": "Apar Industries Ltd share price today",
+   "url": "https://anandrathi.com/stocks/apar-industries-ltd/share-price-today",
+   "date": "2026-12-14",
+   "kind": "other"
+  },
+  {
+   "id": "S18",
+   "publisher": "Anand Rathi",
+   "title": "Blue Star Ltd share price today",
+   "url": "https://anandrathi.com/stocks/blue-star-ltd/share-price-today",
+   "date": "2026-12-14",
+   "kind": "other"
+  },
+  {
+   "id": "S23",
+   "publisher": "Analytics India Magazine",
+   "title": "Vertiv Deploys Liquid Cooling System for 30 MW AI Data Centre in Navi Mumbai",
+   "url": "https://analyticsindiamag.com/ai-news/vertiv-deploys-liquid-cooling-system-for-30-mw-ai-data-centre-in-navi-mumbai",
+   "date": "2026-10-12",
+   "kind": "news"
+  },
+  {
+   "id": "S24",
+   "publisher": "MarketsandMarkets",
+   "title": "Data Center Liquid Cooling Market (press release)",
+   "url": "https://www.marketsandmarkets.com/PressReleases/data-center-liquid-cooling.asp",
+   "date": "2026-03-24",
+   "kind": "research"
+  },
+  {
+   "id": "S25",
+   "publisher": "Multibagg",
+   "title": "Navin Fluorine H1 sales rise 51% as EBITDA margin expands",
+   "url": "https://www.multibagg.ai/market-pulse/articles/navin-fluorine-h1-sales-growth-ppt-cmvv5rkv200cz2klzw3ujb3sb",
+   "date": "2026-10-30",
+   "kind": "news"
+  },
+  {
+   "id": "S26",
+   "publisher": "IBEF (reporting Crisil Ratings)",
+   "title": "India's data centre capacity set for five-fold surge to 7.5 GW by 2030, attracting over US$ 31.68 billion: Crisil Ratings",
+   "url": "https://www.ibef.org/news/india-s-data-centre-capacity-set-for-five-fold-surge-to-7-5-gw-by-2030-attracting-over-us-31-68-billion-crisil-ratings",
+   "date": "2026-11-04",
+   "kind": "research"
+  },
+  {
+   "id": "S27",
+   "publisher": "SAHI",
+   "title": "Aeroflex Industries Completes Expansion To 15,000 Liquid Cooling Skid Assemblies Annually",
+   "url": "https://www.sahi.com/news/aeroflex-industries-completes-expansion-to-15-000-liquid-cooling-skid-assemblies-annually",
+   "date": "2026-12-01",
+   "kind": "news"
+  },
+  {
+   "id": "S28",
+   "publisher": "The Next Web",
+   "title": "CoreWeave plans its first India data centres with 240MW from AdaniConneX",
+   "url": "https://thenextweb.com/news/coreweave-india-adaniconnex-240mw-navi-mumbai",
+   "date": "2026-10-07",
+   "kind": "news"
+  },
+  {
+   "id": "S30",
+   "publisher": "Investing.com",
+   "title": "KRN Heat Exchanger Q2 FY27 slides: revenue doubles amid margin pressure",
+   "url": "https://in.investing.com/news/stock-market-news/krn-heat-exchanger-q2-fy27-slides-revenue-doubles-amid-margin-pressure-93CH-5669962",
+   "date": "2026-11-01",
+   "kind": "news"
+  },
+  {
+   "id": "S31",
+   "publisher": "Trade Brains",
+   "title": "Is Mukul Agrawal's Data Centre Cooling Stock Just Another AI Hype Story?",
+   "url": "https://tradebrains.in/premium/is-mukul-agrawals-data-centre-cooling-stock-just-another-ai-hype-story-12853825",
+   "date": "2026-12-06",
+   "kind": "news"
+  },
+  {
+   "id": "S33",
+   "publisher": "Multibagg",
+   "title": "Blue Star targets Rs 4,000 crore data-centre revenue in three years",
+   "url": "https://www.multibagg.ai/market-pulse/articles/blue-star-data-centre-strategy-concall-cmw3kxotm005cs02rrwqz71ob",
+   "date": "2026-11-05",
+   "kind": "news"
+  },
+  {
+   "id": "S34",
+   "publisher": "Multibagg",
+   "title": "Savita Oil Technologies targets cooling with ester platform",
+   "url": "https://www.multibagg.ai/market-pulse/articles/savita-oil-technologies-ester-cooling-platform-ppt-cmwdf4wpi003v2dqpzxaryt48",
+   "date": "2026-11-12",
+   "kind": "news"
+  }
+ ],
+ "method": "W51 refresh of the W50 edition, researched on 2026-12-14 with web search and page fetches. Source IDs are kept stable from W50. Retired this week: S3, S6, S9, S20, S21, S22 and S29, to keep the list within 25 sources. Their key figures are either replaced by newer sources or dropped, including the JLL capacity view, the Aeroflex Q2 skid-revenue breakdown and depreciation change, and KRN's FY26 cash flow.\n\nNew this week:\n- KRN's data-centre revenue: Rs 116 cr in Q2 and ~Rs 180 cr (~31.5%) in H1 FY27, plus the FY29 timeline for its liquid-cooling product (S30, S31).\n- Blue Star's data-centre strategy and CDU market estimate (S33). This replaces the CompoundingAI summary.\n- Savita's Q2 FY27 presentation summary confirming no cooling revenue is disclosed (S34).\n\nRe-verified: all five Anand Rathi quote pages were re-opened on 14 Dec, and the pages show data updated that day.\n\nChecked with nothing new to add:\n- Navin/Chemours commissioning, a Blue Star tie-up, Aeroflex orders, Netweb news and new Indian liquid-cooled project announcements: nothing found dated this week.\n\nNot used:\n- Schneider Electric's India liquid-cooling supply-side blog and the GuruFocus KRN call summary both returned HTTP 403.\n- A Value Educator note (13 Oct) giving Aeroflex utilisation targets of 60-70% differs from the 40-50% in the Q2 transcript (S12). We use the transcript.\n- The brief's Rs 97.56 cr Aeroflex capex figure could not be confirmed.\n\nScreened but excluded: Voltas and Amber (no company-confirmed liquid-cooling product), Refroid and KühlTherm (unlisted), and Vertiv and Schneider (foreign parents).\n\nCarried over without re-opening: S1, S2, S4, S5, S8, S10-S14 and S23-S28.\n\n'numbers.json' refers to the dashboard's screener.in feed, as of 13 Dec 2026.\n\nNo ratings or price targets.",
+ "bucket_labels": {
+  "coolant_fluids": [
+   "Coolants & Dielectric Fluids",
+   "Glycol coolants and immersion/dielectric fluids for data-centre liquid cooling - the earliest, least re-rated leg"
+  ],
+  "flow_components": [
+   "Hoses, Skids & Fluid Networks",
+   "Flexible hoses, liquid-cooling skids and fluid-handling assemblies inside racks and CDUs"
+  ],
+  "heat_exchange_systems": [
+   "Heat Exchangers & Cooling Systems",
+   "Heat exchangers, chillers and integrated cooling systems for data-centre halls"
+  ],
+  "other": [
+   "Other",
+   ""
+  ]
+ },
+ "kind": "theme"
+}

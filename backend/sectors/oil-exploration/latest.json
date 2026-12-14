@@ -1,38 +1,69 @@
 {
- "updated": "2026-12-11T16:21+05:30",
+ "updated": "2026-12-14T15:14+05:30",
  "figures": [
   {
-   "label": "Brent crude",
-   "value": "$88.07/bbl",
+   "label": "Brent crude (Feb)",
+   "value": "$84.77/bbl",
    "as_of": "2026-12-11",
-   "note": "intraday, down more than $2 since Monday; not a settlement price",
+   "note": "-6.0% on the day, -7.49% on the week",
    "source": {
-    "publisher": "FinScans",
-    "url": "https://finscans.com/news/2026/12/11/brent-slips-to-8807-and-wti-to-7973-on-middle-east-supply"
+    "publisher": "FinanceFeeds",
+    "url": "https://financefeeds.com/oil-price-today-brent-84-77-saturday-week-ahead-after-6-percent-drop-lowest-since-august-bull-90-bear-79/"
    }
   },
   {
    "label": "WTI crude",
-   "value": "$79.73/bbl",
+   "value": "$77.20/bbl",
    "as_of": "2026-12-11",
-   "note": "intraday, down more than $3 since Monday",
+   "note": "-7.16% on the week",
    "source": {
-    "publisher": "FinScans",
-    "url": "https://finscans.com/news/2026/12/11/brent-slips-to-8807-and-wti-to-7973-on-middle-east-supply"
-   }
-  },
-  {
-   "label": "EIA 2027 Brent forecast",
-   "value": "$85/b",
-   "as_of": "2026-12-08",
-   "note": "December STEO; 2026 at $96/b, 4Q27 about $77/b",
-   "source": {
-    "publisher": "EIA",
-    "url": "https://www.eia.gov/outlooks/steo/report/global_oil.php"
+    "publisher": "FinanceFeeds",
+    "url": "https://financefeeds.com/oil-price-today-brent-84-77-saturday-week-ahead-after-6-percent-drop-lowest-since-august-bull-90-bear-79/"
    }
   }
  ],
  "items": [
+  {
+   "date": "2026-12-13",
+   "title": "IEA trims 2027 surplus to about 2.5 mb/d from 3.8 mb/d as oil posts second weekly loss",
+   "text": "MarketForces reports the IEA now projects a 2027 global surplus of about 2.5 million b/d, down from 3.8 million previously. It also cites the EIA expecting global liquid fuels consumption to fall by 2.3 million b/d this year, and a 25bp Fed hike to 4%-4.25% that strengthened the dollar. The weaker price outlook matters for Indian upstream earnings and gas-linked pricing.",
+   "tone": "info",
+   "companies": [
+    "ONGC",
+    "OIL"
+   ],
+   "sources": [
+    {
+     "publisher": "MarketForces Africa",
+     "title": "Oil Prices Retreat, Brent Posts Second Weekly Loss At $84.97",
+     "url": "https://dmarketforces.com/oil-prices-retreat-brent-posts-second-weekly-loss-at-84-97/",
+     "date": "2026-12-13"
+    }
+   ],
+   "added": "2026-12-14"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Brent settles $84.77, down 6% on the day and 7.49% on the week, lowest since 7 August",
+   "text": "Brent (February) settled at $84.77/bbl on 11 December, down $5.41, and WTI fell 7.16% on the week to $77.20. Traders reacted to a US House vote to limit US military involvement in the Iran war and to Netanyahu leaving office, though no deal has resulted and the White House opposes the measure. Lower crude eases India's import bill and refiners' costs, but trims realisations for upstream producers such as ONGC and Oil India.",
+   "tone": "watch",
+   "companies": [
+    "ONGC",
+    "OIL",
+    "IOC",
+    "BPCL",
+    "HINDPETRO"
+   ],
+   "sources": [
+    {
+     "publisher": "FinanceFeeds",
+     "title": "Oil Price Today: Brent $84.77 After a 7.5% Weekly Drop",
+     "url": "https://financefeeds.com/oil-price-today-brent-84-77-saturday-week-ahead-after-6-percent-drop-lowest-since-august-bull-90-bear-79/",
+     "date": "2026-12-12"
+    }
+   ],
+   "added": "2026-12-14"
+  },
   {
    "date": "2026-12-11",
    "title": "Brent slips to about $88 on Gulf export recovery bets and US war-powers vote; WTI near $79.73",
@@ -982,100 +1013,6 @@
     }
    ],
    "added": "2026-10-31"
-  },
-  {
-   "date": "2026-10-29",
-   "title": "Brent settles at $114.88, down 44 cents, as US-Iran talk hopes offset Houthi attacks on Saudi sites",
-   "text": "Brent futures settled at $114.88/bbl on 29 October (-0.38%) and WTI at $102.00 (-0.76%). Hopes of US-Iran talks weighed on prices, but Houthi claims of strikes on Saudi oil facilities (unconfirmed by Saudi Arabia), the Revolutionary Guards' report of three tankers hitting sea mines near Hormuz, and fears of a US attack on Iran after the 3 November midterms limited the fall. Crude near $115 keeps India's import costs high and supports upstream realisations, while squeezing refiners' and marketers' margins.",
-   "tone": "watch",
-   "companies": [
-    "ONGC",
-    "OIL",
-    "IOC",
-    "BPCL",
-    "HINDPETRO"
-   ],
-   "sources": [
-    {
-     "publisher": "Reuters via Euronext",
-     "title": "Oil prices settles lower as diplomacy hopes offset some Mideast supply concerns",
-     "url": "https://live.euronext.com/en/financial-news/oil-prices-settles-lower-diplomacy-hopes-offset-some-mideast-supply-concerns",
-     "date": "2026-10-29"
-    },
-    {
-     "publisher": "The Globe and Mail",
-     "title": "Oil prices fall as peace hopes offset fears of growing Middle East conflict",
-     "url": "https://www.theglobeandmail.com/investing/article-oil-prices-fall-as-peace-hopes-offset-fears-of-growing-middle-east/",
-     "date": "2026-10-29"
-    }
-   ],
-   "added": "2026-10-30"
-  },
-  {
-   "date": "2026-10-28",
-   "title": "Nifty Oil & Gas falls about 2%; Reliance down 3.19%, ONGC down 2.16% as Brent tops $115",
-   "text": "The Sensex closed at 73,246.03 (-0.48%) and the Nifty 50 at 22,698.85 (-0.22%) on 28 October, with oil and gas among the main drags. Reliance Industries fell 3.19% to ₹1,158 and ONGC fell 2.16% to ₹224.89, both among the top Nifty laggards. The report attributes the move to Brent rising above $115/bbl after an attack on a refinery in Saudi Arabia. High crude supports upstream realisations but raises inflation and import-bill concerns that weigh on Indian equities.",
-   "tone": "bad",
-   "companies": [
-    "ONGC",
-    "RELIANCE"
-   ],
-   "sources": [
-    {
-     "publisher": "HDFC Sky",
-     "title": "Sensex, Nifty Slip as Crude Near $115; IT, O&G Drag Markets",
-     "url": "https://hdfcsky.com/news/market-close-report-today-october-28-2026-sensex-nifty-decline-as-oil-fed-fears-loom-amid-strong-jio-debut",
-     "date": "2026-10-28"
-    }
-   ],
-   "added": "2026-10-29"
-  },
-  {
-   "date": "2026-10-27",
-   "title": "Brent settles at $113.88, down $1.93, on Middle East diplomacy; WTI $99.90",
-   "text": "Brent fell 1.67% to $113.88/bbl and WTI fell 1.83% to $99.90 on 27 October as Iran held talks with Saudi Arabia, Turkey and Pakistan. Prices stayed near six-month highs because of disrupted Middle East shipping, with no deal to end the war and Houthi attacks on Saudi Arabia continuing. Elevated crude keeps India's import bill and fuel-subsidy pressures high while supporting upstream realisations.",
-   "tone": "watch",
-   "companies": [
-    "ONGC",
-    "OIL"
-   ],
-   "sources": [
-    {
-     "publisher": "Reuters via Investing.com",
-     "title": "Oil falls almost $2 as Middle East talks help ease supply worries",
-     "url": "https://www.investing.com/news/commodities-news/oil-eases-on-middle-east-diplomacy-hopes-saudi-attacks-keep-supply-worries-alive-4974185",
-     "date": "2026-10-27"
-    }
-   ],
-   "added": "2026-10-29"
-  },
-  {
-   "date": "2026-10-27",
-   "title": "Brent holds near $115 as Houthis claim missile strike on Saudi's largest refinery",
-   "text": "Brent rose $1.22 (1.07%) to $115.10 a barrel and WTI $0.96 to $100.90 on 27 October after the Houthis claimed a missile strike on Saudi Arabia's largest refinery (550,000 bpd capacity); Saudi authorities had not confirmed it. Prices had fallen nearly $2 the previous day on Middle East talks. Crude at these levels supports upstream realisations for ONGC and Oil India but raises the import bill and margin pressure for Indian refiners and gas distributors.",
-   "tone": "watch",
-   "companies": [
-    "ONGC",
-    "OIL",
-    "IOC",
-    "BPCL",
-    "HINDPETRO"
-   ],
-   "sources": [
-    {
-     "publisher": "PressNewsAgency",
-     "title": "Oil price today: Brent crude holds firm at $115 per barrel, WTI trades at $100",
-     "url": "https://pressnewsagency.org/oil-price-today-brent-crude-holds-firm-at-115-per-barrel-wti-trades-at-100/",
-     "date": "2026-10-27"
-    },
-    {
-     "publisher": "Fortune",
-     "title": "Current price of oil as of October 27, 2026",
-     "url": "https://fortune.com/article/price-of-oil-10-27-2026/",
-     "date": "2026-10-27"
-    }
-   ],
-   "added": "2026-10-28"
   }
  ]
 }

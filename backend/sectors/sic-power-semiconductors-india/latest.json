@@ -1,18 +1,76 @@
 {
- "updated": "2026-12-11T16:23+05:30",
+ "updated": "2026-12-14T15:17+05:30",
  "figures": [
   {
-   "label": "RIR Power Electronics share price",
-   "value": "Rs 137.92",
-   "as_of": "2026-11-27",
-   "note": "+1.06% on the day; market cap Rs 1,097.46 cr; the page also cites a 26 Nov close",
+   "label": "CUMI share price (NSE, intraday)",
+   "value": "Rs 1,170.70",
+   "as_of": "2026-12-11",
+   "note": "+13.09% at 10:06 AM IST after Infineon SiC wafer deal",
    "source": {
-    "publisher": "ICICI Direct",
-    "url": "https://www.icicidirect.com/stocks/rir-power-electronics-ltd-share-price"
+    "publisher": "Angel One",
+    "url": "https://www.angelone.in/news/stocks/carborundum-universal-share-price-gains-over-13-signs-silicon-carbide-wafer-deal-with-infineon"
+   }
+  },
+  {
+   "label": "CUMI-Infineon SiC wafer plant capex",
+   "value": "~$141 mn over five years",
+   "as_of": "2026-12-11",
+   "note": "200 mm substrates; ISM 2.0 funding applied 10 Dec 2026, not yet approved",
+   "source": {
+    "publisher": "Circuit Digest",
+    "url": "https://circuitdigest.com/news/cumi-and-infineon-plan-indias-largest-sic-wafer-plant-a-141-million-bet-on-power-chips"
    }
   }
  ],
  "items": [
+  {
+   "date": "2026-12-11",
+   "title": "CUMI and Infineon plan $141 mn 200 mm SiC substrate wafer plant in India, seek ISM 2.0 funding",
+   "text": "Carborundum Universal (CUMI) signed a strategic partnership with Infineon on 10 Dec 2026 to build, own and operate a SiC substrate wafer facility via a new wholly owned subsidiary, with planned capex of about $141 million over five years. Infineon will license Cold Split wafering and boule-growth technology (CUMI pays a EUR 7 million licence fee, in tranches once government funding is approved, plus royalties on third-party sales) and will buy qualified wafers under a volume purchase agreement. The project was filed for ISM 2.0 funding on 10 Dec; no licence fee has been paid until approval, and plant location, capacity and timeline are undisclosed. It is the first listed-company move into India's SiC substrate link, the part of the chain that is currently imported.",
+   "tone": "good",
+   "companies": [
+    "CARBORUNIV"
+   ],
+   "sources": [
+    {
+     "publisher": "Circuit Digest",
+     "title": "CUMI and Infineon Plan India's Largest SiC Wafer Plant, a $141 Million Bet on Power Chips",
+     "url": "https://circuitdigest.com/news/cumi-and-infineon-plan-indias-largest-sic-wafer-plant-a-141-million-bet-on-power-chips",
+     "date": "2026-12-11"
+    },
+    {
+     "publisher": "Saur Energy",
+     "title": "CUMI, Infineon partner to set up SiC wafer facility in India with USD 141 mn investment",
+     "url": "https://www.saurenergy.com/solar-energy-news/cumi-infineon-partner-to-set-up-sic-wafer-facility-in-india-with-usd-141-mn-investment-12898015",
+     "date": "2026-12-11"
+    },
+    {
+     "publisher": "Energetica India",
+     "title": "Infineon, CUMI partner to establish SiC wafer manufacturing facility in India",
+     "url": "https://www.energetica-india.net/news/infineon-cumi-partner-to-establish-sic-wafer-manufacturing-facility-in-india",
+     "date": "2026-12-11"
+    }
+   ],
+   "added": "2026-12-14"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Carborundum Universal shares jump ~13% intraday on Infineon SiC wafer deal",
+   "text": "CUMI traded at Rs 1,170.70 on NSE at 10:06 AM IST on 11 Dec 2026, up 13.09% from the previous close, after the Infineon SiC wafer partnership. The deal is subject to ISM 2.0 funding approval and the plant is a multi-year build, so the move prices in future optionality rather than near-term earnings.",
+   "tone": "watch",
+   "companies": [
+    "CARBORUNIV"
+   ],
+   "sources": [
+    {
+     "publisher": "Angel One",
+     "title": "Carborundum Universal share price gains over 13% as it signs silicon carbide wafer deal with Infineon",
+     "url": "https://www.angelone.in/news/stocks/carborundum-universal-share-price-gains-over-13-signs-silicon-carbide-wafer-deal-with-infineon",
+     "date": "2026-12-11"
+    }
+   ],
+   "added": "2026-12-14"
+  },
   {
    "date": "2026-12-03",
    "title": "Kaynes jumps ~9% after Jefferies keeps Buy; second OSAT phase due Dec-2026 quarter",
@@ -62,56 +120,6 @@
     }
    ],
    "added": "2026-11-03"
-  },
-  {
-   "date": "2026-10-29",
-   "title": "CG Power unit Axiro invests in ThinSiC to build SiC power device portfolio",
-   "text": "CG Power and Industrial Solutions said its wholly owned subsidiary Axiro Semiconductor has invested in Thinsic to expand into next-generation silicon carbide power semiconductors; the investment amount was not disclosed. The article says this follows Axiro's August 2026 acquisition of Tosil Systems for Rs 16.44 crore (100% equity). CG Power is not on this page's company list, but it is another listed Indian group moving into SiC devices alongside RIR, L&T and Kaynes.",
-   "tone": "info",
-   "companies": [],
-   "sources": [
-    {
-     "publisher": "Sahi",
-     "title": "CG Power Unit Axiro Semiconductor Invests in Thinsic for Silicon Carbide Semiconductors",
-     "url": "https://www.sahi.com/news/cg-power-unit-axiro-semiconductor-invests-in-thinsic-for-silicon-carbide-semiconductors",
-     "date": "2026-10-29"
-    }
-   ],
-   "added": "2026-10-30"
-  },
-  {
-   "date": "2026-10-28",
-   "title": "Wolfspeed signs multiyear SiC device supply deal with BorgWarner for 800V inverters",
-   "text": "Wolfspeed will supply silicon carbide devices for BorgWarner's next-generation 800V SiC inverter platform, using Wolfspeed's 1200V technology and Gen 5 platform. No contract value, volumes or delivery schedule were disclosed. The release says Wolfspeed's US manufacturing has fully transitioned to 200 mm wafers. For India, it shows continued global EV-inverter design wins for incumbents, the benchmark that RIR and L&T Semiconductor must qualify against.",
-   "tone": "info",
-   "companies": [],
-   "sources": [
-    {
-     "publisher": "Business Wire (via FinancialContent)",
-     "title": "Wolfspeed Powers the Future of EVs with Multiyear Silicon Carbide Device Agreement",
-     "url": "https://www.financialcontent.com/article/bizwire-2026-10-28-wolfspeed-powers-the-future-of-evs-with-multiyear-silicon-carbide-device-agreement",
-     "date": "2026-10-28"
-    }
-   ],
-   "added": "2026-10-29"
-  },
-  {
-   "date": "2026-10-28",
-   "title": "RIR Power Q2 FY27: revenue +32.5% to Rs 33.98 cr, PAT Rs 4.45 cr; SiC start awaits approvals",
-   "text": "RIR Power Electronics reported Q2 FY27 standalone revenue of Rs 33.98 crore (+32.51% YoY, +25.10% QoQ), adjusted EBITDA of Rs 5.66 crore (16.65% margin) and PAT of Rs 4.45 crore (+41.2% YoY). SiC epitaxial reactors were installed in Q2 and utilities are commissioned, but commercial production awaits remaining statutory and regulatory formalities; the CEO expects operations to begin in Q3. Phase one covers epitaxy and packaging, phase two fabrication. The SiC start-up date is the key catalyst for the pure-play.",
-   "tone": "good",
-   "companies": [
-    "RIR"
-   ],
-   "sources": [
-    {
-     "publisher": "Business News Week",
-     "title": "RIR Power Electronics Limited Announces Q2 FY27 Results",
-     "url": "https://businessnewsweek.in/business/rir-power-electronics-limited-announces-q2-fy27-results",
-     "date": "2026-10-28"
-    }
-   ],
-   "added": "2026-10-28"
   }
  ]
 }
