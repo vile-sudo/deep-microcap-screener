@@ -1,28 +1,50 @@
 {
- "updated": "2026-12-14T15:14+05:30",
+ "updated": "2026-12-15T21:35+05:30",
  "figures": [
   {
-   "label": "Brent crude (Feb)",
-   "value": "$84.77/bbl",
-   "as_of": "2026-12-11",
-   "note": "-6.0% on the day, -7.49% on the week",
+   "label": "Brent crude",
+   "value": "$84.78/bbl",
+   "as_of": "2026-12-14",
+   "note": "settle, +1 cent on the day; lowest levels since August hit on 11 Dec",
    "source": {
-    "publisher": "FinanceFeeds",
-    "url": "https://financefeeds.com/oil-price-today-brent-84-77-saturday-week-ahead-after-6-percent-drop-lowest-since-august-bull-90-bear-79/"
+    "publisher": "CNBC",
+    "url": "https://cnbc.com/2026/12/14/oil-price-today-wti-brent-hormuz.html"
    }
   },
   {
    "label": "WTI crude",
-   "value": "$77.20/bbl",
-   "as_of": "2026-12-11",
-   "note": "-7.16% on the week",
+   "value": "$77.52/bbl",
+   "as_of": "2026-12-14",
+   "note": "settle, +32 cents on the day",
    "source": {
-    "publisher": "FinanceFeeds",
-    "url": "https://financefeeds.com/oil-price-today-brent-84-77-saturday-week-ahead-after-6-percent-drop-lowest-since-august-bull-90-bear-79/"
+    "publisher": "CNBC",
+    "url": "https://cnbc.com/2026/12/14/oil-price-today-wti-brent-hormuz.html"
    }
   }
  ],
  "items": [
+  {
+   "date": "2026-12-14",
+   "title": "Brent ends flat at $84.78 as five Hormuz tankers catch fire; Saudi cut November output over 10%",
+   "text": "Brent settled at $84.78/bbl, up 1 cent, and WTI at $77.52, up 32 cents, after both hit their lowest since August on Friday and fell more than 7% last week. Iran's navy said five tankers caught fire in the Strait of Hormuz, blaming naval mines, and OPEC reported that Saudi Arabia cut November output by more than 10%. Crude in the mid-$80s is well below the roughly $104 of early October, which lowers realisations for ONGC and Oil India. It also eases the import bill and the pressure on refiners.",
+   "tone": "watch",
+   "companies": [
+    "ONGC",
+    "OIL",
+    "IOC",
+    "BPCL",
+    "HINDPETRO"
+   ],
+   "sources": [
+    {
+     "publisher": "CNBC",
+     "title": "Oil edges higher from 4-month lows on worries about Middle East supply",
+     "url": "https://cnbc.com/2026/12/14/oil-price-today-wti-brent-hormuz.html",
+     "date": "2026-12-14"
+    }
+   ],
+   "added": "2026-12-15"
+  },
   {
    "date": "2026-12-13",
    "title": "IEA trims 2027 surplus to about 2.5 mb/d from 3.8 mb/d as oil posts second weekly loss",
@@ -963,56 +985,6 @@
     }
    ],
    "added": "2026-11-02"
-  },
-  {
-   "date": "2026-10-30",
-   "title": "Brent front month rolls to January at $113.43 after December expires at $117.64",
-   "text": "The December Brent contract expired on 30 October at $117.64, up $2.76 (2.4%), after touching $118 intraday. The January contract, now the front month, settled at $113.43, up $2.63, so quotes after expiry look about $4 lower without any fall in prices. UKMTO reported a tanker hit by explosives attached by a small boat in Hormuz, described by sources as the first known successful limpet-mine strike there since the war began in February. For India, crude near $113-118 supports ONGC and Oil India realisations but raises import-bill and refiner margin pressure.",
-   "tone": "watch",
-   "companies": [
-    "ONGC",
-    "OIL",
-    "IOC",
-    "BPCL",
-    "HINDPETRO"
-   ],
-   "sources": [
-    {
-     "publisher": "FinanceFeeds",
-     "title": "Brent Crude Oil Price at $113.43: OPEC+ Meets Sunday",
-     "url": "https://financefeeds.com/brent-crude-oil-price-113-saturday-week-ahead-after-october-13-6-percent-gain-hormuz-mines-midterms-jobs-report-bull-120-bear-106/",
-     "date": "2026-10-31"
-    },
-    {
-     "publisher": "DTN",
-     "title": "WTI Up 15% in October on Fears of Iran War Escalation",
-     "url": "https://www.dtnpf.com/agriculture/web/ag/news/world-policy/article/2026/10/30/wti-15-october-fears-iran-war",
-     "date": "2026-10-30"
-    }
-   ],
-   "added": "2026-11-01"
-  },
-  {
-   "date": "2026-10-30",
-   "title": "Brent settles at $117.64, a six-month high, after Hormuz tanker mine attack; up 13.6% in October",
-   "text": "Brent's expiring December contract settled at $117.64/bbl, up $2.76 (2.4%), after touching $118; the more active January contract settled at $113.43 and WTI at $104.12. The move followed what maritime sources called the first known limpet-mine strike on a tanker in the Strait of Hormuz since the war began, and fears of escalation after the 3 November US midterms; Qatari mediation and a letter from Vance seeking to revive talks had no Iranian response yet. Brent rose 13.6% in October (WTI +15.2%), which supports upstream realisations for ONGC and Oil India but raises the import bill and under-recovery pressure on oil marketing companies.",
-   "tone": "watch",
-   "companies": [
-    "ONGC",
-    "OIL",
-    "IOC",
-    "BPCL",
-    "HINDPETRO"
-   ],
-   "sources": [
-    {
-     "publisher": "The Korea Times",
-     "title": "Oil jumps 2%, settles at 6-month highs on fears of escalation in Iran",
-     "url": "https://www.koreatimes.co.kr/world/20261031/oil-jumps-2-settles-at-6-month-highs-on-fears-of-escalation-in-iran",
-     "date": "2026-10-31"
-    }
-   ],
-   "added": "2026-10-31"
   }
  ]
 }
