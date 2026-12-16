@@ -1,28 +1,50 @@
 {
- "updated": "2026-12-15T21:35+05:30",
+ "updated": "2026-12-16T15:55+05:30",
  "figures": [
   {
-   "label": "Brent crude",
-   "value": "$84.78/bbl",
-   "as_of": "2026-12-14",
-   "note": "settle, +1 cent on the day; lowest levels since August hit on 11 Dec",
+   "label": "Brent crude (Feb futures)",
+   "value": "$83.17/bbl",
+   "as_of": "2026-12-15",
+   "note": "-1.9% on the day, from $84.78",
    "source": {
-    "publisher": "CNBC",
-    "url": "https://cnbc.com/2026/12/14/oil-price-today-wti-brent-hormuz.html"
+    "publisher": "The Private Banker",
+    "url": "https://leprivatebanker.com/2026/12/15/oil-settles-at-four-month-lows-as-glut-expectations-for-2027-outweigh-hormuz-tanker-incidents/"
    }
   },
   {
-   "label": "WTI crude",
-   "value": "$77.52/bbl",
-   "as_of": "2026-12-14",
-   "note": "settle, +32 cents on the day",
+   "label": "WTI crude (Jan futures)",
+   "value": "$76.08/bbl",
+   "as_of": "2026-12-15",
+   "note": "-1.9% on the day, from $77.52",
    "source": {
-    "publisher": "CNBC",
-    "url": "https://cnbc.com/2026/12/14/oil-price-today-wti-brent-hormuz.html"
+    "publisher": "The Private Banker",
+    "url": "https://leprivatebanker.com/2026/12/15/oil-settles-at-four-month-lows-as-glut-expectations-for-2027-outweigh-hormuz-tanker-incidents/"
    }
   }
  ],
  "items": [
+  {
+   "date": "2026-12-15",
+   "title": "Brent settles at $83.17, a four-month low, as 2027 surplus view outweighs Hormuz incidents",
+   "text": "Brent (February) settled at $83.17/bbl, down 1.9% from $84.78, and WTI at $76.08, down 1.9%. Traders priced in a large 2027 surplus despite fresh tanker disruption near Hormuz; Commerzbank warned Brent could return to $100-$115/bbl if the conflict escalates. Lower crude trims realisations for ONGC and Oil India but eases the import bill and helps downstream marketers.",
+   "tone": "watch",
+   "companies": [
+    "ONGC",
+    "OIL",
+    "IOC",
+    "BPCL",
+    "HINDPETRO"
+   ],
+   "sources": [
+    {
+     "publisher": "The Private Banker",
+     "title": "Oil Settles at Four-Month Lows as Glut Expectations for 2027 Outweigh Hormuz Tanker Incidents",
+     "url": "https://leprivatebanker.com/2026/12/15/oil-settles-at-four-month-lows-as-glut-expectations-for-2027-outweigh-hormuz-tanker-incidents/",
+     "date": "2026-12-15"
+    }
+   ],
+   "added": "2026-12-16"
+  },
   {
    "date": "2026-12-14",
    "title": "Brent ends flat at $84.78 as five Hormuz tankers catch fire; Saudi cut November output over 10%",
