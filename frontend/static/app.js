@@ -1995,8 +1995,9 @@ function buildGalControls(){
   document.getElementById('gallery-asof').textContent = GAL.latest_session ? 'Last session: '+galDay(GAL.latest_session) : '';
   let t=0;
   document.getElementById('gq').oninput=()=>{ clearTimeout(t); GSHOW=GAL_PAGE; t=setTimeout(renderGallery,120); };
-  [tr,sg,cr,th,so,sc].forEach(el=>el.onchange=()=>{ GSHOW=GAL_PAGE; renderGallery(); });
-  document.getElementById('gclear').onclick=()=>{ document.getElementById('gq').value=''; tr.value=''; sg.value=''; cr.value=''; th.value=''; so.value='high'; sc.value='all'; GSHOW=GAL_PAGE; renderGallery(); };
+  const lq=document.getElementById('gliq');
+  [tr,sg,cr,th,so,sc,lq].forEach(el=>el.onchange=()=>{ GSHOW=GAL_PAGE; renderGallery(); });
+  document.getElementById('gclear').onclick=()=>{ document.getElementById('gq').value=''; lq.value='1e7'; tr.value=''; sg.value=''; cr.value=''; th.value=''; so.value='high'; sc.value='all'; GSHOW=GAL_PAGE; renderGallery(); };
 
   const grid=document.getElementById('ggrid');
   grid.onclick=e=>{
@@ -2020,7 +2021,7 @@ function galScopeOptions(){
    A board company is never listed twice: the universe build skips whatever
    the board already charted, matched on ISIN. */
 const GAL_PAGE=120;
-let GSHOW=GAL_PAGE;
+let GSHOW=GAL_PAGE, GAL_THIN=0;
 
 function galRows(){
   const q=document.getElementById('gq').value.trim().toLowerCase();
@@ -2029,6 +2030,11 @@ function galRows(){
   const cross=(document.getElementById('gcross')||{}).value||'';
   const so=GAL_SORTS[document.getElementById('gsort').value]||GAL_SORTS.high;
   const scope=(document.getElementById('gscope')||{}).value||'all';
+  /* Liquidity floor, in rupees traded a day (the universe index's one-month average). It applies to the
+     wider universe only -- a board company was put there on purpose -- and never to a search by name, so
+     any listed stock can still be found. Without it the top of every sort is shells trading a lakh a day. */
+  const minTurn=q ? 0 : (+((document.getElementById('gliq')||{}).value||0) || 0);
+  GAL_THIN=0;
   const val=d=>{ if(so.d) return so.d(d); const s=galStats(d); return s ? so.s(s) : null; };
   /* a theme filter only means anything for board companies */
   const pool = scope==='board' || th ? DATA : DATA.concat(GU.rows || (guLoad(), []));
@@ -2042,6 +2048,7 @@ function galRows(){
     }
     const s=galStats(d);
     if(tr==='none' ? !!s : (tr && (!s || s.status!==tr))) return false;
+    if(minTurn && d.universe && !((d.stats||{}).turnover>=minTurn)){ GAL_THIN++; return false; }
     if(q && !(d._n+' '+(s?String(s.symbol).toLowerCase():'')).includes(q)) return false;
     return true;
   }).sort((a,b)=>{
@@ -2059,7 +2066,8 @@ function renderGallery(){
   const shown=rows.slice(0,GSHOW);
   document.getElementById('gcount').textContent =
     `${fmtI(rows.length)} of ${fmtI(total)}${rows.length>shown.length?` · showing ${fmtI(shown.length)}`:''}`
-    + (GU.rows||GU.loading ? '' : ' · board only');
+    + (GU.rows||GU.loading ? '' : ' · board only')
+    + (GAL_THIN ? ` · ${fmtI(GAL_THIN)} thinly traded hidden` : '');
   grid.innerHTML = shown.length ? shown.map(galCard).join('')
       + (rows.length>shown.length ? `<button type="button" class="btn gal-more" id="gmore">Show ${fmtI(Math.min(GAL_PAGE,rows.length-shown.length))} more</button>` : '')
     : (GU.loading && !GU.rows ? '<p class="view-hint">Loading every listed company…</p>'
@@ -2588,6 +2596,10 @@ async function mvRender(){
   mvRenderTable();
 }
 
+/* Not a move worth reading: a rights entitlement (-RE) trading on its own line, or a jump past the
+   20% circuit limit with no filing, news or corporate action behind it -- a listing day measured from
+   the issue price, a relisting, a bad previous close. Left out of the default view, flagged in "Any reason". */
+const mvSuspect=m=>/-RE\d*$/.test(m.symbol||'') || (Math.abs(m.pct_change||0)>20.5 && !m.corporate_action && (!m.why || m.why.confidence==='none'));
 function mvRows(){
   if(!MV_SNAP) return [];
   const q=(document.getElementById('mv-q')||{}).value?.trim().toLowerCase()||'';
@@ -2598,7 +2610,9 @@ function mvRows(){
   let rows=(MV_SNAP.moves||[]).filter(m=>{
     if(dir && m.direction!==dir) return false;
     if(boardOnly && !m.board_code) return false;
-    if(why && (!m.why || m.why.confidence!==why)) return false;
+    /* default: the board's own names, and anything with a reason found; a search looks at every move */
+    if(!why && !q && (mvSuspect(m) || !(m.board_code || (m.why && m.why.confidence!=='none')))) return false;
+    if(why && why!=='any' && (!m.why || m.why.confidence!==why)) return false;
     if(q && !(m.symbol.toLowerCase()+' '+(m.name||'').toLowerCase()).includes(q)) return false;
     return true;
   });
@@ -2616,7 +2630,8 @@ function mvRows(){
 function mvRenderTable(){
   const tbody=document.getElementById('mv-rows'); if(!tbody) return;
   const rows=mvRows();
-  document.getElementById('mv-count').textContent=`${fmtI(rows.length)} of ${fmtI((MV_SNAP.moves||[]).length)}`;
+  const mvAll=(MV_SNAP.moves||[]).length, mvDef=!(document.getElementById('mv-why')||{}).value && !(document.getElementById('mv-q')||{}).value?.trim();
+  document.getElementById('mv-count').textContent=`${fmtI(rows.length)} of ${fmtI(mvAll)}`+(mvDef?' · moves with no known reason hidden — pick "Any reason" to see every move':'');
   tbody.innerHTML = rows.length ? rows.map(mvRowHtml).join('')
     : `<tr><td colspan="6"><p class="view-hint">No move matches -- clear the search or pick another filter.</p></td></tr>`;
 }
@@ -2627,7 +2642,7 @@ function mvRowHtml(m){
   const notChecked = !m.news_checked && why.confidence==='none';
   return `<tr data-mvrow="${esc(m.symbol)}" tabindex="0">
     <td><b class="mv-tick">${esc(m.symbol)}</b><span class="mv-name">${esc(m.name||m.symbol)}</span>${m.board_code?'<span class="mv-onboard">On the board</span>':''}</td>
-    <td class="n"><span class="${m.direction==='UP'?'up':'dn'}">${bpPct(m.pct_change)}</span>${m.corporate_action?` <i class="mv-hint" title="${esc(m.corporate_action)}">⚙</i>`:''}</td>
+    <td class="n"><span class="${m.direction==='UP'?'up':'dn'}">${bpPct(m.pct_change)}</span>${m.corporate_action?` <i class="mv-hint" title="${esc(m.corporate_action)}">⚙</i>`:''}${mvSuspect(m)?' <i class="mv-hint" title="Check the price: past the 20% circuit limit with no reason found (a listing day, relisting or rights line), not an ordinary move">?</i>':''}</td>
     <td class="n">${bpInr(m.close,2)}</td>
     <td class="n">${bpInr(m.prev_close,2)}</td>
     <td class="n">${m.delivery_percent==null?'—':m.delivery_percent.toFixed(1)+'%'}</td>
@@ -2696,7 +2711,29 @@ function mvWireRefresh(){
    dashboard accumulates itself, since NSE's own CSV only ever serves the
    latest session). Fetched once; every filter runs client-side, same
    shape as News Channel below. */
-const DL={data:null, built:false, boardOnly:false, pendingQuery:null, pendingTab:null};
+const DL={data:null, built:false, boardOnly:false, pendingQuery:null, pendingTab:null, clean:true, rows:null, churn:0, dups:0};
+/* Most of NSE's bulk-deal report is not a position being taken: a trading firm buys and sells the same
+   stock on the same day and ends close to flat, and a deal done as a block is listed again as a bulk
+   deal. dlPrepare marks the first kind (_rt: both sides on one day, net under a quarter of what was
+   traded) and folds the second into one row (kind 'both'), once per load. The page opens with the
+   round trips hidden; "Hide same-day round trips" turns that off, and nothing is ever dropped. */
+function dlPrepare(){
+  const net=new Map(), seen=new Map(), rows=[];
+  DL.data.deals.forEach(d=>{
+    const k=d.date+'|'+d.symbol+'|'+(d.client||''); let g=net.get(k); if(!g) net.set(k,g={BUY:0,SELL:0});
+    if(d.side==='BUY'||d.side==='SELL') g[d.side]+=d.quantity||0;
+  });
+  DL.churn=0; DL.dups=0;
+  DL.data.deals.forEach(d=>{
+    const k=d.date+'|'+d.symbol+'|'+(d.client||''), g=net.get(k);
+    const dk=k+'|'+d.side+'|'+d.quantity+'|'+d.price, first=seen.get(dk);
+    if(first){ if(first.kind!==d.kind) first.kind='both'; DL.dups++; return; }
+    const r=Object.assign({}, d, {_rt: g.BUY>0 && g.SELL>0 && Math.abs(g.BUY-g.SELL) < 0.25*(g.BUY+g.SELL)});
+    if(r._rt) DL.churn++;
+    seen.set(dk,r); rows.push(r);
+  });
+  DL.rows=rows;
+}
 /* jump straight to Bulk & Block Deals pre-filtered to one symbol -- used by the Alerts bell's deal-cluster
    rows ("Deals" button), so reading the cluster and seeing every underlying disclosed trade is one click */
 function openDealsFor(symbol){
@@ -2729,7 +2766,7 @@ async function openDeals(){
     body.innerHTML='<p class="view-hint">Loading…</p>';
     let j; try{ j=await fetchJSON('/api/deals'); }catch(e){ j=null; }
     if(!j || !j.deals || !j.deals.length){ body.innerHTML='<p class="view-hint">No deals scan has run yet. It runs automatically every night.</p>'; return; }
-    DL.data=j;
+    DL.data=j; dlPrepare();
   }
   if(!DL.built) dlBuildControls();
   document.getElementById('dl-asof').textContent =
@@ -2754,12 +2791,16 @@ function dlBuildControls(){
   const boardBtn=document.getElementById('dl-board');
   boardBtn.onclick=()=>{ DL.boardOnly=!DL.boardOnly; boardBtn.classList.toggle('on',DL.boardOnly);
     boardBtn.setAttribute('aria-pressed',String(DL.boardOnly)); dlRenderTable(); };
+  const cleanBtn=document.getElementById('dl-clean');
+  cleanBtn.onclick=()=>{ DL.clean=!DL.clean; cleanBtn.classList.toggle('on',DL.clean);
+    cleanBtn.setAttribute('aria-pressed',String(DL.clean)); dlRenderTable(); };
   document.getElementById('dl-clear').onclick=()=>{
     const per=document.getElementById('dl-period'); if(per && per.value){ per.value=''; per.onchange(); }
     document.getElementById('dl-q').value=''; document.getElementById('dl-date').value='';
     document.getElementById('dl-kind').value=''; document.getElementById('dl-side').value='';
     document.getElementById('dl-sort').value='value';
     DL.boardOnly=false; boardBtn.classList.remove('on'); boardBtn.setAttribute('aria-pressed','false');
+    DL.clean=true; cleanBtn.classList.add('on'); cleanBtn.setAttribute('aria-pressed','true');
     dlRenderTable();
   };
 }
@@ -2771,9 +2812,10 @@ function dlRows(){
   const kind=(document.getElementById('dl-kind')||{}).value||'';
   const side=(document.getElementById('dl-side')||{}).value||'';
   const sort=(document.getElementById('dl-sort')||{}).value||'value';
-  let rows=DL.data.deals.filter(d=>{
+  let rows=(DL.rows||DL.data.deals).filter(d=>{
+    if(DL.clean && d._rt) return false;
     if(dateF && d.date!==dateF) return false;
-    if(kind && d.kind!==kind) return false;
+    if(kind && d.kind!==kind && d.kind!=='both') return false;
     if(side && d.side!==side) return false;
     if(DL.boardOnly && !d.board_code) return false;
     if(q && !(d.symbol.toLowerCase()+' '+(d.name||'').toLowerCase()+' '+(d.client||'').toLowerCase()).includes(q)) return false;
@@ -2785,9 +2827,12 @@ function dlRows(){
 
 function dlRenderTable(){
   const body=document.getElementById('dl-body'); if(!body) return;
+  const cleanBtn=document.getElementById('dl-clean');
+  if(cleanBtn) cleanBtn.hidden=dhActive('deals');   /* the history is filtered on the server, which has no such flag */
   if(dhActive('deals')) return dhRender('deals',true);
-  const rows=dlRows();
-  document.getElementById('dl-count').textContent=`${fmtI(rows.length)} of ${fmtI(DL.data.deals.length)}`;
+  const rows=dlRows(), all=(DL.rows||DL.data.deals).length;
+  document.getElementById('dl-count').textContent=`${fmtI(rows.length)} of ${fmtI(all)}`+
+    (DL.clean && DL.churn ? ` · ${fmtI(DL.churn)} same-day round trips hidden` : '');
   body.innerHTML = rows.length ? `<div class="mv-tablewrap"><table class="mv-table"><thead><tr>
       <th>Date</th><th>Company</th><th>Type</th><th>Client</th><th>Side</th><th class="n">Quantity</th><th class="n">Price</th><th class="n">Value ₹cr</th>
     </tr></thead><tbody>${rows.map(dlRowHtml).join('')}</tbody></table></div>`
@@ -2798,7 +2843,7 @@ function dlRowHtml(d){
   return `<tr>
     <td>${esc(mvDay(d.date))}</td>
     <td><b class="mv-tick">${esc(d.symbol)}</b><span class="mv-name">${esc(d.name||d.symbol)}</span>${d.board_code?'<span class="mv-onboard">On the board</span>':''}</td>
-    <td><span class="mv-badge ${d.kind==='block'?'mv-med':'mv-high'}">${d.kind==='block'?'Block':'Bulk'}</span></td>
+    <td><span class="mv-badge ${d.kind==='bulk'?'mv-high':'mv-med'}">${d.kind==='both'?'Bulk + Block':d.kind==='block'?'Block':'Bulk'}</span></td>
     <td>${esc(d.client||'—')}</td>
     <td><span class="${d.side==='BUY'?'up':d.side==='SELL'?'dn':''}">${esc(d.side||'—')}</span></td>
     <td class="n">${fmtI(d.quantity)}</td>
@@ -2906,7 +2951,11 @@ async function dhRender(tab, reset){
    flat "routine filing" bucket before it ever reaches this JSON, but
    "investor meeting" and "other disclosure" still come through, so the
    category filter here is real signal, not decoration. */
-const AN={data:null, built:false, boardOnly:false};
+/* The page opens on what is worth reading: board companies, and filings that can move a price (weight 3+:
+   results, orders, M&A, fundraises, ratings, management, capacity, legal). Investor-meeting notices and
+   "other disclosure" are two thirds of the feed; they stay one click away under "Material filings only",
+   and picking either category by name always shows it. */
+const AN={data:null, built:false, boardOnly:true, material:true};
 
 async function openAnnouncements(){
   const body=document.getElementById('an-body');
@@ -2935,11 +2984,15 @@ function anBuildControls(){
   const boardBtn=document.getElementById('an-board');
   boardBtn.onclick=()=>{ AN.boardOnly=!AN.boardOnly; boardBtn.classList.toggle('on',AN.boardOnly);
     boardBtn.setAttribute('aria-pressed',String(AN.boardOnly)); anRenderTable(); };
+  const matBtn=document.getElementById('an-material');
+  matBtn.onclick=()=>{ AN.material=!AN.material; matBtn.classList.toggle('on',AN.material);
+    matBtn.setAttribute('aria-pressed',String(AN.material)); anRenderTable(); };
   document.getElementById('an-clear').onclick=()=>{
     const per=document.getElementById('an-period'); if(per && per.value){ per.value=''; per.onchange(); }
     document.getElementById('an-q').value=''; document.getElementById('an-date').value='';
     document.getElementById('an-kind').value=''; document.getElementById('an-sort').value='date';
-    AN.boardOnly=false; boardBtn.classList.remove('on'); boardBtn.setAttribute('aria-pressed','false');
+    AN.boardOnly=true; boardBtn.classList.add('on'); boardBtn.setAttribute('aria-pressed','true');
+    AN.material=true; matBtn.classList.add('on'); matBtn.setAttribute('aria-pressed','true');
     anRenderTable();
   };
   document.getElementById('an-notify').onclick=anNotifyOpen;
@@ -3044,6 +3097,7 @@ function anRows(){
   let rows=AN.data.announcements.filter(a=>{
     if(dateF && a.date!==dateF) return false;
     if(kind && a.kind!==kind) return false;
+    if(AN.material && !kind && a.weight<3) return false;
     if(AN.boardOnly && !a.board_code) return false;
     if(q && !(a.symbol.toLowerCase()+' '+(a.name||'').toLowerCase()+' '+(a.summary||'').toLowerCase()).includes(q)) return false;
     return true;
@@ -3057,6 +3111,8 @@ function anRows(){
 
 function anRenderTable(){
   const body=document.getElementById('an-body'); if(!body) return;
+  const matBtn=document.getElementById('an-material');
+  if(matBtn) matBtn.hidden=dhActive('ann');   /* the history is filtered on the server by category instead */
   if(dhActive('ann')) return dhRender('ann',true);
   const rows=anRows();
   document.getElementById('an-count').textContent=`${fmtI(rows.length)} of ${fmtI(AN.data.announcements.length)}`;
@@ -3453,7 +3509,9 @@ function newsBuildControls(){
     byCountry[it.country]=(byCountry[it.country]||0)+1;
     (it.sectors||[]).forEach(s=>{ bySector[s]=(bySector[s]||0)+1; });
   });
-  cc.innerHTML='<option value="">All countries</option>'
+  /* The page opens on India's own news plus any story, from anywhere, tagged as price-moving -- about a
+     third of the feed. "All countries" is the whole feed as before; a keyword search always looks at all of it. */
+  cc.innerHTML=`<option value="">India + price-moving (${fmtI(items.filter(it=>it.country==='in'||it.price_move).length)})</option><option value="all">All countries (${fmtI(items.length)})</option>`
     + Object.entries(NEWS_COUNTRY).map(([k,l])=>`<option value="${k}">${esc(l)} (${byCountry[k]||0})</option>`).join('');
   sc.innerHTML='<option value="">All sectors</option>'
     + Object.entries(bySector).sort((a,b)=>b[1]-a[1]).map(([s,n])=>`<option value="${esc(s)}">${esc(s)} (${n})</option>`).join('');
@@ -3552,7 +3610,8 @@ function newsRows(){
   /* every word typed must appear somewhere in the headline, source, sector tags or country */
   const words=(((document.getElementById('news-q')||{}).value)||'').toLowerCase().split(/\s+/).filter(Boolean);
   return items.filter(it=>{
-    if(country && it.country!==country) return false;
+    if(!country && !words.length && !(it.country==='in' || it.price_move)) return false;
+    if(country && country!=='all' && it.country!==country) return false;
     if(sector && !(it.sectors||[]).includes(sector)) return false;
     if(pmOnly && !it.price_move) return false;
     if(words.length){
@@ -6254,10 +6313,18 @@ function coBuild(){
   document.getElementById('co-q').oninput=e=>{ clearTimeout(t); t=setTimeout(()=>{ CO.q=e.target.value.trim().toLowerCase(); coListRender(); },120); };
   ind.onchange=()=>{ CO.ind=ind.value; coListRender(); };
   cap.onchange=()=>{ CO.cap=cap.value; coListRender(); };
+  /* Researched names and the ones the daily screen added on its own are different things: the first were
+     read and scored by hand, the second only pass the gates. The list opens on the researched board;
+     the rest sit under "Unreviewed", and a search by name looks at both. */
+  const rev=document.getElementById('co-rev'), nUn=DATA.filter(coUnreviewed).length;
+  rev.innerHTML=`<option value="researched">Researched (${fmtI(DATA.length-nUn)})</option><option value="unreviewed">Unreviewed — auto-added (${fmtI(nUn)})</option><option value="all">All companies (${fmtI(DATA.length)})</option>`;
+  rev.value=CO.rev||'researched';
+  rev.onchange=()=>{ CO.rev=rev.value; coListRender(); };
   const pop=document.getElementById('co-colpop');
   document.getElementById('co-colbtn').onclick=e=>{ e.stopPropagation(); pop.hidden=!pop.hidden; if(!pop.hidden) coColPop(); };
   document.addEventListener('click', e=>{ if(!pop.hidden && !e.target.closest('#co-colpop')) pop.hidden=true; });
 }
+const coUnreviewed=d=>d.screen==='auto' || d.screen==='candidates-queue';
 function coColPop(){
   const pop=document.getElementById('co-colpop'); coColsOn();
   pop.innerHTML=`<div class="co-colpop-h">Columns <button type="button" class="bp-link" id="co-colreset">Reset</button></div>`+CO_COLS.map(c=>
@@ -6271,7 +6338,9 @@ function coListRender(){
   document.getElementById('co-colbtn').innerHTML=`<svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="14" rx="2"/><path d="M10 5v14M16 5v14"/></svg> Columns <span class="tc">${cols.length}</span>`;
   let rows=DATA.map(d=>({d, m:Object.assign(coMetrics(d), {ind_pe:coIndPE(d)})}));
   const total=rows.length;
+  const rev=CO.q ? 'all' : (CO.rev||'researched');
   rows=rows.filter(({d,m})=>(!CO.q || (d._n||(d.name+' '+d.code).toLowerCase()).includes(CO.q))
+    && (rev==='all' || coUnreviewed(d)===(rev==='unreviewed'))
     && (!CO.ind || base(d)===CO.ind) && (!CO.cap || coCapOf(m.mcap)===CO.cap));
   const k=CO.sort, dir=CO.dir;
   rows.sort((a,b)=>{ if(k==='name') return dir*(a.d.name||'').localeCompare(b.d.name||'');

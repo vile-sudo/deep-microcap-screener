@@ -257,6 +257,7 @@
   <div class="section-heading"><div><span class="eyebrow">BOARD</span><h2 id="co-title">Companies</h2><p class="section-copy">Every company on the board with its latest numbers. Click a column to sort, a company to open its page — results, earnings calls, filings, financials, ownership and peers.</p></div></div>
   <div class="co-bar">
     <label class="co-search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg><input id="co-q" type="search" autocomplete="off" spellcheck="false" placeholder="Search by company or ticker"></label>
+    <select class="gal-select" id="co-rev" aria-label="Research status" title="Researched: read and scored by hand. Unreviewed: added by the daily screen, not yet researched. A search by name looks at both."></select>
     <select class="gal-select" id="co-ind" aria-label="Industry"></select>
     <select class="gal-select" id="co-cap" aria-label="Market cap"></select>
     <span class="bp-spacer"></span>
@@ -321,6 +322,11 @@
   <div class="gal-controls">
     <input id="gq" class="gal-search" type="search" autocomplete="off" spellcheck="false" placeholder="Search any NSE or BSE company">
     <select id="gscope" class="gal-select" aria-label="Which companies"></select>
+    <select id="gliq" class="gal-select" aria-label="Liquidity" title="Average value traded a day over the last month. Board companies are always shown; a search by name looks at every stock.">
+      <option value="1e7" selected>Liquidity: ₹1 cr+ a day</option>
+      <option value="1e6">Liquidity: ₹10 lakh+ a day</option>
+      <option value="0">Liquidity: any</option>
+    </select>
     <select id="gtrend" class="gal-select" aria-label="Trend"></select>
     <select id="gstage" class="gal-select" aria-label="Breakout stage"></select>
     <select id="gcross" class="gal-select" aria-label="Weekly EMA crossover"></select>
@@ -376,6 +382,7 @@
         <option value="date">Most recent</option>
       </select>
       <button class="btn" id="dl-board" type="button" aria-pressed="false">Board companies only</button>
+      <button class="btn on" id="dl-clean" type="button" aria-pressed="true" title="Hides deals where the same client bought and sold the same stock on the same day and ended close to flat (trading firms, not positions). Click to show every deal.">Hide same-day round trips</button>
       <button class="theme-back" id="dl-clear" type="button">Clear</button>
     </div>
     <div class="mv-count" id="dl-count"></div>
@@ -407,7 +414,8 @@
         <option value="weight">Most material</option>
         <option value="order">Biggest orders vs sales</option>
       </select>
-      <button class="btn" id="an-board" type="button" aria-pressed="false">Board companies only</button>
+      <button class="btn on" id="an-board" type="button" aria-pressed="true">Board companies only</button>
+      <button class="btn on" id="an-material" type="button" aria-pressed="true" title="Shows filings that can move a price: results, orders, M&amp;A, fundraises, ratings, management changes, capacity, legal. Click to also show investor-meeting notices and other routine disclosures.">Material filings only</button>
       <button class="btn" id="an-notify" type="button" title="Get a desktop notification when a new NSE filing in your chosen categories comes in, for any listed company">&#128276; Get notified</button>
       <button class="theme-back" id="an-clear" type="button">Clear</button>
     </div>
@@ -602,7 +610,8 @@
         <option value="DOWN">Down only</option>
       </select>
       <select class="gal-select" id="mv-why" aria-label="Why">
-        <option value="">Any reason</option>
+        <option value="">Board names + known reason</option>
+        <option value="any">Any reason (every move)</option>
         <option value="high">High confidence</option>
         <option value="medium">Medium confidence</option>
         <option value="low">Low confidence</option>
@@ -750,6 +759,6 @@
 <script src="/static/clock.js?v=1" defer></script>
 <script src="/static/asme-certified.js?v=5" defer></script>
 <script src="/static/navhist.js?v=1" defer></script>
-<script src="/static/app.js?v=155" defer></script>
+<script src="/static/app.js?v=156" defer></script>
 </body>
 </html>
