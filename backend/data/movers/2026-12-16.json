@@ -1,7 +1,7 @@
 {
  "trade_date": "2026-12-16",
  "threshold_percent": 4.0,
- "generated_at": "2026-12-17T13:19:14+05:30",
+ "generated_at": "2026-12-17T16:52:17+05:30",
  "stats": {
   "scanned": 3450,
   "flagged": 338,
@@ -680,9 +680,17 @@
    "raw_pct_change": 9.13,
    "corporate_action": null,
    "why": {
-    "headline": "No disclosed reason",
-    "confidence": "none",
-    "evidence": []
+    "headline": "Operations (Scanx)",
+    "confidence": "low",
+    "evidence": [
+     {
+      "tier": "news",
+      "kind": "operations",
+      "detail": "CE Info Systems launches Mappls World 3D AI platform for global users",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRlRmNms4Zk1EQ0YzWjFSMFdGcVZMMXUtbUVHcm1IV2xlbDVhNERPSVhWSmJkR1dHdjlGNmFGMEZoVktBM1BaVXBrOTZVYzZyaVdZcFQtZ2NxWjhIbExEU1ItOWdMbWNzV3IxRXpkeU1aQzU1VGx2SWtKUTFKX1BvTWlSTEZzNlV6eWl6SDZVZXE5WlhaZ2RZYWh5VUhJeEFsSWdMZXpTSU5RcElic3V2aFJtb1ZUODNrWHltQnAyRQ?oc=5",
+      "source": "Scanx"
+     }
+    ]
    },
    "news_checked": true
   },
@@ -2382,16 +2390,9 @@
    "raw_pct_change": 4.89,
    "corporate_action": null,
    "why": {
-    "headline": "Operations (Scanx)",
+    "headline": "Order Win (Sahi)",
     "confidence": "low",
     "evidence": [
-     {
-      "tier": "news",
-      "kind": "operations",
-      "detail": "BSE grants in-principle approval for ACS Technologies preferential issue",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPT3p3blVEYlZTemhWMFp5V1J1aVVSQmRRUkxRajdrY0Fyc0pRSGdkcUk3aXI0amh1SEFXR1lia281SWJXaUczSlRBSE4xUXNlM3RYZ0VQckFQeDVKeHM4NEhyY1RCbGFaT3RneFdvSG13Nmpvd2FhbGlHUXE0YVZjalBja1EyU3dtUFh0X29yRW1WTFlOUnl2WHNzcWV3N1VITEJIRGtFZVoxTENUemJOd3lIbVB6c3I1dG83SFNoWQ?oc=5",
-      "source": "Scanx"
-     },
      {
       "tier": "news",
       "kind": "order win",
@@ -3987,17 +3988,9 @@
    "raw_pct_change": -4.2,
    "corporate_action": null,
    "why": {
-    "headline": "Order Win (Scanx)",
-    "confidence": "low",
-    "evidence": [
-     {
-      "tier": "news",
-      "kind": "order win",
-      "detail": "United Drilling Tools secures Rs 2.58 crore order from Titan Tubulars Nigeria",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOaFFtbXpjR0l2WGdGZzBtRm5MXzJhWXlnTVBtX3JlWS05ZnRfYmJXbzhJWk5obHd2YmUyekJNZWhrTUdydWNmcEFmbjloVUtJSzJzNU5lbExRZWM0VmJEQ2tyZmw4NmlBcGwxZU45Wjd0M1RHbk9HQ1NsMU9fMVg0S3J3M1V4NVBEZWZWUFNQT0dhUE1YV3VBNHk3cURCR0ZQXzUzSGx0TnBnbVhkaWhFVENTeHZkZzBZcC1RdGRjLThxZw?oc=5",
-      "source": "Scanx"
-     }
-    ]
+    "headline": "No disclosed reason",
+    "confidence": "none",
+    "evidence": []
    },
    "news_checked": true
   },
@@ -4052,7 +4045,7 @@
    "raw_pct_change": -4.26,
    "corporate_action": null,
    "why": {
-    "headline": "Updates disclosed to the exchange",
+    "headline": "Order Win, reported by Scanx",
     "confidence": "high",
     "evidence": [
      {
@@ -4061,6 +4054,13 @@
       "detail": "Drone Destination Limited has informed the Exchange regarding 'Receipt of Work Order of Rs. 6.38 Crore from Survey, Settlements & Land Records Department, Govt of Andhra Pradesh for Spatial Data Collection as Service for Resurvey in ASR District, Andhra Pradesh using DGPS Instrument'.",
       "url": "https://nsearchives.nseindia.in/corporate/DRONEDESTINATION_15122026154836_APSSLRSurveyWorkOrder.pdf",
       "source": "15 Dec 15:48"
+     },
+     {
+      "tier": "news",
+      "kind": "order win",
+      "detail": "Drone Destination wins Rs 6.38 crore work order from Andhra Pradesh Govt for spatial data collection",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSlV2M0pCQXd1OEpja2I0QWVuWlhMSHNtQm93VTREWTRjbXJYTDludWdNaGo0RGpoSEVCZDQ0SlpxRklkbFBMLVhhMEk4d2I3TTQxTzdMRlhLQTZaVDVPSXJQU0VxS2ZPQkYtcjNkM1k2ZUMzdkZEWmpTUmVzVHRCVWZUTnJTNHRkYVoyYVVSVFl1cHgxRC16aWpyS3V3N3pCVjBmVDRDQkxjNDhfR0U4VW1CX29pOWhiYUZIVnF3NG5Jdw?oc=5",
+      "source": "Scanx"
      }
     ]
    },
@@ -4209,7 +4209,7 @@
    "raw_pct_change": -4.37,
    "corporate_action": null,
    "why": {
-    "headline": "Results, reported by Scanx",
+    "headline": "Results disclosed to the exchange",
     "confidence": "high",
     "evidence": [
      {
@@ -4218,13 +4218,6 @@
       "detail": "The Exchange had sought clarification from Mercury Ev-Tech Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company was required to clarify the following: The response of the",
       "url": "https://nsearchives.nseindia.in/corporate/MERCURYEV_15122026151300_Clarification.pdf",
       "source": "16 Dec 10:59"
-     },
-     {
-      "tier": "news",
-      "kind": "management change",
-      "detail": "Mercury EV-Tech appoints 100 dealers, targets 200 more by March 2027",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVmJMNGkwaVVrcWw5dHdJZTc5cHBPZ0FzU1RGZDMtanRfQVNoc0JWTXN1ZVctVWJZLXc0eVFNaG54WU1DQTdmN3kzdGQ1dldUaHljTTY2MXcxdDhCUU44SU9jWkViNy1lTEF2UmcxMlhNRHZuU21KZGdUU3lrNXRWRDZSN29URlctT21LOVlrWHFnQWk3Mko0MXlydE1ZekZfd1I2U2hiT3ltNTFGRVFIMVZTc1VvT3p1VkdNN2NwSDBXVHc?oc=5",
-      "source": "Scanx"
      }
     ]
    },
@@ -4856,7 +4849,7 @@
    "raw_pct_change": -4.71,
    "corporate_action": null,
    "why": {
-    "headline": "Fundraise disclosed to the exchange",
+    "headline": "Fundraise, reported by CNBC TV18",
     "confidence": "high",
     "evidence": [
      {
@@ -4879,6 +4872,13 @@
       "detail": "Camlin Fine Sciences Limited has informed the Exchange that Securities Issue and Allotment Committee at its meeting held on December 15, 2026, has decided to issue equity shares on rights basis in the ratio of 51 : 290, i.e 51 Equity Shares for every 290 Equity Shares held. Issue Price is Rs. 74 per",
       "url": "https://nsearchives.nseindia.in/corporate/CAMLINFINE_15122026192017_Outcome_of_SIAC_-_15122026_Revised.pdf",
       "source": "15 Dec 19:21"
+     },
+     {
+      "tier": "news",
+      "kind": "fundraise or deal",
+      "detail": "Camlin Fine Sciences announces ₹250 crore rights issue — Check record date, other details",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPa1RlSGNOcEtHTWRTUnhQaXcyWVJiSlRKbTF2Q2ZoRWRfaUdTam1XZXV1VWQxblhhUkRjbXhXRnZ5aWVCYmdUanpvUElQVXhocVZHbWNPRWJwTVNySllHeTR5NFE5elliNWtGMWwwelp1Q09rb0dNcW1XVmg4VGotMnV5MmUyRjlPYXZudVB4VG9hMWpSZEE2OFFLbWM4NWlQM0N2TnZBRkt6dHJTYkVxSjJoTFJ1b25GMDNpTnc4cERyOHZScDkyZjcxQ0dLdEJWNVd6Ym5DRFNjTXRqaG1FR0JWYm5HUdIB6wFBVV95cUxOXzVuRUxQcDk2Uks2WWhjZWtDcnlMSGxvLWM2Qm9kTXNXMjIzS3BPNW90b0djX3pBQmNhMmZwdFhmamZYVHk5NnlfM00tQzVxdUducjhLUXY5SVhXQ0ZHTjRCQmRrWnJvTjViUTBzVnUxUTRWUUdrSmgyYTlWZ0J1RTU5V3hCMkxQTGxHODNHZjZ3Z0ZySHdmTXk1SVpJdUxRaHpTd041TlREQTFta0xhcUVySkRVUG1iTXpabHhuMGRYTkVrMjJqS25fYjdWTWlmcGRaYld5dUNXUlpNWXpPZ1FxQ21XQmtNenZj?oc=5",
+      "source": "CNBC TV18"
      }
     ]
    },
@@ -5941,6 +5941,13 @@
       "detail": "Half Yearly Results, Half yearly Earnings for Tieramet",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9XUzdJSnNqYVZyUGpMeHN0ZFVFLVVvLXlKZWk2VEU3ano0b2lSU3hTZ184c1hxWC1nZW1HUFBubWtLWWVHWkQ5NF9SOHZjLXVYRFNGOXo3QTMzMGtuNG94b2ltZGZxNU05V0hQUDk1elRTQnp4dUltLWVQSGU3Zw?oc=5",
       "source": "Economic Times"
+     },
+     {
+      "tier": "news",
+      "kind": "results",
+      "detail": "Tieramet Q2FY27 Results: Revenue hits record ₹1,000 crore, PAT at ₹30.5 crore",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQb25MS0N3LWNwMzRSNWNEZ09ZQ1BFcmJiTVlhOE9kOTVhczNqZ2lVTURRTGE2RFVZZkhFdmRlTEEyRlFhMzN5Q2xTeVl0QnlpMF9wN1ZXanNUMGpPQ0t2dm5ET1FuOFNmUmltTkY2T2hJV19za093QlRzZUF1T3lGSTg5TUMyVE5BdUpTNG04QlBQc2hoZlNmeWhZaXZkNTE3UmJ0dFBURUhmOVowM0pvVWJOQVQ1S1lOMGs1eU93?oc=5",
+      "source": "Scanx"
      }
     ]
    },
@@ -6091,15 +6098,15 @@
      {
       "tier": "news",
       "kind": "broker action",
-      "detail": "Raymond James initiates HCI Group stock with Outperform, $210 target By Investing.com",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOcTh5a1BwN2VsZFZwdVFTS1ZUS01ucm1nZmFjb1dyYWFHS0JjZEU5WHlMOXhsZDZMS0xLalR1OWh5RWw1UlBmcjNNc0dnWk9lZFRtVmV6RFdFMEhaejBfUkhtVUxoVFRlWlMzT01sLUZmLUc4X3kyV0h3YW9GQUR4ZTRKaVJNWUoxNGctZFVmWDdVWmNCMTVjMGc0RDZTdEZmXzFqdURPRHFxWkxtWE1sZUZGNFcyUElyUW5CRGJaVnlwX2xrcVE?oc=5",
+      "detail": "Raymond James upgrades United Bankshares stock rating to Strong Buy By Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYzRWUUItc2pycnVNNW9WLWlJWGtmV3pWWm1RNnh4TkJfTmh5SW15bVB4c0JnNWxUWjNwZjF2aldLX3F4WkswN1F1M0w1UnhocTl3SG5MNkZiNlFvdjBLS2ZKakNxZGswcmtPVXg5NHE4R1dNQmtuQlNkSlRDdjF0ZXVqTGx5OHdJZ0p1Z3NleV9PTjVRNHpuank3UGhYbjkzYTk3TnM1d1IycE14VGJlN0JSQU1EUUE4VS1VcTczVmxsV2EyVTgw?oc=5",
       "source": "Investing.com"
      },
      {
       "tier": "news",
       "kind": "broker action",
-      "detail": "Raymond James downgrades Four Corners Property Trust stock on lower growth outlook",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQcWRVa09lQ2diYllrV3lrOGZxbVIyQ0stT1JNUkNJX0dadFpTX19panA1SEhIZ1pQRnRuM0R4NWRvSHlQQ2NMdXJoRDZnemo0NHB0VXNTVG1QVG9UVUJqMHY0cEtYSngtX3YyNGs5UGgxYTRTMzctWjltYXlKZlRycWNLSTZNZVdEUHdyM2VkQXBXNnBJMm5SSUljUEY4dnpKd1Q1RVZqMTVHT0FZcVBVY3dQblIyamtFYW9iM0JocmpNNXR6UFYxOGQ5aFlhY2EtLXY3al9KVGQyUTA?oc=5",
+      "detail": "Raymond James initiates HCI Group stock with Outperform, $210 target By Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOcTh5a1BwN2VsZFZwdVFTS1ZUS01ucm1nZmFjb1dyYWFHS0JjZEU5WHlMOXhsZDZMS0xLalR1OWh5RWw1UlBmcjNNc0dnWk9lZFRtVmV6RFdFMEhaejBfUkhtVUxoVFRlWlMzT01sLUZmLUc4X3kyV0h3YW9GQUR4ZTRKaVJNWUoxNGctZFVmWDdVWmNCMTVjMGc0RDZTdEZmXzFqdURPRHFxWkxtWE1sZUZGNFcyUElyUW5CRGJaVnlwX2xrcVE?oc=5",
       "source": "Investing.com"
      }
     ]
