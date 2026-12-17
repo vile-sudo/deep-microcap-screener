@@ -1,28 +1,53 @@
 {
- "updated": "2026-12-16T15:55+05:30",
+ "updated": "2026-12-17T07:36+05:30",
  "figures": [
   {
-   "label": "Brent crude (Feb futures)",
-   "value": "$83.17/bbl",
-   "as_of": "2026-12-15",
-   "note": "-1.9% on the day, from $84.78",
+   "label": "Brent crude",
+   "value": "about $86/bbl",
+   "as_of": "2026-12-16",
+   "note": "up about 3.5% on the day, after $83.17 settlement on 15 Dec",
    "source": {
-    "publisher": "The Private Banker",
-    "url": "https://leprivatebanker.com/2026/12/15/oil-settles-at-four-month-lows-as-glut-expectations-for-2027-outweigh-hormuz-tanker-incidents/"
+    "publisher": "investingLive",
+    "url": "https://investinglive.com/commodities/oil-settles-circa-3-higher-as-tanker-attacks-and-a-us-stock-draw-trump-surplus-fears"
    }
   },
   {
-   "label": "WTI crude (Jan futures)",
-   "value": "$76.08/bbl",
-   "as_of": "2026-12-15",
-   "note": "-1.9% on the day, from $77.52",
+   "label": "WTI crude",
+   "value": "about $78/bbl",
+   "as_of": "2026-12-16",
+   "note": "up about 3% on the day",
    "source": {
-    "publisher": "The Private Banker",
-    "url": "https://leprivatebanker.com/2026/12/15/oil-settles-at-four-month-lows-as-glut-expectations-for-2027-outweigh-hormuz-tanker-incidents/"
+    "publisher": "investingLive",
+    "url": "https://investinglive.com/commodities/oil-settles-circa-3-higher-as-tanker-attacks-and-a-us-stock-draw-trump-surplus-fears"
    }
   }
  ],
  "items": [
+  {
+   "date": "2026-12-16",
+   "title": "Brent rebounds about 3.5% to around $86 on Hormuz tanker fires and an unexpected US stock draw",
+   "text": "Brent rose about 3.5% (about $3) to around $86 a barrel on 16 December and WTI about 3% to around $78, after Iran's Revolutionary Guards claimed four tankers were on fire in the Strait of Hormuz (not independently verified). US crude stocks fell by about 2 million barrels in the week to 11 December against an expected rise of just under 1 million. Gains were limited by the IEA's forecast of a surplus of about 2.5 million barrels per day next year and weak Asian demand, with India's crude imports down about 15% in November, per the report. The rebound from Tuesday's $83.17 four-month low helps upstream realisations for ONGC and Oil India, though the surplus view caps it.",
+   "tone": "watch",
+   "companies": [
+    "ONGC",
+    "OIL"
+   ],
+   "sources": [
+    {
+     "publisher": "investingLive",
+     "title": "Oil settles circa 3% higher as tanker attacks and a US stock draw trump surplus fears",
+     "url": "https://investinglive.com/commodities/oil-settles-circa-3-higher-as-tanker-attacks-and-a-us-stock-draw-trump-surplus-fears",
+     "date": "2026-12-16"
+    },
+    {
+     "publisher": "Asianet Newsable",
+     "title": "Midweek Oil Wrap: Brent Tumbles Below $85 On Supply Concerns, US Strategic Petroleum Reserve Hits 44-Year Low",
+     "url": "https://newsable.asianetnews.com/markets/midweek-oil-wrap-brent-tumbles-below-85-on-supply-concerns-us-strategic-petroleum-reserve-hits-44-year-low-analyst-price-targets-on-top-companies-articleshow-pezd1oi",
+     "date": "2026-12-17"
+    }
+   ],
+   "added": "2026-12-17"
+  },
   {
    "date": "2026-12-15",
    "title": "Brent settles at $83.17, a four-month low, as 2027 surplus view outweighs Hormuz incidents",
@@ -978,35 +1003,6 @@
     }
    ],
    "added": "2026-11-03"
-  },
-  {
-   "date": "2026-11-01",
-   "title": "OPEC+ core-7 hold December output targets at September levels; full 21-member meeting on 29 Nov",
-   "text": "Seven core OPEC+ members kept December required production at September levels, about 31 million bpd combined (Saudi Arabia 10.478 mb/d, Russia 9.949 mb/d). Most Gulf members are pumping below target because of the Iran war, so the hold adds no supply. All 21 members meet on 29 November to set 2027 quotas after a capacity review due by mid-November; Rystad's Jorge Leon called the 2027 call 'extremely difficult', and forecasters warn of a 2027 surplus if Gulf flows normalise. For India, Brent staying elevated supports ONGC, Oil India and Vedanta realisations but raises the import bill and downstream cost pressure.",
-   "tone": "watch",
-   "companies": [
-    "ONGC",
-    "OIL",
-    "VOGL",
-    "IOC",
-    "BPCL",
-    "HINDPETRO"
-   ],
-   "sources": [
-    {
-     "publisher": "The National",
-     "title": "Opec+ holds December oil output targets steady as Iran war disrupts supply",
-     "url": "https://www.thenationalnews.com/business/energy/2026/11/01/opec-holds-december-oil-output-targets-steady-as-iran-war-disrupts-supply/",
-     "date": "2026-11-01"
-    },
-    {
-     "publisher": "CNBC",
-     "title": "OPEC+ keeps December oil output targets steady ahead of tougher call for 2027",
-     "url": "https://cnbc.com/2026/10/31/opec-oil-output-targets-december.html",
-     "date": "2026-10-31"
-    }
-   ],
-   "added": "2026-11-02"
   }
  ]
 }
