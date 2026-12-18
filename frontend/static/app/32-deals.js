@@ -1,0 +1,558 @@
+/* ==================================================================
+   Bulk & Block Deals — NSE's own report, rebuilt by scripts/run_deals.py
+   into backend/data/deals/latest.json (a rolling 120-day history this
+   dashboard accumulates itself, since NSE's own CSV only ever serves the
+   latest session). Fetched once; every filter runs client-side, same
+   shape as News Channel below. */
+const DL={data:null, built:false, boardOnly:false, pendingQuery:null, pendingTab:null, clean:true, rows:null, churn:0, dups:0};
+/* Most of NSE's bulk-deal report is not a position being taken: a trading firm buys and sells the same
+   stock on the same day and ends close to flat, and a deal done as a block is listed again as a bulk
+   deal. dlPrepare marks the first kind (_rt: both sides on one day, net under a quarter of what was
+   traded) and folds the second into one row (kind 'both'), once per load. The page opens with the
+   round trips hidden; "Hide same-day round trips" turns that off, and nothing is ever dropped. */
+function dlPrepare(){
+  const net=new Map(), seen=new Map(), rows=[];
+  DL.data.deals.forEach(d=>{
+    const k=d.date+'|'+d.symbol+'|'+(d.client||''); let g=net.get(k); if(!g) net.set(k,g={BUY:0,SELL:0});
+    if(d.side==='BUY'||d.side==='SELL') g[d.side]+=d.quantity||0;
+  });
+  DL.churn=0; DL.dups=0;
+  DL.data.deals.forEach(d=>{
+    const k=d.date+'|'+d.symbol+'|'+(d.client||''), g=net.get(k);
+    const dk=k+'|'+d.side+'|'+d.quantity+'|'+d.price, first=seen.get(dk);
+    if(first){ if(first.kind!==d.kind) first.kind='both'; DL.dups++; return; }
+    const r=Object.assign({}, d, {_rt: g.BUY>0 && g.SELL>0 && Math.abs(g.BUY-g.SELL) < 0.25*(g.BUY+g.SELL)});
+    if(r._rt) DL.churn++;
+    seen.set(dk,r); rows.push(r);
+  });
+  DL.rows=rows;
+}
+/* jump straight to Bulk & Block Deals pre-filtered to one symbol -- used by the Alerts bell's deal-cluster
+   rows ("Deals" button), so reading the cluster and seeing every underlying disclosed trade is one click */
+function openDealsFor(symbol){
+  DL.pendingQuery=symbol;
+  setView('deals');
+}
+
+let DL_TABS_WIRED=false;
+function dlWireTabs(){
+  if(DL_TABS_WIRED) return; DL_TABS_WIRED=true;
+  document.querySelectorAll('.dl-tab').forEach(t=>t.onclick=()=>{
+    document.querySelectorAll('.dl-tab').forEach(x=>{ x.classList.toggle('on',x===t); x.setAttribute('aria-selected',String(x===t)); });
+    const tab=t.dataset.dltab;
+    DL.tab=tab; if(VIEW==='deals') syncURL();
+    document.getElementById('dltab-deals').hidden = tab!=='deals';
+    document.getElementById('dltab-ann').hidden = tab!=='ann';
+    document.getElementById('dltab-ins').hidden = tab!=='ins';
+    if(tab==='ann') openAnnouncements();
+    else if(tab==='ins') openInsiderTrades();
+    else if(DL.data) document.getElementById('dl-asof').textContent =
+      `${mvDay(DL.data.from_date)} – ${mvDay(DL.data.to_date)} · ${fmtI(DL.data.count)} deals · ${fmtI(DL.data.board_count)} on the board`;
+  });
+}
+
+async function openDeals(){
+  dlWireTabs();
+  if(DL.pendingTab){ const t=document.querySelector(`[data-dltab='${DL.pendingTab}']`); DL.pendingTab=null; if(t){ t.click(); } }
+  const body=document.getElementById('dl-body');
+  if(!DL.data){
+    body.innerHTML='<p class="view-hint">Loading…</p>';
+    let j; try{ j=await fetchJSON('/api/deals'); }catch(e){ j=null; }
+    if(!j || !j.deals || !j.deals.length){ body.innerHTML='<p class="view-hint">No deals scan has run yet. It runs automatically every night.</p>'; return; }
+    DL.data=j; dlPrepare();
+  }
+  if(!DL.built) dlBuildControls();
+  document.getElementById('dl-asof').textContent =
+    `${mvDay(DL.data.from_date)} – ${mvDay(DL.data.to_date)} · ${fmtI(DL.data.count)} deals · ${fmtI(DL.data.board_count)} on the board`;
+  if(DL.pendingQuery!=null){
+    document.getElementById('dl-q').value=DL.pendingQuery;
+    DL.pendingQuery=null;
+  }
+  dlRenderTable();
+}
+
+function dlBuildControls(){
+  DL.built=true; dhInject('deals');
+  const dates=[...new Set(DL.data.deals.map(d=>d.date))].sort().reverse();
+  const dateSel=document.getElementById('dl-date');
+  dateSel.innerHTML='<option value="">Every day on record</option>'+
+    dates.map(d=>`<option value="${d}">${esc(mvDay(d))}${d===dates[0]?' (latest)':''}</option>`).join('');
+  dateSel.onchange=dlRenderTable;
+  let t=0;
+  document.getElementById('dl-q').oninput=()=>{ clearTimeout(t); t=setTimeout(dlRenderTable,120); };
+  ['dl-kind','dl-side','dl-sort'].forEach(id=>document.getElementById(id).onchange=dlRenderTable);
+  const boardBtn=document.getElementById('dl-board');
+  boardBtn.onclick=()=>{ DL.boardOnly=!DL.boardOnly; boardBtn.classList.toggle('on',DL.boardOnly);
+    boardBtn.setAttribute('aria-pressed',String(DL.boardOnly)); dlRenderTable(); };
+  const cleanBtn=document.getElementById('dl-clean');
+  cleanBtn.onclick=()=>{ DL.clean=!DL.clean; cleanBtn.classList.toggle('on',DL.clean);
+    cleanBtn.setAttribute('aria-pressed',String(DL.clean)); dlRenderTable(); };
+  document.getElementById('dl-clear').onclick=()=>{
+    const per=document.getElementById('dl-period'); if(per && per.value){ per.value=''; per.onchange(); }
+    document.getElementById('dl-q').value=''; document.getElementById('dl-date').value='';
+    document.getElementById('dl-kind').value=''; document.getElementById('dl-side').value='';
+    document.getElementById('dl-sort').value='value';
+    DL.boardOnly=false; boardBtn.classList.remove('on'); boardBtn.setAttribute('aria-pressed','false');
+    DL.clean=true; cleanBtn.classList.add('on'); cleanBtn.setAttribute('aria-pressed','true');
+    dlRenderTable();
+  };
+}
+
+function dlRows(){
+  if(!DL.data) return [];
+  const q=(document.getElementById('dl-q')||{}).value?.trim().toLowerCase()||'';
+  const dateF=(document.getElementById('dl-date')||{}).value||'';
+  const kind=(document.getElementById('dl-kind')||{}).value||'';
+  const side=(document.getElementById('dl-side')||{}).value||'';
+  const sort=(document.getElementById('dl-sort')||{}).value||'value';
+  let rows=(DL.rows||DL.data.deals).filter(d=>{
+    if(DL.clean && d._rt) return false;
+    if(dateF && d.date!==dateF) return false;
+    if(kind && d.kind!==kind && d.kind!=='both') return false;
+    if(side && d.side!==side) return false;
+    if(DL.boardOnly && !d.board_code) return false;
+    if(q && !(d.symbol.toLowerCase()+' '+(d.name||'').toLowerCase()+' '+(d.client||'').toLowerCase()).includes(q)) return false;
+    return true;
+  });
+  rows=rows.slice().sort(sort==='date' ? (a,b)=>b.date.localeCompare(a.date)||b.value_cr-a.value_cr : (a,b)=>b.value_cr-a.value_cr);
+  return rows;
+}
+
+function dlRenderTable(){
+  const body=document.getElementById('dl-body'); if(!body) return;
+  const cleanBtn=document.getElementById('dl-clean');
+  if(dhActive('deals')) return dhRender('deals',true);
+  const rows=dlRows(), all=(DL.rows||DL.data.deals).length;
+  document.getElementById('dl-count').textContent=`${fmtI(rows.length)} of ${fmtI(all)}`+
+    (DL.clean && DL.churn ? ` · ${fmtI(DL.churn)} same-day round trips hidden` : '');
+  body.innerHTML = rows.length ? `<div class="mv-tablewrap"><table class="mv-table"><thead><tr>
+      <th>Date</th><th>Company</th><th>Type</th><th>Client</th><th>Side</th><th class="n">Quantity</th><th class="n">Price</th><th class="n">Value ₹cr</th>
+    </tr></thead><tbody>${rows.map(dlRowHtml).join('')}</tbody></table></div>`
+    : `<p class="view-hint">No deal matches — clear the search or pick another filter.</p>`;
+}
+
+function dlRowHtml(d){
+  return `<tr>
+    <td>${esc(mvDay(d.date))}</td>
+    <td><b class="mv-tick">${esc(d.symbol)}</b><span class="mv-name">${esc(d.name||d.symbol)}</span>${d.board_code?`<a href="#" class="mv-onboard" data-co="${ea(d.board_code)}" title="Open this company's page">On the board ›</a>`:''}</td>
+    <td><span class="mv-badge ${d.kind==='bulk'?'mv-high':'mv-med'}">${d.kind==='both'?'Bulk + Block':d.kind==='block'?'Block':'Bulk'}</span></td>
+    <td>${esc(d.client||'—')}</td>
+    <td><span class="${d.side==='BUY'?'up':d.side==='SELL'?'dn':''}">${esc(d.side||'—')}</span></td>
+    <td class="n">${fmtI(d.quantity)}</td>
+    <td class="n">${bpInr(d.price,2)}</td>
+    <td class="n">${fmt(d.value_cr,2)}</td>
+  </tr>`;
+}
+
+
+/* ==================================================================
+   Deals page history: any period in the last ~3 years, for all three tabs. "Recent" is the nightly feed
+   loaded whole and filtered in the browser (as before); any other period asks the server, which keeps
+   every deal, non-routine announcement and insider trade since 2023 (app/disclosures_archive.py) and
+   returns them a page at a time with the same filters applied. */
+const DH_TABS={
+  deals:{render:()=>dlRenderTable(), p:'dl', kind:'deals', st:()=>DL, sortOk:['value','date'], row:d=>dlRowHtml(d),
+    head:'<th>Date</th><th>Company</th><th>Type</th><th>Client</th><th>Side</th><th class="n">Quantity</th><th class="n">Price</th><th class="n">Value ₹cr</th>',
+    params:()=>({type:dhVal('dl-kind'), side:dhVal('dl-side'), sort:dhVal('dl-sort')||'value', clean:DL.clean?'1':''}), noun:'deals',
+    hid:'same-day round trips hidden'},
+  ann:{render:()=>anRenderTable(), p:'an', kind:'ann', st:()=>AN, row:a=>anRowHtml(a),
+    head:'<th>Filed</th><th>Company</th><th>Category</th><th>Summary</th>',
+    params:()=>({cat:dhVal('an-kind'), sort:dhVal('an-sort')==='weight'?'weight':'date', material:AN.material?'1':''}), noun:'announcements',
+    hid:'routine filings hidden'},
+  ins:{render:()=>inRenderTable(), p:'in', kind:'ins', st:()=>IN, row:t=>inRowHtml(t),
+    head:'<th>Date</th><th>Company</th><th>Person</th><th>Category</th><th>Type</th><th class="n">Quantity</th><th class="n">Value ₹cr</th><th class="n">Holding</th>',
+    params:()=>({type:dhVal('in-type'), cat:dhVal('in-cat'), sort:dhVal('in-sort')||'date'}), noun:'insider trades'},
+};
+const DH={};   /* per tab: {rows, total, offset, seq, loading} */
+const dhVal=id=>((document.getElementById(id)||{}).value||'').trim();
+const dhIso=d=>d.toLocaleDateString('en-CA',{timeZone:'Asia/Kolkata'});
+const DH_FIRST_YEAR=2023;
+/* the Period box and its From/To dates, put in front of a tab's day picker */
+function dhInject(tab){
+  const c=DH_TABS[tab], P=c.p, day=document.getElementById(P+'-date');
+  if(!day || document.getElementById(P+'-period')) return;
+  const yNow=new Date().getFullYear(), years=[]; for(let y=yNow;y>=DH_FIRST_YEAR;y--) years.push(y);
+  const wrap=document.createElement('span'); wrap.className='dh-period';
+  wrap.innerHTML=`<select class="gal-select" id="${P}-period" aria-label="Period" title="Pick a period in the last 3 years, a calendar year, or your own dates">
+      <option value="">Recent (nightly feed)</option><option value="3m">Last 3 months</option><option value="6m">Last 6 months</option>
+      <option value="1y">Last 1 year</option><option value="3y">Last 3 years</option>
+      <optgroup label="Calendar year">${years.map(y=>`<option value="y${y}">${y}</option>`).join('')}</optgroup>
+      <option value="custom">Custom dates…</option></select>
+    <span class="dh-custom" id="${P}-custom" hidden><input type="date" class="gal-select" id="${P}-from" aria-label="From">
+      <span class="dh-to">to</span><input type="date" class="gal-select" id="${P}-to" aria-label="To"></span>`;
+  day.parentNode.insertBefore(wrap, day);
+  const per=document.getElementById(P+'-period'), cu=document.getElementById(P+'-custom');
+  const today=dhIso(new Date()), min=`${DH_FIRST_YEAR}-01-01`;
+  ['from','to'].forEach(k=>{ const el=document.getElementById(`${P}-${k}`); el.min=min; el.max=today; el.onchange=()=>dhRender(tab,true); });
+  per.onchange=()=>{
+    const v=per.value; cu.hidden=v!=='custom'; day.hidden=!!v;
+    if(v==='custom'){ const f=document.getElementById(P+'-from'), t=document.getElementById(P+'-to');
+      if(!t.value) t.value=today; if(!f.value){ const d=new Date(); d.setMonth(d.getMonth()-1); f.value=dhIso(d); } }
+    if(!v){ DH[tab]=null; dhRestoreOpts(tab); c.render(); } else dhRender(tab,true);
+  };
+}
+/* the period in view as [from, to], or null for "Recent" */
+function dhRange(tab){
+  const P=DH_TABS[tab].p, v=dhVal(P+'-period'); if(!v) return null;
+  const t=new Date(), to=dhIso(t), back=n=>{ const d=new Date(); d.setDate(d.getDate()-n); return dhIso(d); };
+  if(v==='3m') return [back(91),to]; if(v==='6m') return [back(182),to]; if(v==='1y') return [back(365),to]; if(v==='3y') return [back(1096),to];
+  if(v[0]==='y') return [`${v.slice(1)}-01-01`, `${v.slice(1)}-12-31`<to?`${v.slice(1)}-12-31`:to];
+  const f=dhVal(P+'-from'), e=dhVal(P+'-to');
+  if(!f||!e) return null;
+  return f<=e?[f,e]:[e,f];
+}
+const dhActive=tab=>!!dhVal(DH_TABS[tab].p+'-period');
+/* insider types and categories differ in the older NSE report: offer the history's own while a period is on */
+function dhSetOpts(tab, j){
+  if(tab!=='ins' || !j.types) return;
+  [['in-type',j.types,'Every transaction type'],['in-cat',j.categories,'Every category']].forEach(([id,list,all])=>{
+    const el=document.getElementById(id); if(!el || el.dataset.dh) return;
+    el.dataset.recent=el.innerHTML; el.dataset.dh='1'; const cur=el.value;
+    el.innerHTML=`<option value="">${all}</option>`+list.map(x=>`<option value="${esc(x)}">${esc(x)}</option>`).join('');
+    el.value=list.includes(cur)?cur:'';
+  });
+}
+function dhRestoreOpts(tab){
+  if(tab!=='ins') return;
+  ['in-type','in-cat'].forEach(id=>{ const el=document.getElementById(id); if(el && el.dataset.dh){ el.innerHTML=el.dataset.recent; delete el.dataset.dh; el.value=''; } });
+}
+async function dhRender(tab, reset){
+  const c=DH_TABS[tab], P=c.p, body=document.getElementById(P+'-body'), cnt=document.getElementById(P+'-count');
+  const r=dhRange(tab);
+  if(!r){ body.innerHTML='<p class="view-hint">Pick both dates.</p>'; cnt.textContent=''; return; }
+  const st=DH[tab] && !reset ? DH[tab] : (DH[tab]={rows:[], total:0, offset:0, seq:0});
+  const seq=++st.seq;
+  if(reset){ st.rows=[]; st.offset=0; body.innerHTML='<p class="view-hint">Searching the history…</p>'; }
+  const prm=new URLSearchParams({from:r[0], to:r[1], q:dhVal(P+'-q'), board:c.st().boardOnly?'1':'0', offset:String(st.offset), limit:'200'});
+  Object.entries(c.params()).forEach(([k,v])=>{ if(v) prm.set(k,v); });
+  let j; try{ j=await fetchJSON(`/api/disclosures/${c.kind}?${prm}`); }catch(e){ j=null; }
+  if(seq!==st.seq) return;   /* a newer request replaced this one */
+  if(!j){ body.innerHTML='<p class="view-hint">The history could not be loaded just now — try again in a moment.</p>'; return; }
+  if(!j.available){ body.innerHTML='<p class="view-hint">The history is being set up on the server — try again in a minute.</p>'; return; }
+  dhSetOpts(tab, j);
+  st.rows=st.rows.concat(j.rows); st.total=j.total; st.offset=st.rows.length;
+  cnt.textContent=`${fmtI(st.total)} ${c.noun} · ${mvDay(r[0])} – ${mvDay(r[1])}${st.rows.length<st.total?` · showing ${fmtI(st.rows.length)}`:''}${j.hidden?` · ${fmtI(j.hidden)} ${c.hid}`:''}`;
+  document.getElementById('dl-asof').textContent=j.first?`History on file: ${mvDay(j.first)} – ${mvDay(j.last)}`:'';
+  body.innerHTML = st.rows.length ? `<div class="mv-tablewrap"><table class="mv-table"><thead><tr>${c.head}</tr></thead><tbody>${st.rows.map(c.row).join('')}</tbody></table></div>
+      ${st.rows.length<st.total?`<div class="dh-more"><button type="button" class="btn" id="${P}-more">Load ${fmtI(Math.min(200,st.total-st.rows.length))} more</button><span class="cp-sub">${fmtI(st.total-st.rows.length)} more in this period</span></div>`:''}`
+    : `<p class="view-hint">Nothing matches in this period — widen the dates or clear a filter.</p>`;
+  const more=document.getElementById(P+'-more'); if(more) more.onclick=()=>{ more.disabled=true; more.textContent='Loading…'; dhRender(tab,false); };
+}
+
+/* Announcements sub-tab of the same section -- NSE's corporate filings,
+   already classified server-side (app/movers/announcements.py) into how
+   likely each one is to matter; scripts/run_announcements.py drops the
+   flat "routine filing" bucket before it ever reaches this JSON, but
+   "investor meeting" and "other disclosure" still come through, so the
+   category filter here is real signal, not decoration. */
+/* The page opens on what is worth reading: board companies, and filings that can move a price (weight 3+:
+   results, orders, M&A, fundraises, ratings, management, capacity, legal). Investor-meeting notices and
+   "other disclosure" are two thirds of the feed; they stay one click away under "Material filings only",
+   and picking either category by name always shows it. */
+const AN={data:null, built:false, boardOnly:true, material:true};
+
+async function openAnnouncements(){
+  const body=document.getElementById('an-body');
+  if(!AN.data){
+    body.innerHTML='<p class="view-hint">Loading…</p>';
+    let j; try{ j=await fetchJSON('/api/announcements'); }catch(e){ j=null; }
+    if(!j || !j.announcements || !j.announcements.length){ body.innerHTML='<p class="view-hint">No announcements scan has run yet. It runs automatically every night.</p>'; return; }
+    AN.data=j;
+  }
+  if(!AN.built) anBuildControls();
+  document.getElementById('dl-asof').textContent =
+    `${mvDay(AN.data.from_date)} – ${mvDay(AN.data.to_date)} · ${fmtI(AN.data.count)} announcements · ${fmtI(AN.data.board_count)} on the board`;
+  anRenderTable();
+}
+
+function anBuildControls(){
+  AN.built=true; dhInject('ann');
+  const dates=[...new Set(AN.data.announcements.map(a=>a.date))].sort().reverse();
+  const dateSel=document.getElementById('an-date');
+  dateSel.innerHTML='<option value="">Every day on record</option>'+
+    dates.map(d=>`<option value="${d}">${esc(mvDay(d))}${d===dates[0]?' (latest)':''}</option>`).join('');
+  dateSel.onchange=anRenderTable;
+  let t=0;
+  document.getElementById('an-q').oninput=()=>{ clearTimeout(t); t=setTimeout(anRenderTable,120); };
+  ['an-kind','an-sort'].forEach(id=>document.getElementById(id).onchange=anRenderTable);
+  const boardBtn=document.getElementById('an-board');
+  boardBtn.onclick=()=>{ AN.boardOnly=!AN.boardOnly; boardBtn.classList.toggle('on',AN.boardOnly);
+    boardBtn.setAttribute('aria-pressed',String(AN.boardOnly)); anRenderTable(); };
+  const matBtn=document.getElementById('an-material');
+  matBtn.onclick=()=>{ AN.material=!AN.material; matBtn.classList.toggle('on',AN.material);
+    matBtn.setAttribute('aria-pressed',String(AN.material)); anRenderTable(); };
+  document.getElementById('an-clear').onclick=()=>{
+    const per=document.getElementById('an-period'); if(per && per.value){ per.value=''; per.onchange(); }
+    document.getElementById('an-q').value=''; document.getElementById('an-date').value='';
+    document.getElementById('an-kind').value=''; document.getElementById('an-sort').value='date';
+    AN.boardOnly=true; boardBtn.classList.add('on'); boardBtn.setAttribute('aria-pressed','true');
+    AN.material=true; matBtn.classList.add('on'); matBtn.setAttribute('aria-pressed','true');
+    anRenderTable();
+  };
+  document.getElementById('an-notify').onclick=anNotifyOpen;
+  anNotifyBtn();
+}
+
+/* "Get notified": a desktop push whenever NSE publishes a filing in one of the chosen categories, for
+   any listed company -- app/filing_alerts.py checks every 3 minutes in market hours, every 30 otherwise.
+   Choices live in the account's prefs (ann_notify) and save as each box is ticked. */
+const AN_NT={cats:null};
+function anNotifyBtn(){
+  const b=document.getElementById('an-notify'); if(!b) return;
+  const n=((ACCT.prefs||{}).ann_notify||[]).length;
+  b.innerHTML=`&#128276; Get notified${n?` <span class="tc">${n}</span>`:''}`;
+  b.classList.toggle('on', n>0);
+}
+async function anNotifyOpen(){
+  if(!ME){ smallModal('<h3>Get notified</h3><p class="view-hint">Sign in to choose filing categories to be notified about.</p>'); return; }
+  openModal('<p class="view-hint">Loading…</p>');
+  try{ if(!AN_NT.cats) AN_NT.cats=(await api('/api/announcements/categories')).categories||[]; }catch(e){ AN_NT.cats=[]; }
+  await wpCheckStatus();
+  if(WP.subscribed && WP.serverKey) anNotifyLinkBrowser();
+  anNotifyRender();
+}
+/* This browser may have been subscribed for Alerts before signing in: tie it to the account so the
+   filing alerts (addressed by user) reach it. Upsert only; it changes no broadcast setting. */
+async function anNotifyLinkBrowser(){
+  try{
+    const reg=await navigator.serviceWorker.getRegistration('/static/sw.js');
+    const sub=reg && await reg.pushManager.getSubscription();
+    if(sub) await fetch('/api/webpush/subscribe',{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json'},
+      body:JSON.stringify({subscription:sub.toJSON(), board:'filings'})});
+  }catch(e){}
+}
+function anNotifyPushRow(){
+  if(!WP.supported) return '<p class="an-nt-push warn">This browser can\'t show desktop notifications.</p>';
+  if(!WP.serverKey) return '<p class="an-nt-push warn">Desktop notifications aren\'t set up on this server yet.</p>';
+  if(WP.subscribed) return '<p class="an-nt-push ok">&#10003; Desktop notifications are on in this browser.</p>';
+  return `<p class="an-nt-push"><button class="btn" id="an-nt-enable" type="button"${WP.busy?' disabled':''}>Turn on desktop notifications</button>
+    <span class="al-note-inline">needed once in each browser you want alerts in</span></p>`;
+}
+function anNotifyRender(){
+  const sel=new Set((ACCT.prefs||{}).ann_notify||[]);
+  mbody.innerHTML=`<div class="an-nt">
+    <h3>Get notified</h3>
+    <p class="an-nt-sub">Pick the NSE filing categories you want a desktop notification for, for every listed company. New filings are checked every 3 minutes in market hours and every 30 minutes otherwise. Each choice saves as you tick it.</p>
+    <div id="an-nt-push">${anNotifyPushRow()}</div>
+    <div class="an-nt-bar"><input type="search" id="an-nt-q" placeholder="Search categories…" autocomplete="off">
+      <span class="an-nt-n" id="an-nt-n">${sel.size} selected</span>
+      <button class="theme-back" id="an-nt-none" type="button"${sel.size?'':' hidden'}>Clear all</button></div>
+    <div class="an-nt-list">${(AN_NT.cats||[]).map(c=>`<label class="an-nt-row" data-q="${esc(c.category.toLowerCase())}">
+        <input type="checkbox" data-cat="${esc(c.category)}"${sel.has(c.category)?' checked':''}>
+        <span>${esc(c.category)}</span><small title="Filings seen recently in this category">${fmtI(c.count)}</small></label>`).join('')
+      || '<p class="view-hint">No categories yet — they appear as the first filings are seen.</p>'}</div>
+    <p class="an-nt-msg" id="an-nt-msg"></p>
+  </div>`;
+  document.getElementById('an-nt-q').oninput=e=>{
+    const q=e.target.value.trim().toLowerCase();
+    mbody.querySelectorAll('.an-nt-row').forEach(r=>{ r.hidden=!!q && !r.dataset.q.includes(q); });
+  };
+  mbody.querySelectorAll('.an-nt-row input').forEach(cb=>cb.onchange=()=>{
+    const now=new Set((ACCT.prefs||{}).ann_notify||[]);
+    cb.checked ? now.add(cb.dataset.cat) : now.delete(cb.dataset.cat);
+    anNotifySave([...now]);
+  });
+  document.getElementById('an-nt-none').onclick=()=>{
+    mbody.querySelectorAll('.an-nt-row input:checked').forEach(cb=>{ cb.checked=false; });
+    anNotifySave([]);
+  };
+  anNotifyWireEnable();
+}
+function anNotifyWireEnable(){
+  const b=document.getElementById('an-nt-enable'); if(!b) return;
+  b.onclick=async()=>{
+    WP.busy=true; b.disabled=true; b.textContent='Turning on…';
+    try{ await wpSubscribe('filings'); WP.subscribed=true; }
+    catch(e){ const m=document.getElementById('an-nt-msg'); if(m) m.textContent=e.message||'Could not turn on notifications.'; }
+    WP.busy=false;
+    document.getElementById('an-nt-push').innerHTML=anNotifyPushRow();
+    anNotifyWireEnable();
+  };
+}
+async function anNotifySave(list){
+  ACCT.prefs.ann_notify=list;
+  const n=document.getElementById('an-nt-n'), none=document.getElementById('an-nt-none'), msg=document.getElementById('an-nt-msg');
+  if(n) n.textContent=`${list.length} selected`;
+  if(none) none.hidden=!list.length;
+  anNotifyBtn();
+  try{
+    const j=await api('/api/me/settings','PATCH',{prefs:{ann_notify:list}});
+    ACCT.prefs.ann_notify=(j.prefs||{}).ann_notify||list;
+    if(msg) msg.textContent=list.length && !WP.subscribed ? 'Saved. Turn on desktop notifications above to receive them in this browser.' : 'Saved.';
+  }catch(e){ if(msg) msg.textContent='Could not save — '+e.message; }
+}
+
+function anRows(){
+  if(!AN.data) return [];
+  const q=(document.getElementById('an-q')||{}).value?.trim().toLowerCase()||'';
+  const dateF=(document.getElementById('an-date')||{}).value||'';
+  const kind=(document.getElementById('an-kind')||{}).value||'';
+  const sort=(document.getElementById('an-sort')||{}).value||'date';
+  let rows=AN.data.announcements.filter(a=>{
+    if(dateF && a.date!==dateF) return false;
+    if(kind && a.kind!==kind) return false;
+    if(AN.material && !kind && a.weight<3) return false;
+    if(AN.boardOnly && !a.board_code) return false;
+    if(q && !(a.symbol.toLowerCase()+' '+(a.name||'').toLowerCase()+' '+(a.summary||'').toLowerCase()).includes(q)) return false;
+    return true;
+  });
+  const byDate=(a,b)=>b.filed_at.localeCompare(a.filed_at);
+  rows=rows.slice().sort(sort==='weight' ? (a,b)=>b.weight-a.weight||byDate(a,b)
+    : sort==='order' ? (a,b)=>(anOrderYr(b)??-1)-(anOrderYr(a)??-1)||byDate(a,b)
+    : byDate);
+  return rows;
+}
+
+function anRenderTable(){
+  const body=document.getElementById('an-body'); if(!body) return;
+  const matBtn=document.getElementById('an-material');
+  if(dhActive('ann')) return dhRender('ann',true);
+  const rows=anRows();
+  document.getElementById('an-count').textContent=`${fmtI(rows.length)} of ${fmtI(AN.data.announcements.length)}`;
+  body.innerHTML = rows.length ? `<div class="mv-tablewrap"><table class="mv-table"><thead><tr>
+      <th>Filed</th><th>Company</th><th>Category</th><th>Summary</th>
+    </tr></thead><tbody>${rows.map(anRowHtml).join('')}</tbody></table></div>`
+    : `<p class="view-hint">No announcement matches — clear the search or pick another filter.</p>`;
+}
+
+/* Order size vs last full-year sales. A 24-month check (Jul 2024-Jun 2026) found size decides how hard
+   the stock moves on the filing day, not what it does after -- so this explains a move, it isn't a signal. */
+const AN_SIZE_TIP='Order value from the filing, as a share of the company\'s last full-year sales; for an order that runs longer than a year, also its share per year of execution. Bigger orders move the stock more on the filing day; in a 24-month check that edge was gone by the next session, so read it as context, not a buy signal.';
+const AN_CHASE_TIP='The stock rose more than 8% above the market on the filing session. In a 24-month check of NSE order wins, stocks like this gave ground afterwards: median -3.3% vs the market over the next 60 sessions, and only 36% beat it.';
+const anOrderYr = a => a.order_annual_pct ?? a.order_pct ?? null;
+const anPct = v => fmt(v, Math.abs(v)<10?1:0);
+function anOrderSize(a){
+  if(a.kind!=='order win' || a.order_cr==null) return '';
+  const val=`₹${a.order_cr>=100?fmtI(a.order_cr):fmt(a.order_cr,a.order_cr<10?2:1)} cr`;
+  if(a.order_pct==null) return `<span class="an-size" title="${AN_SIZE_TIP}">${val}</span>`;
+  const yr=anOrderYr(a), tier=yr>=15?' big':yr>=5?' mid':'';
+  const per=a.order_months>12 && a.order_annual_pct!=null
+    ? ` · ~${anPct(a.order_annual_pct)}%/yr over ${fmt(a.order_months,0)} mo` : '';
+  return `<span class="an-size${tier}" title="${AN_SIZE_TIP}">${val} · ${anPct(a.order_pct)}% of ${esc(a.sales_fy||'')} sales${per}</span>`;
+}
+function anFilingMove(a){
+  if(a.kind!=='order win' || a.move_pct==null) return '';
+  const sign=v=>(v>0?'+':'')+fmt(v,1)+'%';
+  const chase=a.move_excess>8;
+  return `<span class="an-move${chase?' chase':''}"${chase?` title="${AN_CHASE_TIP}"`:''}>${chase?'⚠ ':''}Filing day ${sign(a.move_pct)} (${sign(a.move_excess)} vs market)${chase?' — don\'t chase':''}</span>`;
+}
+
+/* NSE sends some summaries with characters as HTML codes (&#2344; for Hindi text): show the characters */
+const anText=t=>String(t||'').replace(/&#(\d+);/g,(m,n)=>String.fromCodePoint(+n)).replace(/&#x([0-9a-f]+);/gi,(m,n)=>String.fromCodePoint(parseInt(n,16))).replace(/&quot;/g,'"').replace(/&amp;/g,'&');
+function anRowHtml(a){
+  return `<tr>
+    <td>${esc(mvDay(a.date))}</td>
+    <td><b class="mv-tick">${esc(a.symbol)}</b><span class="mv-name">${esc(a.name||a.symbol)}</span>${a.board_code?`<a href="#" class="mv-onboard" data-co="${ea(a.board_code)}" title="Open this company's page">On the board ›</a>`:''}</td>
+    <td><span class="an-cat">${esc(a.kind)}</span>${anOrderSize(a)}${anFilingMove(a)}</td>
+    <td class="an-summary">${a.url?`<a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(anText(a.summary||a.category))} ↗</a>`:esc(anText(a.summary||a.category))}</td>
+  </tr>`;
+}
+
+/* Insider Trading / SAST sub-tab of the same section -- promoters/directors/KMPs' own buy/sell/pledge
+   transactions (scripts/run_insider_trades.py), a different SEBI regulation than bulk/block deals but
+   the same "who's doing what, disclosed" shape, so it lives as a third tab here rather than its own
+   section. */
+const IN={data:null, built:false, boardOnly:false, pendingQuery:null};
+
+/* jump straight to the Insider Trading tab pre-filtered to one symbol -- used by the Alerts bell's
+   insider-cluster rows ("Insider trades" button), same pattern as openDealsFor() above. */
+function openInsiderTradesFor(symbol){
+  IN.pendingQuery=symbol;
+  setView('deals');
+  const tab=document.querySelector("[data-dltab='ins']");
+  if(tab) tab.click();
+}
+
+async function openInsiderTrades(){
+  const body=document.getElementById('in-body');
+  if(!IN.data){
+    body.innerHTML='<p class="view-hint">Loading…</p>';
+    let j; try{ j=await fetchJSON('/api/insider-trades'); }catch(e){ j=null; }
+    if(!j || !j.trades || !j.trades.length){ body.innerHTML='<p class="view-hint">No insider trading scan has run yet. It runs automatically every night.</p>'; return; }
+    IN.data=j;
+  }
+  if(!IN.built) inBuildControls();
+  if(IN.pendingQuery!=null){
+    document.getElementById('in-q').value=IN.pendingQuery;
+    IN.pendingQuery=null;
+  }
+  document.getElementById('dl-asof').textContent =
+    `${fmtI(IN.data.count)} insider trading disclosures · ${fmtI(IN.data.board_count)} on the board`;
+  inRenderTable();
+}
+
+function inBuildControls(){
+  IN.built=true; dhInject('ins');
+  const dates=[...new Set(IN.data.trades.map(t=>t.date))].sort().reverse();
+  const dateSel=document.getElementById('in-date');
+  dateSel.innerHTML='<option value="">Every day on record</option>'+
+    dates.map(d=>`<option value="${d}">${esc(mvDay(d))}${d===dates[0]?' (latest)':''}</option>`).join('');
+  dateSel.onchange=inRenderTable;
+  const types=[...new Set(IN.data.trades.map(t=>t.transaction_type).filter(Boolean))].sort();
+  document.getElementById('in-type').innerHTML='<option value="">Every transaction type</option>'+
+    types.map(t=>`<option value="${esc(t)}">${esc(t)}</option>`).join('');
+  const cats=[...new Set(IN.data.trades.map(t=>t.category).filter(Boolean))].sort();
+  document.getElementById('in-cat').innerHTML='<option value="">Every category</option>'+
+    cats.map(c=>`<option value="${esc(c)}">${esc(c)}</option>`).join('');
+  let t=0;
+  document.getElementById('in-q').oninput=()=>{ clearTimeout(t); t=setTimeout(inRenderTable,120); };
+  ['in-type','in-cat','in-sort'].forEach(id=>document.getElementById(id).onchange=inRenderTable);
+  const boardBtn=document.getElementById('in-board');
+  boardBtn.onclick=()=>{ IN.boardOnly=!IN.boardOnly; boardBtn.classList.toggle('on',IN.boardOnly);
+    boardBtn.setAttribute('aria-pressed',String(IN.boardOnly)); inRenderTable(); };
+  document.getElementById('in-clear').onclick=()=>{
+    const per=document.getElementById('in-period'); if(per && per.value){ per.value=''; per.onchange(); }
+    document.getElementById('in-q').value=''; document.getElementById('in-date').value='';
+    document.getElementById('in-type').value=''; document.getElementById('in-cat').value='';
+    document.getElementById('in-sort').value='date';
+    IN.boardOnly=false; boardBtn.classList.remove('on'); boardBtn.setAttribute('aria-pressed','false');
+    inRenderTable();
+  };
+}
+
+function inRows(){
+  if(!IN.data) return [];
+  const q=(document.getElementById('in-q')||{}).value?.trim().toLowerCase()||'';
+  const dateF=(document.getElementById('in-date')||{}).value||'';
+  const type=(document.getElementById('in-type')||{}).value||'';
+  const cat=(document.getElementById('in-cat')||{}).value||'';
+  const sort=(document.getElementById('in-sort')||{}).value||'date';
+  let rows=IN.data.trades.filter(t=>{
+    if(dateF && t.date!==dateF) return false;
+    if(type && t.transaction_type!==type) return false;
+    if(cat && t.category!==cat) return false;
+    if(IN.boardOnly && !t.board_code) return false;
+    if(q && !(t.symbol.toLowerCase()+' '+(t.name||'').toLowerCase()+' '+(t.person||'').toLowerCase()).includes(q)) return false;
+    return true;
+  });
+  rows=rows.slice().sort(sort==='value' ? (a,b)=>b.value_cr-a.value_cr : (a,b)=>b.date.localeCompare(a.date)||b.value_cr-a.value_cr);
+  return rows;
+}
+
+function inRenderTable(){
+  const body=document.getElementById('in-body'); if(!body) return;
+  if(dhActive('ins')) return dhRender('ins',true);
+  const rows=inRows();
+  document.getElementById('in-count').textContent=`${fmtI(rows.length)} of ${fmtI(IN.data.trades.length)}`;
+  body.innerHTML = rows.length ? `<div class="mv-tablewrap"><table class="mv-table"><thead><tr>
+      <th>Date</th><th>Company</th><th>Person</th><th>Category</th><th>Type</th><th class="n">Quantity</th><th class="n">Value ₹cr</th><th class="n">Holding</th>
+    </tr></thead><tbody>${rows.map(inRowHtml).join('')}</tbody></table></div>`
+    : `<p class="view-hint">No insider trading match — clear the search or pick another filter.</p>`;
+}
+
+function inRowHtml(t){
+  const cls = t.side==='BUY' ? 'up' : t.side==='SELL' ? 'dn' : '';
+  const holding = (t.pre_pct!=null && t.post_pct!=null)
+    ? `${(t.pre_pct*100).toFixed(2)}% → ${(t.post_pct*100).toFixed(2)}%` : '—';
+  return `<tr>
+    <td>${esc(mvDay(t.date))}</td>
+    <td><b class="mv-tick">${esc(t.symbol)}</b><span class="mv-name">${esc(t.name||t.symbol)}</span>${t.board_code?`<a href="#" class="mv-onboard" data-co="${ea(t.board_code)}" title="Open this company's page">On the board ›</a>`:''}</td>
+    <td>${esc(t.person||'—')}</td>
+    <td><span class="an-cat">${esc(t.category||'—')}</span></td>
+    <td><span class="${cls}">${esc(t.transaction_type||'—')}</span></td>
+    <td class="n">${fmtI(t.quantity)}</td>
+    <td class="n">${fmt(t.value_cr,2)}</td>
+    <td class="n">${holding}</td>
+  </tr>`;
+}
+

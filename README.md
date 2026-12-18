@@ -29,7 +29,8 @@ screener-app/
 │   ├── index.html
 │   └── static/
 │       ├── style.css
-│       └── app.js           Fetches from the API, then drives the whole board
+│       └── app/             The board's script, one file per page. The server joins them
+│                            into /static/app.js on request (backend/app/app_bundle.py)
 ├── docker-compose.yml
 └── DEPLOYMENT.md
 ```

@@ -4,7 +4,7 @@ import os
 from contextlib import asynccontextmanager
 from pathlib import Path
 
-from fastapi import FastAPI
+from fastapi import FastAPI, Request
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.middleware.gzip import GZipMiddleware
 from fastapi.staticfiles import StaticFiles
@@ -14,6 +14,7 @@ from .auth import AccountGateMiddleware, ensure_admin
 from .config import get_settings
 from .database import Base, SessionLocal, engine
 from .seed import seed_if_changed
+from . import app_bundle
 from . import news_channel as news_feed
 from . import push, us_alerts, webpush
 from .routers import (account, alerts, asme, auth as auth_routes, charts, companies, deals, ipo_reports,
@@ -309,6 +310,12 @@ def healthz():
 HTML_HEADERS = {"Cache-Control": "no-cache"}
 
 if FRONTEND_DIR.exists():
+    # The India site's script is kept as one file per page in frontend/static/app/ and joined on request
+    # (app/app_bundle.py). Declared before the mount below, so this answers /static/app.js instead of it.
+    @app.get("/static/app.js", include_in_schema=False)
+    def app_js(request: Request):
+        return app_bundle.response(request)
+
     app.mount("/static", StaticFiles(directory=FRONTEND_DIR / "static"), name="static")
 
     @app.get("/favicon.ico", include_in_schema=False)
