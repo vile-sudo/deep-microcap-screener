@@ -144,11 +144,12 @@ function mpuRows(){
 
 function mpuRender(){
   const body=document.getElementById('mpu-body'); if(!body || !MPU.data) return;
+  ssStickTop();               /* --ss-top = the menu's height: the Master heading row sticks just under it */
   const rows=mpuRows(), cols=mpuCols(MPU.tab), all=(MPU.tab==='report'?MPU.report:MPU.rows).length, [sk,sd]=MPU.sort[MPU.tab];
   const xl=MPU.tab==='master', small=MPU.tab==='swing' && MPU.on.size ? MPU.rows.filter(x=>!x.size_ok).length : 0;
   document.getElementById('mpu-count').textContent=`${fmtI(rows.length)} of ${fmtI(all)}`+(small?` · ${fmtI(small)} positions under ₹10 crore hidden`:'');
   if(!rows.length){ body.innerHTML='<p class="view-hint">Nothing matches. Clear the search or switch a filter off.</p>'; return; }
-  const shown=xl ? rows : rows.slice(0,MPU.limit);      /* the sheet shows every stock, in a box that scrolls under a fixed heading */
+  const shown=xl ? rows : rows.slice(0,MPU.limit);      /* the sheet shows every stock */
   body.innerHTML=`<div class="mv-tablewrap${xl?' mpu-xlwrap':''}"><table class="mv-table mpu-table${xl?' mpu-xl':''}"><thead><tr>${cols.map(c=>
       `<th class="${c.n?'n':''}" data-mpusort="${c.k}"${c.t?` title="${ea(c.t)}"`:''} aria-sort="${c.k===sk?(sd>0?'ascending':'descending'):'none'}">${c.label}${c.k===sk?`<i class="mpu-arrow">${sd>0?'▲':'▼'}</i>`:''}</th>`).join('')}</tr></thead>
     <tbody>${shown.map(x=>`<tr>${cols.map(c=>`<td class="${c.n?'n':''}"${xl&&c.k==='name'&&x.name?` title="${ea(x.name)}"`:''}>${c.f(x)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`
