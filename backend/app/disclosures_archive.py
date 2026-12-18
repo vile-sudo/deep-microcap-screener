@@ -303,3 +303,26 @@ def query(kind: str, frm: str, to: str, *, q: str = "", filters: dict | None = N
     finally:
         con.close()
     return {"available": True, "total": total, "hidden": hidden, "rows": rows, "first": span[0], "last": span[1], **extra}
+
+
+COMPANY_ORDER = {"deals": "date DESC, value_cr DESC", "ann": "filed_at DESC", "ins": "date DESC, value_cr DESC"}
+
+
+def company(symbol: str, limit: int = 500) -> dict | None:
+    """Everything on file for one symbol, newest first, for its company page: {"deals", "ann", "ins"} rows plus
+    `since`, the first day the archive covers. None when there is no archive (the page then falls back to the
+    current feeds). Deals carry `rt` (1 = one leg of a same-day round trip) so the page can mark them."""
+    path = archive_path()
+    if path is None:
+        return None
+    out: dict = {}
+    con = sqlite3.connect(f"file:{path}?mode=ro", uri=True, timeout=30)
+    try:
+        for kind, order in COMPANY_ORDER.items():
+            cols = [c for c in COLS[kind] if c != "k"] + (["rt"] if kind == "deals" else [])
+            cur = con.execute(f"SELECT {','.join(cols)} FROM {kind} WHERE symbol = ? ORDER BY {order} LIMIT ?", (symbol, limit))
+            out[kind] = [dict(zip(cols, r)) for r in cur.fetchall()]
+        out["since"] = min((d for d in (con.execute(f"SELECT MIN(date) FROM {k}").fetchone()[0] for k in COMPANY_ORDER) if d), default=None)
+    finally:
+        con.close()
+    return out

@@ -385,14 +385,26 @@ def _by_symbol(path, key: str) -> dict:
 
 @router.get("/api/company-activity-in/{symbol}")
 def company_activity_in(symbol: str):
-    """One company's filings, bulk/block deals and insider trades, for its company page."""
+    """One company's filings, bulk/block deals, insider trades and headlines, for its company page.
+
+    The three disclosure lists come from the ~3-year archive when the server has it (`since` is then the
+    first day it covers), and from the current feeds (a few months) when it does not. `news` is
+    app/company_news.py: headlines that name the company, and those found when its stock moved 4%+."""
+    from .. import company_news, disclosures_archive as A
+    from ..movers.companies import board_map
     sym = symbol.strip().upper()
     if not re.fullmatch(r"[A-Z0-9&_.-]{1,30}", sym):
         raise HTTPException(status_code=404)
-    return {"symbol": sym,
+    news = company_news.for_company(board_map().get(sym), sym)
+    hist = A.company(sym)
+    if hist is not None:
+        return {"symbol": sym, "since": hist["since"], "announcements": hist["ann"], "deals": hist["deals"],
+                "insider": hist["ins"], "news": news}
+    return {"symbol": sym, "since": None,
             "announcements": _by_symbol(ANNOUNCEMENTS_FILE, "announcements").get(sym, [])[:200],
             "deals": _by_symbol(DATA_FILE, "deals").get(sym, [])[:100],
-            "insider": _by_symbol(INSIDER_TRADES_FILE, "trades").get(sym, [])[:100]}
+            "insider": _by_symbol(INSIDER_TRADES_FILE, "trades").get(sym, [])[:100],
+            "news": news}
 
 
 LOGO_DIR = BASE_DIR / "data" / "logos"

@@ -259,9 +259,9 @@ let sortKey='final_score', sortDir=-1;
      method    - how the scores work
    Moving to another page clears whatever was picked on the last one, so a theme
    chosen on Themes never quietly narrows what Screens shows. */
-const VIEWS=['overview','companies','company','themes','market','filters','gallery','reports','rescal','rpreview','ipor','sectors','sstrength','mpulse','deals','news','method'];
+const VIEWS=['overview','companies','company','themes','market','filters','gallery','reports','rescal','rpreview','ipor','sectors','sstrength','deals','news','method'];
 const NAV={'overview-link':'overview','companies-link':'companies','market-link':'market',
-           'filters-link':'filters','gallery-link':'gallery','reports-link':'reports','rescal-link':'rescal','rpv-link':'rpreview','ipor-link':'ipor','sectors-link':'sectors','sstrength-link':'sstrength','mpulse-link':'mpulse','deals-link':'deals','news-link':'news','watchlist-link':'watchlist'};
+           'filters-link':'filters','gallery-link':'gallery','reports-link':'reports','rescal-link':'rescal','rpv-link':'rpreview','ipor-link':'ipor','sectors-link':'sectors','sstrength-link':'sstrength','deals-link':'deals','news-link':'news','watchlist-link':'watchlist'};
 const LENSES=['overhang','heavycap','guide15','guideany','turn','debtfix','caputil','pivot','haslens','ipo','asme','auto'];
 const TILE_LABEL={all:'Companies on the board',overhang:'High P/E + heavy CWIP',guide15:'Management guides > 15%',
                   turn:'PAT turned positive',debtfix:'Debt restructuring + turning profitable',
@@ -304,7 +304,6 @@ function setView(v, opts){
   if(VIEW==='rpreview'){ const pt=new URLSearchParams(location.hash.slice(1)).get('pt'); if(pt) RPV.tab=pt; openRPreview(); }
   if(VIEW==='companies') openCompanies();
   if(VIEW==='sstrength') openSStrength();
-  if(VIEW==='mpulse') openMarginPulse();
   if(VIEW==='company') coPageRender();
   if(VIEW==='ipor') openIpoReports();
   if(VIEW==='news') openNews();
@@ -1457,7 +1456,6 @@ function syncURL(){
   if(VIEW==='sectors' && SC.slug){ p.set('s',SC.slug); if(SC.edition) p.set('se',SC.edition); }
   if(VIEW==='sstrength'){ if(SS.slug) p.set('ss',SS.slug); if(SS.sel!=='r3') p.set('sw',SS.sel); }
   if(VIEW==='ipor' && IPR.symbol) p.set('ip',IPR.symbol);
-  if(VIEW==='mpulse' && MPU.tab!=='swing') p.set('mp',MPU.tab);
   if(VIEW==='rpreview' && RPV.tab!=='upcoming') p.set('pt',RPV.tab);
   if(VIEW==='deals' && DL.tab && DL.tab!=='deals') p.set('dt',DL.tab);
   if(VIEW==='company' && CO.code){ p.set('c',CO.code); if(CO.tab!=='overview') p.set('ct',CO.tab); }
@@ -1475,7 +1473,7 @@ function syncURL(){
   const h=p.toString(), url=location.pathname+location.search+(h?'#'+h:'');
   /* Moving to another page (a different view, sector, company, tab, report...) adds a browser-history entry,
      so the browser's Back button returns to where you were; a filter or sort change only updates the link. */
-  const page=q=>['v','s','se','ss','c','ct','r','ip','dt','mp'].map(k=>q.get(k)||'').join('|');
+  const page=q=>['v','s','se','ss','c','ct','r','ip','dt'].map(k=>q.get(k)||'').join('|');
   const was=new URLSearchParams(location.hash.replace(/^#/,''));
   try{
     if(!window.__navRestoring && !BUSY && page(p)!==page(was)) history.pushState(null,'',url);
@@ -1488,7 +1486,7 @@ window.addEventListener('popstate', e=>{
   window.__navRestoring=true;
   try{
     closeModal('hist'); closeDrawer('hist');
-    SS.slug=null; CO.tab='overview'; RP.code=null; SC.slug=null; SC.edition=null; FL.tab='filters'; IPR.symbol=null; DL.pendingTab='deals'; MPU.tab='swing';
+    SS.slug=null; CO.tab='overview'; RP.code=null; SC.slug=null; SC.edition=null; FL.tab='filters'; IPR.symbol=null; DL.pendingTab='deals';
     BUSY=true; clearFilters(); VIEW='overview'; applyState(); BUSY=false;
     setView(VIEW,{keep:true, nav: VIEW==='company' ? 'companies-link' : undefined});
   }finally{ window.__navRestoring=false; }
@@ -1502,7 +1500,6 @@ function applyState(){
   if(get('r')) RP.code=get('r');
   if(get('ss') && /^[a-z0-9-]+$/.test(get('ss'))) SS.slug=get('ss');
   if(get('ip') && /^[A-Za-z0-9&_.-]{1,40}$/.test(get('ip'))) IPR.symbol=get('ip');
-  if(MPU_TABS.includes(get('mp'))) MPU.tab=get('mp');
   if(/^(r[1235]|d[0-4]|live)$/.test(get('sw')||'')){ SS.sel=get('sw'); if(SS.sel!=='live') SS.mode=SS.sel[0]==='d'?'day':'cum'; }
   if(get('c')){ CO.code=get('c'); if(CO_TABS.some(t=>t[0]===get('ct'))) CO.tab=get('ct'); }
   if(['ann','ins','deals'].includes(get('dt'))) DL.pendingTab=get('dt');   /* a filing-alert notification opens the Announcements tab */
@@ -5897,7 +5894,7 @@ async function scRenderDoc(){
    movers, chart signals, research reports, IPO reports, the News Channel). Nothing here is typed
    by hand, so it is as current as those jobs. Picking a tile swaps the panels for that tile's
    company list, as before. */
-const OV_URL={deals:'/api/deals', ann:'/api/announcements', movers:'/api/movers', setups:'/api/market/setups',
+const OV_URL={deals:'/api/deals', movers:'/api/movers',
               reports:'/api/reports', ipo:'/api/ipo-reports/calendar', rescal:'/api/results-calendar-in'};
 const ovByCode = () => { const m={}; DATA.forEach(d=>{ m[d.code]=d; }); return m; };
 const ovDay = iso => iso ? new Date(String(iso).slice(0,10)+'T00:00:00Z').toLocaleDateString('en-IN',{day:'2-digit',month:'short',timeZone:'UTC'}) : '';
@@ -5969,6 +5966,7 @@ function renderOverviewPanels(){
   const box=document.getElementById('ov-grid'); if(!box) return;
   renderToday();
   const by=ovByCode();
+  /* deals, filings, moves and chart signals are not listed here: the feed above carries them, by company */
   const card=(title,go,goLabel,inner)=>`<div class="ov-card"><h3><span>${title}</span>${go?`<button type="button" data-ov-go="${go}">${goLabel} →</button>`:''}</h3>${inner}</div>`;
   const list=(rows,empty)=>rows.length?`<ul class="ov-list">${rows.join('')}</ul>`:`<p class="ov-empty">${empty}</p>`;
   const li=(attr,left,sub,right)=>`<li ${attr}><span><b>${left}</b>${sub?`<small>${sub}</small>`:''}</span><span class="r">${right||''}</span></li>`;
@@ -5977,13 +5975,6 @@ function renderOverviewPanels(){
   const top=DATA.filter(d=>nz(d.final_score)!==null).sort((a,b)=>b.final_score-a.final_score).slice(0,6);
   const added=DATA.filter(d=>d.added_on).sort((a,b)=>String(b.added_on).localeCompare(String(a.added_on)) || (nz(b.final_score)||0)-(nz(a.final_score)||0)).slice(0,6);
   const news=((NEWS.data && NEWS.data.items)||[]).slice(0,6);
-  const deals=ovBoardDeals().sort((a,b)=>b.date.localeCompare(a.date) || b.value_cr-a.value_cr).slice(0,5);
-  const HI=new Set(['results','order win','M&A','capital action','fundraise','capacity or plant','management change','regulatory or legal','rating change','agreement']);
-  const filings=((OV.ann && OV.ann.announcements)||[]).filter(a=>a.board_code && by[a.board_code] && HI.has(a.kind) && a.weight>=3)
-    .sort((a,b)=>b.date.localeCompare(a.date) || b.weight-a.weight).slice(0,5);
-  const mv=ovBoardMoves().sort((a,b)=>Math.abs(b.pct_change)-Math.abs(a.pct_change)).slice(0,5);
-  const seenSig=new Set();   /* the feed can list one company under several screens: show it once */
-  const signals=((OV.setups && OV.setups.feed)||[]).filter(f=>{ if(!by[f.code]||seenSig.has(f.code)) return false; seenSig.add(f.code); return true; }).slice(0,5);
   const reps=Object.entries(OV.reports||{}).map(([code,r])=>({code,...r})).filter(r=>r.generated_at)
     .sort((a,b)=>String(b.generated_at).localeCompare(String(a.generated_at))).slice(0,5);
   const ipos=((OV.ipo && OV.ipo.issues)||[]).filter(i=>i.status==='Active' || String(i.open_date)>=new Date().toISOString().slice(0,10)).slice(0,5);
@@ -5995,10 +5986,6 @@ function renderOverviewPanels(){
     + card('Reporting soon','rescal','Results calendar',list(rcSoon.map(i=>li(co(i.code),esc(i.name),`${esc(i.result)} · ${rcStatusLabel(i)}`,`${esc(rcDayShort(i.date))}<small>${esc(rcIn(i.date))}</small>`)),OV.rescal?'No results due yet — the first notices arrive about a week before results season starts.':'Loading…'))
     + card('Top ranked','filters','All screens',list(top.map(d=>li(co(d.code),esc(d.name),esc(shortT(base(d))),fmt(d.final_score,1))),'No scored companies yet.'))
     + card('Latest headlines','news','News Channel',list(news.map(it=>li(`data-ov-link="${esc(it.link)}"`,esc(it.title),`${esc(NEWS_COUNTRY[it.country]||it.country||'')} · ${esc(it.source||'')}`,esc(newsAgo(it.published)))),NEWS.data?'No headlines yet.':'Loading…'))
-    + card('Bulk &amp; block deals, board names','deals','All deals',list(deals.map(x=>li(co(x.board_code),esc(x.name),`${esc(x.side)} · ${esc(ovClip(x.client,40))}`,`₹${fmt(x.value_cr,1)} cr<small>${esc(ovDay(x.date))}</small>`)),OV.deals?'No disclosed deals in board names in the last 7 days.':'Loading…'))
-    + card('Board filings','deals','Announcements',list(filings.map(a=>li(co(a.board_code),esc(a.name),`${esc(a.kind)} — ${esc(ovClip(a.summary,70))}`,esc(ovDay(a.date)))),OV.ann?'No major filings from board names lately.':'Loading…'))
-    + card('Board names on the move','movers','Movers',list(mv.map(x=>li(co(x.board_code),esc(x.name),esc(ovClip((x.why&&x.why.headline)||'',60)),`<span class="${x.pct_change>=0?'ov-up':'ov-dn'}">${x.pct_change>0?'+':''}${fmt(x.pct_change,1)}%</span>`)),OV.movers?'No board name moved 4%+ on the latest scanned session.':'Loading…'))
-    + card('Chart signals','market','Market view',list(signals.map(f=>li(co(f.code),esc(f.name),esc(ovClip(f.text,80)),`<span class="${(f.chg_pct||0)>=0?'ov-up':'ov-dn'}">${f.chg_pct>0?'+':''}${fmt(f.chg_pct,1)}%</span>`)),OV.setups?'No signals on board names today.':'Loading…'))
     + card('New research reports','reports','All reports',list(reps.map(r=>li(`data-ov-report="${esc(r.code)}"`,esc(r.name||r.code),`${esc(r.period_label||'')} — ${esc(ovClip(r.one_line,80))}`,esc(ovDay(String(r.generated_at).slice(0,10))))),OV.reports?'No reports yet.':'Loading…'))
     + card('IPOs open or opening soon','ipor','IPO reports',list(ipos.map(i=>li('data-ov-go-row="ipor"',esc(i.company),`${esc(i.price_band||'')}${i.board?' · '+esc(i.board):''}`,`closes ${esc(ovDay(i.close_date))}`)),OV.ipo?'No open mainboard or SME issues right now.':'Loading…'))
     + card('Just added','filters','All screens',list(added.map(d=>li(co(d.code),esc(d.name),esc(shortT(base(d))),esc(ovDay(d.added_on)))),'Nothing added yet.'));
@@ -6296,7 +6283,7 @@ window.addEventListener('hashchange', ()=>{
    already write -- profile.json for the balance sheet / cash flow / shareholding, the transcripts, the
    guidance tracker and the company's own NSE filings. */
 const CO={code:null, tab:'overview', profile:null, profLoading:null, act:{}, chart:{}, range:'1Y',
-          sort:'mcap', dir:-1, q:'', ind:'', cap:'', cols:null, built:false, call:null, trp:{}, rcp:null};
+          sort:'mcap', dir:-1, q:'', ind:'', cap:'', cols:null, built:false, call:null, trp:{}, rcp:null, more:{}};
 const ea = s => esc(s).replace(/"/g,'&quot;');
 const sgn = (v,d=1) => v===null||v===undefined||!isFinite(v) ? '—' : `<span class="${v>0?'ov-up':v<0?'ov-dn':''}">${v>0?'+':''}${fmt(v,d)}</span>`;
 const coLakh = v => v===null||v===undefined||!isFinite(v) ? '—' : Math.abs(v)>=100000 ? '₹'+fmt(v/100000,2)+' L Cr' : '₹'+fmtI(v)+' Cr';
@@ -6456,7 +6443,7 @@ document.addEventListener('click', e=>{
   openCompanyPage(a.dataset.co);
 }, true);
 function openCompanyPage(code, tab){
-  CO.code=code; CO.tab=tab||'overview'; CO.call=null;
+  CO.code=code; CO.tab=tab||'overview'; CO.call=null; CO.more={};
   if(VIEW!=='company') setView('company',{nav:'companies-link'}); else { coPageRender(); syncURL(); }
   window.scrollTo({top:0});
 }
@@ -6472,7 +6459,19 @@ function coNeed(code){
   if(!OV.rescal) need.push(CO.rcp = CO.rcp || fetchJSON('/api/results-calendar-in').then(j=>{ OV.rescal=j; }).catch(()=>{ OV.rescal={items:[]}; }));
   return need.filter(p=>p && typeof p.then==='function');
 }
-function coAct(d){ const sym=d.nse_code && !/^\d+$/.test(d.nse_code) ? d.nse_code : null; const a=sym && CO.act[sym]; return a && !a.then ? a : {announcements:[],deals:[],insider:[]}; }
+function coAct(d){ const sym=d.nse_code && !/^\d+$/.test(d.nse_code) ? d.nse_code : null; const a=sym && CO.act[sym];
+  return a && !a.then ? {announcements:a.announcements||[], deals:a.deals||[], insider:a.insider||[], news:a.news||[], since:a.since||null} : {announcements:[],deals:[],insider:[],news:[],since:null}; }
+/* Long lists on the company page open short: the first `n` rows and a button for the rest. */
+function coMore(key, rows, n){ const all=!!CO.more[key] || rows.length<=n;
+  return {rows: all?rows:rows.slice(0,n), btn: rows.length>n ? `<p class="cp-morerow"><button type="button" class="cp-more" data-cp-more="${key}">${CO.more[key]?`Show the latest ${n}`:`Show all ${fmtI(rows.length)}`}</button></p>` : ''}; }
+const coSince = a => a.since ? `since ${new Date(a.since+'T00:00:00Z').toLocaleDateString('en-IN',{month:'short',year:'numeric',timeZone:'UTC'})}` : 'in the current feed';
+function coNews(d){
+  const news=coAct(d).news; if(!news.length) return '';
+  const m=coMore('news', news, 6);
+  return `<div class="cp-card"><div class="cp-card-h"><h3>In the news</h3><span class="cp-sub">${fmtI(news.length)} headline${news.length===1?'':'s'} that name the company, or were found when the stock moved 4%+</span></div>
+    <ul class="cp-news">${m.rows.map(n=>`<li><span>${esc(rcDayShort(n.date))}</span><div>${n.url?`<a href="${ea(n.url)}" target="_blank" rel="noopener">${esc(n.title)}</a>`:esc(n.title)}
+      <small>${esc(n.source||'')}${n.move!=null?`${n.source?' · ':''}stock <b class="${n.move>=0?'ov-up':'ov-dn'}">${n.move>0?'+':''}${fmt(n.move,1)}%</b> that day`:''}</small></div></li>`).join('')}</ul>${m.btn}</div>`;
+}
 function coPageRender(){
   const el=document.getElementById('cp-body');
   const d=DATA.find(x=>x.code===CO.code);
@@ -6506,6 +6505,7 @@ function coPageRender(){
   el.querySelectorAll('[data-cp-call]').forEach(s=>s.onchange=()=>{ CO.call=s.value; coPageRender(); });
   el.querySelectorAll('[data-cp-range]').forEach(b=>b.onclick=()=>{ CO.range=b.dataset.cpRange; coPageRender(); });
   el.querySelectorAll('[data-cp-ft]').forEach(b=>b.onclick=()=>{ CO.ft=b.dataset.cpFt; coPageRender(); });
+  el.querySelectorAll('[data-cp-more]').forEach(b=>b.onclick=()=>{ CO.more[b.dataset.cpMore]=!CO.more[b.dataset.cpMore]; coPageRender(); });
 }
 
 function coTile(l, v, t){ return `<div class="cp-m"${t?` title="${ea(t)}"`:''}><span>${esc(l)}</span><b>${v}</b></div>`; }
@@ -6616,7 +6616,7 @@ function coOverview(d,m){
     <div class="cp-grid"><div class="cp-main">${coResearch(d)}${latest}${coPriceChart(d)}
       ${pr && (pr.pros.length||pr.cons.length) ? `<div class="cp-card"><div class="cp-card-h"><h3>Strengths &amp; concerns</h3><span class="cp-sub">screener.in's automatic checks</span></div><div class="cp-pc">
         <div><p class="cp-lab ov-up">Strengths</p><ul>${pr.pros.map(x=>`<li>${esc(x)}</li>`).join('')||'<li class="nd">None flagged</li>'}</ul></div>
-        <div><p class="cp-lab ov-dn">Concerns</p><ul>${pr.cons.map(x=>`<li>${esc(x)}</li>`).join('')||'<li class="nd">None flagged</li>'}</ul></div></div></div>`:''}</div>
+        <div><p class="cp-lab ov-dn">Concerns</p><ul>${pr.cons.map(x=>`<li>${esc(x)}</li>`).join('')||'<li class="nd">None flagged</li>'}</ul></div></div></div>`:''}${coNews(d)}</div>
     <aside class="cp-side">${next}
       <div class="cp-card"><h3>Company Overview</h3>${pr&&pr.about?`<p class="cp-about">${esc(pr.about)}</p>`:d.business?`<p class="cp-about">${esc(d.business)}</p>`:''}
         <dl class="cp-dl"><dt>Industry</dt><dd>${esc(shortT(base(d)))}</dd>${d.sector?`<dt>Sector</dt><dd>${esc(d.sector)}</dd>`:''}<dt>Market cap</dt><dd>${esc((coCapOf(m.mcap)||'—').replace(/^./,c=>c.toUpperCase()))} cap</dd>
@@ -6660,14 +6660,16 @@ function coFilings(d){
     return `<tr><td>${esc(on?on.label:coQ(c.date))}</td><td>${esc(on?trDate(on):c.date)}</td>
       <td>${on?`<a href="#" data-tr-code="${ea(d.code)}" data-tr-ym="${ea(on.ym)}">Read transcript</a>`:'—'}</td>
       <td><a href="${ea(c.transcript)}" target="_blank" rel="noopener">PDF ↗</a></td><td>${c.ppt?`<a href="${ea(c.ppt)}" target="_blank" rel="noopener">Slides ↗</a>`:'—'}</td></tr>`; }).join('');
-  const ann=act.announcements, deals=act.deals, ins=act.insider;
+  const ann=act.announcements, deals=act.deals, ins=act.insider, since=coSince(act);
+  const A=coMore('ann', ann, 25), D=coMore('deals', deals, 15), I=coMore('ins', ins, 15);
+  const rt=deals.filter(x=>x.rt).length;
   return `<div class="cp-card"><h3>Earnings calls</h3>${callRows?`<div class="mv-tablewrap"><table class="mv-table"><thead><tr><th>Quarter</th><th>Call</th><th>Transcript</th><th>Original</th><th>Presentation</th></tr></thead><tbody>${callRows}</tbody></table></div>`:'<p class="nd">No earnings calls on file.</p>'}</div>
-    <div class="cp-card"><h3>Filings &amp; announcements <span class="cp-sub">${ann.length} in the NSE feed</span></h3>${ann.length?`<div class="mv-tablewrap"><table class="mv-table"><thead><tr><th>Date</th><th>Category</th><th>What it says</th><th></th></tr></thead><tbody>
-      ${ann.map(a=>`<tr><td>${esc(rcDayShort(a.date))}</td><td>${esc(a.category)}</td><td class="cp-wrap">${esc(a.summary||'')}</td><td>${a.url?`<a href="${ea(a.url)}" target="_blank" rel="noopener">PDF ↗</a>`:''}</td></tr>`).join('')}</tbody></table></div>`:'<p class="nd">No filings in the feed for this company in the last few months.</p>'}</div>
-    ${deals.length?`<div class="cp-card"><h3>Bulk &amp; block deals</h3><div class="mv-tablewrap"><table class="mv-table"><thead><tr><th>Date</th><th>Client</th><th>Side</th><th class="n">Qty</th><th class="n">Price</th><th class="n">₹ Cr</th></tr></thead><tbody>
-      ${deals.map(x=>`<tr><td>${esc(rcDayShort(x.date))}</td><td>${esc(x.client)}</td><td class="${x.side==='BUY'?'ov-up':'ov-dn'}">${esc(x.side)}</td><td class="n">${fmtI(+x.quantity)}</td><td class="n">${fmt(+x.price,2)}</td><td class="n">${fmt(+x.value_cr,2)}</td></tr>`).join('')}</tbody></table></div></div>`:''}
-    ${ins.length?`<div class="cp-card"><h3>Insider trades</h3><div class="mv-tablewrap"><table class="mv-table"><thead><tr><th>Date</th><th>Person</th><th>Category</th><th>Type</th><th class="n">Qty</th><th class="n">₹ Cr</th><th>Mode</th></tr></thead><tbody>
-      ${ins.map(x=>`<tr><td>${esc(rcDayShort(x.date))}</td><td>${esc(x.person)}</td><td>${esc(x.category)}</td><td class="${x.side==='BUY'?'ov-up':x.side==='SELL'?'ov-dn':''}">${esc(x.transaction_type)}</td><td class="n">${fmtI(+x.quantity)}</td><td class="n">${fmt(+x.value_cr,2)}</td><td>${esc(x.mode||'')}</td></tr>`).join('')}</tbody></table></div></div>`:''}`;
+    <div class="cp-card"><h3>Filings &amp; announcements <span class="cp-sub">${fmtI(ann.length)} ${since}</span></h3>${ann.length?`<div class="mv-tablewrap"><table class="mv-table"><thead><tr><th>Date</th><th>Category</th><th>What it says</th><th></th></tr></thead><tbody>
+      ${A.rows.map(a=>`<tr><td>${esc(rcDayShort(a.date))}</td><td>${esc(a.category)}</td><td class="cp-wrap">${esc(a.summary||'')}</td><td>${a.url?`<a href="${ea(a.url)}" target="_blank" rel="noopener">PDF ↗</a>`:''}</td></tr>`).join('')}</tbody></table></div>${A.btn}`:'<p class="nd">No filings on file for this company.</p>'}</div>
+    <div class="cp-card"><h3>Bulk &amp; block deals <span class="cp-sub">${fmtI(deals.length)} ${since}${rt?` · ${rt} are same-day round trips, shown faded`:''}</span></h3>${deals.length?`<div class="mv-tablewrap"><table class="mv-table"><thead><tr><th>Date</th><th>Client</th><th>Side</th><th class="n">Qty</th><th class="n">Price</th><th class="n">₹ Cr</th></tr></thead><tbody>
+      ${D.rows.map(x=>`<tr${x.rt?' class="cp-rt" title="Bought and sold the same day, ending flat"':''}><td>${esc(rcDayShort(x.date))}</td><td>${esc(x.client)}</td><td class="${x.side==='BUY'?'ov-up':'ov-dn'}">${esc(x.side)}</td><td class="n">${fmtI(+x.quantity)}</td><td class="n">${fmt(+x.price,2)}</td><td class="n">${fmt(+x.value_cr,2)}</td></tr>`).join('')}</tbody></table></div>${D.btn}`:'<p class="nd">No bulk or block deals on file for this company.</p>'}</div>
+    <div class="cp-card"><h3>Insider trades <span class="cp-sub">${fmtI(ins.length)} ${since}</span></h3>${ins.length?`<div class="mv-tablewrap"><table class="mv-table"><thead><tr><th>Date</th><th>Person</th><th>Category</th><th>Type</th><th class="n">Qty</th><th class="n">₹ Cr</th><th>Mode</th></tr></thead><tbody>
+      ${I.rows.map(x=>`<tr><td>${esc(rcDayShort(x.date))}</td><td>${esc(x.person)}</td><td>${esc(x.category)}</td><td class="${x.side==='BUY'?'ov-up':x.side==='SELL'?'ov-dn':''}">${esc(x.transaction_type)}</td><td class="n">${fmtI(+x.quantity)}</td><td class="n">${fmt(+x.value_cr,2)}</td><td>${esc(x.mode||'')}</td></tr>`).join('')}</tbody></table></div>${I.btn}`:'<p class="nd">No insider trades on file for this company.</p>'}</div>`;
 }
 
 function coTable(title, periods, rows, opts){
@@ -7498,169 +7500,6 @@ function ssSpark(arr){
 }
 const ssPct=(v,d=1)=>v==null||!isFinite(v)?'—':`<span class="${v>0?'ov-up':v<0?'ov-dn':''}">${v>0?'+':''}${fmt(v,d)}%</span>`;
 const ssPu=a=>a&&a.n?100*a.up/a.n:null;
-
-/* ==================================================================
-   MarginPulse: MTF (margin trading) pledged shares for every stock on NSE Clearing's approved list.
-   One file, /api/marginpulse, rebuilt after each trading day by scripts/run_marginpulse.py from NSE's
-   MTF report, bhavcopy and approved-collateral list. It is the MarginPulse_Master workbook as a page:
-   Swing screen = its Swing_Screen sheet, Pledged shares = Master + MTF_History, NSE report = MTF_Report.
-   Percentages arrive as percent (1.25 = 1.25%). */
-const MPU={data:null, rows:[], report:[], tab:'swing', built:false, limit:150,
-  sort:{swing:['amt_cr',-1], master:['qty',-1], report:['amt_lakh',-1]},
-  on:{size:true, caution:false, breakout:false, surge:false, board:false}};
-const MPU_TABS=['swing','master','report'];
-const mpuD=iso=>{ if(!iso) return 'n/a'; const [,m,d]=String(iso).split('-').map(Number); return `${d} ${GMONTHS[m-1]}`; };
-const mpuNum=(v,d=2)=> v==null ? '—' : (+v).toLocaleString('en-IN',{minimumFractionDigits:d,maximumFractionDigits:d});
-const mpuPct=(v,d=2)=> v==null ? '—' : `<span class="${v>0?'up':v<0?'dn':''}">${v>0?'+':''}${(+v).toFixed(d)}%</span>`;
-const mpuChg=v=> v==null ? '—' : `<span class="${v>0?'up':v<0?'dn':''}">${v>0?'+':''}${fmtI(v)}</span>`;
-const MPU_SIT={'Leveraged buying':'mpu-buy','Adding into fall':'mpu-warn','Unwinding':'mpu-sell','Deleveraging':'mpu-calm',
-  'Pledge up, price flat':'mpu-flat','Pledge down, price flat':'mpu-flat','Flat':'mpu-flat'};
-const MPU_LEV={'Very high':'mpu-warn','High':'mpu-sell','Medium':'mpu-calm','Low':'mpu-flat'};
-
-function mpuCols(tab){
-  const d=MPU.data, r=d.refs||{}, mtf=mpuD(d.mtf_date), px=mpuD(d.price_date), sd=d.share_dates||{};
-  const name={k:'sym', label:'Company', f:x=>`<b class="mv-tick">${esc(x.sym)}</b><span class="mv-name">${esc(x.name||x.sym)}</span>${x._bd?`<a href="#" class="mv-onboard" data-co="${ea(x._bd)}" title="Open this company's page">On the board ›</a>`:''}`};
-  if(tab==='report') return [
-    {k:'sym', label:'Symbol', f:x=>`<b class="mv-tick">${esc(x.sym)}</b>`},
-    {k:'name', label:'Name', f:x=>esc(x.name)},
-    {k:'qty', n:1, label:'Shares funded', t:'Qty Fin by all the members (number of shares)', f:x=>fmtI(x.qty)},
-    {k:'amt_lakh', n:1, label:'Amount funded<small>₹ lakh</small>', t:'Amt Fin by all the members (₹ lakh)', f:x=>mpuNum(x.amt_lakh)},
-    {k:'on_master', label:'On the approved list', t:'No: an ETF, a fund unit, or a share that is not on NSE Clearing\'s approved-collateral list', f:x=>x.on_master?'Yes':'<span class="mpu-dim">No</span>'}];
-  if(tab==='master') return [name,
-    {k:'issued', n:1, label:'Issued shares', t:'Total issued shares (latest figure; it rarely changes)', f:x=>fmtI(x.issued)},
-    {k:'qty', n:1, label:`MTF pledged shares<small>${mtf}</small>`, t:`Qty Fin in NSE's MTF report for ${mtf}`, f:x=>fmtI(x.qty)},
-    {k:'chg3', n:1, label:'Pledge chg<small>3 days</small>', t:`MTF pledged shares, ${mtf} against ${mpuD(r.d3)}`, f:x=>mpuPct(x.chg3)},
-    {k:'chg5', n:1, label:'Pledge chg<small>1 week</small>', t:`MTF pledged shares, ${mtf} against ${mpuD(r.w1)}`, f:x=>mpuPct(x.chg5)},
-    {k:'chg21', n:1, label:'Pledge chg<small>1 month</small>', t:`MTF pledged shares, ${mtf} against ${mpuD(r.m1)} (21 trading days earlier)`, f:x=>mpuPct(x.chg21)},
-    ...['pi0','pi2','pi3','pi5'].filter(k=>sd[k]).map(k=>({k, n:1, label:`% of issued pledged<small>${mpuD(sd[k])}</small>`,
-      t:`MTF pledged shares on ${mpuD(sd[k])} as a % of total issued shares`, f:x=>x[k]==null?'—':(+x[k]).toFixed(3)+'%'})),
-    ...(d.history_dates||[]).map((dt,i)=>({k:'d'+i, n:1, label:`Day's change<small>${mpuD(dt)}</small>`,
-      t:`Change in MTF pledged shares on ${mpuD(dt)} alone, in shares`, f:x=>mpuChg(x['d'+i])}))];
-  return [name,
-    {k:'amt_cr', n:1, label:'MTF amount<small>₹ crore</small>', t:`Money borrowed under MTF for this stock on ${mtf}`, f:x=>mpuNum(x.amt_cr)},
-    {k:'pi0', n:1, label:'% of issued on margin', t:'MTF pledged shares / total issued shares. Low under 1%, Medium 1% to 2%, High 2% to 5%, Very high 5% or more',
-      f:x=>x.pi0==null?'—':`${(+x.pi0).toFixed(3)}%${x.lev?` <span class="mv-badge ${MPU_LEV[x.lev]||'mpu-flat'}">${esc(x.lev)}</span>`:''}`},
-    {k:'chg3', n:1, label:'Pledge chg<small>3 days</small>', t:`MTF pledged shares, ${mtf} against ${mpuD(r.d3)}`, f:x=>mpuPct(x.chg3)},
-    {k:'px3', n:1, label:'Price chg<small>3 days</small>', t:`Close on ${mtf} against close on ${mpuD(r.d3)}`, f:x=>mpuPct(x.px3)},
-    {k:'chg5', n:1, label:'Pledge chg<small>1 week</small>', t:`MTF pledged shares, ${mtf} against ${mpuD(r.w1)}`, f:x=>mpuPct(x.chg5)},
-    {k:'px5', n:1, label:'Price chg<small>1 week</small>', t:`Close on ${mtf} against close on ${mpuD(r.w1)}`, f:x=>mpuPct(x.px5)},
-    {k:'sit', label:'Situation<small>3 days</small>', t:'Pledge and price over the same 3 trading days; a move must be at least 1% to count. Leveraged buying = pledge up, price up. Adding into fall = pledge up, price down. Unwinding = pledge down, price down. Deleveraging = pledge down, price up.',
-      f:x=>(x.sit?`<span class="mv-badge ${MPU_SIT[x.sit]||'mpu-flat'}">${esc(x.sit)}</span>`:'—')+(x.caution?'<span class="mv-badge mpu-warn" title="Pledged shares up 2% or more over the week while the price fell 2% or more">Caution</span>':'')},
-    {k:'last', n:1, label:`Latest close<small>${px}</small>`, t:`NSE close on ${px}, the newest price day (the MTF figures are for ${mtf})`, f:x=>mpuNum(x.last)},
-    {k:'day', n:1, label:'Day', t:`Close on ${px} against ${mpuD(r.prev)}`, f:x=>mpuPct(x.day)},
-    {k:'px21', n:1, label:'1 month', t:`Close on ${px} against ${mpuD(r.month_ref)} (21 trading days earlier)`, f:x=>mpuPct(x.px21)},
-    {k:'off_high', n:1, label:'From high<small>1 month</small>', t:'How far the latest close is below the highest close of the last 22 trading days', f:x=>mpuPct(x.off_high)},
-    {k:'volx', n:1, label:'Volume<small>× 20-day avg</small>', t:`Shares traded on ${px} divided by the average of the previous 20 trading days`, f:x=>x.volx==null?'—':(+x.volx).toFixed(2)+'×'},
-    {k:'breakout', label:'Signal', t:`Breakout: closed up on ${px}, at a 20-day high, on at least 1.5× usual volume. Volume surge: up 3% or more on at least 2× usual volume.`,
-      f:x=>(x.breakout?'<span class="mv-badge mpu-buy">Breakout</span>':'')+(x.surge?'<span class="mv-badge mpu-calm">Volume surge</span>':'')}];
-}
-
-async function openMarginPulse(){
-  const body=document.getElementById('mpu-body');
-  if(!MPU.data){
-    body.innerHTML='<p class="view-hint">Loading…</p>';
-    let j; try{ j=await fetchJSON('/api/marginpulse'); }catch(e){ j=null; }
-    if(!j || !j.rows || !j.rows.length){ body.innerHTML='<p class="view-hint">Not built yet. It refreshes automatically after each trading day.</p>'; return; }
-    const byNse={}; DATA.forEach(x=>{ if(x.nse_code) byNse[x.nse_code]=x.code; });
-    MPU.data=j;
-    MPU.rows=j.rows.map(r=>{ const o={}; j.columns.forEach((c,i)=>o[c]=r[i]); o._bd=byNse[o.sym]||null; o._q=(o.sym+' '+(o.name||'')).toLowerCase(); return o; });
-    const rc=(j.report||{}).columns||[];
-    MPU.report=((j.report||{}).rows||[]).map(r=>{ const o={}; rc.forEach((c,i)=>o[c]=r[i]); o._q=(o.sym+' '+(o.name||'')).toLowerCase(); return o; });
-  }
-  if(!MPU.built) mpuBuild();
-  const d=MPU.data;
-  document.getElementById('mpu-asof').textContent=`MTF as of ${mvDay(d.mtf_date)}${d.provisional?' (provisional)':''} · prices to ${mvDay(d.price_date)}`;
-  mpuKpis(); mpuSyncTabs(); mpuRender();
-}
-
-function mpuKpis(){
-  const d=MPU.data, s=d.summary, c=d.counts||{}, tile=(v,l,t)=>`<div class="mpu-kpi"${t?` title="${ea(t)}"`:''}><b>${v}</b><span>${l}</span></div>`;
-  const net=s ? s.closing_cr-s.opening_cr : null;
-  document.getElementById('mpu-kpis').innerHTML=(s ? tile('₹'+mpuNum(s.closing_cr,0)+' cr','MTF book, all stocks',`Net outstanding at the end of ${mpuD(d.mtf_date)}, across every security in NSE's report`)
-      + tile(`<span class="${net>0?'up':net<0?'dn':''}">${net>0?'+':''}${mpuNum(net,0)} cr</span>`,'Change on the day',`Fresh exposure ₹${mpuNum(s.fresh_cr,0)} cr, liquidated ₹${mpuNum(s.liquidated_cr,0)} cr`) : '')
-    + tile(fmtI(c.stocks),'Stocks on the approved list')
-    + tile(fmtI(c.caution),'Caution','Pledged shares up 2% or more over the week while the price fell 2% or more')
-    + tile(fmtI(c.breakout),'Breakouts',`On ${mpuD(d.price_date)}`)
-    + tile(fmtI(c.surge),'Volume surges',`On ${mpuD(d.price_date)}`);
-}
-
-function mpuBuild(){
-  MPU.built=true;
-  const sits=Object.keys((MPU.data.counts||{}).situations||{});
-  document.getElementById('mpu-sit').innerHTML='<option value="">Every situation</option>'+sits.map(s=>`<option>${esc(s)}</option>`).join('');
-  document.querySelectorAll('[data-mputab]').forEach(b=>b.onclick=()=>{ if(MPU.tab===b.dataset.mputab) return; MPU.tab=b.dataset.mputab; MPU.limit=150; mpuSyncTabs(); mpuRender(); syncURL(); });
-  let t=0;
-  document.getElementById('mpu-q').oninput=()=>{ clearTimeout(t); t=setTimeout(()=>{ MPU.limit=150; mpuRender(); },120); };
-  ['mpu-sit','mpu-lev'].forEach(id=>document.getElementById(id).onchange=()=>{ MPU.limit=150; mpuRender(); });
-  document.querySelectorAll('[data-mpuon]').forEach(b=>b.onclick=()=>{ const k=b.dataset.mpuon; MPU.on[k]=!MPU.on[k]; MPU.limit=150; mpuSyncTabs(); mpuRender(); });
-  document.getElementById('mpu-clear').onclick=()=>{
-    document.getElementById('mpu-q').value=''; document.getElementById('mpu-sit').value=''; document.getElementById('mpu-lev').value='';
-    MPU.on={size:true, caution:false, breakout:false, surge:false, board:false}; MPU.limit=150; mpuSyncTabs(); mpuRender();
-  };
-  document.getElementById('mpu-csv').onclick=mpuCsv;
-  const body=document.getElementById('mpu-body');
-  body.onclick=e=>{
-    if(e.target.closest('a')) return;
-    const more=e.target.closest('#mpu-more'); if(more){ MPU.limit=Infinity; mpuRender(); return; }
-    const th=e.target.closest('th[data-mpusort]'); if(!th) return;
-    const s=MPU.sort[MPU.tab], k=th.dataset.mpusort;
-    MPU.sort[MPU.tab]= s[0]===k ? [k,-s[1]] : [k, ['sym','name','sit'].includes(k)?1:-1];
-    mpuRender();
-  };
-}
-
-function mpuSyncTabs(){
-  document.querySelectorAll('[data-mputab]').forEach(b=>{ const on=b.dataset.mputab===MPU.tab; b.classList.toggle('on',on); b.setAttribute('aria-selected',String(on)); });
-  document.querySelectorAll('[data-mpuon]').forEach(b=>{ b.classList.toggle('on',MPU.on[b.dataset.mpuon]); b.setAttribute('aria-pressed',String(MPU.on[b.dataset.mpuon])); });
-  document.querySelectorAll('.mpu-stockonly').forEach(el=>el.hidden=MPU.tab==='report');
-}
-
-function mpuRows(){
-  const q=document.getElementById('mpu-q').value.trim().toLowerCase(), rep=MPU.tab==='report';
-  const sit=document.getElementById('mpu-sit').value, lev=document.getElementById('mpu-lev').value, on=MPU.on;
-  const rows=(rep?MPU.report:MPU.rows).filter(x=>{
-    if(q && !x._q.includes(q)) return false;
-    if(rep) return true;
-    if(sit && x.sit!==sit) return false;
-    if(lev && x.lev!==lev) return false;
-    if(on.size && !x.size_ok) return false;
-    if(on.caution && !x.caution) return false;
-    if(on.breakout && !x.breakout) return false;
-    if(on.surge && !x.surge) return false;
-    if(on.board && !x._bd) return false;
-    return true;
-  });
-  const [k,dir]=MPU.sort[MPU.tab];
-  return rows.sort((a,b)=>{ const x=a[k], y=b[k];
-    if(x==null || y==null) return (x==null)-(y==null) || a.sym.localeCompare(b.sym);      /* blanks last, either way */
-    return (typeof x==='string' ? x.localeCompare(y) : x-y)*dir || a.sym.localeCompare(b.sym); });
-}
-
-function mpuRender(){
-  const body=document.getElementById('mpu-body'); if(!body || !MPU.data) return;
-  const rows=mpuRows(), cols=mpuCols(MPU.tab), all=(MPU.tab==='report'?MPU.report:MPU.rows).length, [sk,sd]=MPU.sort[MPU.tab];
-  const small=MPU.tab!=='report' && MPU.on.size ? MPU.rows.filter(x=>!x.size_ok).length : 0;
-  document.getElementById('mpu-count').textContent=`${fmtI(rows.length)} of ${fmtI(all)}`+(small?` · ${fmtI(small)} positions under ₹10 crore hidden`:'');
-  if(!rows.length){ body.innerHTML='<p class="view-hint">Nothing matches. Clear the search or switch a filter off.</p>'; return; }
-  const shown=rows.slice(0,MPU.limit);
-  body.innerHTML=`<div class="mv-tablewrap"><table class="mv-table mpu-table"><thead><tr>${cols.map(c=>
-      `<th class="${c.n?'n':''}" data-mpusort="${c.k}"${c.t?` title="${ea(c.t)}"`:''} aria-sort="${c.k===sk?(sd>0?'ascending':'descending'):'none'}">${c.label}${c.k===sk?`<i class="mpu-arrow">${sd>0?'▲':'▼'}</i>`:''}</th>`).join('')}</tr></thead>
-    <tbody>${shown.map(x=>`<tr>${cols.map(c=>`<td class="${c.n?'n':''}">${c.f(x)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`
-    + (rows.length>shown.length ? `<p class="mpu-morewrap"><button class="btn" id="mpu-more" type="button">Show all ${fmtI(rows.length)}</button></p>` : '');
-}
-
-function mpuCsv(){
-  if(!MPU.data) return;
-  const rows=mpuRows(), d=MPU.data, text=h=>h.replace(/<small>/g,' (').replace(/<\/small>/g,')').replace(/<[^>]+>/g,'');
-  const cols=MPU.tab==='report' ? mpuCols('report').map(c=>[text(c.label),c.k])
-    : [['Symbol','sym'],['Company','name'],['ISIN','isin'], ...mpuCols(MPU.tab).slice(1).map(c=>[text(c.label),c.k]),
-       ...(MPU.tab==='swing' ? [['Leverage level','lev'],['Caution','caution'],['Volume surge','surge']] : [])];
-  const flags=new Set(['caution','breakout','surge','on_master']);
-  const lines=[cols.map(c=>csvCell(c[0])).join(',')].concat(rows.map(x=>cols.map(([,k])=>csvCell(flags.has(k) ? (x[k]==null?'':x[k]?'Yes':'No') : x[k]??'')).join(',')));
-  const url=URL.createObjectURL(new Blob(['﻿'+lines.join('\r\n')],{type:'text/csv;charset=utf-8'}));
-  const link=document.createElement('a'); link.href=url; link.download=`marginpulse-${MPU.tab}-${d.mtf_date}.csv`;
-  document.body.appendChild(link); link.click(); link.remove(); setTimeout(()=>URL.revokeObjectURL(url),4000);
-}
 
 async function openSStrength(){
   const body=document.getElementById('ss-body');

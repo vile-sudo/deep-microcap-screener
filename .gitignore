@@ -59,11 +59,6 @@ backend/full_history/
 # is committed.
 backend/.movers_cache/
 
-# MarginPulse (scripts/run_marginpulse.py): its working database and the NSE daily
-# files it downloads. Rebuildable from NSE in about 3 minutes, and kept between
-# GitHub Action runs by actions/cache; backend/data/marginpulse/ is what gets committed.
-backend/.marginpulse_cache/
-
 # deep-dive report pipeline scratch output (reports themselves live in backend/reports/)
 reports-dry/
 reports-pdf/

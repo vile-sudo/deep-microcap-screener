@@ -101,8 +101,8 @@
   .f1{transform:translateX(12vw)}.f2{transform:translateX(66vw)}.f3{transform:translateX(38vw)}.f4{transform:translateX(18vw)}.f5{transform:translateX(74vw)}.sp-school{transform:translateX(56vw)}
 }
 </style>
-<link rel="stylesheet" href="/static/style.css?v=126">
-<link rel="stylesheet" href="/static/dark.css?v=71">
+<link rel="stylesheet" href="/static/style.css?v=125">
+<link rel="stylesheet" href="/static/dark.css?v=70">
 </head>
 <body>
 <div id="ds-splash" role="status" aria-live="polite" aria-label="Loading Deep Sweep">
@@ -227,7 +227,6 @@
         <button data-sec="discover" class="side-link" id="gallery-link" type="button" hidden title="Screen any Chart"><svg viewBox="0 0 24 24"><rect x="4" y="4.5" width="16" height="15" rx="2"/><path d="M8 15l3-3.5 2.5 2 3-4.5"/></svg>Screen any Chart<span class="side-count" id="gallery-count"></span></button>
         <button data-sec="discover" class="side-link" id="market-link" type="button" hidden><svg viewBox="0 0 24 24"><path d="M4 19.5h16"/><path d="M7 16v-5"/><path d="M12 16V7"/><path d="M17 16v-8"/></svg>Market</button>
         <button data-sec="discover" class="side-link" id="sstrength-link" type="button" hidden title="Sector Strength: how broadly each sector is moving"><svg viewBox="0 0 24 24"><path d="M4 20V14M9 20V9M14 20v-7M19 20V5"/></svg>Sector Strength</button>
-        <button data-sec="discover" class="side-link" id="mpulse-link" type="button" hidden title="MarginPulse: shares bought on margin (MTF), stock by stock"><svg viewBox="0 0 24 24"><path d="M3 12h4l2-6 4 12 2-6h6"/></svg>MarginPulse</button>
         <button data-sec="research" class="side-link" id="reports-link" type="button" hidden title="Research Reports"><svg viewBox="0 0 24 24"><path d="M7 3.5h7.5L19 8v12.5H7z"/><path d="M14.5 3.5V8H19"/><path d="M10 12h6M10 15.5h6M10 19h3.5"/></svg>Reports</button>
         <button data-sec="research" class="side-link" id="sectors-link" type="button" hidden title="Sector &amp; Themes Research"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M4 12h16M12 4c2.5 2.6 2.5 13.4 0 16M12 4c-2.5 2.6-2.5 13.4 0 16"/></svg>Sector &amp; Themes</button>
         <button data-sec="research" class="side-link" id="ipor-link" type="button" hidden title="Upcoming IPO Reports"><svg viewBox="0 0 24 24"><path d="M12 3v6l4 2"/><circle cx="12" cy="12" r="9"/></svg>IPO Reports</button>
@@ -352,37 +351,6 @@
 <section class="dashboard-section ss-section" data-views="sstrength" aria-labelledby="ss-title">
   <div class="section-heading"><div><span class="eyebrow">BREADTH</span><h2 id="ss-title">Sector Strength</h2><p class="section-copy">How broadly each sector is moving: of every listed company in it — NSE and BSE, main board and SME — how many rose over the last 1, 2, 3 and 5 sessions, against the Nifty 500. Updated every trading day.</p></div><span class="section-note" id="ss-asof"></span></div>
   <div id="ss-body"><p class="view-hint">Loading…</p></div>
-</section>
-
-<section class="dashboard-section mpu-section" data-views="mpulse" aria-labelledby="mpu-title">
-  <div class="section-heading"><div><span class="eyebrow">MARGIN TRADING · NSE</span><h2 id="mpu-title">MarginPulse</h2><p class="section-copy">How much of each company is held on borrowed money. For every share on NSE Clearing's approved-collateral list: the shares funded under the Margin Trading Facility (MTF), what that is as a share of the company, and how it moved over 3 days, 1 week and 1 month, beside the price over the same days. Built from NSE's own daily reports and refreshed after each trading day. NSE publishes the MTF report one trading day late, so the MTF figures are a day behind the latest price.</p></div><span class="section-note" id="mpu-asof"></span></div>
-  <div class="mpu-kpis" id="mpu-kpis"></div>
-  <div class="dl-tabs" role="tablist">
-    <button class="dl-tab on" type="button" data-mputab="swing" role="tab" aria-selected="true">Swing screen</button>
-    <button class="dl-tab" type="button" data-mputab="master" role="tab" aria-selected="false">Pledged shares</button>
-    <button class="dl-tab" type="button" data-mputab="report" role="tab" aria-selected="false">NSE report</button>
-  </div>
-  <div class="mv-toolbar">
-    <input id="mpu-q" class="gal-search" type="search" autocomplete="off" spellcheck="false" placeholder="Search symbol or company">
-    <select class="gal-select mpu-stockonly" id="mpu-sit" aria-label="Situation over 3 days"></select>
-    <select class="gal-select mpu-stockonly" id="mpu-lev" aria-label="Leverage level">
-      <option value="">Every leverage level</option>
-      <option value="Very high">Very high: 5% or more of the company</option>
-      <option value="High">High: 2% to 5%</option>
-      <option value="Medium">Medium: 1% to 2%</option>
-      <option value="Low">Low: under 1%</option>
-    </select>
-    <button class="btn on mpu-stockonly" type="button" data-mpuon="size" aria-pressed="true" title="Hides positions under ₹10 crore, whose % changes are not meaningful. Click to show every stock.">₹10 crore and above</button>
-    <button class="btn mpu-stockonly" type="button" data-mpuon="caution" aria-pressed="false" title="Pledged shares up 2% or more over the week while the price fell 2% or more">Caution</button>
-    <button class="btn mpu-stockonly" type="button" data-mpuon="breakout" aria-pressed="false" title="Closed up, at a 20-day high, on at least 1.5× usual volume">Breakout</button>
-    <button class="btn mpu-stockonly" type="button" data-mpuon="surge" aria-pressed="false" title="Up 3% or more on at least 2× usual volume">Volume surge</button>
-    <button class="btn mpu-stockonly" type="button" data-mpuon="board" aria-pressed="false">Board companies only</button>
-    <button class="btn" id="mpu-csv" type="button">⤓ Download CSV</button>
-    <button class="theme-back" id="mpu-clear" type="button">Clear</button>
-  </div>
-  <div class="mv-count" id="mpu-count"></div>
-  <div id="mpu-body"><p class="view-hint">Loading…</p></div>
-  <p class="mpu-note">A way to shortlist stocks for a closer look, not a buy or sell signal. Margin data follows price rather than leading it, so read the pledge columns as a measure of risk. Breakout and Volume surge flag a move on the day it shows up, not before. Click a column heading to sort; hover over it for the exact dates.</p>
 </section>
 
 <section class="dashboard-section sectors-section" data-views="sectors" aria-labelledby="sectors-title">
@@ -801,6 +769,6 @@
 <script src="/static/clock.js?v=1" defer></script>
 <script src="/static/asme-certified.js?v=5" defer></script>
 <script src="/static/navhist.js?v=1" defer></script>
-<script src="/static/app.js?v=162" defer></script>
+<script src="/static/app.js?v=161" defer></script>
 </body>
 </html>

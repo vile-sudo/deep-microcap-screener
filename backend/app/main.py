@@ -17,7 +17,7 @@ from .seed import seed_if_changed
 from . import news_channel as news_feed
 from . import push, us_alerts, webpush
 from .routers import (account, alerts, asme, auth as auth_routes, charts, companies, deals, ipo_reports,
-                       logic_gates, marginpulse, market, meta, movers, news_channel, push as push_routes,
+                       logic_gates, market, meta, movers, news_channel, push as push_routes,
                        push_web as push_web_routes, reports, sectors, today as today_routes, watchlist)
 
 settings = get_settings()
@@ -283,7 +283,6 @@ app.include_router(logic_gates.router)
 app.include_router(movers.router)
 app.include_router(today_routes.router)
 app.include_router(deals.router)
-app.include_router(marginpulse.router)
 app.include_router(news_channel.router)
 app.include_router(push_routes.router)
 app.include_router(push_web_routes.router)
