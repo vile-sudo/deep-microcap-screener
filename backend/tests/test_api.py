@@ -156,6 +156,14 @@ def test_movers_feed(client):
     _has(snap["moves"], ["symbol", "name", "direction", "pct_change", "close", "why"], "/api/movers")
 
 
+def test_marginpulse_feed(client):
+    doc = client.get("/api/marginpulse").json()
+    assert doc["mtf_date"] and len(doc["rows"]) > 500
+    for key in ("sym", "name", "qty", "amt_cr", "chg3", "px3", "sit", "caution", "size_ok", "last", "breakout", "surge"):
+        assert key in doc["columns"], f"/api/marginpulse: column '{key}' is gone"
+    assert doc["report"]["columns"] == ["sym", "name", "qty", "amt_lakh", "on_master"]
+
+
 def test_news_feed(client):
     doc = client.get("/api/news-channel").json()
     _has(doc["items"], ["country", "title", "link", "source", "published", "price_move"], "/api/news-channel")

@@ -635,6 +635,21 @@ cadence viable; newsdata.io, the second source, is kept under its own
 200-request/day ceiling by `DAILY_CAP` regardless of how often the workflow
 fires (see the News Channel section above).
 
+**MarginPulse** also runs separately (`marginpulse.yml`): on weekday evenings
+at 21:45 IST and midnight, and every morning at 06:30 and 07:45 IST, so the
+page is current before 09:00 IST. NSE publishes the MTF report for a trading
+day late on the next trading day and at no fixed time, hence the several tries. `backend/scripts/run_marginpulse.py` downloads NSE's MTF report,
+bhavcopy and approved-collateral list, and writes
+`backend/data/marginpulse/latest.json`: for every share on NSE Clearing's
+approved list, the shares funded under MTF, that as a % of the company, the
+change over 3 days / 1 week / 1 month, and the price over the same days. The
+MarginPulse page (Discover → MarginPulse) reads it through `/api/marginpulse`.
+`backend/scripts/marginpulse/` is the MarginPulse desktop tracker's own code
+(the one that builds `MarginPulse_Master.xlsx`), so the page and the workbook
+show the same figures; only `site_export.py` (writes the JSON instead of the
+workbook) and a fix in `parser.py` for NSE's revised two-table MTF files
+differ. A change to the tracker's calculations has to be copied here too.
+
 ### Auto-added companies
 
 Step 3 works through the listed universe (BSE's active scrips in the ₹120–10,000 cr

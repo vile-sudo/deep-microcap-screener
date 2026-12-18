@@ -106,6 +106,24 @@ def test_sector_strength():
         assert s.get("slug") and s.get("name"), f"sector without slug/name: {str(s)[:80]}"
 
 
+def test_marginpulse():
+    doc = load("data/marginpulse/latest.json")
+    assert ISO_DATE.match(doc["mtf_date"]) and ISO_DATE.match(doc["price_date"])
+    assert doc["mtf_date"] <= doc["price_date"]
+    cols = doc["columns"]
+    for key in ("sym", "name", "issued", "qty", "amt_cr", "chg3", "chg5", "chg21", "pi0", "sit", "last"):
+        assert key in cols, f"marginpulse: column '{key}' is gone"
+    assert len(doc["rows"]) >= 500, f"marginpulse: only {len(doc['rows'])} stocks"
+    assert all(len(r) == len(cols) for r in doc["rows"]), "marginpulse: a row does not match the columns"
+    syms = [r[cols.index("sym")] for r in doc["rows"]]
+    assert len(set(syms)) == len(syms), "marginpulse: a symbol is listed twice"
+    filled = lambda key: sum(r[cols.index(key)] is not None for r in doc["rows"]) / len(doc["rows"])  # noqa: E731
+    for key in ("issued", "qty", "amt_cr", "chg3", "chg5", "pi0", "last"):
+        assert filled(key) > 0.8, f"marginpulse: '{key}' is blank for {1 - filled(key):.0%} of stocks"
+    assert len(doc["report"]["rows"]) >= 1500, "marginpulse: NSE's MTF report is cut short"
+    assert doc["summary"]["closing_cr"] > 0
+
+
 def test_results_preview():
     doc = load("data/results_preview/latest.json")
     assert ISO_DATE.match(doc["asof"])

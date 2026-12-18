@@ -4,6 +4,7 @@ name: Data freshness
 # what the nightly jobs were supposed to have saved, and fails (so GitHub emails the repo owner) when:
 #   - the nightly "Daily update" commit is older than 30 hours (the 2 AM run did not save),
 #   - Sector Strength is 2+ weekdays behind (one exchange holiday is tolerated),
+#   - MarginPulse's MTF date is 3+ weekdays behind (NSE publishes it a trading day late),
 #   - Results Preview has not been rebuilt for 14 hours (the results evening runs),
 #   - the last results evening run hit the Anthropic API's "credit balance is too low",
 #   - no deep-dive report has been saved for 4 days.
@@ -68,6 +69,15 @@ jobs:
               (problems if gap >= 2 else ok).append(f"Sector Strength as of {asof} ({gap} weekday(s) missing)")
           except Exception as e:  # noqa: BLE001
               problems.append(f"Sector Strength unreadable: {e}")
+
+          # 2b. MarginPulse: NSE publishes the MTF report a trading day late, so one missing
+          #     weekday is normal and a holiday makes it two
+          try:
+              mtf = date.fromisoformat(json.load(open("backend/data/marginpulse/latest.json", encoding="utf-8"))["mtf_date"])
+              gap = sum(1 for k in range(1, (today - mtf).days) if (mtf + timedelta(days=k)).weekday() < 5)
+              (problems if gap >= 3 else ok).append(f"MarginPulse MTF as of {mtf} ({gap} weekday(s) missing)")
+          except Exception as e:  # noqa: BLE001
+              problems.append(f"MarginPulse unreadable: {e}")
 
           # 3. Results Preview rebuilt by the evening runs
           try:
