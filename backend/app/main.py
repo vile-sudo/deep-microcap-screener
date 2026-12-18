@@ -238,21 +238,15 @@ async def lifespan(app: FastAPI):
         logging.getLogger("deepsweep").warning("create_all at startup: %s", e)
     seed_if_changed()
     ensure_admin()
-    news_task = asyncio.create_task(_news_refresher())
-    alerts_task = asyncio.create_task(_us_alerts_loop())
-    desktop_push_task = asyncio.create_task(_desktop_push_loop())
-    filing_alerts_task = asyncio.create_task(_filing_alerts_loop())
-    intraday_task = asyncio.create_task(_sector_intraday_loop())
-    warmup_task = asyncio.create_task(_disclosures_warmup())
+    # BACKGROUND_JOBS=false (tests, a staging copy): serve what is saved, fetch and send nothing.
+    jobs = [_news_refresher, _us_alerts_loop, _desktop_push_loop, _filing_alerts_loop,
+            _sector_intraday_loop, _disclosures_warmup] if settings.background_jobs else []
+    tasks = [asyncio.create_task(job()) for job in jobs]
     try:
         yield
     finally:
-        news_task.cancel()
-        alerts_task.cancel()
-        desktop_push_task.cancel()
-        filing_alerts_task.cancel()
-        intraday_task.cancel()
-        warmup_task.cancel()
+        for task in tasks:
+            task.cancel()
 
 
 app = FastAPI(

@@ -1,0 +1,47 @@
+name: Tests
+
+# Runs the whole test suite (backend/tests) whenever code changes: every read-only API route,
+# the saved data files, and every page of the India and US sites opened in a real browser.
+# Deploy code (deploy.yml) runs the API and data tests itself before it touches the server;
+# this run adds the browser check and reports on pull requests too.
+# The scheduled data jobs commit with GITHUB_TOKEN and so never trigger this; their output is
+# checked twice a day by Data freshness (data_freshness.yml).
+
+permissions:
+  contents: read
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - backend/app/**
+      - backend/tests/**
+      - backend/requirements*.txt
+      - backend/pytest.ini
+      - frontend/**
+      - .github/workflows/tests.yml
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: tests-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: backend/requirements*.txt
+      - name: Install
+        run: |
+          pip install -q -r backend/requirements-dev.txt
+          python -m playwright install --with-deps chromium
+      - name: Run the tests
+        working-directory: ./backend
+        run: python -m pytest -W ignore::DeprecationWarning

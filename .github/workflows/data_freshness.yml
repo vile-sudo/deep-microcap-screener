@@ -29,7 +29,14 @@ jobs:
         with:
           fetch-depth: 300
 
+      # A job that half-fails still saves a file: empty, cut short or with a field renamed.
+      - name: Saved data files are whole
+        run: |
+          pip install -q pytest==8.3.4
+          python3 -m pytest -q backend/tests/test_data.py
+
       - name: Check
+        if: always()
         env:
           GH_TOKEN: ${{ github.token }}
         run: |

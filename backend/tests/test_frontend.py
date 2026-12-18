@@ -1,0 +1,145 @@
+"""
+Frontend checks.
+
+The static checks need nothing but the files. The browser check opens every
+page of the India and US sites in Chromium and fails on any JavaScript error;
+it is skipped where Playwright is not installed:
+
+    pip install playwright && python -m playwright install chromium
+    (or set CHROMIUM_PATH to an existing chrome/chromium binary)
+"""
+import os
+import re
+import socket
+import subprocess
+import sys
+import time
+import urllib.request
+from pathlib import Path
+
+import pytest
+
+from conftest import BACKEND, FRONTEND, TEST_ENV
+
+PAGES = ["index.html", "us.html", "login.html", "privacy.html"]
+INDIA_NAV = ["companies", "market", "filters", "gallery", "reports", "rescal", "rpv", "ipor",
+             "sectors", "sstrength", "deals", "news", "overview"]
+
+
+@pytest.mark.parametrize("page", PAGES)
+def test_static_files_exist(page):
+    html = (FRONTEND / page).read_text(encoding="utf-8")
+    refs = re.findall(r'(?:src|href)="/static/([^"?#]+)', html)
+    missing = [r for r in refs if not (FRONTEND / "static" / r).exists()]
+    assert not missing, f"{page} points at files that do not exist: {missing}"
+
+
+@pytest.mark.parametrize("page", ["index.html", "us.html"])
+def test_no_duplicate_ids(page):
+    ids = re.findall(r'\sid="([^"]+)"', (FRONTEND / page).read_text(encoding="utf-8"))
+    dup = sorted({i for i in ids if ids.count(i) > 1})
+    assert not dup, f"{page} uses these ids more than once: {dup}"
+
+
+def test_india_nav_buttons_exist():
+    html = (FRONTEND / "index.html").read_text(encoding="utf-8")
+    for name in INDIA_NAV:
+        assert f'id="{name}-link"' in html, f"nav button #{name}-link is gone"
+
+
+def test_dark_css_is_up_to_date(tmp_path):
+    """dark.css is generated from style.css; a style change without a rebuild leaves dark mode stale."""
+    tool = FRONTEND / "tools" / "build_dark_css.py"
+    target = FRONTEND / "static" / "dark.css"
+    before = target.read_bytes()
+    try:
+        subprocess.run([sys.executable, str(tool)], check=True, capture_output=True, cwd=FRONTEND.parent)
+        after = target.read_bytes()
+    finally:
+        target.write_bytes(before)
+    assert before.replace(b"\r\n", b"\n") == after.replace(b"\r\n", b"\n"), \
+        "dark.css is out of date: run  python frontend/tools/build_dark_css.py"
+
+
+# --- in a real browser -------------------------------------------------------
+
+def _free_port():
+    with socket.socket() as s:
+        s.bind(("127.0.0.1", 0))
+        return s.getsockname()[1]
+
+
+@pytest.fixture(scope="module")
+def site():
+    """The app on a local port, with background jobs off so it changes no data file."""
+    port = _free_port()
+    env = {**os.environ, **TEST_ENV, "PYTHONIOENCODING": "utf-8"}
+    proc = subprocess.Popen([sys.executable, "-m", "uvicorn", "app.main:app", "--host", "127.0.0.1", "--port", str(port)],
+                            cwd=BACKEND, env=env, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    base = f"http://127.0.0.1:{port}"
+    try:
+        for _ in range(120):
+            try:
+                urllib.request.urlopen(base + "/healthz", timeout=2)
+                break
+            except OSError:
+                time.sleep(0.5)
+        else:
+            pytest.fail("the app did not start")
+        yield base
+    finally:
+        proc.terminate()
+        proc.wait(timeout=20)
+
+
+@pytest.fixture(scope="module")
+def browser():
+    sync_api = pytest.importorskip("playwright.sync_api", reason="Playwright is not installed")
+    with sync_api.sync_playwright() as pw:
+        try:
+            b = pw.chromium.launch(executable_path=os.environ.get("CHROMIUM_PATH") or None)
+        except Exception as e:  # noqa: BLE001
+            pytest.skip(f"no Chromium to run: {str(e).splitlines()[0]}")
+        yield b
+        b.close()
+
+
+def _open(browser, url):
+    page = browser.new_page(viewport={"width": 1440, "height": 900})
+    errors = []
+    page.on("pageerror", lambda e: errors.append(str(e)))
+    # The browser itself is not network-blocked; keep it to this server so a page
+    # never waits on (or depends on) an outside host.
+    page.route("**/*", lambda route: route.continue_() if "127.0.0.1" in route.request.url else route.abort())
+    page.goto(url, wait_until="load")
+    return page, errors
+
+
+def test_india_site_opens_every_page(site, browser):
+    page, errors = _open(browser, site + "/")
+    page.wait_for_selector("#ds-splash", state="detached", timeout=60000)
+    for name in INDIA_NAV:
+        page.click(f"#{name}-link")
+        page.wait_for_timeout(1500)
+        assert not errors, f"JavaScript error after opening '{name}': {errors}"
+    assert page.locator("body").get_attribute("data-view") == "overview"
+    page.close()
+
+
+def test_us_site_opens_every_tab(site, browser):
+    page, errors = _open(browser, site + "/us")
+    page.wait_for_timeout(3000)
+    tabs = page.locator("[data-ustab]")
+    assert tabs.count() >= 5
+    for i in range(tabs.count()):
+        tabs.nth(i).click()
+        page.wait_for_timeout(1000)
+        assert not errors, f"JavaScript error on US tab {i}: {errors}"
+    page.close()
+
+
+def test_login_page_opens(site, browser):
+    page, errors = _open(browser, site + "/login")
+    page.wait_for_timeout(500)
+    assert not errors, errors
+    page.close()

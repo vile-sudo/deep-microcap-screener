@@ -49,6 +49,14 @@ jobs:
           pip install -q -r requirements.txt
           python -c "import app.main; print('app imports fine')"
 
+      # Every read-only route must answer and the saved data must be whole (backend/tests). The browser
+      # check is left to tests.yml so a slow Chromium download never holds up a fix.
+      - name: The tests must pass
+        working-directory: ./backend
+        run: |
+          pip install -q pytest==8.3.4 httpx==0.28.1
+          python -m pytest -W ignore::DeprecationWarning tests/test_api.py tests/test_data.py
+
       - name: Pull and rebuild on the server
         env:
           AWS_HOST: ${{ secrets.AWS_HOST }}

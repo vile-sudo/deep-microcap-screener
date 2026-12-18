@@ -95,6 +95,13 @@ class Settings(BaseSettings):
     # Leave empty and the endpoint explains how to set it up.
     cron_key: str = ""
 
+    # --- Background jobs ---------------------------------------------------
+    # The server refreshes news, checks alerts and records sector prices on its
+    # own timers (see main.py's lifespan). Set BACKGROUND_JOBS=false on a test
+    # or staging copy so it only serves what is already saved: it then fetches
+    # nothing, sends no notifications and never rewrites the data files.
+    background_jobs: bool = True
+
     # --- Push notifications (mobile/ Android/iOS app only) ----------------
     # The Capacitor wrapper in mobile/ registers each install's device with
     # POST /api/push/register (routers/push.py); app/push.py sends to them
