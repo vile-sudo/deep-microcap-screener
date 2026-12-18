@@ -223,7 +223,7 @@ def main() -> int:
             break
         except Exception as e:  # noqa: BLE001 - one company's failure never stops the batch
             traceback.print_exc()
-            outcomes[code] = f"error: {str(e)[:160]}"
+            outcomes[code] = f"error: {str(e)[:420]}"
             print(f"  {code}: ERROR {e}")
             continue
         outcomes[code] = why

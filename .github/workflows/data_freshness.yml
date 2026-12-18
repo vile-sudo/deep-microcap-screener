@@ -97,12 +97,20 @@ jobs:
               else:
                   ok.append("Anthropic API answering in the last results run")
 
-          # 5. deep-dive reports
-          rep = git("log", "-1", "--format=%cI", "--", "backend/reports")
-          if rep and age_h(rep) > 96:
-              problems.append(f"no deep-dive report saved for {age_h(rep) / 24:.0f} days (last {rep[:10]})")
-          elif rep:
-              ok.append(f"deep-dive report saved {age_h(rep) / 24:.1f} days ago")
+          # 5. deep-dive reports, from the writer's own run log: the checkout here is shallow, so the
+          #    last commit that touched backend/reports can look newer than it is
+          try:
+              runs = json.load(open("automation/data/deep-reports.json", encoding="utf-8"))["runs"]
+              wrote = [r["on"] for r in runs if r.get("written")]
+              days = (today - date.fromisoformat(wrote[-1])).days if wrote else None
+              if days is None or days > 4:
+                  errs = sorted({v for v in (runs[-1].get("skipped") or {}).values() if v.startswith(("error", "paused"))}) if runs else []
+                  problems.append(f"no deep-dive report written for {days} days (last {wrote[-1] if wrote else 'never'})"
+                                  + (f" -- latest run: {errs[0][:300]}" if errs else ""))
+              else:
+                  ok.append(f"deep-dive report written {days} day(s) ago")
+          except Exception as e:  # noqa: BLE001
+              problems.append(f"deep-dive report log unreadable: {e}")
 
           with open(__import__("os").environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as s:
               s.write("### Data freshness\n\n| check | |\n|---|---|\n")

@@ -370,7 +370,10 @@ def write_report(company: dict, quant: dict, board: dict | None, previous: dict 
                 tail = []
             print(f"    last reply: {str(res.get('result') or '')[:400]!r} (subtype {res.get('subtype')}, error {res.get('is_error')}, "
                   f"denied {res.get('permission_denials')})\n    session.log tail:\n      " + "\n      ".join(tail), flush=True)
-            raise RuntimeError(f"report incomplete after {usage['sessions']} sessions: {problems}")
+            # the reason leads the message: it is what gets saved in automation/data/deep-reports.json, cut short
+            reply = " ".join(str(res.get("result") or "").split())[:220] or "no reply"
+            raise RuntimeError(f"report incomplete after {usage['sessions']} sessions; last reply: {reply!r} "
+                               f"(subtype {res.get('subtype')}, error {res.get('is_error')}); missing: {', '.join(problems) or 'sections'}")
         if problems:
             usage["incomplete"] = problems
         return sections, summary, usage, [{k: v for k, v in s.items() if k != "file"} for s in sources]
