@@ -118,10 +118,16 @@ def _open(browser, url):
 def test_india_site_opens_every_page(site, browser):
     page, errors = _open(browser, site + "/")
     page.wait_for_selector("#ds-splash", state="detached", timeout=60000)
-    for name in INDIA_NAV:
+    # The menu shows one section's pages at a time, so open the section first.
+    for name in INDIA_NAV + ["watchlist"]:
+        section = page.get_attribute(f"#{name}-link", "data-sec")
+        assert section, f"nav button #{name}-link belongs to no section"
+        page.click(f".nav-sec[data-sec='{section}']")
         page.click(f"#{name}-link")
         page.wait_for_timeout(1500)
         assert not errors, f"JavaScript error after opening '{name}': {errors}"
+        assert page.locator(".nav-tabs .side-link.active").count() == 1, f"'{name}' did not light up exactly one menu button"
+    page.click(".nav-sec[data-sec='today']")
     assert page.locator("body").get_attribute("data-view") == "overview"
     page.close()
 
@@ -153,6 +159,7 @@ def test_company_page_leads_with_the_research(site, browser):
     assert "Our research" in page.inner_text(".cp-research")
     assert page.locator(".cp-research .cp-notes > div").count() >= 1
 
+    page.click(".nav-sec[data-sec='today']")     # a company page sits under Discover
     page.click("#deals-link")
     page.wait_for_selector("#dl-board", timeout=20000)
     page.click("#dl-board")                      # board companies only, so a badge is on screen

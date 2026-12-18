@@ -261,7 +261,7 @@ let sortKey='final_score', sortDir=-1;
    chosen on Themes never quietly narrows what Screens shows. */
 const VIEWS=['overview','companies','company','themes','market','filters','gallery','reports','rescal','rpreview','ipor','sectors','sstrength','deals','news','method'];
 const NAV={'overview-link':'overview','companies-link':'companies','market-link':'market',
-           'filters-link':'filters','gallery-link':'gallery','reports-link':'reports','rescal-link':'rescal','rpv-link':'rpreview','ipor-link':'ipor','sectors-link':'sectors','sstrength-link':'sstrength','deals-link':'deals','news-link':'news'};
+           'filters-link':'filters','gallery-link':'gallery','reports-link':'reports','rescal-link':'rescal','rpv-link':'rpreview','ipor-link':'ipor','sectors-link':'sectors','sstrength-link':'sstrength','deals-link':'deals','news-link':'news','watchlist-link':'watchlist'};
 const LENSES=['overhang','heavycap','guide15','guideany','turn','debtfix','caputil','pivot','haslens','ipo','asme','auto'];
 const TILE_LABEL={all:'Companies on the board',overhang:'High P/E + heavy CWIP',guide15:'Management guides > 15%',
                   turn:'PAT turned positive',debtfix:'Debt restructuring + turning profitable',
@@ -280,13 +280,16 @@ function setView(v, opts){
      by name (a stale "what's new" log entry, old code) lands correctly. */
   if(v==='movers' || v==='watchlist'){ VIEW='filters'; FL.tab=v; }
   else VIEW = VIEWS.includes(v) ? v : 'overview';
-  NAVID = opts.nav || (VIEW==='company' ? 'companies-link' : VIEW+'-link');
+  /* Screens holds the watchlist as one of its tabs, but the menu lists it
+     under Track -- so which button lights up follows the open tab. */
+  NAVID = VIEW==='filters' ? (FL.tab==='watchlist' ? 'watchlist-link' : 'filters-link')
+        : opts.nav || (VIEW==='company' ? 'companies-link' : VIEW+'-link');
   if(!opts.keep) clearFilters();
   if(!opts.keep && VIEW==='sstrength') SS.slug=null;
   if(!opts.keep && VIEW==='ipor') IPR.symbol=null;
   document.body.dataset.view=VIEW;
   document.querySelectorAll('[data-views]').forEach(el=>{ el.hidden=!el.dataset.views.split(' ').includes(VIEW); });
-  document.querySelectorAll('.side-link').forEach(l=>l.classList.toggle('active', l.id===NAVID));
+  navSync();
   const activeLink=document.getElementById(NAVID);
   if(activeLink) activeLink.scrollIntoView({block:'nearest', inline:'nearest'});
   if(!opts.keep) window.scrollTo({top:0,behavior:'smooth'});
@@ -309,7 +312,35 @@ function setView(v, opts){
 }
 Object.keys(NAV).forEach(id=>{
   const link=document.getElementById(id);
-  if(link) link.onclick=e=>{ e.preventDefault(); setView(NAV[id],{nav:id}); };
+  if(link) link.onclick=e=>{
+    e.preventDefault();
+    if(id==='filters-link' && FL.tab==='watchlist') FL.tab='filters';
+    setView(NAV[id],{nav:id});
+  };
+});
+/* The menu is two levels: four sections, and under them only the pages of
+   the section you are in. The open page decides the section, so every
+   existing way of landing on a page (a link, the URL, the back button)
+   opens the right one without knowing sections exist. */
+function navSync(){
+  const act=document.getElementById(NAVID);
+  const sec=(act && act.dataset.sec) || 'today';
+  document.querySelectorAll('.nav-tabs .side-link').forEach(l=>{
+    l.classList.toggle('active', l.id===NAVID);
+    l.hidden = l.dataset.sec!==sec;
+  });
+  document.querySelectorAll('.nav-sec').forEach(b=>{
+    const on=b.dataset.sec===sec;
+    b.classList.toggle('active', on);
+    b.setAttribute('aria-pressed', on?'true':'false');
+  });
+  const nt=document.querySelector('.nav-tabs');
+  if(nt) nt.dispatchEvent(new Event('scroll'));
+}
+document.querySelectorAll('.nav-sec').forEach(b=>b.onclick=()=>{
+  if(b.classList.contains('active')) return;
+  const first=document.querySelector('.nav-tabs .side-link[data-sec="'+b.dataset.sec+'"]');
+  if(first) first.click();
 });
 
 /* Enough tabs have piled up that the row can silently overflow on ordinary
@@ -2526,6 +2557,7 @@ function flWireTabs(){
   if(FL_TABS_WIRED) return; FL_TABS_WIRED=true;
   document.querySelectorAll('#research-filters .dl-tab').forEach(t=>t.onclick=()=>{
     FL.tab=t.dataset.fltab;
+    NAVID = FL.tab==='watchlist' ? 'watchlist-link' : 'filters-link'; navSync();
     flSyncTabs();
     if(FL.tab==='movers') openMovers();
     render();
@@ -3482,6 +3514,7 @@ function newsBadgeUpdate(){
   const unseen=seen==null ? items.length : items.filter(it=>(it.published||'')>seen).length;
   badge.textContent=unseen>99?'99+':unseen||'';
   badge.hidden=!unseen;
+  const secDot=document.getElementById('sec-today-dot'); if(secDot) secDot.hidden=!unseen;
 }
 /* Fetched once as soon as the app loads, not only when the page is opened,
    the same way gallery-count and wcount are populated before their pages
