@@ -11,8 +11,9 @@ folder, in file-name order, each time one of them changes (`backend/app/app_bund
 | `30-charts.js` … `35-market.js` | Screen any Chart, Movers, Deals, IPO Reports, News, Market |
 | `40-account.js` … `42-logic-gates.js` | Account menu, alerts and notifications, the admin's Logic Gates |
 | `50-reports.js`, `51-sector-research.js` | Research Reports, Sector & Themes |
-| `60-overview.js` … `63-sector-strength-compare.js` | Overview and the Today feed, Results Calendar, Companies and the company page |
-| `70-results-preview.js` … `73-sector-strength-charts.js` | Results Preview, Sector Strength, MarginPulse |
+| `60-overview.js` … `62-companies.js` | Overview and the Today feed, Results Calendar, Companies and the company page |
+| `70-results-preview.js`, `71-marginpulse.js` | Results Preview, MarginPulse |
+| `72-sector-strength.js` … `74-sector-strength-charts.js` | Sector Strength: the page, the compare view, the charts |
 | `90-start.js` | The last lines of start-up: restore the URL's state and open the first page |
 | `99-run.js` | Runs last: calls `boot()` and shows a message if it fails |
 

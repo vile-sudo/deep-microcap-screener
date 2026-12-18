@@ -60,7 +60,6 @@ function ssiVals(day, slug){
     const r=(day.sectors[slug]||[])[k]; if(!r) return null;
     return SSI.metric==='vs' ? (n[0]==null?null:+(r[0]-n[0]).toFixed(2)) : SSI.metric==='med' ? r[0] : r[1]; });
 }
-const ssiLast=v=>{ for(let i=v.length-1;i>=0;i--) if(v[i]!=null) return v[i]; return null; };
 /* default lines: the sectors followed most closely; "+ Add sector" / × change them for the visit */
 const SSI_DEFAULT=['chemicals','defence','financial-services','auto','power','jewellery'];
 function ssiDefault(){ const have=new Set(SS.data.sectors.map(s=>s.slug)); return SSI_DEFAULT.filter(k=>have.has(k)); }

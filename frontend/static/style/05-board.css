@@ -1,9 +1,4 @@
 /* ---- branded top bar ---- */
-.topbar{
-  display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;
-  padding:14px 0 18px;border-bottom:1px solid var(--grid);margin-bottom:18px;
-  background:linear-gradient(180deg,rgba(7,19,28,.55),rgba(7,19,28,0));
-}
 .brand{display:flex;align-items:center;gap:14px;min-width:0}
 .brand-mark{
   width:42px;height:42px;border-radius:12px;display:flex;align-items:flex-end;justify-content:center;
@@ -18,26 +13,6 @@
 .wave-one{width:18px;height:10px;bottom:-3px;left:46%}
 .wave-two{width:28px;height:15px;bottom:-7px;left:54%}
 .wave-three{width:35px;height:18px;bottom:-12px;left:50%}
-.brand-copy{min-width:0}
-.brand-name{
-  font-size:28px;font-weight:700;letter-spacing:-.04em;line-height:1.1;color:var(--ink);
-  margin:0;text-shadow:0 0 12px rgba(119,214,255,.25);
-}
-.brand-tag{
-  font-size:14px;color:var(--ink2);margin-top:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
-}
-.market-box{
-  min-width:360px;padding:10px 16px;border:1px solid var(--ring);border-radius:12px;
-  background:rgba(12,22,31,.8);box-shadow:inset 0 0 0 1px rgba(255,255,255,.02);
-  display:flex;flex-direction:column;align-items:flex-end;gap:2px;
-}
-.market-label{
-  font-size:10px;letter-spacing:.12em;color:var(--muted);text-transform:uppercase;font-weight:600;
-}
-.market-value{
-  font-size:15px;font-weight:600;letter-spacing:-.02em;color:var(--ink);display:flex;gap:8px;align-items:center;flex-wrap:wrap;justify-content:flex-end;
-}
-.market-value span{font-size:12px;color:var(--ink2);font-weight:500}
 @media (max-width:720px){
   .topbar{align-items:flex-start}
   .brand{width:100%}
@@ -262,8 +237,6 @@ tbody tr.cursor{background:color-mix(in srgb,var(--s1) 13%,transparent);box-shad
 .wlhead h2{margin:0;font-size:15px;letter-spacing:-.01em}
 .wlacts{display:flex;gap:7px;flex-wrap:wrap;margin-left:auto}
 .wlacts .btn{font-size:11.5px;padding:5px 10px}
-.wlcar{border:none;background:none;color:var(--muted);cursor:pointer;font-size:10px;padding:3px 5px;border-radius:5px}
-.wlcar:hover{color:var(--ink)}
 .wlhint{font-size:12.5px;color:var(--muted);margin:0}
 .wlhint b{color:var(--ink);font-weight:600}
 .wltab{margin-top:13px}
@@ -350,17 +323,6 @@ button.tile:hover .k::after{opacity:.5}
    the build stamp), and a small attributed line under the h1 that is
    actually meant to be read. quotes.js fills both and rotates them. */
 .hero{position:relative;isolation:isolate;padding:16px 0 28px;margin:-14px 0 -6px}
-.herobg{
-  position:absolute;inset:0;z-index:-1;overflow:hidden;pointer-events:none;
-  display:flex;align-items:flex-end;gap:.04em;padding-bottom:2px;
-  opacity:0;transition:opacity .5s ease;
-  /* quotes.js scales the line down until the whole of it fits this box,
-     so nothing is ever clipped; the tail fade is only a safety net for
-     the instant before that measurement runs. */
-  -webkit-mask-image:linear-gradient(90deg,#000 0%,#000 97%,transparent 100%);
-          mask-image:linear-gradient(90deg,#000 0%,#000 97%,transparent 100%);
-}
-.herobg.in{opacity:1}
 .hqmark{
   font:700 clamp(58px,7.5vw,108px)/.72 Georgia,"Times New Roman",serif;
   color:var(--s1);opacity:.32;flex:none;margin-top:.24em;

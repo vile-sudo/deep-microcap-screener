@@ -11,7 +11,6 @@
 .ss-heat tbody tr[data-ss]{cursor:pointer}
 .ss-heat tbody tr[data-ss]:hover td:first-child b{color:var(--s1)}
 .ss-heat tr.ss-bench td:first-child b{color:var(--s1)}
-.ss-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px;margin-bottom:12px}
 .ss-card{cursor:pointer;margin:0;border-top:4px solid var(--ring)}
 .ss-card:hover{border-color:var(--s1)}
 .ss-card.ss-hot{border-top-color:#12a06f}
@@ -75,8 +74,6 @@
 .ss-tag.ipo{background:rgba(202,138,4,.16);color:#a16207}
 
 .ss-heat tr.ss-grp td{background:none!important;text-align:left;font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);padding:12px 4px 2px;font-weight:700}
-.ss-grp-h{margin:18px 0 10px;font-size:16px}
-.ss-grp-h small{color:var(--muted);font-weight:500}
 .ssc-legrow{width:100%;display:flex;align-items:center;gap:10px;margin-top:4px}
 .ssc-legrow .cp-lab{margin:0}
 
@@ -94,7 +91,6 @@
 .ss-vs{font-style:normal;font-size:10px;margin-left:5px;vertical-align:middle}
 .ss-vs.up{color:#15803d}
 .ss-vs.dn{color:#b91c1c}
-.ss-beatsel{min-width:200px}
 .ss-beatbar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:-2px 0 12px}
 .ss-beatbar .cp-lab{margin:0}
 .ss-datepick{display:inline-flex;align-items:center;gap:8px}

@@ -2,13 +2,6 @@
 html[data-mode="dark"]{color-scheme:dark;--acc-dark:#b8e3f9;--acc-line:#26424f;--acc-soft:#162c36;--axis:#313d46;--bp-green-soft:#162c36;--bp-line:#2d3942;--bp-panel:#10181d;--foam:#162c36;--good-ink:#b9f3cf;--grid:#2b3841;--ink:#e2e6e9;--ink2:#c6cdd2;--muted:#9eaab3;--panel:#11191f;--plane:#0e1418;--ring:#2b3841;--surface:#0e1418;--surface-2:#11191f;--tab-on:#172c37}
 html[data-mode="dark"][data-theme="light"]{--acc-dark:#b8e3f9;--acc-line:#26424f;--acc-soft:#162c36;--axis:#313d46;--bp-green-soft:#162c36;--bp-line:#2d3942;--bp-panel:#10181d;--foam:#162c36;--good-ink:#b9f3cf;--grid:#2b3841;--ink:#e2e6e9;--ink2:#c6cdd2;--muted:#9eaab3;--panel:#11191f;--plane:#0e1418;--ring:#2b3841;--surface:#0e1418;--surface-2:#11191f;--tab-on:#172c37}
 html[data-mode="dark"] body{background:#0b141c;color:#dce4ea}
-html[data-mode="dark"] .side-nav{border:1px solid rgba(39,59,82,.10)}
-html[data-mode="dark"] .side-brand{border-bottom:1px solid rgba(39,59,82,.09)}
-html[data-mode="dark"] .side-brand small,html[data-mode="dark"] .side-foot small{color:#9eaab3}
-html[data-mode="dark"] .side-mark span{border:1px solid rgba(43,49,54,.9)}
-html[data-mode="dark"] .side-label{color:#9eaab3}
-html[data-mode="dark"] .side-icon{color:#9eaab3}
-html[data-mode="dark"] .side-foot{border-top:1px solid rgba(39,59,82,.09)}
 html[data-mode="dark"] .eyebrow{color:#9eaab3}
 html[data-mode="dark"] .section-note{color:#9bbac3}
 html[data-mode="dark"] .theme-panel,html[data-mode="dark"] .filter-panel{border:1px solid rgba(39,59,82,.11)}
@@ -38,13 +31,10 @@ html[data-mode="dark"] .cm-pill{background:var(--surface,#0e1418)}
 html[data-mode="dark"] .cm-pill:hover:not([disabled]):not(.on){color:var(--ocean,#a4dcf8)}
 html[data-mode="dark"] .cm-flag{color:#f7c59f}
 html[data-mode="dark"] .cm-tabs button.on{color:var(--ocean,#a4dcf8)}
-html[data-mode="dark"] .asme-off-head{border:1px solid rgba(39,59,82,.11)}
 html[data-mode="dark"][data-theme="light"] body{background:#0e1418}
-html[data-mode="dark"][data-theme="light"] .side-nav{background:#0e1418}
 html[data-mode="dark"][data-theme="light"] .side-link{color:#c6cdd2}
 html[data-mode="dark"][data-theme="light"] .side-count,html[data-mode="dark"][data-theme="light"] .theme-panel .chip .tc{background:#131c23;color:#c6cdd2}
 html[data-mode="dark"][data-theme="light"] .hero::after{background:linear-gradient(180deg,#11191f 0%,#141d23 100%)}
-html[data-mode="dark"][data-theme="light"] .market-box{background:#0e1418}
 html[data-mode="dark"][data-theme="light"] .eyebrow{color:#9eaab3}
 html[data-mode="dark"][data-theme="light"] .theme-panel,html[data-mode="dark"][data-theme="light"] .filter-panel,html[data-mode="dark"][data-theme="light"] .theme-results,html[data-mode="dark"][data-theme="light"] .results-head,html[data-mode="dark"][data-theme="light"] .asme-off-head{background:#10181d}
 html[data-mode="dark"][data-theme="light"] .theme-panel .chip,html[data-mode="dark"][data-theme="light"] .filter-panel .btn,html[data-mode="dark"][data-theme="light"] .company-file,html[data-mode="dark"][data-theme="light"] .asme-off{background:#0e1418}
@@ -404,8 +394,6 @@ html[data-mode="dark"] .rpv-ctag.dn{color:#f7c59f}
 html[data-mode="dark"] .rpv-live{color:#b9f3cf}
 html[data-mode="dark"] .rpv-rd.up{color:#b9f3cf}
 html[data-mode="dark"] .rpv-rd.dn{color:#f09999}
-html[data-mode="dark"] .rpv-hist i.up{color:#b9f3cf}
-html[data-mode="dark"] .rpv-hist i.dn{color:#f09999}
 html[data-mode="dark"] .rpv-whyl li.up::marker{color:#a5f3c2}
 html[data-mode="dark"] .rpv-whyl li.dn::marker{color:#eb8585}
 html[data-mode="dark"] .rpv-pred.up .rpv-pred-h>b{color:#b9f3cf}

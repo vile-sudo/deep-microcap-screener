@@ -13,7 +13,6 @@ INTEL.loading=Promise.all([fetchJSON('/api/results-in').catch(()=>null), fetchJS
   INTEL.res=r; INTEL.gd=g; INTEL.tr=t;
   if(drawer.classList.contains('on') && DRAWER_D) openDrawer(DRAWER_D);   /* the scorecard was opened before the data arrived */
 });
-const MON_S={jan:'Jan',feb:'Feb',mar:'Mar',apr:'Apr',may:'May',jun:'Jun',jul:'Jul',aug:'Aug',sep:'Sep',oct:'Oct',nov:'Nov',dec:'Dec'};
 const qLabel = p => { const m=/([A-Za-z]{3})\w*\s+(\d{4})/.exec(p||''); return m ? m[1].slice(0,3)+" '"+m[2].slice(2) : (p||''); };
 const cr = v => v===null||v===undefined ? '—' : Math.abs(v)>=100000 ? fmt(v/100000,2)+' L cr' : Math.abs(v)>=10000 ? fmt(v/1000,1)+'k' : fmtI(v);
 const yoyTxt = v => v===null||v===undefined ? '—' : `<span class="${v>0?'ov-up':v<0?'ov-dn':''}">${v>0?'+':''}${fmt(v,0)}%</span>`;

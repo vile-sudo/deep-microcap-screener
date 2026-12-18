@@ -50,9 +50,6 @@ h1{font-weight:650;letter-spacing:-.028em}
 .wlhead h2{font-size:11px;text-transform:uppercase;letter-spacing:.11em;font-weight:650;color:var(--ink2)}
 
 /* --- build stamp: a readout, boxed and monospaced --- */
-.vbadge{border-radius:8px;border-color:var(--axis);background:var(--surface)}
-.vbadge .vver{font-size:15px;letter-spacing:.01em}
-.vbadge .vlabel{letter-spacing:.14em}
 
 /* --- KPI cards --- */
 .tile{border-radius:10px;padding:15px 16px 14px;position:relative;overflow:hidden}
