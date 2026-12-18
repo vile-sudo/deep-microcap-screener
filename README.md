@@ -644,7 +644,7 @@ bhavcopy and approved-collateral list, and writes
 `backend/data/marginpulse/latest.json`: for every share on NSE Clearing's
 approved list, the shares funded under MTF, that as a % of the company, the
 change over 3 days / 1 week / 1 month, and the price over the same days. The
-MarginPulse page (Discover → MarginPulse) reads it through `/api/marginpulse`.
+MarginPulse page (Margin → MarginPulse) reads it through `/api/marginpulse`.
 `backend/scripts/marginpulse/` is the MarginPulse desktop tracker's own code
 (the one that builds `MarginPulse_Master.xlsx`), so the page and the workbook
 show the same figures; only `site_export.py` (writes the JSON instead of the

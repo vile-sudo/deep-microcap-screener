@@ -2,13 +2,14 @@
    MarginPulse: MTF (margin trading) pledged shares for every stock on NSE Clearing's approved list.
    One file, /api/marginpulse, rebuilt after each trading day by scripts/run_marginpulse.py from NSE's
    MTF report, bhavcopy and approved-collateral list. It is the MarginPulse_Master workbook as a page:
-   Swing screen = its Swing_Screen sheet, Pledged shares = Master + MTF_History, NSE report = MTF_Report.
+   Master = its Master sheet, column for column and in the sheet's order; Swing screen = Swing_Screen; NSE report = MTF_Report.
    Percentages arrive as percent (1.25 = 1.25%). */
-const MPU={data:null, rows:[], report:[], tab:'swing', built:false, limit:150,
-  sort:{swing:['amt_cr',-1], master:['qty',-1], report:['amt_lakh',-1]},
+const MPU={data:null, rows:[], report:[], tab:'master', built:false, limit:150,
+  sort:{swing:['amt_cr',-1], master:['sym',1], report:['amt_lakh',-1]},
   on:{size:true, caution:false, breakout:false, surge:false, board:false}};
-const MPU_TABS=['swing','master','report'];
+const MPU_TABS=['master','swing','report'];
 const mpuD=iso=>{ if(!iso) return 'n/a'; const [,m,d]=String(iso).split('-').map(Number); return `${d} ${GMONTHS[m-1]}`; };
+const mpuXd=iso=>{ const [,m,d]=String(iso).split('-').map(Number); return `${String(d).padStart(2,'0')}-${GMONTHS[m-1]}`; };   /* 16-Dec, as the workbook heads its columns */
 const mpuNum=(v,d=2)=> v==null ? '—' : (+v).toLocaleString('en-IN',{minimumFractionDigits:d,maximumFractionDigits:d});
 const mpuPct=(v,d=2)=> v==null ? '—' : `<span class="${v>0?'up':v<0?'dn':''}">${v>0?'+':''}${(+v).toFixed(d)}%</span>`;
 const mpuChg=v=> v==null ? '—' : `<span class="${v>0?'up':v<0?'dn':''}">${v>0?'+':''}${fmtI(v)}</span>`;
@@ -25,16 +26,20 @@ function mpuCols(tab){
     {k:'qty', n:1, label:'Shares funded', t:'Qty Fin by all the members (number of shares)', f:x=>fmtI(x.qty)},
     {k:'amt_lakh', n:1, label:'Amount funded<small>₹ lakh</small>', t:'Amt Fin by all the members (₹ lakh)', f:x=>mpuNum(x.amt_lakh)},
     {k:'on_master', label:'On the approved list', t:'No: an ETF, a fund unit, or a share that is not on NSE Clearing\'s approved-collateral list', f:x=>x.on_master?'Yes':'<span class="mpu-dim">No</span>'}];
-  if(tab==='master') return [name,
-    {k:'issued', n:1, label:'Issued shares', t:'Total issued shares (latest figure; it rarely changes)', f:x=>fmtI(x.issued)},
-    {k:'qty', n:1, label:`MTF pledged shares<small>${mtf}</small>`, t:`Qty Fin in NSE's MTF report for ${mtf}`, f:x=>fmtI(x.qty)},
-    {k:'chg3', n:1, label:'Pledge chg<small>3 days</small>', t:`MTF pledged shares, ${mtf} against ${mpuD(r.d3)}`, f:x=>mpuPct(x.chg3)},
-    {k:'chg5', n:1, label:'Pledge chg<small>1 week</small>', t:`MTF pledged shares, ${mtf} against ${mpuD(r.w1)}`, f:x=>mpuPct(x.chg5)},
-    {k:'chg21', n:1, label:'Pledge chg<small>1 month</small>', t:`MTF pledged shares, ${mtf} against ${mpuD(r.m1)} (21 trading days earlier)`, f:x=>mpuPct(x.chg21)},
-    ...['pi0','pi2','pi3','pi5'].filter(k=>sd[k]).map(k=>({k, n:1, label:`% of issued pledged<small>${mpuD(sd[k])}</small>`,
-      t:`MTF pledged shares on ${mpuD(sd[k])} as a % of total issued shares`, f:x=>x[k]==null?'—':(+x[k]).toFixed(3)+'%'})),
-    ...(d.history_dates||[]).map((dt,i)=>({k:'d'+i, n:1, label:`Day's change<small>${mpuD(dt)}</small>`,
-      t:`Change in MTF pledged shares on ${mpuD(dt)} alone, in shares`, f:x=>mpuChg(x['d'+i])}))];
+  if(tab==='master'){          /* the workbook's Master sheet: same columns, same order, same headings */
+    const pc=v=> v==null ? '' : (+v).toFixed(2)+'%', txt=v=> v==null ? '' : esc(v), int=v=> v==null ? '' : fmtI(v);
+    return [
+      {k:'sym', label:'Symbol', f:x=>txt(x.sym)},
+      {k:'name', label:'Company', f:x=>txt(x.name)},
+      {k:'isin', label:'ISIN', f:x=>txt(x.isin)},
+      {k:'issued', n:1, label:'Total issued shares', t:'Total issued shares (latest figure; it rarely changes)', f:x=>int(x.issued)},
+      {k:'qty', n:1, label:'MTF pledged shares', t:`As of ${mtf}: the Qty Fin column of NSE's MTF report`, f:x=>int(x.qty)},
+      {k:'chg3', n:1, label:'MTF pledged chg % (3 Day)', t:`MTF pledged shares, ${mtf} against ${mpuD(r.d3)}`, f:x=>pc(x.chg3)},
+      {k:'chg5', n:1, label:'MTF pledged chg % (1 Week)', t:`MTF pledged shares, ${mtf} against ${mpuD(r.w1)}`, f:x=>pc(x.chg5)},
+      {k:'chg21', n:1, label:'MTF pledged chg % (1 Month)', t:`MTF pledged shares, ${mtf} against ${mpuD(r.m1)} (21 trading days earlier)`, f:x=>pc(x.chg21)},
+      ...['pi0','pi2','pi3','pi5'].filter(k=>sd[k]).map(k=>({k, n:1, label:`% of issued shares pledged ${k==='pi0'?'now':k.slice(2)+' days earlier'} (${mpuXd(sd[k])})`,
+        t:`MTF pledged shares on ${mpuD(sd[k])} as a % of total issued shares`, f:x=>pc(x[k])}))];
+  }
   return [name,
     {k:'amt_cr', n:1, label:'MTF amount<small>₹ crore</small>', t:`Money borrowed under MTF for this stock on ${mtf}`, f:x=>mpuNum(x.amt_cr)},
     {k:'pi0', n:1, label:'% of issued on margin', t:'MTF pledged shares / total issued shares. Low under 1%, Medium 1% to 2%, High 2% to 5%, Very high 5% or more',
@@ -62,7 +67,7 @@ async function openMarginPulse(){
     if(!j || !j.rows || !j.rows.length){ body.innerHTML='<p class="view-hint">Not built yet. It refreshes automatically after each trading day.</p>'; return; }
     const byNse={}; DATA.forEach(x=>{ if(x.nse_code) byNse[x.nse_code]=x.code; });
     MPU.data=j;
-    MPU.rows=j.rows.map(r=>{ const o={}; j.columns.forEach((c,i)=>o[c]=r[i]); o._bd=byNse[o.sym]||null; o._q=(o.sym+' '+(o.name||'')).toLowerCase(); return o; });
+    MPU.rows=j.rows.map(r=>{ const o={}; j.columns.forEach((c,i)=>o[c]=r[i]); o._bd=byNse[o.sym]||null; o._q=(o.sym+' '+(o.name||'')+' '+(o.isin||'')).toLowerCase(); return o; });
     const rc=(j.report||{}).columns||[];
     MPU.report=((j.report||{}).rows||[]).map(r=>{ const o={}; rc.forEach((c,i)=>o[c]=r[i]); o._q=(o.sym+' '+(o.name||'')).toLowerCase(); return o; });
   }
@@ -103,7 +108,7 @@ function mpuBuild(){
     const more=e.target.closest('#mpu-more'); if(more){ MPU.limit=Infinity; mpuRender(); return; }
     const th=e.target.closest('th[data-mpusort]'); if(!th) return;
     const s=MPU.sort[MPU.tab], k=th.dataset.mpusort;
-    MPU.sort[MPU.tab]= s[0]===k ? [k,-s[1]] : [k, ['sym','name','sit'].includes(k)?1:-1];
+    MPU.sort[MPU.tab]= s[0]===k ? [k,-s[1]] : [k, ['sym','name','isin','sit'].includes(k)?1:-1];
     mpuRender();
   };
 }
@@ -112,21 +117,23 @@ function mpuSyncTabs(){
   document.querySelectorAll('[data-mputab]').forEach(b=>{ const on=b.dataset.mputab===MPU.tab; b.classList.toggle('on',on); b.setAttribute('aria-selected',String(on)); });
   document.querySelectorAll('[data-mpuon]').forEach(b=>{ b.classList.toggle('on',MPU.on[b.dataset.mpuon]); b.setAttribute('aria-pressed',String(MPU.on[b.dataset.mpuon])); });
   document.querySelectorAll('.mpu-stockonly').forEach(el=>el.hidden=MPU.tab==='report');
+  document.querySelectorAll('.mpu-swingonly').forEach(el=>el.hidden=MPU.tab!=='swing');
 }
 
 function mpuRows(){
-  const q=document.getElementById('mpu-q').value.trim().toLowerCase(), rep=MPU.tab==='report';
+  const q=document.getElementById('mpu-q').value.trim().toLowerCase(), rep=MPU.tab==='report', sw=MPU.tab==='swing';
   const sit=document.getElementById('mpu-sit').value, lev=document.getElementById('mpu-lev').value, on=MPU.on;
   const rows=(rep?MPU.report:MPU.rows).filter(x=>{
     if(q && !x._q.includes(q)) return false;
     if(rep) return true;
+    if(on.board && !x._bd) return false;
+    if(!sw) return true;          /* the rest are the swing screen's own filters */
     if(sit && x.sit!==sit) return false;
     if(lev && x.lev!==lev) return false;
     if(on.size && !x.size_ok) return false;
     if(on.caution && !x.caution) return false;
     if(on.breakout && !x.breakout) return false;
     if(on.surge && !x.surge) return false;
-    if(on.board && !x._bd) return false;
     return true;
   });
   const [k,dir]=MPU.sort[MPU.tab];
@@ -138,22 +145,21 @@ function mpuRows(){
 function mpuRender(){
   const body=document.getElementById('mpu-body'); if(!body || !MPU.data) return;
   const rows=mpuRows(), cols=mpuCols(MPU.tab), all=(MPU.tab==='report'?MPU.report:MPU.rows).length, [sk,sd]=MPU.sort[MPU.tab];
-  const small=MPU.tab!=='report' && MPU.on.size ? MPU.rows.filter(x=>!x.size_ok).length : 0;
+  const xl=MPU.tab==='master', small=MPU.tab==='swing' && MPU.on.size ? MPU.rows.filter(x=>!x.size_ok).length : 0;
   document.getElementById('mpu-count').textContent=`${fmtI(rows.length)} of ${fmtI(all)}`+(small?` · ${fmtI(small)} positions under ₹10 crore hidden`:'');
   if(!rows.length){ body.innerHTML='<p class="view-hint">Nothing matches. Clear the search or switch a filter off.</p>'; return; }
-  const shown=rows.slice(0,MPU.limit);
-  body.innerHTML=`<div class="mv-tablewrap"><table class="mv-table mpu-table"><thead><tr>${cols.map(c=>
+  const shown=xl ? rows : rows.slice(0,MPU.limit);      /* the sheet shows every stock, in a box that scrolls under a fixed heading */
+  body.innerHTML=`<div class="mv-tablewrap${xl?' mpu-xlwrap':''}"><table class="mv-table mpu-table${xl?' mpu-xl':''}"><thead><tr>${cols.map(c=>
       `<th class="${c.n?'n':''}" data-mpusort="${c.k}"${c.t?` title="${ea(c.t)}"`:''} aria-sort="${c.k===sk?(sd>0?'ascending':'descending'):'none'}">${c.label}${c.k===sk?`<i class="mpu-arrow">${sd>0?'▲':'▼'}</i>`:''}</th>`).join('')}</tr></thead>
-    <tbody>${shown.map(x=>`<tr>${cols.map(c=>`<td class="${c.n?'n':''}">${c.f(x)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`
+    <tbody>${shown.map(x=>`<tr>${cols.map(c=>`<td class="${c.n?'n':''}"${xl&&c.k==='name'&&x.name?` title="${ea(x.name)}"`:''}>${c.f(x)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`
     + (rows.length>shown.length ? `<p class="mpu-morewrap"><button class="btn" id="mpu-more" type="button">Show all ${fmtI(rows.length)}</button></p>` : '');
 }
 
 function mpuCsv(){
   if(!MPU.data) return;
   const rows=mpuRows(), d=MPU.data, text=h=>h.replace(/<small>/g,' (').replace(/<\/small>/g,')').replace(/<[^>]+>/g,'');
-  const cols=MPU.tab==='report' ? mpuCols('report').map(c=>[text(c.label),c.k])
-    : [['Symbol','sym'],['Company','name'],['ISIN','isin'], ...mpuCols(MPU.tab).slice(1).map(c=>[text(c.label),c.k]),
-       ...(MPU.tab==='swing' ? [['Leverage level','lev'],['Caution','caution'],['Volume surge','surge']] : [])];
+  const cols=MPU.tab!=='swing' ? mpuCols(MPU.tab).map(c=>[text(c.label),c.k])
+    : [['Symbol','sym'],['Company','name'],['ISIN','isin'], ...mpuCols('swing').slice(1).map(c=>[text(c.label),c.k]), ['Leverage level','lev'],['Caution','caution'],['Volume surge','surge']];
   const flags=new Set(['caution','breakout','surge','on_master']);
   const lines=[cols.map(c=>csvCell(c[0])).join(',')].concat(rows.map(x=>cols.map(([,k])=>csvCell(flags.has(k) ? (x[k]==null?'':x[k]?'Yes':'No') : x[k]??'')).join(',')));
   const url=URL.createObjectURL(new Blob(['﻿'+lines.join('\r\n')],{type:'text/csv;charset=utf-8'}));

@@ -11,7 +11,7 @@ function syncURL(){
   if(VIEW==='sectors' && SC.slug){ p.set('s',SC.slug); if(SC.edition) p.set('se',SC.edition); }
   if(VIEW==='sstrength'){ if(SS.slug) p.set('ss',SS.slug); if(SS.sel!=='r3') p.set('sw',SS.sel); }
   if(VIEW==='ipor' && IPR.symbol) p.set('ip',IPR.symbol);
-  if(VIEW==='mpulse' && MPU.tab!=='swing') p.set('mp',MPU.tab);
+  if(VIEW==='mpulse' && MPU.tab!=='master') p.set('mp',MPU.tab);
   if(VIEW==='rpreview' && RPV.tab!=='upcoming') p.set('pt',RPV.tab);
   if(VIEW==='deals' && DL.tab && DL.tab!=='deals') p.set('dt',DL.tab);
   if(VIEW==='company' && CO.code){ p.set('c',CO.code); if(CO.tab!=='overview') p.set('ct',CO.tab); }
@@ -42,7 +42,7 @@ window.addEventListener('popstate', e=>{
   window.__navRestoring=true;
   try{
     closeModal('hist'); closeDrawer('hist');
-    SS.slug=null; CO.tab='overview'; RP.code=null; SC.slug=null; SC.edition=null; FL.tab='filters'; IPR.symbol=null; DL.pendingTab='deals'; MPU.tab='swing';
+    SS.slug=null; CO.tab='overview'; RP.code=null; SC.slug=null; SC.edition=null; FL.tab='filters'; IPR.symbol=null; DL.pendingTab='deals'; MPU.tab='master';
     BUSY=true; clearFilters(); VIEW='overview'; applyState(); BUSY=false;
     setView(VIEW,{keep:true, nav: VIEW==='company' ? 'companies-link' : undefined});
   }finally{ window.__navRestoring=false; }

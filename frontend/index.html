@@ -359,31 +359,31 @@
   <div class="section-heading"><div><span class="eyebrow">MARGIN TRADING · NSE</span><h2 id="mpu-title">MarginPulse</h2><p class="section-copy">How much of each company is held on borrowed money. For every share on NSE Clearing's approved-collateral list: the shares funded under the Margin Trading Facility (MTF), what that is as a share of the company, and how it moved over 3 days, 1 week and 1 month, beside the price over the same days. Built from NSE's own daily reports and refreshed after each trading day. NSE publishes the MTF report one trading day late, so the MTF figures are a day behind the latest price.</p></div><span class="section-note" id="mpu-asof"></span></div>
   <div class="mpu-kpis" id="mpu-kpis"></div>
   <div class="dl-tabs" role="tablist">
-    <button class="dl-tab on" type="button" data-mputab="swing" role="tab" aria-selected="true">Swing screen</button>
-    <button class="dl-tab" type="button" data-mputab="master" role="tab" aria-selected="false">Pledged shares</button>
+    <button class="dl-tab on" type="button" data-mputab="master" role="tab" aria-selected="true">Master</button>
+    <button class="dl-tab" type="button" data-mputab="swing" role="tab" aria-selected="false">Swing screen</button>
     <button class="dl-tab" type="button" data-mputab="report" role="tab" aria-selected="false">NSE report</button>
   </div>
   <div class="mv-toolbar">
-    <input id="mpu-q" class="gal-search" type="search" autocomplete="off" spellcheck="false" placeholder="Search symbol or company">
-    <select class="gal-select mpu-stockonly" id="mpu-sit" aria-label="Situation over 3 days"></select>
-    <select class="gal-select mpu-stockonly" id="mpu-lev" aria-label="Leverage level">
+    <input id="mpu-q" class="gal-search" type="search" autocomplete="off" spellcheck="false" placeholder="Search symbol, company or ISIN">
+    <select class="gal-select mpu-swingonly" id="mpu-sit" aria-label="Situation over 3 days"></select>
+    <select class="gal-select mpu-swingonly" id="mpu-lev" aria-label="Leverage level">
       <option value="">Every leverage level</option>
       <option value="Very high">Very high: 5% or more of the company</option>
       <option value="High">High: 2% to 5%</option>
       <option value="Medium">Medium: 1% to 2%</option>
       <option value="Low">Low: under 1%</option>
     </select>
-    <button class="btn on mpu-stockonly" type="button" data-mpuon="size" aria-pressed="true" title="Hides positions under ₹10 crore, whose % changes are not meaningful. Click to show every stock.">₹10 crore and above</button>
-    <button class="btn mpu-stockonly" type="button" data-mpuon="caution" aria-pressed="false" title="Pledged shares up 2% or more over the week while the price fell 2% or more">Caution</button>
-    <button class="btn mpu-stockonly" type="button" data-mpuon="breakout" aria-pressed="false" title="Closed up, at a 20-day high, on at least 1.5× usual volume">Breakout</button>
-    <button class="btn mpu-stockonly" type="button" data-mpuon="surge" aria-pressed="false" title="Up 3% or more on at least 2× usual volume">Volume surge</button>
+    <button class="btn on mpu-swingonly" type="button" data-mpuon="size" aria-pressed="true" title="Hides positions under ₹10 crore, whose % changes are not meaningful. Click to show every stock.">₹10 crore and above</button>
+    <button class="btn mpu-swingonly" type="button" data-mpuon="caution" aria-pressed="false" title="Pledged shares up 2% or more over the week while the price fell 2% or more">Caution</button>
+    <button class="btn mpu-swingonly" type="button" data-mpuon="breakout" aria-pressed="false" title="Closed up, at a 20-day high, on at least 1.5× usual volume">Breakout</button>
+    <button class="btn mpu-swingonly" type="button" data-mpuon="surge" aria-pressed="false" title="Up 3% or more on at least 2× usual volume">Volume surge</button>
     <button class="btn mpu-stockonly" type="button" data-mpuon="board" aria-pressed="false">Board companies only</button>
     <button class="btn" id="mpu-csv" type="button">⤓ Download CSV</button>
     <button class="theme-back" id="mpu-clear" type="button">Clear</button>
   </div>
   <div class="mv-count" id="mpu-count"></div>
   <div id="mpu-body"><p class="view-hint">Loading…</p></div>
-  <p class="mpu-note">A way to shortlist stocks for a closer look, not a buy or sell signal. Margin data follows price rather than leading it, so read the pledge columns as a measure of risk. Breakout and Volume surge flag a move on the day it shows up, not before. Click a column heading to sort; hover over it for the exact dates.</p>
+  <p class="mpu-note">A way to shortlist stocks for a closer look, not a buy or sell signal. Margin data follows price rather than leading it, so read the pledge columns as a measure of risk. Breakout and Volume surge flag a move on the day it shows up, not before. Master is the MarginPulse workbook's Master sheet, column for column. Click a column heading to sort; hover over it for the exact dates.</p>
 </section>
 
 <section class="dashboard-section sectors-section" data-views="sectors" aria-labelledby="sectors-title">
