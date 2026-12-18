@@ -103,7 +103,30 @@ ROW = {"deals": deal_row, "ann": ann_row, "ins": ins_row}
 def connect(path: Path) -> sqlite3.Connection:
     con = sqlite3.connect(str(path), timeout=30)
     con.executescript(SCHEMA)
+    if "rt" not in [r[1] for r in con.execute("PRAGMA table_info(deals)")]:   # an archive from before the flag
+        con.execute("ALTER TABLE deals ADD COLUMN rt INTEGER DEFAULT 0")
     return con
+
+
+def mark_round_trips(con: sqlite3.Connection) -> int:
+    """Set deals.rt on same-day round trips: one client both bought and sold the stock that day and ended
+    close to flat (net under a quarter of what they traded). That is most of the bulk-deal list and says
+    nothing about who is building a position, so the Deals page hides it by default (clean=1 in query()).
+    The whole table is re-marked each time (under a second for ~3 years), so a late-arriving other side of a
+    trade is picked up. Returns how many rows are marked."""
+    con.execute("DROP TABLE IF EXISTS temp._rt")
+    con.execute("""CREATE TEMP TABLE _rt AS
+        SELECT date, symbol, IFNULL(client, '') AS client FROM deals GROUP BY date, symbol, IFNULL(client, '')
+        HAVING SUM(CASE WHEN side = 'BUY' THEN quantity ELSE 0 END) > 0
+           AND SUM(CASE WHEN side = 'SELL' THEN quantity ELSE 0 END) > 0
+           AND ABS(SUM(CASE WHEN side = 'BUY' THEN quantity WHEN side = 'SELL' THEN -quantity ELSE 0 END))
+               < 0.25 * SUM(CASE WHEN side IN ('BUY', 'SELL') THEN quantity ELSE 0 END)""")
+    con.execute("CREATE UNIQUE INDEX temp._rt_i ON _rt(date, symbol, client)")
+    con.execute("""UPDATE deals SET rt = EXISTS(SELECT 1 FROM temp._rt r
+        WHERE r.date = deals.date AND r.symbol = deals.symbol AND r.client = IFNULL(deals.client, ''))""")
+    n = con.execute("SELECT COUNT(*) FROM deals WHERE rt = 1").fetchone()[0]
+    con.execute("DROP TABLE temp._rt")
+    return n
 
 
 def upsert(con: sqlite3.Connection, kind: str, rows: list[dict]) -> int:
@@ -130,6 +153,7 @@ def fold_feeds(con: sqlite3.Connection) -> dict:
                             [(str(r["seq_id"]), r["symbol"], r["date"], r.get("order_cr"), r.get("order_months"),
                               1 if r.get("not_order") else 0) for r in rows if r.get("order_checked")])
         added[kind] = upsert(con, kind, rows)
+    mark_round_trips(con)
     con.commit()
     return added
 
@@ -228,12 +252,25 @@ SORTS = {"deals": {"value": "value_cr DESC", "date": "date DESC, value_cr DESC"}
          "ins": {"date": "date DESC, value_cr DESC", "value": "value_cr DESC"}}
 
 
+# The page's "signal only" switches. Each leaves out rows that are on file but rarely worth reading; the
+# answer says how many (`hidden`), so the page can offer them back.
+#   deals  clean     same-day round trips (mark_round_trips)
+#   ann    material  filings that seldom move a price: weight under 3 (investor meetings, "other disclosure").
+#                    Naming a category always shows it, so the switch is ignored when one is picked.
+MATERIAL_WEIGHT = 3
+
+
 def query(kind: str, frm: str, to: str, *, q: str = "", filters: dict | None = None, board: list[str] | None = None,
-          sort: str = "date", offset: int = 0, limit: int = 200) -> dict:
+          sort: str = "date", offset: int = 0, limit: int = 200, clean: bool = False, material: bool = False) -> dict:
     path = archive_path()
     if path is None:
         return {"available": False, "error": _state["error"], "total": 0, "rows": []}
     where, args = ["date >= ?", "date <= ?"], [frm, to]
+    signal = None
+    if kind == "deals" and clean:
+        signal = "rt = 0"
+    elif kind == "ann" and material and not (filters or {}).get("kind"):
+        signal = f"weight >= {MATERIAL_WEIGHT}"
     for col, val in (filters or {}).items():
         if val:
             where.append(f"{col} = ?")
@@ -247,12 +284,14 @@ def query(kind: str, frm: str, to: str, *, q: str = "", filters: dict | None = N
             return {"available": True, "total": 0, "rows": []}
         where.append(f"symbol IN ({','.join('?' * len(board))})")
         args += board
-    w = " AND ".join(where)
+    w_all = " AND ".join(where)
+    w = f"{w_all} AND {signal}" if signal else w_all
     order = SORTS[kind].get(sort) or next(iter(SORTS[kind].values()))
     cols = [c for c in COLS[kind] if c != "k"]
     con = sqlite3.connect(f"file:{path}?mode=ro", uri=True, timeout=30)
     try:
         total = con.execute(f"SELECT COUNT(*) FROM {kind} WHERE {w}", args).fetchone()[0]
+        hidden = con.execute(f"SELECT COUNT(*) FROM {kind} WHERE {w_all}", args).fetchone()[0] - total if signal else 0
         cur = con.execute(f"SELECT {','.join(cols)} FROM {kind} WHERE {w} ORDER BY {order} LIMIT ? OFFSET ?",
                           args + [limit, offset])
         rows = [dict(zip(cols, r)) for r in cur.fetchall()]
@@ -263,4 +302,4 @@ def query(kind: str, frm: str, to: str, *, q: str = "", filters: dict | None = N
             extra["categories"] = [r[0] for r in con.execute("SELECT category, COUNT(*) n FROM ins GROUP BY 1 ORDER BY n DESC LIMIT 16") if r[0] and r[0].strip("- ")]
     finally:
         con.close()
-    return {"available": True, "total": total, "rows": rows, "first": span[0], "last": span[1], **extra}
+    return {"available": True, "total": total, "hidden": hidden, "rows": rows, "first": span[0], "last": span[1], **extra}

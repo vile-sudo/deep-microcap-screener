@@ -2828,7 +2828,6 @@ function dlRows(){
 function dlRenderTable(){
   const body=document.getElementById('dl-body'); if(!body) return;
   const cleanBtn=document.getElementById('dl-clean');
-  if(cleanBtn) cleanBtn.hidden=dhActive('deals');   /* the history is filtered on the server, which has no such flag */
   if(dhActive('deals')) return dhRender('deals',true);
   const rows=dlRows(), all=(DL.rows||DL.data.deals).length;
   document.getElementById('dl-count').textContent=`${fmtI(rows.length)} of ${fmtI(all)}`+
@@ -2861,10 +2860,12 @@ function dlRowHtml(d){
 const DH_TABS={
   deals:{render:()=>dlRenderTable(), p:'dl', kind:'deals', st:()=>DL, sortOk:['value','date'], row:d=>dlRowHtml(d),
     head:'<th>Date</th><th>Company</th><th>Type</th><th>Client</th><th>Side</th><th class="n">Quantity</th><th class="n">Price</th><th class="n">Value ₹cr</th>',
-    params:()=>({type:dhVal('dl-kind'), side:dhVal('dl-side'), sort:dhVal('dl-sort')||'value'}), noun:'deals'},
+    params:()=>({type:dhVal('dl-kind'), side:dhVal('dl-side'), sort:dhVal('dl-sort')||'value', clean:DL.clean?'1':''}), noun:'deals',
+    hid:'same-day round trips hidden'},
   ann:{render:()=>anRenderTable(), p:'an', kind:'ann', st:()=>AN, row:a=>anRowHtml(a),
     head:'<th>Filed</th><th>Company</th><th>Category</th><th>Summary</th>',
-    params:()=>({cat:dhVal('an-kind'), sort:dhVal('an-sort')==='weight'?'weight':'date'}), noun:'announcements'},
+    params:()=>({cat:dhVal('an-kind'), sort:dhVal('an-sort')==='weight'?'weight':'date', material:AN.material?'1':''}), noun:'announcements',
+    hid:'routine filings hidden'},
   ins:{render:()=>inRenderTable(), p:'in', kind:'ins', st:()=>IN, row:t=>inRowHtml(t),
     head:'<th>Date</th><th>Company</th><th>Person</th><th>Category</th><th>Type</th><th class="n">Quantity</th><th class="n">Value ₹cr</th><th class="n">Holding</th>',
     params:()=>({type:dhVal('in-type'), cat:dhVal('in-cat'), sort:dhVal('in-sort')||'date'}), noun:'insider trades'},
@@ -2937,7 +2938,7 @@ async function dhRender(tab, reset){
   if(!j.available){ body.innerHTML='<p class="view-hint">The history is being set up on the server — try again in a minute.</p>'; return; }
   dhSetOpts(tab, j);
   st.rows=st.rows.concat(j.rows); st.total=j.total; st.offset=st.rows.length;
-  cnt.textContent=`${fmtI(st.total)} ${c.noun} · ${mvDay(r[0])} – ${mvDay(r[1])}${st.rows.length<st.total?` · showing ${fmtI(st.rows.length)}`:''}`;
+  cnt.textContent=`${fmtI(st.total)} ${c.noun} · ${mvDay(r[0])} – ${mvDay(r[1])}${st.rows.length<st.total?` · showing ${fmtI(st.rows.length)}`:''}${j.hidden?` · ${fmtI(j.hidden)} ${c.hid}`:''}`;
   document.getElementById('dl-asof').textContent=j.first?`History on file: ${mvDay(j.first)} – ${mvDay(j.last)}`:'';
   body.innerHTML = st.rows.length ? `<div class="mv-tablewrap"><table class="mv-table"><thead><tr>${c.head}</tr></thead><tbody>${st.rows.map(c.row).join('')}</tbody></table></div>
       ${st.rows.length<st.total?`<div class="dh-more"><button type="button" class="btn" id="${P}-more">Load ${fmtI(Math.min(200,st.total-st.rows.length))} more</button><span class="cp-sub">${fmtI(st.total-st.rows.length)} more in this period</span></div>`:''}`
@@ -3112,7 +3113,6 @@ function anRows(){
 function anRenderTable(){
   const body=document.getElementById('an-body'); if(!body) return;
   const matBtn=document.getElementById('an-material');
-  if(matBtn) matBtn.hidden=dhActive('ann');   /* the history is filtered on the server by category instead */
   if(dhActive('ann')) return dhRender('ann',true);
   const rows=anRows();
   document.getElementById('an-count').textContent=`${fmtI(rows.length)} of ${fmtI(AN.data.announcements.length)}`;

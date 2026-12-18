@@ -145,9 +145,11 @@ def announcement_categories():
 @router.get("/api/disclosures/{kind}")
 def disclosures_history(kind: str, frm: str = Query(..., alias="from"), to: str = Query(...), q: str = "",
                         type: str = "", side: str = "", cat: str = "", board: int = 0, sort: str = "date",
-                        offset: int = 0, limit: int = 200):
+                        offset: int = 0, limit: int = 200, clean: int = 0, material: int = 0):
     """The Deals page's history (~3 years, app/disclosures_archive.py): one page of deals ("deals"),
-    announcements ("ann") or insider trades ("ins") between two dates, with the page's own filters."""
+    announcements ("ann") or insider trades ("ins") between two dates, with the page's own filters.
+    clean=1 leaves out same-day round-trip deals and material=1 the low-weight filings; `hidden` in the
+    answer is how many that removed."""
     from .. import disclosures_archive as A
     from ..movers.companies import board_map
     if kind not in ("deals", "ann", "ins"):
@@ -157,7 +159,8 @@ def disclosures_history(kind: str, frm: str = Query(..., alias="from"), to: str 
     filters = {"deals": {"kind": type, "side": side}, "ann": {"kind": cat}, "ins": {"transaction_type": type, "category": cat}}[kind]
     bmap = board_map()
     res = A.query(kind, frm, to, q=q.strip()[:80], filters=filters, board=sorted(bmap) if board else None,
-                  sort=sort, offset=max(0, offset), limit=max(1, min(limit, 500)))
+                  sort=sort, offset=max(0, offset), limit=max(1, min(limit, 500)),
+                  clean=bool(clean), material=bool(material))
     for r in res["rows"]:
         r["board_code"] = bmap.get(r.get("symbol"))
     return res
