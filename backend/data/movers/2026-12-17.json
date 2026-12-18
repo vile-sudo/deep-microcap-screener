@@ -1,7 +1,7 @@
 {
  "trade_date": "2026-12-17",
  "threshold_percent": 4.0,
- "generated_at": "2026-12-18T12:43:26+05:30",
+ "generated_at": "2026-12-18T16:27:50+05:30",
  "stats": {
   "scanned": 3465,
   "flagged": 394,
@@ -1359,7 +1359,7 @@
    "raw_pct_change": 8.19,
    "corporate_action": null,
    "why": {
-    "headline": "Investor Meeting, reported by Sahi",
+    "headline": "Investor Meeting disclosed to the exchange",
     "confidence": "high",
     "evidence": [
      {
@@ -1368,13 +1368,6 @@
       "detail": "Trigyn Technologies Limited has informed the Exchange regarding Outcome of Board Meeting held on December 16, 2026 Approval of investment by Trigyn Technologies Inc. (wholly owned subsidiary) in XDLINX Space Labs Private Limited.",
       "url": "https://nsearchives.nseindia.in/corporate/TRIGYN_16122026215800_TTL_BM_Outcome_Reg30_XDLINX_16122026.pdf",
       "source": "16 Dec 21:59"
-     },
-     {
-      "tier": "news",
-      "kind": "M&A or stake",
-      "detail": "Trigyn Tech To Invest $15 Million In Xdlinx Space Labs For 12% Stake",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNYmtMRngtcHFRT0xoekhTb1lIaFd0Z3dnWFV6SGY2X0Z1M2Y3NDVVX2M2RVhudUxXR3V0V3V6R3Jhcm55cmFLNUJiYzBubnVoZXpfM1BYeGF6cmdYeEgwaUZWS2dpWHJXU2tXeGdfMk5qcVVyQ0JsaElhcjVta3VfQVFMWDZ1Z1NpNjhnZTgtVmw3RmRmNzFJ?oc=5",
-      "source": "Sahi"
      }
     ]
    },
@@ -2433,7 +2426,7 @@
      {
       "tier": "news",
       "kind": "fundraise or deal",
-      "detail": "Keystone Realtors board meets Dec 18, 2026, to consider fund raising proposal",
+      "detail": "Keystone Realtors board approves Rs. 405 Cr NCD issuance on private placement",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdFJwekdKSjdUc0JMMElCR3kwU0Q4M01DeTZlRVAzMWR6R2ktNlRzSS1iQkVMdmtFM2VkTDlLTmNQLVBfLU5GS1ZXODlKdWFlUlhzZmhvVi1HMjF6NDd3M0tBZlNKRkdxZ2Y0Yy1JNkxndVpEbmtlcFU4NWlZMi1CcEdJcGMwRHhrSEpGVkVwSzFUNm1JX2VfTUE2SHpFS0pHbE0yNjJ0NXFrVTFIbW44T1ByVVhCbTZnVENoeg?oc=5",
       "source": "Scanx"
      }
@@ -5672,17 +5665,9 @@
    "raw_pct_change": 4.0,
    "corporate_action": null,
    "why": {
-    "headline": "Management Change (Scanx)",
-    "confidence": "low",
-    "evidence": [
-     {
-      "tier": "news",
-      "kind": "management change",
-      "detail": "Saurashtra Cement re-appoints M.S. Gilotra as managing director for one year",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbEJfMVhyVFNBSzJzb0RBLU95T3M2VnZ6SDgtX2ZscW1zbXNEVUdEdm9XV2VNUXNYRF9oR1R5Smw1Z3BXTWIxQWRuMGUwbC0xNkoybVA4Z2p2X2VOVjJEdHVRS1ViV2prVVlWdUVJQ0pPcGVhQnRjTWRLdUpPOHJUcEVPdkI5MC1HUTJ2X1ZhZlIwbTZzaVo2Tzlnd1ZtX2FhZlc1eldORzJoN1ZUMlRqSG5GMTIyYndpODdqWTlVLWliUDg?oc=5",
-      "source": "Scanx"
-     }
-    ]
+    "headline": "No disclosed reason",
+    "confidence": "none",
+    "evidence": []
    },
    "news_checked": true
   },
@@ -7020,9 +7005,17 @@
    "raw_pct_change": -4.93,
    "corporate_action": null,
    "why": {
-    "headline": "No disclosed reason",
-    "confidence": "none",
-    "evidence": []
+    "headline": "Results (Scanx)",
+    "confidence": "low",
+    "evidence": [
+     {
+      "tier": "news",
+      "kind": "results",
+      "detail": "SEPC FY26 net profit jumps 115% on 68% income surge",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOFdEQTd6elhfZWxHb2FCZ0VwRjd6OEdFc1RRbW5ZZ3pDOElMQkJGZWU1bGtubUFuTDNuVjFydktiVTZ4ZmpaSkxJZ0w2aTJkSUxsZUxHTVNNeUVyU1RuV1M1NmNNaEhQYkpGdVlEWUp4VjlRbTYtellCZjVVZGpMdDJLbVVzMHlmNjF6Wml1MUd5aGRRLVZVZm5iemJkZWVsa3pMTmtIMG1PZTdHWWhR?oc=5",
+      "source": "Scanx"
+     }
+    ]
    },
    "news_checked": true
   },
@@ -7254,7 +7247,7 @@
    "raw_pct_change": -4.96,
    "corporate_action": null,
    "why": {
-    "headline": "Order Win, reported by Economic Times",
+    "headline": "Order Win, reported by Mint",
     "confidence": "high",
     "evidence": [
      {
@@ -7266,17 +7259,17 @@
      },
      {
       "tier": "news",
-      "kind": "fundraise or deal",
-      "detail": "Yogiraj Powertech shares to debut on NSE SME after IPO subscribed 1.75 times",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPUGxqR29aU0hEbVZkY0N4YlVHUUR3UlJSR0Rfanc2QnpreTZNUnBXTXNLUjBZNkhuYi1KN0xta2FTcHIwbTlUc0hJcXR5MWV0YWdIVGhYYlZXOEcwSm9XR1JsT2locjZDX3NoNEdKbFNXVW5FeVBtU1MwakcxMEFRb3RncTJ1aFlmSzR2OG10ZjlwTnRjWkNjRllhT210czMxVWtKeFc5UXlXNXpTVmczOG1YOG90QjB4YUxTZ3h5VHpucG95dERsTTQwYlpjR0J3V2UyNnREQ3k0b1FLV2liVmZR0gHnAUFVX3lxTE5ZOWF3SjBybGVpR0NmRHBfSy1MZnNPUUlCWmhnOW9UVnYyZXJXdmREUUdRNTZyMXJZbXA0aGpvOFd1dG94dE1hQlEybGdSbHlpZE9wTlBBLUtFM1pjaEkzalFEYTVic0o3NVFuSUhfTFdjMXAyUTR3Q1g5WVBNekhXSWZWeWx2MG5PckFySDY5VVJuZm0zVk9nWENrU1EybmJuTzVNOWRyeVY4Q1lSNVU0V2czdEoxamNaRVBxYVNzNlFGREd1WTVfNHhzM3JPLV90WUZ3bnkzYk54T1JJOVVZWDB1ZUFwcw?oc=5",
-      "source": "Economic Times"
-     },
-     {
-      "tier": "news",
       "kind": "results",
       "detail": "Yogiraj Powertech Q2 Results 2026 - Find Yogiraj Powertech Q2 Earnings Result | YOGIRAJ Q2 results",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORG9TbFVIWWwyUGRacTFuMzFXMW5CWkd1bFgzcFV1Ni05TlByWmNVWGRLSUpDVWxjeVgtd2dLaVhmSWRNZkRWUXR1dUdNdXRuR1o0REh5RVdLZ1YzTjhiOWJTaUJ5Wk1NbjM4LXhnYjRaN1hkeWp5TE5CYXBXQVZacU1KNUdDRWM0enc?oc=5",
       "source": "Mint"
+     },
+     {
+      "tier": "news",
+      "kind": "fundraise or deal",
+      "detail": "Yogiraj Powertech shares to debut on NSE SME after IPO subscribed 1.75 times",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPUGxqR29aU0hEbVZkY0N4YlVHUUR3UlJSR0Rfanc2QnpreTZNUnBXTXNLUjBZNkhuYi1KN0xta2FTcHIwbTlUc0hJcXR5MWV0YWdIVGhYYlZXOEcwSm9XR1JsT2locjZDX3NoNEdKbFNXVW5FeVBtU1MwakcxMEFRb3RncTJ1aFlmSzR2OG10ZjlwTnRjWkNjRllhT210czMxVWtKeFc5UXlXNXpTVmczOG1YOG90QjB4YUxTZ3h5VHpucG95dERsTTQwYlpjR0J3V2UyNnREQ3k0b1FLV2liVmZR0gHnAUFVX3lxTE5ZOWF3SjBybGVpR0NmRHBfSy1MZnNPUUlCWmhnOW9UVnYyZXJXdmREUUdRNTZyMXJZbXA0aGpvOFd1dG94dE1hQlEybGdSbHlpZE9wTlBBLUtFM1pjaEkzalFEYTVic0o3NVFuSUhfTFdjMXAyUTR3Q1g5WVBNekhXSWZWeWx2MG5PckFySDY5VVJuZm0zVk9nWENrU1EybmJuTzVNOWRyeVY4Q1lSNVU0V2czdEoxamNaRVBxYVNzNlFGREd1WTVfNHhzM3JPLV90WUZ3bnkzYk54T1JJOVVZWDB1ZUFwcw?oc=5",
+      "source": "Economic Times"
      }
     ]
    },
@@ -7927,8 +7920,8 @@
      {
       "tier": "news",
       "kind": "capital action",
-      "detail": "Patanjali Foods approves ₹965 crore share buyback at 21% premium",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNN244N1lpd0pjTDJJMFRGMnlreTZVaTY3c1pVZnRGU29idTRYQ1lsVm9obUxWbFdXY1RaLXlwVDg2eUtqR20ySWtyaUtNT1NlZjFHa2FmS0VrdHRFSmNWY1hpN1ZqU3BxWS1FblQ5SWtKdWVmV2R6SWVOS0J4WFJNZkR0QVljRXJSV3drRTBJWENXUEprTjdCZmczWVNxWnVsR2tSM3JrWE5aUWZfNXBQaUZya9IBuAFBVV95cUxOUFE3b2M5bDN4dEdWNUNNSDJYOEloTGlGb2R0QXM5dGMtZWFXSmhhUl83YlBxbFF5TE5VQ0FKWlZ6V04zckpnY3IxRnFRVllZYTdDaEdnX1dFamZrMVlkV0tHYW9pNEJNWW45NE03QXhJVzRNR0tOb3B5SFVsZjRQb1RGNnRvU3FCVnIyWkxSRUU2dm1UUmlRTzV2WW1JbmVHNlRfc1h3YXZ5cFliRmJEc21pX0V6LWdK?oc=5",
+      "detail": "Patanjali Foods share buyback: Board to consider buyback proposal on December 16 — What should investors know",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxONlByaHNhZnNqejdtcTk1MldsRkdzUGdBNjVoekhOWjBOSlBEWnltbDNsdnVVMXZkLURudDljem9iZXlnRGlRUVkwV0pMNGxINlBNcmdsNXQ5OS1iMzJidzFxNEFCZkc5WmZIWGItenh0clc3bEhBdmhVSUliY3JpLU0wSElLaDhlNzJjRV9URFlDd3VYTk1hMDZuZDNVdVNBT1lBVml3UzhsUmlkV1FjTTJuNjcwd3BxdkxxZFlSMlcybUhrY0FqUzNHRDdxLVBSQ05UV1RqX1U3d3M4RXJ1ZFBxR09qdmVNV1Aya3ctbldpLWxHX0Fjb1V2V1plTmpwMEpUdW5NTdIBjAJBVV95cUxQalNUZFYxTXg4dUw4dFJjaUI1Z1o1Z3ZRN2g5WTZtaGM5OFV4RGoxZDlCLWIzSnFyZ3JZb0txVlp1UXcyQjYyQmR5MmdWcFp4V2tJc25OYndMVTB4dW5RLWRDYjVIcTlMOGRiTzdiTGFRc29TbXpsX3JDOVpXTExwVjdJSTRUaFJuQmhVc3JpNngxMEtRcGNBSXVrRkNOX25ENmZxUDBNWE9qZVEtQVFTS2NpTXMwOEZ5RHFWclRZTUZYWk9udHd1bExNUFlScFE1UVFVQUdIeG5LdDJINnJoZUlpbHR3NG56cFNvYjBPM1lSdUhROFpXS0pTMFo5NVNza095aFlMZjZEUVdX?oc=5",
       "source": "Mint"
      },
      {
@@ -8262,6 +8255,13 @@
       "kind": "operations",
       "detail": "Filatex Fashions Completes EGM Notice Publication Following Board Approvals",
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOTFIwLUI4UHRfaXVRSkgwblcxYTNtSjVJeU1PUlpjYnB3TXFIVVY3QkVXb2ZkZ3dzN1NyLTZCd2dBRDdnRWhYR2ZpbTU2X0ZURjl1bkhzMGQtU0tYajRtS1loN3YzOGk0TUNzcjhrRldoQ2tyenppWFUwZC10U24yOS1iRzNNNEZvUzVqOG8xZ0VUSk1RMFRINGphaF9ma1VYZ3V0aktkVnp1azJjZ2hMUG9oWG42dGlpYlotYlRDZHZfWkNHbGRYMTIzVHRrbGc0ZERERjhzc2g2ckE?oc=5",
+      "source": "Scanx"
+     },
+     {
+      "tier": "news",
+      "kind": "results",
+      "detail": "Filatex Fashions FY26 profit falls 70% as revenue drops",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcHZZUUpVTlg0cEQxSi1XbWJ4VG5ZTm4yVmwtUDR5WGxQb3AwSzVuTDJfMS1uc21na2l2Q1hVSVRHZHRtYVlwcTIzbzBtVlc1YTI3YkpvRDVrbnR1X1dyRzY5NUtpd1JEU3JzMnZTZVVkdnhqWXdwbjNDTm5jOTdrRWhuazBOY3NVM3JrR2tkLTV3M0NpUVR3U28zdElMc3pwbnVzTVQzVUtaRnNOZlI1bVI4a2FxckRzYlVKTkRvOA?oc=5",
       "source": "Scanx"
      }
     ]
