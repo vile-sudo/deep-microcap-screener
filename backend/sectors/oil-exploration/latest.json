@@ -1,28 +1,53 @@
 {
- "updated": "2026-12-17T07:36+05:30",
+ "updated": "2026-12-18T05:32+05:30",
  "figures": [
   {
-   "label": "Brent crude",
-   "value": "about $86/bbl",
+   "label": "Brent crude (settle)",
+   "value": "$86.18/bbl",
    "as_of": "2026-12-16",
-   "note": "up about 3.5% on the day, after $83.17 settlement on 15 Dec",
+   "note": "+3.62% on the day; about $87.56 early 17 Dec",
    "source": {
-    "publisher": "investingLive",
-    "url": "https://investinglive.com/commodities/oil-settles-circa-3-higher-as-tanker-attacks-and-a-us-stock-draw-trump-surplus-fears"
+    "publisher": "HeyGoTrade (Reuters-sourced)",
+    "url": "https://www.heygotrade.com/en/news/oil-price-jumps-tanker-attacks-us-crude-draw/"
    }
   },
   {
-   "label": "WTI crude",
-   "value": "about $78/bbl",
+   "label": "WTI crude (settle)",
+   "value": "$78.34/bbl",
    "as_of": "2026-12-16",
-   "note": "up about 3% on the day",
+   "note": "+2.97% on the day",
    "source": {
-    "publisher": "investingLive",
-    "url": "https://investinglive.com/commodities/oil-settles-circa-3-higher-as-tanker-attacks-and-a-us-stock-draw-trump-surplus-fears"
+    "publisher": "HeyGoTrade (Reuters-sourced)",
+    "url": "https://www.heygotrade.com/en/news/oil-price-jumps-tanker-attacks-us-crude-draw/"
    }
   }
  ],
  "items": [
+  {
+   "date": "2026-12-17",
+   "title": "Brent extends rebound to about $87.56 after Iran's IRGC announces 'new phase' of Hormuz control",
+   "text": "Brent traded near $87.56 early Thursday (up about 1.6%) after touching $88.20, following Wednesday's $86.18 settle. Iran's Revolutionary Guards said four tankers were on fire and declared a new phase of monitoring and control of Hormuz traffic; the claims could not be confirmed. Gains are capped by the IEA's forecast of a 2027 surplus of about 2.5 mb/d. For India, the move supports upstream realisations at ONGC and Oil India but keeps import costs and Hormuz supply risk in focus.",
+   "tone": "watch",
+   "companies": [
+    "ONGC",
+    "OIL"
+   ],
+   "sources": [
+    {
+     "publisher": "FinancialMarkets.com",
+     "title": "Iran Declared a 'New Phase' of Control in Hormuz. Brent Extended Its Rebound Overnight",
+     "url": "https://www.financialmarkets.com/article/iran-declared-a-new-phase-of-control-in-hormuz-brent-extended-its-rebound-overni",
+     "date": "2026-12-17"
+    },
+    {
+     "publisher": "HeyGoTrade (Reuters-sourced)",
+     "title": "Oil Price Jumps 3% After New Tanker Attacks in the Gulf",
+     "url": "https://www.heygotrade.com/en/news/oil-price-jumps-tanker-attacks-us-crude-draw/",
+     "date": "2026-12-17"
+    }
+   ],
+   "added": "2026-12-18"
+  },
   {
    "date": "2026-12-16",
    "title": "Brent rebounds about 3.5% to around $86 on Hormuz tanker fires and an unexpected US stock draw",
@@ -981,28 +1006,6 @@
     }
    ],
    "added": "2026-11-04"
-  },
-  {
-   "date": "2026-11-02",
-   "title": "Brent settles at $104.77, down 7.6%, as Iran signals openness to peace talks",
-   "text": "Brent settled at $104.77 a barrel on 2 November, down 7.6% from Friday's $113.43, and WTI fell 7.4% to $96.46, back below $100. The slide followed reports of Iran-Qatar contacts over the Strait of Hormuz and a statement by Iran's president that the Supreme Leader had given the government more authority to pursue peace talks. It reversed much of the war premium built in October, but the article notes the conflict has not ended. Lower crude would ease pressure on India's import bill and on refiners and gas distributors, while cutting realisations for producers such as ONGC and Oil India.",
-   "tone": "watch",
-   "companies": [
-    "ONGC",
-    "OIL",
-    "IOC",
-    "BPCL",
-    "HINDPETRO"
-   ],
-   "sources": [
-    {
-     "publisher": "The Private Banker",
-     "title": "Oil Sinks More Than 7% and WTI Breaks Below $100 as Iran Signals Room for Peace Talks",
-     "url": "https://leprivatebanker.com/2026/11/02/oil-sinks-more-than-7-and-wti-breaks-below-100-as-iran-signals-room-for-peace-talks/",
-     "date": "2026-11-02"
-    }
-   ],
-   "added": "2026-11-03"
   }
  ]
 }

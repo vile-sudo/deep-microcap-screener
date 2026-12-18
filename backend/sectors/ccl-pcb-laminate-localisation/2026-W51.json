@@ -1,0 +1,920 @@
+{
+ "slug": "ccl-pcb-laminate-localisation",
+ "name": "Copper Clad Laminates & PCB Base Materials",
+ "icon": "chip",
+ "edition": "2026-W51",
+ "updated": "2026-12-18",
+ "scope": "The AI-server-driven global squeeze in CCL, glass cloth and copper foil, and India's first ECMS-backed laminate plants at Ratnaveer, Kaynes, Syrma and Amber (Wipro's plant is unlisted).",
+ "summary": {
+  "one_line": "December glass cloth increases are now confirmed by Zhuochuang price data. Thin 2116/1080 cloth rose 2.5-3 yuan/m to about 22.7-23.5 yuan/m, while thick 7628 rose only 1 yuan/m to about 15.6. In India, as of 17 Dec we found no report that Ratnaveer's CCL trials have started, though its 3 Nov call targeted 15-20 Dec. There has been no new ECMS tranche. Ratnaveer rose 8.0% on the week, while Kaynes fell 4.1% and Syrma 3.6%.",
+  "key_points": [
+   "December glass cloth increases have landed. Zhuochuang data cited by GF Securities (9 Dec) show 7628 thick cloth up 1 yuan/m (November: +1.5), 2116 up 2.5 yuan/m and 1080 up 2.5-3 yuan/m. After the increase, prices are about 15.6, 22.7 and 23.5 yuan/m respectively (S14). This matches Citi/SCI's +2.75 yuan/m for #1080 and +1 yuan/m for #7628 (S24).",
+   "Thick cloth is slowing and thin cloth is accelerating. The December 7628 increase of 1 yuan/m was below the 1.5-1.6 yuan/m of each month from August to November (S14, S24). GF Securities says the upturn may spread to high-end resin (S14). Citi expects the thin-cloth shortage to last through 2027-2028 (S24), while Nan Ya sees supply easing from H2 2027 (S13).",
+   "As of 17 Dec we found no Kingboard notice confirming the thin-cloth CCL increase of more than 10% that Citi expects this month (S24). Kingboard's last confirmed notice is still the 13 Oct +15% on boards using 2116-and-thinner cloth (S8).",
+   "Ratnaveer: as of 17 Dec we found no report that machinery has arrived or that trials have started. The 3 Nov call targeted Line 1 trials around 15-20 Dec (S21), and the 21 Nov release said Dec 2026-Jan 2027 (S18). Line 1 commercial production is still February 2027, with Lines 2-5 from Sep 2027 to Jun 2028 (S22).",
+   "Ratnaveer's own projections are unchanged. They put CCL revenue at Rs 49.50 cr in FY27, Rs 653.40 cr in FY28 and Rs 2,004.75 cr in FY29, with FY29 CCL EBITDA of Rs 519.10 cr (S19, S22). At Rs 4,307 cr, the market cap is now about 1.10x the company's FY29 total-income projection of about Rs 3,914 cr (S5, S22). That ratio is our calculation.",
+   "Kaynes: first OSAT/PCB billings were guided for Q3 FY27 and were unbooked through H1. Over the same period, net debt more than doubled to Rs 1,703.10 cr and CWIP rose to Rs 706.18 cr (S17). Laminate does not feature in the results analysis or in Jefferies' view (S17, S23).",
+   "Share prices on 17 Dec, from screener.in, against 10 Dec: Ratnaveer Rs 513 (+8.0%, 2.7% below its 52-week high, 56.7x P/E); Kaynes Rs 2,605 (-4.1%, 42.6% below its high, 69.2x); Syrma Rs 1,595 (-3.6%, 12.5% below its high, 67.0x) (S5, S6, S7). We found no ECMS tranche after the 6 Nov one, which took the total to 118 projects and Rs 77,051 cr (S20)."
+  ],
+  "for_investors": [
+   {
+    "title": "Who benefits",
+    "tone": "good",
+    "points": [
+     "Ratnaveer, if trials start on time. It is still the only listed company with a laminate line close to start-up (S19). It claims commitments for nearly half of its planned capacity (S18). It would start while glass cloth prices are still rising (S14, S24), and management says CCL prices are up more than 300% in a year (S21).",
+     "Indian PCB makers adding ECMS capacity: Kaynes (first PCB billings guided Q3 FY27, S17), Syrma (PCB power-on Mar 2027, S15) and BPL (S16). Laminate import lead times have reached 20 weeks (S12), so a qualified local source would help them.",
+     "Global glass cloth makers and, per GF Securities, high-end resin suppliers, as the upturn spreads up the chain (S14)."
+    ]
+   },
+   {
+    "title": "Who is hurt / risks",
+    "tone": "bad",
+    "points": [
+     "PCB and EMS makers that buy imported laminate, especially multilayer boards built on thin 1080/2116 cloth. That grade now costs about 50% more per metre than thick 7628 (S14). ICICI Direct put Amber's PCB margin at about 12% against a normal 16% because of CCL costs (S9).",
+     "Ratnaveer's valuation leans on management projections. Its market cap of Rs 4,307 cr is above the company's own FY29 total-income projection (S5, S22). At Rs 513, the stock is about 94% above the Rs 264 rights price (S3). If the trials due in December slip, that is the first test.",
+     "Kaynes: net debt is about Rs 1,703 cr and no PCB billings were booked through H1 (S17). Jefferies flags higher capex (S23). The stock is 42.6% below its 52-week high (S6)."
+    ]
+   },
+   {
+    "title": "What to watch",
+    "tone": "watch",
+    "points": [
+     "Ratnaveer: a filing confirming machinery installation and the start of SKU trials (target ~15-20 Dec per the 3 Nov call), then Line 1 at 30% utilisation in Feb 2027 (S18, S21). Also the revised CCL guidance promised after current orders are executed (S18).",
+     "Whether Kingboard confirms the thin-cloth CCL increase of more than 10% that Citi expects (S24). January glass cloth prices: whether 7628 flattens out while thin cloth keeps rising (S14).",
+     "Kaynes' first PCB/OSAT billings in its Q3 FY27 results (S17). Syrma's PCB power-on in March 2027 (S15). The next ECMS tranche (S20)."
+    ]
+   }
+  ]
+ },
+ "kpis": [
+  {
+   "label": "1080 thin glass cloth price",
+   "value": "~23.5 yuan/m",
+   "sub": "after a +2.5-3 yuan/m December rise; Zhuochuang via GF Securities, 9 Dec 2026 (S14)"
+  },
+  {
+   "label": "7628 thick glass cloth price",
+   "value": "~15.6 yuan/m",
+   "sub": "December rise +1 yuan/m vs +1.5 in November (S14)"
+  },
+  {
+   "label": "China glass cloth price, Dec 2026",
+   "value": "+7-13% m/m",
+   "sub": "12th straight monthly rise; SCI via Citi, 3 Dec 2026 (S24)"
+  },
+  {
+   "label": "Expected Kingboard thin-cloth CCL rise",
+   "value": ">10%",
+   "sub": "Citi expectation for Dec 2026; no notice found as of 17 Dec (S24)"
+  },
+  {
+   "label": "Ratnaveer Line 1 start",
+   "value": "Feb 2027",
+   "sub": "trials targeted for Dec 2026-Jan 2027; no start confirmed as of 17 Dec (S18, S22)"
+  },
+  {
+   "label": "Ratnaveer FY29 CCL revenue (company projection)",
+   "value": "Rs 2,004.75 cr",
+   "sub": "EBITDA Rs 519.10 cr; 26 Nov 2026 (S19, S22)"
+  },
+  {
+   "label": "ECMS approvals, cumulative",
+   "value": "Rs 77,051 cr",
+   "sub": "118 projects; no new tranche found since 6 Nov 2026 (S20)"
+  },
+  {
+   "label": "India CCL import share",
+   "value": ">90%",
+   "sub": "of a >Rs 5,000 cr market, company estimate (S4)"
+  }
+ ],
+ "sections": [
+  {
+   "id": "theme_explainer",
+   "title": "What CCL is and why it is tight",
+   "subsections": [
+    {
+     "title": "CCL and prepreg in the PCB value chain",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "A copper clad laminate (CCL) is the base sheet of a printed circuit board (PCB): woven glass cloth soaked in resin and clad with copper foil. Prepreg is the resin-soaked glass layer that bonds the layers of a multi-layer board (S2). Laminate is about 30% of a PCB's bill-of-materials cost (S11, S16)."
+      },
+      {
+       "type": "p",
+       "text": "AI servers are pulling capacity toward thin, high-performance cloth. Kingboard's October notice cited strong demand for thin cloth and sharply higher glass cloth and yarn prices (S8). Nan Ya says new China Jushi capacity is mainly thicker grades (S13). Citi says loom bottlenecks hold back thin-cloth capacity (S24). GF Securities says the upturn may spread to high-end resin (S14)."
+      }
+     ]
+    },
+    {
+     "title": "2026 shortage: prices, lead times, new capacity",
+     "blocks": [
+      {
+       "type": "chart",
+       "title": "China electronic glass cloth price after December 2026 increase, by grade",
+       "unit": "yuan per metre",
+       "series": [
+        {
+         "name": "Price after Dec increase",
+         "points": [
+          [
+           "7628 (thick)",
+           15.6
+          ],
+          [
+           "2116 (thin)",
+           22.7
+          ],
+          [
+           "1080 (thin)",
+           23.5
+          ]
+         ]
+        }
+       ],
+       "source": "Source: Zhuochuang (SCI) data via GF Securities, 9 Dec 2026 (S14)"
+      },
+      {
+       "type": "table",
+       "caption": "Tightness indicators, 2026 (new this edition marked *)",
+       "columns": [
+        "Indicator",
+        "Value",
+        "Source"
+       ],
+       "rows": [
+        [
+         "December glass cloth increase by grade (Zhuochuang)*",
+         "7628 +1 yuan/m; 2116 +2.5; 1080 +2.5-3 (Nov: 7628 +1.5, 2116 +2.5, 1080 +2.5)",
+         "S14"
+        ],
+        [
+         "China electronic glass cloth, Dec 2026 (SCI via Citi)",
+         "+7-13% m/m; 12th straight monthly rise",
+         "S24"
+        ],
+        [
+         "7628 glass cloth price",
+         "~15.6 yuan/m after Dec rise vs 13.5-14 in Oct 2026 and ~3.9 in Sep 2025",
+         "S14, S8"
+        ],
+        [
+         "Expected Kingboard CCL move, Dec 2026 (Citi)",
+         ">10% on thin-cloth CCL (#1080, #2116); mild on #7628. No notice found as of 17 Dec",
+         "S24"
+        ],
+        [
+         "Kingboard, latest notice found (13 Oct)",
+         "+15% on laminate/prepreg using 2116-and-thinner cloth",
+         "S8"
+        ],
+        [
+         "Nan Ya outlook",
+         "Glass cloth and CCL +10-15% from Nov 2026; supply may ease gradually from H2 2027 into 2028",
+         "S13"
+        ],
+        [
+         "CCL prices, past year (Ratnaveer management)",
+         "Up more than 300%; raw materials up an estimated 40-50%",
+         "S21"
+        ],
+        [
+         "Standard laminate lead time in India (IPCA)",
+         "From ~4 weeks to as long as 20 weeks",
+         "S12"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "New supply takes time. Kingboard plans a 21,000-tonne copper foil project for Q3 2027 and a 1.1 million sheets/month CCL plant at Pingxiang, with phase one in mid-2027 (S8). The two outlooks differ on timing. Nan Ya sees supply easing gradually from H2 2027 (S13). Citi expects the thin-cloth shortage to last through 2027-2028 (S24)."
+      },
+      {
+       "type": "callout",
+       "tone": "warn",
+       "text": "The thick and thin ends of the market keep diverging. December's 7628 increase was smaller than November's, while thin cloth rose more (S14). Citi sees #7628 near a short-term peak and cut the multiple it applies to Kingboard Laminates from 18x to 10x forward P/E (S24). India's first lines will make mostly standard FR-4 (S21), which leans toward the thicker, less tight end. Price data comes from trade-press price services and broker notes, not an audited index."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "policy_and_capex",
+   "title": "Import dependence, ECMS and Indian laminate capex",
+   "subsections": [
+    {
+     "title": "Import dependence and ECMS terms",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Ratnaveer puts India's CCL import share above 90% of a domestic market worth more than Rs 5,000 cr (company estimate, S4). IPCA says Indian PCB makers are struggling to secure laminates, resins, glass fibre and copper foil (S12)."
+      },
+      {
+       "type": "table",
+       "caption": "ECMS incentive structure for PCB and laminate segments",
+       "columns": [
+        "Segment",
+        "Products",
+        "Min. investment",
+        "Turnover-linked incentive (yrs 1-6)",
+        "Capex incentive"
+       ],
+       "rows": [
+        [
+         "B: Bare components",
+         "Multi-layer PCB, 6 layers or fewer",
+         "INR 500m",
+         "6/6/5/5/4/4%",
+         "None"
+        ],
+        [
+         "B: Bare components",
+         "Multi-layer PCB, 8 layers or more",
+         "INR 500m",
+         "10/8/7/6/5/5%",
+         "None"
+        ],
+        [
+         "C: Selected bare components",
+         "HDI / flexible PCB",
+         "INR 10b",
+         "8/7/7/6/5/4%",
+         "25%"
+        ],
+        [
+         "D: Supply chain ecosystem",
+         "Copper foil, laminate, prepreg",
+         "INR 100m",
+         "None",
+         "25%"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Source: India Briefing summary of ECMS guidelines (S1). Laminate approvals so far: Kaynes Circuits in the first tranche (S2), Wipro's unlisted materials arm in the January 2026 tranche (S16), and Syrma Components and Ratnaveer in March (S11). The 6 Nov tranche approved 12 projects worth Rs 7,503 cr, including copper foil (Indo Asia Copper) and multi-layer PCBs. It took cumulative approvals to 118 projects and Rs 77,051 cr (S20). We found no further tranche as of 17 Dec."
+      }
+     ]
+    },
+    {
+     "title": "CCL projects in India",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "Approved and announced CCL projects (no changes disclosed this week)",
+       "columns": [
+        "Company",
+        "Listed?",
+        "Project",
+        "Investment",
+        "Timing",
+        "Source"
+       ],
+       "rows": [
+        [
+         "Ratnaveer Precision",
+         "Yes",
+         "FR-4 CCL, Vadodara; five lines, 79.2 lakh sheets/yr in total; 140-180 Tg grades, 0.8-3.2 mm",
+         "~Rs 338 cr over three years, ECMS-approved; mostly term loans",
+         "Trials Dec 2026-Jan 2027 (start not yet confirmed); Line 1 Feb 2027; Lines 2-5 Sep 2027-Jun 2028",
+         "S18, S21, S22"
+        ],
+        [
+         "Syrma SGS",
+         "Yes",
+         "Multi-layer PCB plant first (JV with Shinhyup); CCL approval held by Syrma Components",
+         "PCB Rs 800-900 cr by Mar 2028",
+         "PCB power-on Mar 2027; CCL plant ~Dec 2028, series production FY29",
+         "S15, S11"
+        ],
+        [
+         "Kaynes (Kaynes Circuits)",
+         "Yes (subsidiary)",
+         "Multi-layer and HDI PCB, camera modules, CCL",
+         "INR 32.8b ECMS grant approval",
+         "First OSAT/PCB billings guided Q3 FY27; CCL timing not disclosed",
+         "S2, S17"
+        ],
+        [
+         "Amber Enterprises",
+         "Yes",
+         "Bare PCBs under ECMS; first CCL plant planned",
+         "~Rs 4,300 cr bare PCB investment",
+         "CCL by FY29-30",
+         "S9"
+        ],
+        [
+         "Wipro (laminate)",
+         "No",
+         "Copper clad laminate",
+         "Not confirmed this edition",
+         "Not confirmed",
+         "S16"
+        ]
+       ]
+      },
+      {
+       "type": "callout",
+       "tone": "info",
+       "text": "Ratnaveer is still the only listed company with laminate output in sight over the next two years. The ECMS capex subsidy on its project is 'subject to scheme conditions and disbursement', and the company has not disclosed the amount (S22)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "listed_company_impact",
+   "title": "Listed company impact",
+   "subsections": [
+    {
+     "title": "Ratnaveer: CCL projected to overtake steel by FY29",
+     "blocks": [
+      {
+       "type": "chart",
+       "title": "Ratnaveer revenue projection by segment (management, 26 Nov 2026)",
+       "unit": "Rs cr",
+       "series": [
+        {
+         "name": "CCL",
+         "points": [
+          [
+           "FY27",
+           49.5
+          ],
+          [
+           "FY28",
+           653.4
+          ],
+          [
+           "FY29",
+           2004.75
+          ]
+         ]
+        },
+        {
+         "name": "Stainless steel",
+         "points": [
+          [
+           "FY27",
+           1364.47
+          ],
+          [
+           "FY28",
+           1780.6
+          ],
+          [
+           "FY29",
+           1909.09
+          ]
+         ]
+        }
+       ],
+       "source": "Source: Ratnaveer 26 Nov 2026 filing, via Multibagg.ai and DSIJ (S19, S22). These are company projections, not broker estimates."
+      },
+      {
+       "type": "p",
+       "text": "On these projections, CCL goes from about 3.5% of FY27 revenue (Rs 49.50 cr of Rs 1,413.97 cr) to about 51% in FY29 (Rs 2,004.75 cr of about Rs 3,914 cr). Its share of EBITDA goes to about two-thirds (S19, S22). Our percentages are derived from the company's figures. Earnings today are still all stainless steel: Q2 FY27 revenue was Rs 387 cr and PAT Rs 24.07 cr (S21)."
+      },
+      {
+       "type": "table",
+       "caption": "Ratnaveer CCL line schedule: 3 Nov call vs 26 Nov filing (unchanged this week)",
+       "columns": [
+        "Line",
+        "3 Nov 2026 call (S21)",
+        "26 Nov 2026 filing (S22)"
+       ],
+       "rows": [
+        [
+         "Line 1",
+         "Trials ~15-20 Dec 2026; 30/60/85% utilisation Feb/Mar/Apr 2027",
+         "Trials Dec 2026-Jan 2027; commercial production Feb 2027"
+        ],
+        [
+         "Line 2",
+         "Jun 2027",
+         "Sep 2027"
+        ],
+        [
+         "Line 3",
+         "Sep 2027",
+         "Dec 2027"
+        ],
+        [
+         "Line 4",
+         "Jan 2028",
+         "Mar 2028"
+        ],
+        [
+         "Line 5",
+         "Apr 2028",
+         "Jun 2028"
+        ]
+       ]
+      },
+      {
+       "type": "callout",
+       "tone": "warn",
+       "text": "The 15-20 Dec trial window from the 3 Nov call (S21) is now here. We found no exchange filing or news report by 17 Dec confirming installation or a trial start. The 26 Nov projection is about 2.7x the five-line case management gave on 3 Nov (S21, S19). The company has not named the customers behind its ~50% commitment (S18)."
+      }
+     ]
+    },
+    {
+     "title": "PCB makers: CCL is an input cost today, a captive plan later",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "How material laminates are to PCB/EMS earnings",
+       "columns": [
+        "Company",
+        "Latest results / views",
+        "Laminate exposure",
+        "Timing",
+        "Source"
+       ],
+       "rows": [
+        [
+         "Kaynes",
+         "Q2 FY27: OSAT/PCB billings unbooked through H1; net debt Rs 1,703.10 cr; CWIP Rs 706.18 cr",
+         "ECMS project includes CCL; no laminate timeline",
+         "OSAT+PCB Rs 450-500 cr guided for FY27, first billings Q3 FY27",
+         "S17, S2"
+        ],
+        [
+         "Syrma SGS",
+         "Nomura (4 Dec): EBITDA margin from 10.4% in FY27 to 11.4% in FY29, helped by bare PCB and ODM",
+         "CCL deferred to FY29",
+         "PCB revenue Rs 200-300 cr in FY28, nil in FY27",
+         "S25, S15"
+        ],
+        [
+         "Amber Enterprises",
+         "PCB margin ~12% vs normal 16% (ICICI Direct)",
+         "Buys CCL; first CCL plant by FY29-30",
+         "CCL plant after bare-PCB build-out",
+         "S9"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Laminates are not yet material to any PCB integrator's earnings. Syrma guides FY28 PCB revenue of Rs 200-300 cr and puts CCL after that (S15). Kaynes' Q2 analysis does not mention laminate at all (S17). For buyers, December's larger rise in thin-cloth prices adds to input costs (S14, S9)."
+      }
+     ]
+    },
+    {
+     "title": "Can Indian plants make AI-server grades?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Not in the first phase. Ratnaveer's product list is 140-180 Tg FR-4 materials in 0.8-3.2 mm thicknesses with 15-35 micron copper (S21). No Indian company has disclosed qualification for low-loss AI-server grades. Ratnaveer relies on Chinese technical staff and has named no technology partner (S21). It will import glass fabric and copper foil at first (S10). The 6 Nov ECMS copper foil approval is a first step on foil (S20). We found nothing on domestic glass cloth."
+      },
+      {
+       "type": "callout",
+       "tone": "info",
+       "text": "Our reading: the first Indian lines will make standard and mid-Tg FR-4 for domestic consumer, auto and industrial PCBs, using imported glass fabric (S10, S21). Thin cloth, the tightest and fastest-rising global segment (S14, S24), will stay outside Indian supply for now."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "research_house_views",
+   "title": "Research house views and valuation",
+   "subsections": [
+    {
+     "title": "Broker and industry coverage of the laminate angle",
+     "blocks": [
+      {
+       "type": "bullets",
+       "items": [
+        "GF Securities (9 Dec 2026, via Guandian), citing Zhuochuang: thin cloth is rising faster than thick, and the materials upturn may spread to high-end resin (S14).",
+        "Citi on Kingboard Laminates (3 Dec 2026, via Gelonghui/Sohu): glass cloth is up for the 12th month running. It expects a thin-cloth CCL increase of more than 10% this month and the thin-cloth shortage to last through 2027-2028. It also cut its valuation multiple to 10x from 18x, citing AI capex risk and a near-peak #7628 cycle (S24).",
+        "Nomura on Syrma (initiated 4 Dec 2026, via Aliceblue): projects a 39% revenue and EPS CAGR over FY26-29, with bare PCB and ODM lifting margins. It flags bare-PCB profitability delays as a risk and does not mention laminate (S25).",
+        "Jefferies (1 Dec 2026, via EquityPandit) on Kaynes: cites progress in OSAT and multilayer PCB and flags higher capex. It does not mention laminate (S23).",
+        "Choice Institutional Equities (6 Oct 2026, plant visit, not rated) calls Ratnaveer at an inflection point. Its monitorables are on-time Line 1 commissioning and PCB customer approvals (S10). ICICI Direct (27 Jul 2026) leaves CCL out of its FY27-28 estimates (S4). We again found no broker note that responds to Ratnaveer's 26 Nov projections.",
+        "Coverage that names the laminate angle for Indian stocks is still thin. It is mostly Choice and ICICI Direct on Ratnaveer, plus company releases and aggregators (S18, S19, S22)."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Price performance and valuation (17 Dec 2026)",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "Screener.in snapshot with reference points",
+       "columns": [
+        "Company",
+        "Price (Rs)",
+        "Market cap (Rs cr)",
+        "P/E",
+        "From 52-week high",
+        "Change since 10 Dec edition",
+        "Reference"
+       ],
+       "rows": [
+        [
+         "Ratnaveer",
+         "513",
+         "4,307",
+         "56.7",
+         "-2.7%",
+         "+8.0% (from 475)",
+         "Rs 264 rights price (S3); one-year gain 167% to 27 Nov (S22)"
+        ],
+        [
+         "Kaynes",
+         "2,605",
+         "17,511",
+         "69.2",
+         "-42.6%",
+         "-4.1% (from 2,717)",
+         "Net debt Rs 1,703 cr; PCB billings still unbooked through H1 (S17)"
+        ],
+        [
+         "Syrma SGS",
+         "1,595",
+         "30,756",
+         "67.0",
+         "-12.5%",
+         "-3.6% (from 1,654)",
+         "Nomura initiation 4 Dec (S25); latest quarter sales +73.6% YoY (S7)"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Sources: S5, S6, S7; 10 Dec prices are from last edition's screener snapshot. Ratnaveer rose again ahead of its CCL trials, without any new filing we could find. At Rs 4,307 cr, its market cap is about 1.10x the company's own FY29 total-income projection of about Rs 3,914 cr (S5, S22). Ratnaveer is the one stock pricing in the laminate angle. Kaynes and Syrma trade on EMS, PCB and OSAT stories (S23, S25)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "risks_and_catalysts",
+   "title": "Risks and catalysts",
+   "subsections": [
+    {
+     "title": "Execution risks",
+     "blocks": [
+      {
+       "type": "bullets",
+       "items": [
+        "Commissioning slippage. Ratnaveer has moved from commercial operations in November 2026 (S4) to Line 1 in February 2027, and Lines 2-5 moved 2-3 months later in November (S21, S22). Machinery was still awaited on 21 Nov (S18), and we found no arrival or trial-start report by 17 Dec. Syrma's CCL is around December 2028 (S15).",
+        "Projection risk. Ratnaveer's FY29 CCL revenue needs four more lines commissioned between Sep 2027 and Jun 2028 (S22). It projects FY29 CCL EBITDA of Rs 519.10 cr on Rs 2,004.75 cr of revenue (S19), a 25.9% margin. That compares with the 20% it gave on 3 Nov (S21) and Choice's ~20% (S10).",
+        "Imported inputs. Ratnaveer will import glass fabric and copper foil at first (S10). Glass cloth prices have now risen for 12 months in a row, and thin cloth is rising fastest (S14, S24).",
+        "Price cycle and Chinese competition. December's 7628 increase slowed to 1 yuan/m (S14), and Citi sees thick cloth near a short-term peak (S24). Nan Ya sees supply easing from H2 2027 (S13), just as Ratnaveer's Lines 2-5 would ramp (S22). Ratnaveer plans to price at or slightly below Chinese supply (S21).",
+        "Funding and subsidy. Ratnaveer raised Rs 329.99 cr in its rights issue (S3) and says the CCL lines are mostly term-loan funded (S21). The ECMS subsidy amount and disbursement timing are not disclosed (S22). Kaynes' net debt more than doubled in six months to about Rs 1,703 cr (S17)."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Catalyst calendar",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "Near-term catalysts",
+       "columns": [
+        "Date",
+        "Event",
+        "Source"
+       ],
+       "rows": [
+        [
+         "Dec 2026",
+         "Kingboard thin-cloth CCL increase of more than 10% (Citi expectation; not confirmed as of 17 Dec)",
+         "S24"
+        ],
+        [
+         "~15-20 Dec 2026 onward",
+         "Ratnaveer CCL machinery installation and start of SKU-level trials",
+         "S18, S21"
+        ],
+        [
+         "Early Jan 2027",
+         "January glass cloth price round: does thick 7628 flatten out?",
+         "S14, S24"
+        ],
+        [
+         "Jan-Feb 2027 (Q3 FY27 results)",
+         "Kaynes first PCB/OSAT billings; Ratnaveer CCL update",
+         "S17, S18"
+        ],
+        [
+         "Feb-Apr 2027",
+         "Ratnaveer Line 1 commercial production; 30%/60%/85% utilisation targets",
+         "S19, S21"
+        ],
+        [
+         "Mar 2027",
+         "Syrma PCB power-on and trial production",
+         "S15"
+        ],
+        [
+         "Sep 2027 / Dec 2027",
+         "Ratnaveer Lines 2 and 3",
+         "S22"
+        ],
+        [
+         "Mid-2027 to 2028",
+         "Kingboard new CCL/foil capacity; Nan Ya sees easing from H2 2027, Citi sees the thin-cloth shortage lasting through 2027-28",
+         "S8, S13, S24"
+        ],
+        [
+         "~Dec 2028 / FY29",
+         "Syrma CCL plant and series production",
+         "S15"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "companies": [
+  {
+   "name": "Ratnaveer Precision Engineering Ltd",
+   "nse": "RATNAVEER",
+   "bse": "543978",
+   "bucket": "laminate_makers",
+   "role": "Stainless steel products maker building an ECMS-approved FR-4 CCL plant in Vadodara: five lines, 79.2 lakh sheets/yr in total, about Rs 338 cr over three years (S18, S22).",
+   "impact": "Claims commitments for nearly 50% of planned capacity (S18) and projects FY29 CCL revenue of Rs 2,004.75 cr (S19). The trial window is now, but we found no report of a trial start as of 17 Dec (S18, S21). The stock is up 8.0% on the week at 56.7x P/E, 2.7% below its 52-week high (S5)."
+  },
+  {
+   "name": "Kaynes Technology India Ltd",
+   "nse": "KAYNES",
+   "bse": "543664",
+   "bucket": "pcb_integrated",
+   "role": "EMS company whose subsidiary Kaynes Circuits holds an INR 32.8b ECMS approval for multi-layer and HDI PCBs, camera modules and CCL (S2).",
+   "impact": "First OSAT/PCB billings are guided for Q3 FY27, and no CCL timeline has been given. Net debt is Rs 1,703 cr (S17). Laminate is immaterial to earnings for now. The stock is 42.6% below its 52-week high (S6)."
+  },
+  {
+   "name": "Syrma SGS Technology Ltd",
+   "nse": "SYRMA",
+   "bse": null,
+   "bucket": "pcb_integrated",
+   "role": "EMS company building a multi-layer PCB plant with Korea's Shinhyup; its subsidiary Syrma Components holds an ECMS laminate approval (S15, S11).",
+   "impact": "CCL is deferred until the PCB plant stabilises, with the plant around Dec 2028 (S15). Nomura sees bare PCB lifting margins but flags profitability delays (S25)."
+  },
+  {
+   "name": "Amber Enterprises India Ltd",
+   "nse": "AMBER",
+   "bse": null,
+   "bucket": "pcb_integrated",
+   "role": "AC and EMS maker investing about Rs 4,300 cr in bare PCBs under ECMS, with a first CCL plant planned by FY29-30 (S9).",
+   "impact": "A CCL buyer for now. ICICI Direct put its PCB margin at about 12% against a normal 16% because of CCL inflation (S9), and thin-cloth costs rose again in December (S14)."
+  },
+  {
+   "name": "BPL Ltd",
+   "nse": "BPL",
+   "bse": null,
+   "bucket": "other",
+   "role": "Received an ECMS approval for PCB manufacturing in the January 2026 tranche (S16).",
+   "impact": "A future laminate buyer that faces imported-CCL cost and lead-time pressure (S12). No supply link to a domestic laminate maker has been disclosed."
+  },
+  {
+   "name": "Fine-Line Circuits Ltd",
+   "nse": null,
+   "bse": "517264",
+   "bucket": "other",
+   "role": "Microcap PCB maker. Ratnaveer named 'Fine Line' among its target CCL customers (S10).",
+   "impact": "Could benefit from local supply. Ratnaveer has not named the customers behind its ~50% commitment (S18)."
+  },
+  {
+   "name": "CG Power and Industrial Solutions Ltd",
+   "nse": "CGPOWER",
+   "bse": null,
+   "bucket": "other",
+   "role": "Named by Ratnaveer management as a target CCL customer (S10).",
+   "impact": "Adjacent customer only. No supply agreement has been disclosed (S18)."
+  },
+  {
+   "name": "Hindalco Industries Ltd",
+   "nse": "HINDALCO",
+   "bse": null,
+   "bucket": "other",
+   "role": "Named by Ratnaveer as a prospective domestic copper foil supplier (S10). Its ECMS approval is for aluminium extrusions, not foil (S16).",
+   "impact": "Adjacent large cap. The first ECMS copper foil approval went to the unlisted Indo Asia Copper, not Hindalco (S20), so treat Hindalco as an option only."
+  }
+ ],
+ "sources": [
+  {
+   "id": "S1",
+   "publisher": "India Briefing (Dezan Shira)",
+   "title": "India's ECMS 2025: Incentives and Eligibility for Manufacturers",
+   "url": "https://www.india-briefing.com/news/ecms-2025-application-incentives-eligibility-37134.html/",
+   "date": "2025-07-08",
+   "kind": "research"
+  },
+  {
+   "id": "S2",
+   "publisher": "Motilal Oswal",
+   "title": "EMS sector update: Robust demand and diversification power India's EMS growth cycle",
+   "url": "https://invest.motilaloswal.com/CMSFile/3977a9eb-2e16-44af-9f17-8e3d0c311b98_EMS-20260224-MOSL-SU-PG026.pdf",
+   "date": "2026-02-24",
+   "kind": "research"
+  },
+  {
+   "id": "S3",
+   "publisher": "The Tribune",
+   "title": "Ratnaveer Precision Engineering's INR 329.99 Crore Rights Issue Subscribed 1.11x; CCL Plant Progresses as Global Prices Surge",
+   "url": "https://www.tribuneindia.com/news/business/ratnaveer-precision-engineerings-inr-329-99-crore-rights-issue-subscribed-1-11x-allotment-on-september-10-listing-on-september-15-ccl-plant-progresses-as-global-prices-surge",
+   "date": "2026-09-10",
+   "kind": "news"
+  },
+  {
+   "id": "S4",
+   "publisher": "ICICI Direct (ICICI Securities)",
+   "title": "Ratnaveer Precision Engineering Q1FY27 result update: Sustained core execution with promising CCL pipeline",
+   "url": "https://mailcontent.icicidirect.com/mailcontent/idirect_ratnaveer_q1fy27.pdf",
+   "date": "2026-07-27",
+   "kind": "research"
+  },
+  {
+   "id": "S5",
+   "publisher": "Screener.in",
+   "title": "Ratnaveer Precision Engineering Ltd (consolidated)",
+   "url": "https://www.screener.in/company/RATNAVEER/consolidated/",
+   "date": "2026-12-17",
+   "kind": "other"
+  },
+  {
+   "id": "S6",
+   "publisher": "Screener.in",
+   "title": "Kaynes Technology India Ltd (consolidated)",
+   "url": "https://www.screener.in/company/KAYNES/consolidated/",
+   "date": "2026-12-17",
+   "kind": "other"
+  },
+  {
+   "id": "S7",
+   "publisher": "Screener.in",
+   "title": "Syrma SGS Technology Ltd (consolidated)",
+   "url": "https://www.screener.in/company/SYRMA/consolidated/",
+   "date": "2026-12-17",
+   "kind": "other"
+  },
+  {
+   "id": "S8",
+   "publisher": "10jqka (Tonghuashun), citing Guojin Securities",
+   "title": "Leader raises prices again; CCL listed companies enter earnings-release period",
+   "url": "https://news.10jqka.com.cn/20261019/c680808625.shtml",
+   "date": "2026-10-19",
+   "kind": "news"
+  },
+  {
+   "id": "S9",
+   "publisher": "ICICI Direct (ICICI Securities)",
+   "title": "Amber Enterprises India Q1FY27 result update: Modest growth, diversification on track",
+   "url": "https://mailcontent.icicidirect.com/mailcontent/idirect_amberenterprises_q1fy27.pdf",
+   "date": "2026-08-17",
+   "kind": "research"
+  },
+  {
+   "id": "S10",
+   "publisher": "Choice Institutional Equities (via Investment Guru India)",
+   "title": "Ratnaveer - From Stainless Steel to Electronics: CCL Adds the Next Growth Leg (Management Meet and Plant Visit Note)",
+   "url": "https://investmentguruindia.com/editorial/uploads/news-pdf/18832e8d_research-report - 2026-10-07T111208.875.pdf",
+   "date": "2026-10-06",
+   "kind": "research"
+  },
+  {
+   "id": "S11",
+   "publisher": "Press Information Bureau (MeitY)",
+   "title": "Government approves 29 more proposals under the Electronics Component Manufacturing Scheme (ECMS)",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2247040&reg=3&lang=1",
+   "date": "2026-03-30",
+   "kind": "primary"
+  },
+  {
+   "id": "S12",
+   "publisher": "Communications Today",
+   "title": "Industry warns of production hit as PCB raw material shortage deepens",
+   "url": "https://www.communicationstoday.co.in/industry-warns-of-production-hit-as-pcb-raw-material-shortage-deepens/",
+   "date": "2026-08-06",
+   "kind": "news"
+  },
+  {
+   "id": "S13",
+   "publisher": "Taiwan News",
+   "title": "Taiwan's Nan Ya sees structural shift in PCB materials market",
+   "url": "https://www.taiwannews.com.tw/news/6464203",
+   "date": "2026-10-23",
+   "kind": "news"
+  },
+  {
+   "id": "S14",
+   "publisher": "Guandian (观点网), citing GF Securities and Zhuochuang (SCI) data",
+   "title": "GF Securities: thin cloth price rises accelerate; electronic cloth up 1-3 yuan per metre",
+   "url": "https://www.guandian.cn/article/20261209/639866.html",
+   "date": "2026-12-09",
+   "kind": "research"
+  },
+  {
+   "id": "S15",
+   "publisher": "Compounding AI (summary of Syrma SGS Q2 FY27 earnings call)",
+   "title": "Syrma SGS Q2 FY27 earnings call",
+   "url": "https://compoundingai.in/market-news/syrma-q2-fy27-earnings-call",
+   "date": "2026-11-02",
+   "kind": "other"
+  },
+  {
+   "id": "S16",
+   "publisher": "India Briefing (Dezan Shira)",
+   "title": "India Advances Electronics Manufacturing with INR 418.63 Billion Investment in New ECMS Approvals",
+   "url": "https://www.india-briefing.com/news/india-advances-electronics-manufacturing-with-inr-418-63-billion-investment-in-new-ecms-approvals-41718.html/",
+   "date": "2026-01-05",
+   "kind": "research"
+  },
+  {
+   "id": "S17",
+   "publisher": "Compounding AI",
+   "title": "Kaynes Technology India Ltd Q2 FY27 Results Analysis: PAT Plunges 66%, Margin Compresses 324 bps",
+   "url": "https://compoundingai.in/market-news/kaynes-q2-fy27-results-analysis",
+   "date": "2026-11-14",
+   "kind": "research"
+  },
+  {
+   "id": "S18",
+   "publisher": "Business Upturn (Ratnaveer release via VMPL; BSE filing dated 21 Nov 2026)",
+   "title": "Ratnaveer Precision Engineering Secures Long-Term Supply Deals for Nearly 50 percentage of Planned CCL Capacity; Trials Expected in Dec'26-Jan'27",
+   "url": "https://businessupturn.com/brand-post/ratnaveer-precision-engineering-secures-long-term-supply-deals-for-nearly-50-percentage-of-planned-ccl-capacity-trials-expected-in-dec26-jan27/",
+   "date": "2026-11-23",
+   "kind": "company"
+  },
+  {
+   "id": "S19",
+   "publisher": "Multibagg.ai (summary of Ratnaveer 26 Nov 2026 filing)",
+   "title": "Ratnaveer projects Rs 2,004.75 crore CCL revenue by FY29",
+   "url": "https://www.multibagg.ai/market-pulse/articles/ratnaveer-ccl-revenue-fy29-announcement-cmwxewg7g001q2mli2ntests2",
+   "date": "2026-11-26",
+   "kind": "other"
+  },
+  {
+   "id": "S20",
+   "publisher": "Elets eGov",
+   "title": "MeitY approves 12 more ECMS projects; Semicon 2.0 portal launched",
+   "url": "https://egov.eletsonline.com/?p=107820",
+   "date": "2026-11-08",
+   "kind": "news"
+  },
+  {
+   "id": "S21",
+   "publisher": "Multibagg.ai (summary of Ratnaveer Q2 FY27 earnings call, 3 Nov 2026)",
+   "title": "Ratnaveer Targets 85% First-Line CCL Utilisation by April",
+   "url": "https://www.multibagg.ai/market-pulse/articles/ratnaveer-ccl-capacity-ramp-plan-concall-cmw3c3g7s001j2mph2aaqcp14",
+   "date": "2026-11-05",
+   "kind": "other"
+  },
+  {
+   "id": "S22",
+   "publisher": "DSIJ (Dalal Street Investment Journal)",
+   "title": "Ratnaveer Projects Rs 3,914 crore FY29 Income, Bets on CCL Expansion",
+   "url": "https://insights.dsij.in/dsijarticledetail/ratnaveer-projects-rs-3914-crore-fy29-income-bets-on-ccl-expansion",
+   "date": "2026-11-27",
+   "kind": "news"
+  },
+  {
+   "id": "S23",
+   "publisher": "EquityPandit",
+   "title": "Kaynes Technology Shares Jump Over 9% Over Jefferies' Positive View",
+   "url": "https://www.equitypandit.com/kaynes-technology-shares-jump-over-9-over-jefferies-positive-view/",
+   "date": "2026-12-03",
+   "kind": "news"
+  },
+  {
+   "id": "S24",
+   "publisher": "Sohu (repost of Gelonghui), citing Citi research",
+   "title": "Citi sharply cuts Kingboard Laminates target; AI infrastructure valuations cool (thin cloth / thick cloth / supply)",
+   "url": "https://www.sohu.com/a/1109759657_122014422",
+   "date": "2026-12-03",
+   "kind": "research"
+  },
+  {
+   "id": "S25",
+   "publisher": "Aliceblue News Desk",
+   "title": "Syrma SGS Technology: Nomura initiates coverage",
+   "url": "https://aliceblueonline.com/news/syrma-sgs-technology-share-price-target-nomura-initiates-buy-at-rs-1,940",
+   "date": "2026-12-07",
+   "kind": "news"
+  }
+ ],
+ "method": "Refresh of the 2026-W50 edition (11 Dec), researched on 17-18 Dec 2026 with web search (English and Chinese) and page fetches. Market data is screener.in as of 17 Dec 2026 (numbers.json). Weekly changes are measured against last edition's 10 Dec screener prices. New this edition: Zhuochuang December glass cloth prices by grade, via GF Securities (Guandian, 9 Dec; opened). A Caiwen/China Securities Journal report of 2 Dec, also opened, says leading listed makers confirmed the December increases; it is consistent with S14 and was left out to keep the list at 25. The Kaynes Q2 analysis (S17) was re-opened. It confirms that first OSAT/PCB billings were guided for Q3 FY27 and unbooked through H1, net debt of Rs 1,703.10 cr and CWIP of Rs 706.18 cr. It does not give the 1 Oct trial-production date, so the CRN Asia source behind that claim was dropped and its slot reused. Re-checked, no change found: Ratnaveer (no filing after 26 Nov, no installation or trial-start report as of 17 Dec), the ECMS tranche count (none after 6 Nov), any Kingboard December CCL notice (none found), and Syrma/Amber laminate disclosures. Seen but not used: an AngelOne item placing Kaynes in the F&O ban on 17 Dec (MWPL 95.60%; close Rs 2,605 on 16 Dec, matching screener), a 30 Sep Trade Brains article on Ratnaveer's CCL economics (superseded by later guidance), and paywalled Smartkarma and Substack pieces we could not open. We name brokers' views but leave out their ratings and price targets. Carried over without re-opening: ECMS terms, the Choice and ICICI Direct notes, IPCA, PIB, 10jqka/Guojin, Nan Ya, Citi via Sohu, Nomura via Aliceblue, Jefferies via EquityPandit, and the Ratnaveer call and filing summaries. Market-cap coverage: large cap (Hindalco, CG Power), mid cap (Kaynes, Syrma, Amber), small cap (Ratnaveer, BPL) and microcap (Fine-Line). Ratnaveer is still the only listed standalone laminate maker near commissioning, which reflects how early this niche is. No ratings or price targets.",
+ "bucket_labels": {
+  "laminate_makers": [
+   "Laminate makers",
+   "Listed companies building copper clad laminate capacity in India, mainly a standalone laminate plant"
+  ],
+  "pcb_integrated": [
+   "PCB makers integrating laminates",
+   "EMS and PCB companies with ECMS-backed PCB plants that also include in-house CCL"
+  ],
+  "other": [
+   "Other",
+   ""
+  ]
+ },
+ "kind": "theme"
+}
