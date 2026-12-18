@@ -56,11 +56,12 @@ function renderMine(){
   const sub=!MW.data ? 'Loading…'
     : `${fmtI(mine.length)} starred · ${withNews?`${fmtI(withNews)} with something new in the last 7 days`:'nothing new in the last 7 days'}${soon?` · ${fmtI(soon)} reporting within 2 weeks`:''}`;
   box.innerHTML=`<div class="td-head"><div><h3>My watchlist today</h3><p class="cp-sub">${sub}</p></div>
-      <div class="td-tools"><button type="button" class="btn" id="mw-open">Open watchlist →</button></div></div>`
+      <div class="td-tools"><button type="button" class="btn" id="mw-cmp">Compare</button><button type="button" class="btn" id="mw-open">Open watchlist →</button></div></div>`
     + (shown.length ? `<ul class="td-list">${shown.map(row).join('')}</ul>` : '')
     + (active.length>4 ? `<div class="td-foot"><button type="button" class="btn" id="mw-all">${MW.all?'Show fewer':`Show all ${fmtI(active.length)}`}</button></div>` : '')
     + (quiet.length && MW.data ? `<p class="mw-quiet"><span>Quiet this week</span> ${quiet.map(x=>`<a href="#" data-co="${ea(x.d.code)}">${esc(x.d.name)}</a>`).join(' · ')}</p>` : '');
   box.querySelectorAll('[data-co]').forEach(a=>a.onclick=e=>{ e.preventDefault(); openCompanyPage(a.dataset.co); });
+  document.getElementById('mw-cmp').onclick=()=>openCompare();
   document.getElementById('mw-open').onclick=()=>setView('watchlist');
   const all=document.getElementById('mw-all'); if(all) all.onclick=()=>{ MW.all=!MW.all; renderMine(); };
 }

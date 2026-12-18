@@ -21,3 +21,8 @@ html[data-mode="dark"] .nav-search:focus-within{background:#0f1c26;border-color:
 html[data-mode="dark"] .nav-search:focus-within input{color:#fff}
 html[data-mode="dark"] .nav-bell svg{stroke:#fff}
 html[data-mode="dark"] .nav-bell,html[data-mode="dark"] .nav-market-link,html[data-mode="dark"] .nav-user-btn,html[data-mode="dark"] .nav .us-topbar .btn{border-color:rgba(255,255,255,.16);background:rgba(255,255,255,.06);color:#fff}
+/* links whose hover colour is the navy ink: keep them readable on the dark surface */
+html[data-mode="dark"] .cmp-wrap .cmp thead th a:hover,
+html[data-mode="dark"] .mw-quiet a:hover{color:#dbe7ef}
+html[data-mode="dark"] .cmp-stars button:hover{color:#dbe7ef;border-color:#dbe7ef}
+html[data-mode="dark"] .cmp-add input:focus{outline-color:#dbe7ef}

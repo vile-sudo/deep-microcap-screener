@@ -93,7 +93,7 @@ function renderWatchlist(){
   const head=`<div class="wlhead">
       <h2>My watchlist <span class="tc">${codes.length} ${codes.length===1?'company':'companies'}</span></h2>
       <div class="wlacts">
-        <button class="btn" id="wlcmp" title="Put them side by side (c)">Compare ${codes.length}</button>
+        <button class="btn" id="wlcmp" title="Put companies side by side (c)">Compare</button>
         ${WMODE==='server'?'<span class="wl-saved" title="Saved to your account: private to you, the same on every device you log in from">&#10003; Saved to your account</span>':'<button class="btn" id="wllink" title="Copies a link that carries this watchlist — open it on another device to get the same pins">&#128279; Copy watchlist link</button>'}
         <button class="btn" id="wlclr">${WLARM?'Click again to clear':'Clear'}</button>
       </div>
@@ -152,48 +152,114 @@ function renderWatchlist(){
    Market cap, FII+DII and CWIP deliberately have no winner - on this board
    bigger is not better for any of the three. */
 const CMPROWS=[
+  {h:'Score'},
   {l:'Composite score',    dir: 1, crossRubric:true, v:d=>nz(d.final_score), t:d=>fmt(d.final_score)+(d.rubric==='v4'?' <sup class="rub">v4</sup>':'')},
-  {l:'Screen',             dir: 0, v:null,                            t:d=>`<span class="badge ${SCREENS[d.screen].cls}">${SCREENS[d.screen].lab}</span>`},
-  {l:'Theme',              dir: 0, v:null,                            t:d=>esc(shortT(base(d)))},
-  {l:'Market cap ₹cr',dir: 0, v:d=>nz(d.market_cap_cr),          t:d=>fmtI(d.market_cap_cr)},
+  {l:'Screen',             dir: 0, v:null,                            t:d=>SCREENS[d.screen]?`<span class="badge ${SCREENS[d.screen].cls}">${SCREENS[d.screen].lab}</span>`:'<span class="nd">—</span>'},
+  {l:'Claim grade',        dir: 0, v:null,                            t:d=>d.claim_grade?`<span class="cg ${CG[d.claim_grade]||'cg-none'}">${esc(d.claim_grade)}</span>`:'<span class="nd">—</span>'},
+  {h:'Valuation'},
+  {l:'Price ₹',            dir: 0, v:d=>nz(d.price),                  t:d=>nz(d.price)===null?'—':fmt(d.price,d.price<100?2:0)},
+  {l:'Market cap ₹cr',     dir: 0, v:d=>nz(d.market_cap_cr),          t:d=>fmtI(d.market_cap_cr)},
   {l:'P/E',                dir:-1, v:d=>nz(d.pe),                     t:d=>fmt(d.pe)},
+  {h:'Business'},
   {l:'ROCE %',             dir: 1, v:d=>nz(d.roce_pct),               t:d=>fmt(d.roce_pct)},
   {l:'ROE %',              dir: 1, v:d=>nz(d.roe_pct),                t:d=>fmt(d.roe_pct)},
+  {l:'Operating margin %', dir: 1, v:d=>nz(d.opm_pct),                t:d=>fmt(d.opm_pct,0)},
+  {l:'Sales growth, 3 yr %',  dir: 1, v:d=>nz(d.sales_growth_3y_pct),  t:d=>fmt(d.sales_growth_3y_pct,0)},
+  {l:'Profit growth, 3 yr %', dir: 1, v:d=>nz(d.profit_growth_3y_pct), t:d=>fmt(d.profit_growth_3y_pct,0)},
+  {l:'Debt / equity',      dir:-1, v:d=>nz(d.debt_equity),            t:d=>fmt(d.debt_equity,2)},
+  {h:'Ownership'},
   {l:'Promoter %',         dir: 1, v:d=>nz(d.promoter_pct),           t:d=>fmt(d.promoter_pct)},
-  {l:'FII + DII %',        dir: 0, v:d=>(nz(d.fii_pct)||0)+(nz(d.dii_pct)||0), t:d=>fmt((nz(d.fii_pct)||0)+(nz(d.dii_pct)||0),2)},
+  {l:'FII + DII %',        dir: 0, v:d=>cmpInst(d),                   t:d=>fmt(cmpInst(d),2)},
   {l:'Retail holders',     dir:-1, v:d=>nz(d.num_shareholders),       t:d=>fmtI(d.num_shareholders)},
-  {l:'CWIP % of net block',dir: 0, v:d=>nz(d.cwip_pct_net_block),     t:d=>nz(d.cwip_pct_net_block)===null?'—':fmt(d.cwip_pct_net_block,1)},
+  {h:'Outlook'},
   {l:'Guidance %',         dir: 1, v:d=>nz(d.guidance_pct),           t:d=>nz(d.guidance_pct)===null?(d.guidance_flag?'n/q':'—'):fmt(d.guidance_pct,0)},
-  {l:'Claim grade',        dir: 0, v:null,                            t:d=>d.claim_grade?`<span class="cg ${CG[d.claim_grade]||'cg-none'}">${esc(d.claim_grade)}</span>`:'<span class="nd">—</span>'},
+  {l:'CWIP % of net block',dir: 0, v:d=>nz(d.cwip_pct_net_block),     t:d=>nz(d.cwip_pct_net_block)===null?'—':fmt(d.cwip_pct_net_block,1)},
   {l:'Signals',            dir: 0, v:null,                            t:d=>d.has_lens_data?sigBadges(d,false):'<span class="pend">pending</span>'},
+  {h:'Now'},
+  {l:'Latest results',     dir: 0, v:null,                            t:d=>d.latest_results?esc(d.latest_results):'<span class="nd">—</span>'},
+  {l:'Next results',       dir: 0, v:null,                            t:d=>cmpNextResults(d)},
+  {l:'Last 7 days',        dir: 0, v:null, wrap:true,                 t:d=>cmpEvents(d)},
 ];
-function openCompare(){
-  const byCode={}; DATA.forEach(d=>{ byCode[d.code]=d; });
-  const list=[...WATCH].map(c=>byCode[c]).filter(Boolean);
-  if(!list.length) return;
+const CMP_MAX=4;
+var CMP={codes:[], q:''};
+function cmpInst(d){ const f=nz(d.fii_pct), i=nz(d.dii_pct); return f===null && i===null ? null : (f||0)+(i||0); }
+function cmpNextResults(d){
+  const i=rcItems().find(x=>x.code===d.code && rcDays(x.date)>=-2);
+  return i ? `${esc(ovDay(i.date))} <small>${esc(rcIn(i.date))} · ${esc(rcStatusLabel(i))}</small>` : '<span class="nd">—</span>';
+}
+function cmpEvents(d){
+  if(!MW.data) return '<span class="nd">Loading…</span>';
+  const c=(MW.data.companies||[]).find(x=>x.code===d.code), ev=c?c.events.filter(e=>e.type!=='results'):[];
+  if(!ev.length) return '<span class="nd">Nothing new</span>';
+  return ev.slice(0,2).map(e=>`<div><small>${esc(TD_KIND[e.type]||e.type)}</small> <b class="${e.tone==='up'?'ov-up':e.tone==='down'?'ov-dn':''}">${esc(ovClip(e.title,40))}</b></div>`).join('')
+    + (ev.length>2?`<div><small>+${ev.length-2} more</small></div>`:'');
+}
+/* seed: a company code (from its page) joins what was last compared; anything else starts from the watchlist */
+function openCompare(seed){
+  const by={}; DATA.forEach(d=>{ by[d.code]=d; });
+  let codes = typeof seed==='string' ? [seed, ...CMP.codes.filter(c=>c!==seed)] : [...WATCH];
+  if(typeof seed!=='string' && !codes.filter(c=>by[c]).length) codes=CMP.codes;
+  CMP.codes=codes.filter(c=>by[c]).slice(0,CMP_MAX); CMP.q='';
+  openModal('<div id="cmp-box"></div>'); cmpRender();
+}
+function cmpMatches(){
+  const q=CMP.q.trim().toLowerCase(); if(q.length<2) return [];
+  const hit=d=>String(d.name).toLowerCase().includes(q) || String(d.code).toLowerCase().startsWith(q);
+  const lead=d=>String(d.name).toLowerCase().startsWith(q) || String(d.code).toLowerCase().startsWith(q) ? 0 : 1;
+  return DATA.filter(d=>!CMP.codes.includes(d.code) && hit(d)).sort((a,b)=>lead(a)-lead(b) || a.name.localeCompare(b.name)).slice(0,8);
+}
+function cmpAdd(code){ if(CMP.codes.length<CMP_MAX && !CMP.codes.includes(code)) CMP.codes.push(code); CMP.q=''; cmpRender(true); }
+function cmpHits(){
+  const box=document.getElementById('cmp-hits'); if(!box) return;
+  const hits=cmpMatches();
+  box.innerHTML=hits.map(d=>`<button type="button" data-cmp-add="${ea(d.code)}"><span>${esc(d.name)}</span><small>${esc(shortT(base(d)))}</small></button>`).join('')
+    || (CMP.q.trim().length>=2 ? '<p>No company on the board matches.</p>' : '');
+  box.querySelectorAll('[data-cmp-add]').forEach(b=>b.onclick=()=>cmpAdd(b.dataset.cmpAdd));
+}
+function cmpRender(focus){
+  const box=document.getElementById('cmp-box'); if(!box) return;
+  const by={}; DATA.forEach(d=>{ by[d.code]=d; });
+  const list=CMP.codes.map(c=>by[c]).filter(Boolean), full=list.length>=CMP_MAX;
+  const stars=[...WATCH].filter(c=>by[c] && !CMP.codes.includes(c));
   const mixed = new Set(list.map(d=>d.rubric)).size>1;
-  let h=`<h3>Side by side — ${list.length} pinned ${list.length===1?'company':'companies'}</h3>
-    <p class="sub">The best value in a row is marked only where better has a direction. Market cap, institutional holding and CWIP are shown without a winner — on this board bigger is not better for any of them.</p>
-    ${mixed?'<p class="caveat" style="margin-top:12px">Your pins mix the two rubrics. A <b>v4</b> score measures defensibility, a v3 score measures undiscovered quality — the two numbers are not comparable, and the score row is marked accordingly.</p>':''}
-    <div style="overflow:auto;max-height:70vh"><table class="cmp"><thead><tr><th>Metric</th>`;
-  h+=list.map(d=>`<th><a class="nm" style="display:inline;max-width:none" href="${scrURL(d)}" target="_blank" rel="noopener">${esc(d.name)} <span class="ext">↗</span></a></th>`).join('')+`</tr></thead><tbody>`;
-  CMPROWS.forEach(r=>{
-    let best=null;
-    /* Never crown a winner on score when the pins straddle both rubrics - that is
-       precisely the comparison the rest of the board refuses to make. */
-    const dir = (mixed && r.crossRubric) ? 0 : r.dir;
-    if(dir && r.v){
-      const vals=list.map(r.v).filter(v=>v!==null&&v!==undefined&&!isNaN(v));
-      if(vals.length>1) best = dir>0 ? Math.max(...vals) : Math.min(...vals);
-    }
-    h+=`<tr><td>${r.l}</td>`+list.map(d=>{
-      const v=r.v?r.v(d):null;
-      const win = best!==null && v!==null && v!==undefined && Math.abs(v-best)<1e-9;
-      return `<td${win?' class="best"':''}>${r.t(d)}</td>`;
-    }).join('')+`</tr>`;
-  });
-  h+=`</tbody></table></div>`;
-  openModal(h);
+  let h=`<h3>Compare companies</h3>
+    <p class="sub">Up to ${CMP_MAX} companies side by side. A ✓ marks the best value in a row, only where better has a direction — market cap, institutional holding and CWIP are shown without a winner.</p>
+    <div class="cmp-pick">
+      <div class="cmp-add"><input type="search" id="cmp-q" autocomplete="off" placeholder="${full?`${CMP_MAX} is the most — remove one to add another`:'Add a company by name or code'}"${full?' disabled':''} aria-label="Add a company to compare"><div class="cmp-hits" id="cmp-hits"></div></div>
+      ${stars.length && !full?`<div class="cmp-stars"><span>From your watchlist</span>${stars.slice(0,8).map(c=>`<button type="button" data-cmp-add="${ea(c)}">+ ${esc(by[c].name)}</button>`).join('')}</div>`:''}
+    </div>
+    ${mixed?'<p class="caveat" style="margin-top:12px">These companies are scored on different rubrics, so their scores are not comparable and the score row has no winner.</p>':''}`;
+  if(!list.length) h+=`<p class="cmp-empty">Search for a company above to start. Starred companies are offered here too.</p>`;
+  else{
+    h+=`${list.length===1?'<p class="cmp-empty">Add at least one more company to compare.</p>':''}
+      <div class="cmp-wrap"><table class="cmp"><thead><tr><th>Metric</th>`
+      + list.map(d=>`<th><button type="button" class="cmp-x" data-cmp-del="${ea(d.code)}" title="Remove from the comparison" aria-label="Remove ${ea(d.name)}">&times;</button><a href="#" data-co="${ea(d.code)}" title="Open its company page">${esc(d.name)}</a><small>${esc(shortT(base(d)))}</small></th>`).join('')
+      + `</tr></thead><tbody>`;
+    CMPROWS.forEach(r=>{
+      if(r.h){ h+=`<tr class="cmp-grp"><td colspan="${list.length+1}">${r.h}</td></tr>`; return; }
+      let best=null;
+      /* never crown a winner on score when the companies straddle rubrics */
+      const dir = (mixed && r.crossRubric) ? 0 : r.dir;
+      if(dir && r.v){
+        const vals=list.map(r.v).filter(v=>v!==null&&v!==undefined&&!isNaN(v));
+        if(vals.length>1 && Math.max(...vals)!==Math.min(...vals)) best = dir>0 ? Math.max(...vals) : Math.min(...vals);
+      }
+      h+=`<tr><td>${r.l}</td>`+list.map(d=>{
+        const v=r.v?r.v(d):null;
+        const win = best!==null && v!==null && v!==undefined && Math.abs(v-best)<1e-9;
+        return `<td class="${win?'best':''}${r.wrap?' cmp-ev':''}">${r.t(d)}</td>`;
+      }).join('')+`</tr>`;
+    });
+    h+=`</tbody></table></div>`;
+  }
+  box.innerHTML=h;
+  box.querySelectorAll('[data-cmp-add]').forEach(b=>b.onclick=()=>cmpAdd(b.dataset.cmpAdd));
+  box.querySelectorAll('[data-cmp-del]').forEach(b=>b.onclick=()=>{ CMP.codes=CMP.codes.filter(c=>c!==b.dataset.cmpDel); cmpRender(); });
+  box.querySelectorAll('[data-co]').forEach(a=>a.onclick=e=>{ e.preventDefault(); const c=a.dataset.co; closeModal(); openCompanyPage(c); });
+  const q=document.getElementById('cmp-q');
+  q.oninput=()=>{ CMP.q=q.value; cmpHits(); };
+  q.onkeydown=e=>{ if(e.key==='Enter'){ const m=cmpMatches(); if(m.length){ e.preventDefault(); cmpAdd(m[0].code); } } };
+  if(focus && !full) q.focus();
 }
 
 /* ---------- modal ---------- */

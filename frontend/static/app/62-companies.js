@@ -210,7 +210,8 @@ function coPageRender(){
   el.innerHTML=`<nav class="cp-crumb"><a href="#" data-cp-nav="list">Companies</a> / <a href="#" data-cp-ind="${ea(base(d))}">${esc(shortT(base(d)))}</a> / <span>${esc(d.name)}</span></nav>
     <header class="cp-head">${coAvatar(d,true)}<div class="cp-title"><h2>${esc(d.name)}
         <button type="button" class="cp-ico${WATCH.has(d.code)?' on':''}" id="cp-watch" title="${WATCH.has(d.code)?'On your watchlist — click to remove':'Add to watchlist'}">${WATCH.has(d.code)?'★':'☆'}</button>
-        <button type="button" class="cp-ico" id="cp-share" title="Copy link to this page">⤴</button></h2>
+        <button type="button" class="cp-ico" id="cp-share" title="Copy link to this page">⤴</button>
+        <button type="button" class="btn cp-cmp" id="cp-cmp" title="Put this company side by side with others">Compare</button></h2>
       <p>${d.nse_code&&!/^\d+$/.test(d.nse_code)?`NSE: <b>${esc(d.nse_code)}</b>`:''}${bse?`${d.nse_code&&!/^\d+$/.test(d.nse_code)?' · ':''}BSE: <b>${esc(bse)}</b>`:''}</p></div>
       <div class="cp-price"><b>₹${m.price!=null?m.price.toLocaleString('en-IN',{maximumFractionDigits:2}):'—'}</b>${m.chg!=null?`<span class="cp-chg ${m.chg>=0?'up':'dn'}">${m.chg>0?'+':''}${fmt(m.chg,2)}%</span>`:''}
         <small>${m.asof?`(${rcDayLong(m.asof)} close price)`:''}</small></div></header>
@@ -222,6 +223,7 @@ function coPageRender(){
   el.querySelectorAll('[data-cp-go]').forEach(a=>a.onclick=e=>{ e.preventDefault(); CO.tab=a.dataset.cpGo; coPageRender(); syncURL(); window.scrollTo({top:0}); });
   el.querySelectorAll('[data-co]').forEach(tr=>tr.onclick=()=>openCompanyPage(tr.dataset.co));
   document.getElementById('cp-watch').onclick=()=>{ togglePin(d.code); coPageRender(); };
+  document.getElementById('cp-cmp').onclick=()=>openCompare(d.code);
   document.getElementById('cp-share').onclick=async e=>{ syncURL(); try{ await navigator.clipboard.writeText(location.href); flash(e.currentTarget,'✓'); }catch(x){} };
   el.querySelectorAll('[data-cp-scorecard]').forEach(b=>b.onclick=e=>{ e.preventDefault(); openDrawer(d); });
   el.querySelectorAll('[data-cp-chart]').forEach(b=>b.onclick=()=>openChart(d.code));

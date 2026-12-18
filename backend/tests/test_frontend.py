@@ -249,3 +249,27 @@ def test_overview_my_watchlist_today(site, browser):
     assert not page.locator("#ov-mine").is_visible()
     assert not errors, errors
     page.close()
+
+
+def test_compare_companies_side_by_side(site, browser):
+    """A company page's Compare opens the picker with that company; a second is added by search, then removed."""
+    page, errors = _open(browser, site + "/")
+    page.wait_for_selector("#ds-splash", state="detached", timeout=60000)
+    page.wait_for_selector(".td-row", timeout=30000)
+    names = page.evaluate("() => [...document.querySelectorAll('#ov-today .td-name')].map(a => a.textContent.replace('★', '').trim())")
+    page.locator("#ov-today .td-name").first.click()
+    page.wait_for_selector("#cp-cmp", timeout=20000)
+    page.click("#cp-cmp")
+    page.wait_for_selector(".cmp thead th a")
+    assert page.locator(".cmp thead th a").count() == 1
+    other = next(n for n in names[1:] if n != names[0])
+    page.fill("#cmp-q", other[:6])
+    page.wait_for_selector("#cmp-hits button")
+    page.press("#cmp-q", "Enter")
+    page.wait_for_function("document.querySelectorAll('.cmp thead th a').length === 2")
+    assert page.locator(".cmp tr.cmp-grp").count() >= 5
+    assert page.locator(".cmp tbody tr").count() > 20
+    page.locator(".cmp-x").first.click()
+    assert page.locator(".cmp thead th a").count() == 1
+    assert not errors, errors
+    page.close()
