@@ -15,7 +15,7 @@ permissions:
 
 on:
   push:
-    branches: [main]
+    branches: [main, staging]    # staging: tested, but never deployed (see the last step)
     paths:
       - backend/app/**
       - backend/tests/**

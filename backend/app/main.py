@@ -14,7 +14,7 @@ from .auth import AccountGateMiddleware, ensure_admin
 from .config import get_settings
 from .database import Base, SessionLocal, engine
 from .seed import seed_if_changed
-from . import app_bundle
+from . import app_bundle, site_label
 from . import news_channel as news_feed
 from . import push, us_alerts, webpush
 from .routers import (account, alerts, asme, auth as auth_routes, charts, companies, deals, ipo_reports,
@@ -325,17 +325,17 @@ if FRONTEND_DIR.exists():
 
     @app.get("/", include_in_schema=False)
     def index():
-        return FileResponse(FRONTEND_DIR / "index.html", headers=HTML_HEADERS)
+        return site_label.page(FRONTEND_DIR / "index.html", HTML_HEADERS)
 
     @app.get("/login", include_in_schema=False)
     def login_page():
-        return FileResponse(FRONTEND_DIR / "login.html", headers=HTML_HEADERS)
+        return site_label.page(FRONTEND_DIR / "login.html", HTML_HEADERS)
 
     @app.get("/privacy", include_in_schema=False)
     def privacy_page():
         # Public (see auth.PUBLIC_PATHS) -- linked from the App Store/Play
         # Store listings, which need this reachable with no account at all.
-        return FileResponse(FRONTEND_DIR / "privacy.html", headers=HTML_HEADERS)
+        return site_label.page(FRONTEND_DIR / "privacy.html", HTML_HEADERS)
 
     @app.get("/us", include_in_schema=False)
     def us_index():
@@ -346,4 +346,4 @@ if FRONTEND_DIR.exists():
         # parallel page sharing only the CSS/login shell is the change that
         # doesn't fight that coupling. Requires login exactly like / does
         # (not in AccountGateMiddleware's PUBLIC_PATHS).
-        return FileResponse(FRONTEND_DIR / "us.html", headers=HTML_HEADERS)
+        return site_label.page(FRONTEND_DIR / "us.html", HTML_HEADERS)

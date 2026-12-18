@@ -11,7 +11,7 @@ What it sets up (everything lives under C:\screener-app):
     venv\    Python packages
     logs\    server.log, update.log and backup.log
     backups\ the last 14 nightly copies of the database
-and three scheduled tasks that run as SYSTEM, so no one has to stay logged in:
+and three scheduled tasks (four with a staging copy) that run as SYSTEM, so no one has to stay logged in:
     "Screener Server"  starts the site when Windows boots, restarts it if it stops
     "Screener Update"  every 10 minutes pulls new data from GitHub, and new code once it
                        has passed the tests there (see "Update" below)
@@ -22,6 +22,19 @@ A copy on the same disk does not survive the disk. To also keep the copies somew
 else (a OneDrive folder, a second drive, a network share), name the folder once:
 
     powershell -ExecutionPolicy Bypass -File .\windows-server.ps1 -BackupCopyTo "D:\screener-backups"
+
+A staging copy (optional): a second copy of the site on its own port, to look at a change
+before it goes live. Turn it on once, with any free port:
+
+    powershell -ExecutionPolicy Bypass -File .\windows-server.ps1 -StagingPort 8001
+
+    staging\  the staging copy: its own code, its own copy of the data and its own database
+    "Screener Staging"  a fourth task that keeps it running
+It runs the code on the GitHub branch "staging" (with no such branch: the newest code on the
+main branch, tested or not), always with the newest data. It never fetches news, sends
+notifications or connects to Zerodha, and every page carries a STAGING marker. Its database
+is replaced each night with that night's backup of the live one, so the same logins work.
+-StagingPort 0 turns it off again.
 
 To restore: stop the "Screener Server" task, stop python in Task Manager, copy the chosen
 backups\screener-....db over run\backend\data\screener.db, start the task again.
@@ -40,7 +53,9 @@ param(
     [string]$Root = 'C:\screener-app',
     [string]$RepoUrl = 'https://github.com/vile-sudo/deep-microcap-screener.git',
     [string]$Branch = 'main',
-    [string]$BackupCopyTo = ''
+    [string]$BackupCopyTo = '',
+    [int]$StagingPort = -1,                                   # -1: keep what was chosen before; 0: no staging copy
+    [ValidateSet('Live', 'Staging')] [string]$Site = 'Live'   # which copy -Mode Run serves
 )
 
 $ErrorActionPreference = 'Stop'
@@ -55,6 +70,9 @@ $UpdateTask = 'Screener Update'
 $BackupTask = 'Screener Backup'
 $Backups = Join-Path $Root 'backups'
 $KeepBackups = 14
+$Stage = Join-Path $Root 'staging'
+$StagingTask = 'Screener Staging'
+$StagingBranch = 'staging'
 
 function Write-Log([string]$File, [string]$Text) {
     Add-Content -Path (Join-Path $Logs $File) -Value ("{0}  {1}" -f (Get-Date -Format 'yyyy-MM-dd HH:mm:ss'), $Text)
@@ -72,19 +90,20 @@ function Copy-Tree([string]$From, [string]$To, [string[]]$Extra) {
     $global:LASTEXITCODE = 0
 }
 
-# Copy the repo into run\ the way the Docker image + sync-data.sh do.
-function Sync-Files {
+# The repo's data files into a copy of the site (run\ or staging\). Add/replace only: a copy's own
+# database is never touched. The live copy also keeps its own news files (it fetches news itself, so
+# the repo's are merged in); the staging copy fetches nothing and simply takes the repo's.
+function Sync-Data([string]$To, [switch]$PlainNews) {
     $rb = Join-Path $Repo 'backend'
-    $nb = Join-Path $Run 'backend'
-    Copy-Tree (Join-Path $rb 'app') (Join-Path $nb 'app') @('/MIR', '/XD', '__pycache__')
+    $nb = Join-Path $To 'backend'
     foreach ($d in 'chart_data', 'chart_data_us', 'reports', 'sectors') {
         Copy-Tree (Join-Path $rb $d) (Join-Path $nb $d) @('/MIR')
     }
-    Copy-Tree (Join-Path $Repo 'frontend') (Join-Path $Run 'frontend') @('/MIR')
-    # data: add/replace only. The database and the server's own news files stay.
-    Copy-Tree (Join-Path $rb 'data') (Join-Path $nb 'data') @('/E', '/XF', 'screener.db*', '.refresh.lock', '.us_alerts.lock', '/XD', 'news_channel')
+    $opts = @('/E', '/XF', 'screener.db*', '.refresh.lock', '.us_alerts.lock')
+    if (-not $PlainNews) { $opts += @('/XD', 'news_channel') }
+    Copy-Tree (Join-Path $rb 'data') (Join-Path $nb 'data') $opts
     $news = Join-Path $rb 'data\news_channel'
-    if (Test-Path $news) {
+    if (-not $PlainNews -and (Test-Path $news)) {
         Push-Location $nb
         try { & $VenvPy -m app.news_sync $news | Out-Null } catch { }
         Pop-Location
@@ -92,10 +111,120 @@ function Sync-Files {
     }
 }
 
-function Stop-Site {
+# Copy the repo into run\ the way the Docker image + sync-data.sh do.
+function Sync-Files {
+    Copy-Tree (Join-Path $Repo 'backend\app') (Join-Path $Run 'backend\app') @('/MIR', '/XD', '__pycache__')
+    Copy-Tree (Join-Path $Repo 'frontend') (Join-Path $Run 'frontend') @('/MIR')
+    Sync-Data $Run
+}
+
+# Stops the site's python (the task that started it brings it back about 5 seconds later).
+# With a port: only the copy on that port. Without: every copy.
+function Stop-Site([int]$OnPort = 0) {
     Get-CimInstance Win32_Process |
-        Where-Object { $_.Name -like 'python*' -and $_.CommandLine -like '*app.main:app*' } |
+        Where-Object { $_.Name -like 'python*' -and $_.CommandLine -like '*app.main:app*' -and
+                       (-not $OnPort -or $_.CommandLine -match "--port $OnPort(\D|$)") } |
         ForEach-Object { Stop-Process -Id $_.ProcessId -Force -ErrorAction SilentlyContinue }
+}
+
+# ------------------------------------------------------------ Staging ----
+# The staging copy's settings: the live .env without the keys that reach the outside world (news,
+# Zerodha, push notifications, GitHub), and pointed at its own database with the background jobs off.
+function Write-StagingEnv {
+    $outside = '^\s*(NEWSDATA_API_KEY|GH_DISPATCH_TOKEN|CRON_KEY|FIREBASE_\w+|VAPID_\w+|KITE_\w+|DATABASE_URL|BACKGROUND_JOBS|SITE_LABEL_FILE)\s*='
+    $live = Join-Path $Run 'backend\.env'
+    $lines = @()
+    if (Test-Path $live) { $lines = @(Get-Content $live | Where-Object { $_ -notmatch $outside }) }
+    $db = (Join-Path $Stage 'backend\data\screener.db') -replace '\\', '/'
+    $lines += @('# added for the staging copy by server.ps1 -- rewritten on every update',
+                'BACKGROUND_JOBS=false',
+                "DATABASE_URL=sqlite:///$db",
+                "SITE_LABEL_FILE=$((Join-Path $Stage 'label.txt') -replace '\\', '/')")
+    $file = Join-Path $Stage 'backend\.env'
+    $text = ($lines -join "`r`n") + "`r`n"
+    if (-not (Test-Path $file) -or [IO.File]::ReadAllText($file) -ne $text) {
+        [IO.File]::WriteAllText($file, $text)
+        return $true
+    }
+    return $false
+}
+
+# Give the staging copy a fresh copy of the live database: the newest nightly backup.
+function Reset-StagingDatabase([int]$OnPort) {
+    $newest = Get-ChildItem -Path $Backups -Filter 'screener-*.db' -File -ErrorAction SilentlyContinue | Sort-Object Name -Descending | Select-Object -First 1
+    if (-not $newest) { return 'no backup to copy yet' }
+    $dir = Join-Path $Stage 'backend\data'
+    New-Item -ItemType Directory -Force -Path $dir | Out-Null
+    Stop-Site $OnPort
+    Start-Sleep -Seconds 2
+    Get-ChildItem -Path $dir -Filter 'screener.db*' -File | Remove-Item -Force
+    Copy-Item $newest.FullName (Join-Path $dir 'screener.db') -Force
+    return "staging database replaced with $($newest.Name)"
+}
+
+# Bring the staging copy up to date: the code of the "staging" branch (or of the main branch when
+# there is none), and the data the live copy has. Called by Update after the live copy, and by Setup.
+function Update-Staging($cfg) {
+    $port = [int]$cfg.StagingPort
+    if (-not $port) { return }
+    $git = @('-c', 'safe.directory=*', '-C', $Repo)
+    $data = "$(& $cfg.Git @git rev-parse HEAD)".Trim()
+    $code = $data
+    $from = $cfg.Branch
+    $heads = @(& $cfg.Git @git ls-remote --heads origin $StagingBranch)
+    if ($LASTEXITCODE) { throw 'git ls-remote failed (no internet?)' }
+    if ($heads.Count -gt 0 -and $heads[0]) {
+        & $cfg.Git @git fetch --quiet --depth 1 origin $StagingBranch
+        if ($LASTEXITCODE) { throw "git fetch of the $StagingBranch branch failed" }
+        $code = "$(& $cfg.Git @git rev-parse FETCH_HEAD)".Trim()
+        $from = $StagingBranch
+    }
+    New-Item -ItemType Directory -Force -Path (Join-Path $Stage 'backend') | Out-Null
+    $stateFile = Join-Path $Stage 'state.json'
+    $state = $null
+    if (Test-Path $stateFile) { try { $state = Get-Content $stateFile -Raw | ConvertFrom-Json } catch { $state = $null } }
+    $newCode = (-not $state) -or $state.Code -ne $code
+    $newData = (-not $state) -or $state.Data -ne $data
+    $newEnv = Write-StagingEnv
+    if (-not ($newCode -or $newData -or $newEnv)) { return }
+
+    $restart = $newCode -or $newEnv
+    if ($newCode) {
+        # The code as that commit has it, without disturbing the repo folder the live copy is built from.
+        $zip = Join-Path $Stage 'code.zip'
+        $tmp = Join-Path $Stage 'code'
+        & $cfg.Git @git archive --format=zip -o $zip $code backend/app frontend backend/requirements.txt
+        if ($LASTEXITCODE) { throw 'could not export the staging code (git archive)' }
+        if (Test-Path $tmp) { Remove-Item $tmp -Recurse -Force }
+        Expand-Archive -Path $zip -DestinationPath $tmp -Force
+        Remove-Item $zip -Force
+        Copy-Tree (Join-Path $tmp 'backend\app') (Join-Path $Stage 'backend\app') @('/MIR', '/XD', '__pycache__')
+        Copy-Tree (Join-Path $tmp 'frontend') (Join-Path $Stage 'frontend') @('/MIR')
+        $req = Join-Path $tmp 'backend\requirements.txt'
+        if ((Test-Path $req) -and (Get-FileHash $req).Hash -ne (Get-FileHash (Join-Path $Repo 'backend\requirements.txt')).Hash) {
+            & $VenvPy -m pip install --quiet --disable-pip-version-check -r $req
+            $global:LASTEXITCODE = 0
+        }
+    }
+    if ($newData) {
+        Sync-Data $Stage -PlainNews
+        if ($state -and -not $restart) {
+            # new company data has to be loaded into the database, which happens when the site starts
+            # (if the older commit is no longer in the shallow repo git cannot say: restart to be safe)
+            $changed = @(& $cfg.Git @git diff --name-only $state.Data $data)
+            if ($LASTEXITCODE -or @($changed | Where-Object { $_ -like 'backend/data/companies*_raw.json' }).Count -gt 0) { $restart = $true }
+            $global:LASTEXITCODE = 0
+        }
+    }
+    $what = if ($from -eq $StagingBranch) { "$StagingBranch branch" } else { "same code as $from (no $StagingBranch branch)" }
+    [IO.File]::WriteAllText((Join-Path $Stage 'label.txt'), "STAGING - $what $($code.Substring(0, 7)) - not the live site")
+    $dbNote = ''
+    if (-not (Test-Path (Join-Path $Stage 'backend\data\screener.db'))) { $dbNote = ', ' + (Reset-StagingDatabase $port); $restart = $true }
+    if ($restart) { Stop-Site $port }
+    [IO.File]::WriteAllText($stateFile, (@{ Code = $code; Data = $data; From = $from } | ConvertTo-Json))
+    if ($newCode -or $newEnv -or $dbNote) {
+        Write-Log 'update.log' ("staging: {0} {1}, data {2}{3}{4}" -f $what, $code.Substring(0, 7), $data.Substring(0, 7), $(if ($restart) { ', restarted' } else { '' }), $dbNote)
+    }
 }
 
 function Read-Config {
@@ -107,11 +236,21 @@ function Read-Config {
 # Started by the "Screener Server" task. Keeps the site up for good.
 if ($Mode -eq 'Run') {
     $cfg = Read-Config
+    $port = [int]$cfg.Port
     $log = Join-Path $Logs 'server.log'
-    Set-Location (Join-Path $Run 'backend')
+    $dir = Join-Path $Run 'backend'
+    if ($Site -eq 'Staging') {
+        # Started by the "Screener Staging" task. Its settings are in staging\backend\.env (Write-StagingEnv).
+        $port = [int]$cfg.StagingPort
+        if (-not $port) { exit 0 }
+        $log = Join-Path $Logs 'staging.log'
+        $dir = Join-Path $Stage 'backend'
+        $env:BACKGROUND_JOBS = 'false'
+    }
+    Set-Location $dir
     while ($true) {
         if ((Test-Path $log) -and (Get-Item $log).Length -gt 20MB) { Move-Item $log "$log.old" -Force }
-        cmd.exe /c "`"$VenvPy`" -m uvicorn app.main:app --host 0.0.0.0 --port $($cfg.Port) >> `"$log`" 2>&1"
+        cmd.exe /c "`"$VenvPy`" -m uvicorn app.main:app --host 0.0.0.0 --port $port >> `"$log`" 2>&1"
         Start-Sleep -Seconds 5
     }
 }
@@ -125,12 +264,11 @@ if ($Mode -eq 'Run') {
 #         workflow on GitHub moves forward only after a commit passes every test. A code change that
 #         fails its tests, or has not finished them yet, never reaches the site -- it keeps running the
 #         last code that passed. With no "tested" branch on GitHub the code follows the branch as before.
-if ($Mode -eq 'Update') {
-    $cfg = Read-Config
+function Update-Live($cfg) {
     $git = @('-c', 'safe.directory=*', '-C', $Repo)
     $CodePaths = @('backend/app', 'frontend', 'backend/requirements.txt')
     $TestedBranch = 'tested'
-    try {
+    & {
         & $cfg.Git @git fetch --quiet --depth 1 origin $cfg.Branch
         if ($LASTEXITCODE) { throw 'git fetch failed (no internet?)' }
         $old = (& $cfg.Git @git rev-parse HEAD).Trim()
@@ -152,7 +290,7 @@ if ($Mode -eq 'Update') {
         $global:LASTEXITCODE = 0
         if (-not $oldCode) { $oldCode = $old }
 
-        if ($old -eq $new -and $oldCode -eq $code) { exit 0 }
+        if ($old -eq $new -and $oldCode -eq $code) { return }
 
         $isCode = { param($f) $f -like 'backend/app/*' -or $f -like 'frontend/*' -or $f -eq 'backend/requirements.txt' }
         $dataChanged = @(& $cfg.Git @git diff --name-only $old $new | Where-Object { -not (& $isCode $_) })
@@ -184,7 +322,7 @@ if ($Mode -eq 'Update') {
         # "Screener Server" task brings it back about 5 seconds after it stops.
         $restart = @($codeChanged | Where-Object { $_ -like 'backend/app/*' -or $_ -eq 'backend/requirements.txt' }).Count -gt 0 -or
                    @($dataChanged | Where-Object { $_ -like 'backend/data/companies*_raw.json' }).Count -gt 0
-        if ($restart) { Stop-Site }
+        if ($restart) { Stop-Site ([int]$cfg.Port) }
         & $cfg.Git @git update-ref refs/deploy/code $code
         if ($LASTEXITCODE) { throw 'could not record the running code version' }
 
@@ -194,10 +332,15 @@ if ($Mode -eq 'Update') {
         $global:LASTEXITCODE = 0
         Write-Log 'update.log' ("{0} -> {1}, {2} data files, {3} code files{4}{5}" -f $old.Substring(0, 7), $new.Substring(0, 7), $dataChanged.Count, $codeChanged.Count, $(if ($restart) { ', site restarted' } else { '' }), $note)
     }
-    catch {
-        Write-Log 'update.log' "FAILED: $_"
-        exit 1
-    }
+}
+
+if ($Mode -eq 'Update') {
+    $cfg = Read-Config
+    $failed = $false
+    try { Update-Live $cfg } catch { Write-Log 'update.log' "FAILED: $_"; $failed = $true }
+    # The staging copy, if there is one. A problem there never holds up the live site, and the other way round.
+    try { Update-Staging $cfg } catch { Write-Log 'update.log' "staging FAILED: $_"; $failed = $true }
+    if ($failed) { exit 1 }
     exit 0
 }
 
@@ -238,6 +381,8 @@ if ($Mode -eq 'Backup') {
     try {
         $line = Backup-Database
         Write-Log 'backup.log' $line
+        $stagingPort = [int](Read-Config).StagingPort
+        if ($stagingPort -and $line -notlike 'skipped*') { Write-Log 'backup.log' (Reset-StagingDatabase $stagingPort) }
         if ($line -like '*FAILED*') { exit 1 }
     }
     catch {
@@ -260,13 +405,16 @@ if (Test-Path $ConfigFile) {
     if (-not $PSBoundParameters.ContainsKey('Port') -and $prev.Port) { $Port = [int]$prev.Port }
     if (-not $PSBoundParameters.ContainsKey('Branch') -and $prev.Branch) { $Branch = "$($prev.Branch)" }
     if (-not $PSBoundParameters.ContainsKey('BackupCopyTo') -and $prev.BackupCopyTo) { $BackupCopyTo = "$($prev.BackupCopyTo)" }
+    if ($StagingPort -lt 0 -and $prev.StagingPort) { $StagingPort = [int]$prev.StagingPort }
 }
+if ($StagingPort -lt 0) { $StagingPort = 0 }
+if ($StagingPort -and $StagingPort -eq $Port) { throw "The staging copy needs its own port: -StagingPort $StagingPort is the live site's port." }
 
 Write-Host "`n== Deep Microcap Screener: server setup ==" -ForegroundColor Cyan
 New-Item -ItemType Directory -Force -Path $Root, $Logs, (Join-Path $Run 'backend') | Out-Null
 
 # Stop an earlier install so files and the port are free.
-foreach ($t in $ServerTask, $UpdateTask) {
+foreach ($t in $ServerTask, $UpdateTask, $StagingTask) {
     if (Get-ScheduledTask -TaskName $t -ErrorAction SilentlyContinue) { Stop-ScheduledTask -TaskName $t -ErrorAction SilentlyContinue }
 }
 Stop-Site
@@ -276,6 +424,13 @@ $busy = Get-NetTCPConnection -LocalPort $Port -State Listen -ErrorAction Silentl
 if ($busy) {
     $who = (Get-Process -Id $busy.OwningProcess -ErrorAction SilentlyContinue).ProcessName
     throw "Port $Port is already used by '$who' on this server. Run again with another port, e.g.  -Port 8000"
+}
+if ($StagingPort) {
+    $busy = Get-NetTCPConnection -LocalPort $StagingPort -State Listen -ErrorAction SilentlyContinue | Select-Object -First 1
+    if ($busy) {
+        $who = (Get-Process -Id $busy.OwningProcess -ErrorAction SilentlyContinue).ProcessName
+        throw "Port $StagingPort (for the staging copy) is already used by '$who' on this server. Choose another, e.g.  -StagingPort 8002"
+    }
 }
 
 # --- Git and Python --------------------------------------------------------
@@ -375,11 +530,14 @@ if ($seedCode) { throw 'Loading the database failed (python -m app.seed).' }
 
 # --- Install this script, firewall, scheduled tasks ------------------------
 if ((Resolve-Path $PSCommandPath).Path -ne $Installed) { Copy-Item $PSCommandPath $Installed -Force }
-[IO.File]::WriteAllText($ConfigFile, (@{ Port = $Port; Git = $GitExe; Branch = $Branch; BackupCopyTo = $BackupCopyTo } | ConvertTo-Json))
+[IO.File]::WriteAllText($ConfigFile, (@{ Port = $Port; Git = $GitExe; Branch = $Branch; BackupCopyTo = $BackupCopyTo; StagingPort = $StagingPort } | ConvertTo-Json))
 
 $rule = 'Screener website'
 Get-NetFirewallRule -DisplayName $rule -ErrorAction SilentlyContinue | Remove-NetFirewallRule
 New-NetFirewallRule -DisplayName $rule -Direction Inbound -Protocol TCP -LocalPort $Port -Action Allow -Profile Any | Out-Null
+$stagingRule = 'Screener staging copy'
+Get-NetFirewallRule -DisplayName $stagingRule -ErrorAction SilentlyContinue | Remove-NetFirewallRule
+if ($StagingPort) { New-NetFirewallRule -DisplayName $stagingRule -Direction Inbound -Protocol TCP -LocalPort $StagingPort -Action Allow -Profile Any | Out-Null }
 
 $ps = "$env:SystemRoot\System32\WindowsPowerShell\v1.0\powershell.exe"
 $system = New-ScheduledTaskPrincipal -UserId 'SYSTEM' -LogonType ServiceAccount -RunLevel Highest
@@ -396,6 +554,15 @@ Register-ScheduledTask -TaskName $UpdateTask -Action $action -Trigger $every -Pr
 $action = New-ScheduledTaskAction -Execute $ps -Argument "-NoProfile -ExecutionPolicy Bypass -File `"$Installed`" -Mode Backup -Root `"$Root`""
 $set = New-ScheduledTaskSettingsSet -ExecutionTimeLimit (New-TimeSpan -Minutes 30) -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries -StartWhenAvailable -MultipleInstances IgnoreNew
 Register-ScheduledTask -TaskName $BackupTask -Action $action -Trigger (New-ScheduledTaskTrigger -Daily -At '03:15') -Principal $system -Settings $set -Force | Out-Null
+
+if ($StagingPort) {
+    $action = New-ScheduledTaskAction -Execute $ps -Argument "-NoProfile -ExecutionPolicy Bypass -File `"$Installed`" -Mode Run -Site Staging -Root `"$Root`""
+    $set = New-ScheduledTaskSettingsSet -ExecutionTimeLimit ([TimeSpan]::Zero) -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries -StartWhenAvailable -RestartCount 3 -RestartInterval (New-TimeSpan -Minutes 1)
+    Register-ScheduledTask -TaskName $StagingTask -Action $action -Trigger (New-ScheduledTaskTrigger -AtStartup) -Principal $system -Settings $set -Force | Out-Null
+}
+elseif (Get-ScheduledTask -TaskName $StagingTask -ErrorAction SilentlyContinue) {
+    Unregister-ScheduledTask -TaskName $StagingTask -Confirm:$false
+}
 
 Start-ScheduledTask -TaskName $ServerTask
 
@@ -431,6 +598,30 @@ if ($ok) {
     catch {
         Write-Log 'backup.log' "FAILED: $_"
         Write-Host "Database backup FAILED: $_" -ForegroundColor Red
+    }
+    # The staging copy: build it now, start it, and check it answers too.
+    if ($StagingPort) {
+        Write-Host "`nSetting up the staging copy (copies the data once, takes a minute) ..."
+        try {
+            Update-Staging (Read-Config)
+            Start-ScheduledTask -TaskName $StagingTask
+            $up = $false
+            foreach ($i in 1..45) {
+                Start-Sleep -Seconds 2
+                try { if ((Invoke-WebRequest -UseBasicParsing -TimeoutSec 5 "http://127.0.0.1:$StagingPort/healthz").StatusCode -eq 200) { $up = $true; break } } catch { }
+            }
+            if ($up) {
+                Write-Host "The staging copy:     http://${ip}:$StagingPort" -ForegroundColor Green
+                Write-Host "                      $(Get-Content (Join-Path $Stage 'label.txt') -Raw)"
+                Write-Host "                      follows the GitHub branch `"$StagingBranch`"; checked every 10 minutes with the live site"
+            }
+            else {
+                Write-Host "The staging copy did not answer within 90 seconds. Last lines of its log:" -ForegroundColor Red
+                $slog = Join-Path $Logs 'staging.log'
+                if (Test-Path $slog) { Get-Content $slog -Tail 30 }
+            }
+        }
+        catch { Write-Host "Setting up the staging copy FAILED: $_  (the live site is not affected)" -ForegroundColor Red }
     }
 }
 else {

@@ -101,6 +101,9 @@ class Settings(BaseSettings):
     # or staging copy so it only serves what is already saved: it then fetches
     # nothing, sends no notifications and never rewrites the data files.
     background_jobs: bool = True
+    # A copy of the site that is not the live one names a one-line file here; its text is shown on
+    # every page (app/site_label.py). Empty on the live site.
+    site_label_file: str = ""
 
     # --- Push notifications (mobile/ Android/iOS app only) ----------------
     # The Capacitor wrapper in mobile/ registers each install's device with

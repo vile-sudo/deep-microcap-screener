@@ -111,7 +111,7 @@ Then `certbot --nginx -d your-domain.com` for HTTPS.
 
 The live site runs on a Windows machine with no Docker. `deploy/windows-server.ps1`,
 run once in an administrator PowerShell, sets everything up under `C:\screener-app`
-and registers three scheduled tasks:
+and registers three scheduled tasks (four with a [staging copy](#staging-copy)):
 
 - **Screener Server** starts the site at boot and restarts it if it stops.
 - **Screener Update** runs every 10 minutes and pulls from GitHub.
@@ -144,6 +144,30 @@ the site keeps running the last code that passed, and keeps receiving new data.
   its own tests pass.
 - After changing `deploy/windows-server.ps1`, run it again on the server (it is
   safe to re-run) so the scheduled tasks use the new copy.
+
+### Staging copy
+
+An optional second copy of the site on the same server, to look at a change before it
+goes live. Turn it on once (any free port), in an administrator PowerShell:
+
+    powershell -ExecutionPolicy Bypass -File "C:\screener-app\repo\deploy\windows-server.ps1" -StagingPort 8001
+
+It lives in `C:\screener-app\staging`, is kept running by a fourth task, **Screener
+Staging**, and is brought up to date by the same 10-minute update as the live site:
+
+- **Code** comes from the GitHub branch `staging`. When there is no such branch it runs
+  the newest code on `main`, tested or not.
+- **Data** is always the newest on `main`, the same as the live site.
+- **Its own database.** Each night it is replaced with that night's backup of the live
+  one, so the same logins work and anything changed on staging is thrown away.
+- **It reaches nothing outside.** Background jobs are off, and the keys for news,
+  Zerodha, push notifications and GitHub are left out of its settings.
+- **Every page says so**: a `STAGING` marker in the corner names the branch and commit.
+
+To try a change: push it to the `staging` branch, wait up to 10 minutes, open
+`http://<server>:8001`. The tests run on that branch too, without deploying anything.
+To put it live: push the same commit to `main` and delete the `staging` branch.
+`-StagingPort 0` turns the copy off; its folder can then be deleted.
 
 ### Database backup
 
