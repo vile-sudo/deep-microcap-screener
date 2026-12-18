@@ -111,10 +111,11 @@ Then `certbot --nginx -d your-domain.com` for HTTPS.
 
 The live site runs on a Windows machine with no Docker. `deploy/windows-server.ps1`,
 run once in an administrator PowerShell, sets everything up under `C:\screener-app`
-and registers two scheduled tasks:
+and registers three scheduled tasks:
 
 - **Screener Server** starts the site at boot and restarts it if it stops.
 - **Screener Update** runs every 10 minutes and pulls from GitHub.
+- **Screener Backup** copies the database every night (see below).
 
 Nothing on GitHub connects to the server; the server pulls. (The earlier AWS EC2
 setup, where every workflow SSH-ed in to deploy, is gone, and so are the
@@ -144,11 +145,21 @@ the site keeps running the last code that passed, and keeps receiving new data.
 - After changing `deploy/windows-server.ps1`, run it again on the server (it is
   safe to re-run) so the scheduled tasks use the new copy.
 
-### Not covered yet
+### Database backup
 
 The database (`C:\screener-app\run\backend\data\screener.db`: accounts,
-watchlists, saved filters) has no automatic backup on this server. The old
-nightly backup workflow only worked against the AWS box and was removed with it.
+watchlists, saved filters) is copied every night at 03:15 by the
+**Screener Backup** task into `C:\screener-app\backups`, checked, and the newest
+14 copies are kept. `C:\screener-app\logs\backup.log` has one line per night.
+
+Those copies are on the same disk as the database. To also keep them somewhere
+that survives the disk (a OneDrive folder, a second drive, a network share), run
+the script once more with the folder:
+
+    powershell -ExecutionPolicy Bypass -File .\windows-server.ps1 -BackupCopyTo "D:\screener-backups"
+
+To restore: stop the "Screener Server" task and python in Task Manager, copy the
+chosen `screener-....db` over `run\backend\data\screener.db`, start the task again.
 
 ---
 
