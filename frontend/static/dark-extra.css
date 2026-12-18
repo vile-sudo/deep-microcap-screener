@@ -11,3 +11,13 @@ html[data-mode="dark"] .modal{background:rgba(0,0,0,.62)}
 html[data-mode="dark"] .upd-new{background:#2d9fd0}
 html[data-mode="dark"] ::selection{background:#1d4a66;color:#fff}
 html[data-mode="dark"] .switch i{background:#fff}
+/* Desk look: in dark mode "selected" is a light pill, since navy would vanish into the page */
+html[data-mode="dark"] .btn.on,html[data-mode="dark"][data-theme="light"] .btn.on,html[data-mode="dark"][data-theme="light"] .filter-panel .btn.on,html[data-mode="dark"] .dl-tab.on,html[data-mode="dark"] .cp-tabs button.on,html[data-mode="dark"] .rc-seg button.on,html[data-mode="dark"] .cp-range button.on,html[data-mode="dark"] .ss-chips button.on,html[data-mode="dark"] .bp-btn.on,html[data-mode="dark"] .bp-bwin.on,html[data-mode="dark"] .cm-pill.on,html[data-mode="dark"] .bp-mw{background:#dbe7ef;border-color:#dbe7ef;color:#0b2233}
+html[data-mode="dark"] .nav{background:#081824;border-bottom-color:#1d2a35}
+html[data-mode="dark"] .mv-tablewrap .mv-table.mpu-table thead th{background:#12314a;border-bottom-color:#12314a}
+html[data-mode="dark"] .nav-search{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.14)}
+html[data-mode="dark"] .nav-search svg{stroke:rgba(255,255,255,.7)}
+html[data-mode="dark"] .nav-search:focus-within{background:#0f1c26;border-color:#6ccbf5}
+html[data-mode="dark"] .nav-search:focus-within input{color:#fff}
+html[data-mode="dark"] .nav-bell svg{stroke:#fff}
+html[data-mode="dark"] .nav-bell,html[data-mode="dark"] .nav-market-link,html[data-mode="dark"] .nav-user-btn,html[data-mode="dark"] .nav .us-topbar .btn{border-color:rgba(255,255,255,.16);background:rgba(255,255,255,.06);color:#fff}

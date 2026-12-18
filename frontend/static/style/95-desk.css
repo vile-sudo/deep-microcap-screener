@@ -1,0 +1,128 @@
+/* ================================================================
+   Desk — the current look. One typeface (Inter), a navy masthead
+   over a white page menu, a cool grey page with white panels, navy
+   for "selected", blue only for links and accents. Appended last so
+   it wins over the layers above; delete this file to get the sharp
+   pass back.
+   ================================================================ */
+@font-face{font-family:"Inter";font-style:normal;font-weight:400 700;font-display:swap;
+  src:url(/static/fonts/inter-latin-ext.woff2) format("woff2");
+  unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"Inter";font-style:normal;font-weight:400 700;font-display:swap;
+  src:url(/static/fonts/inter-latin.woff2) format("woff2");
+  unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+
+:root,:root[data-theme="light"]{
+  --ui:"Inter","Segoe UI Variable Text","Segoe UI",system-ui,-apple-system,sans-serif;
+  --mono:var(--ui);
+  --navy:#0b2233; --navy-2:#12314a;
+  --plane:#f3f5f7; --surface:#ffffff; --surface-2:#f7f8fa;
+  --ink:#0f1923; --ink2:#3a4654; --muted:#6a7685;
+  --grid:#e2e6eb; --axis:#c9d0d8; --ring:#e2e6eb;
+  --r-card:12px; --r-ctl:8px;
+}
+html,body{font-family:var(--ui)}
+:root[data-theme="light"] body,body{background:#f3f5f7;color:var(--ink);font-feature-settings:"cv11","ss03";-webkit-font-smoothing:antialiased;letter-spacing:-.006em}
+button,input,select,textarea{font-family:inherit}
+
+/* ---- masthead: brand, search and tools on navy; the menu on white below ---- */
+.nav{background:var(--navy);border-bottom:1px solid var(--grid);backdrop-filter:none;overflow-x:clip}
+.nav-in{row-gap:0}
+.nav-brand{color:#fff}
+.nav-name b{font-size:19px;font-weight:700;letter-spacing:-.025em;color:#fff}
+.nav-name b em{color:#6ccbf5}
+.nav-name small{color:rgba(255,255,255,.62);font-weight:500;letter-spacing:0}
+.nav-search{height:38px;border-radius:10px;border-color:rgba(255,255,255,.14);background:rgba(255,255,255,.09)}
+.nav-search svg{stroke:rgba(255,255,255,.7)}
+.nav-search input{color:#fff}
+.nav-search input::placeholder{color:rgba(255,255,255,.58)}
+.nav-search:focus-within{background:#fff;border-color:#fff;box-shadow:0 0 0 3px rgba(108,203,245,.35)}
+.nav-search:focus-within svg{stroke:#0a73a8}
+.nav-search:focus-within input{color:#0f1923}
+.nav-search:focus-within input::placeholder{color:#6a7685}
+.nav-clock,.nav-clock .nc-time,.nav-clock .nc-date{color:rgba(255,255,255,.82);font-variant-numeric:tabular-nums}
+.nav-clock .nc-tz{color:rgba(255,255,255,.5)}
+.nav-upd{color:rgba(255,255,255,.7)}
+.nav-bell,.nav-market-link,.nav-user-btn{height:36px;border-radius:9px;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.06);color:#fff}
+.nav-bell svg{stroke:#fff}
+.nav-bell:hover,.nav-market-link:hover,.nav-user-btn:hover{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.3)}
+.nav-market-link span{color:#fff}
+.nav-pages{position:relative;isolation:isolate;margin-top:10px}
+.nav-pages::before{content:"";position:absolute;z-index:-1;top:0;bottom:0;left:-100vmax;right:-100vmax;background:#fff}
+.nav-sec{min-height:44px;padding:0 14px;font-size:14px;font-weight:600;color:var(--ink2)}
+.nav-sec.active{color:var(--ink);border-bottom-color:var(--navy)}
+.nav .nav-tabs .side-link{min-height:44px;font-size:13.5px;color:var(--muted)}
+.nav .nav-tabs .side-link:hover{color:var(--ink)}
+.nav .nav-tabs .side-link.active{color:var(--acc-dark);border-bottom-color:var(--acc)}
+@media (min-width:900px){
+  .nav-in{min-height:60px;padding-top:10px}
+  .nav-brand{order:0}
+  .nav-search{order:1;flex:1 1 320px;max-width:520px;margin-left:28px;margin-right:auto}
+  .nav-clock{order:2}.nav-upd{order:3}.nav-bell{order:4}.nav-market-link{order:5}.nav-user{order:6}
+  .nav-pages{order:10}
+}
+
+/* ---- page: title, intro ---- */
+.dashboard-main > .overview-section > .section-heading,
+.dashboard-main > .dashboard-section > .section-heading{border-bottom:0;padding-bottom:4px;margin-bottom:16px}
+.dashboard-main .section-heading h1,.dashboard-main .section-heading h2{font-size:27px;font-weight:700;letter-spacing:-.028em;line-height:1.15}
+.dashboard-main .section-heading .section-copy{max-width:760px;margin-top:6px;color:var(--muted);font-size:14px;line-height:1.55}
+.eyebrow{letter-spacing:.09em}
+
+/* ---- overview tiles: one panel of figures, label first ---- */
+.tiles{gap:1px;padding:0;border:1px solid var(--grid);border-radius:var(--r-card);overflow:hidden;background:#fff}
+.tile,button.tile{border:0;border-radius:0;background:#fff;padding:16px 18px 14px;box-shadow:0 0 0 1px var(--grid)}
+.tile-ic{display:none}
+.tile .k{order:1;margin-top:0;font-size:12.5px;font-weight:600;color:var(--ink2);line-height:1.35}
+.tile .v{order:2;margin-top:8px;font-size:30px;font-weight:700;letter-spacing:-.03em;line-height:1}
+.tile .n{order:3;margin-top:8px;font-size:12px;color:var(--muted)}
+.tile .tbar{order:4}
+button.tile:hover{background:#f7f9fb;box-shadow:0 0 0 1px var(--grid)}
+button.tile.on{border:0;padding:16px 18px 14px;background:#eef6fb;box-shadow:inset 0 -3px 0 var(--acc),0 0 0 1px var(--grid)}
+
+/* ---- panels ---- */
+.ov-card,.cp-card,.cp-head,.cp-metrics,.tablewrap,.mv-tablewrap,.bp-hero,.view-hint{border-color:var(--grid);border-radius:var(--r-card)}
+.ov-card,.cp-card,.cp-head{background:#fff;box-shadow:0 1px 2px rgba(15,25,35,.04)}
+.cp-card-h,.ov-card h3{letter-spacing:-.015em}
+
+/* ---- buttons, tabs and fields: navy means selected ---- */
+.btn,.dl-tab,.cp-tabs button,.bp-btn,.bp-scr-btn,.co-colbtn,.rc-navb{border-color:var(--grid);border-radius:var(--r-ctl);font-weight:600;color:var(--ink2);background:#fff;transition:background .12s,border-color .12s,color .12s}
+.btn:hover:not(:disabled),.dl-tab:hover,.cp-tabs button:hover,.bp-btn:hover,.co-colbtn:hover{border-color:var(--axis);color:var(--ink);background:#fff}
+:root[data-theme="light"] .btn.on,:root[data-theme="light"] .filter-panel .btn.on,.btn.on,.dl-tab.on,.cp-tabs button.on,.rc-seg button.on,.cp-range button.on,.ss-chips button.on,.bp-btn.on,.bp-bwin.on,.cm-pill.on,.bp-mw{background:#0b2233;border-color:#0b2233;color:#fff}
+.bp-mw:hover,.cm-pill.on:hover{background:#12314a}
+.cp-tabs{gap:6px}
+.cp-tabs button{padding:8px 14px;font-size:13.5px}
+.gal-select,.gal-search,.bp-select,.bp-find,.co-search,.co-bar .gal-select{border-color:var(--grid);border-radius:var(--r-ctl);background-color:#fff}
+.gal-select:focus,.gal-search:focus,.bp-select:focus,.bp-find:focus,.co-search:focus-within{border-color:var(--acc);box-shadow:0 0 0 3px rgba(10,115,168,.12);outline:0}
+
+/* ---- tables: small capital headers, hairline rows ---- */
+th,.mv-table thead th,.dr-table thead th{background:#f7f8fa;color:var(--muted);font-size:11px;font-weight:600;letter-spacing:.03em;text-transform:uppercase}
+tbody tr:hover,tbody tr:nth-child(even):hover,.mv-table tbody tr:hover td,.mv-table tbody tr:hover:nth-child(even) td{background:#f4f8fb}
+table{font-feature-settings:"tnum","cv11"}
+.dashboard-main table{background:#fff}
+.mv-table td,.mv-table th{padding-left:8px;padding-right:8px}
+.mv-table td:first-child,.mv-table th:first-child{padding-left:14px}
+.mv-table td:last-child,.mv-table th:last-child{padding-right:14px}
+
+/* ---- footer ---- */
+.site-foot{background:#0b2233}
+
+/* ---- small screens ---- */
+@media (max-width:640px){
+  .nav-in{gap:10px;padding-top:10px}
+  .nav-pages{margin-top:10px}
+  .nav-sec{padding:0 6px;font-size:13.5px}
+  .dashboard-main .section-heading h1,.dashboard-main .section-heading h2{font-size:23px}
+}
+@media (max-width:420px){ .nav-clock{display:none} }
+
+/* ---- US page: the same masthead ---- */
+.nav .nav-in.us-topbar{background:none;border-bottom:0;padding-top:12px;padding-bottom:12px}
+.nav .us-brand b{color:#fff;font-size:19px;letter-spacing:-.025em}
+.nav .us-brand em{color:#6ccbf5}
+.nav .us-topbar .btn{border-color:rgba(255,255,255,.16);background:rgba(255,255,255,.06);color:#fff;text-decoration:none}
+.nav .us-topbar .btn:hover{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.3);color:#fff}
+
+/* ---- MarginPulse: the sheet header in the masthead navy ---- */
+.mv-tablewrap .mv-table.mpu-table thead th{background:#0b2233;border-bottom-color:#0b2233;border-right-color:rgba(255,255,255,.16);text-transform:none;letter-spacing:0;font-size:12px}
+.mv-tablewrap .mv-table.mpu-table thead th:hover{background:#12314a}

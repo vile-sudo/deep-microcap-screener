@@ -13,6 +13,9 @@ Nothing is added between them, so the joined stylesheet is exactly these files e
 - **Where to put a new rule.** A page's own styles go in that page's file (`63-companies.css`,
   `93-marginpulse.css`, ...). Files numbered above `90` come after the sharp pass, so rules there are
   not overridden by it; a new page's file belongs there too.
+- **The current look is `95-desk.css`.** It sets the typeface (Inter, served from `static/fonts/`),
+  the navy masthead, the page and panel colours, and what "selected" looks like on buttons and tabs.
+  Change the site-wide look there. Its dark-mode exceptions are hand-written in `static/dark-extra.css`.
 - **Each file must be whole.** Do not leave a rule, a comment or an `@media` block open at the end of
   a file; a test checks this.
 - **Dark mode is generated.** After any change here, run `python frontend/tools/build_dark_css.py`
