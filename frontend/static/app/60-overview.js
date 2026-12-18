@@ -18,6 +18,52 @@ function ovBoardMoves(){
   const moves=(OV.movers && OV.movers.snapshot && OV.movers.snapshot.moves)||[];
   return moves.filter(x=>x.board_code);
 }
+/* ---------- My watchlist today ----------
+   The reader's own starred companies, first thing on the page: what happened to each in the last seven days
+   (the same events as the feed below, /api/today) and when each reports next (the results calendar).
+   Names with nothing on file are folded into one quiet line so the block stays short. */
+var MW={data:null, all:false};   /* var: render() can run before this line on page load */
+async function mwLoad(){ const j=await fetchJSON('/api/today?days=7').catch(()=>null); MW.data=j||{companies:[]}; renderMine(); }
+function renderMine(){
+  const box=document.getElementById('ov-mine'); if(!box || !MW) return;
+  const by=ovByCode(), mine=[...WATCH].map(c=>by[c]).filter(Boolean);
+  box.hidden=false;
+  if(!mine.length){
+    box.className='ov-mine mw-none';
+    box.innerHTML=`<p><b>My watchlist today</b> Star a company (☆) and its filings, deals, price moves and next results date show here each day.</p><button type="button" class="btn" id="mw-browse">Browse companies →</button>`;
+    document.getElementById('mw-browse').onclick=()=>setView('companies');
+    return;
+  }
+  box.className='ov-mine';
+  const evs={}; ((MW.data && MW.data.companies)||[]).forEach(c=>{ evs[c.code]=c; });
+  const res={}; rcItems().forEach(i=>{ const n=rcDays(i.date); if(n>=-2 && n<=45) res[i.code]=i; });
+  const items=mine.map(d=>{ const c=evs[d.code];
+    return {d, rank:c?c.rank:0, ev:c?c.events.filter(e=>e.type!=='results'):[], rc:res[d.code]||null}; });
+  const active=items.filter(x=>x.ev.length || x.rc)
+    .sort((a,b)=>(b.ev.length?1:0)-(a.ev.length?1:0) || b.rank-a.rank || String(a.rc?a.rc.date:'9').localeCompare(String(b.rc?b.rc.date:'9')));
+  const quiet=items.filter(x=>!x.ev.length && !x.rc).sort((a,b)=>a.d.name.localeCompare(b.d.name));
+  const withNews=items.filter(x=>x.ev.length).length, soon=items.filter(x=>x.rc && rcDays(x.rc.date)<=14).length;
+  const shown=MW.all?active:active.slice(0,4);
+  const ev=e=>`<li class="td-ev"><span class="td-kind">${esc(TD_KIND[e.type]||e.type)}</span>
+      <span class="td-what"><b class="${e.tone==='up'?'ov-up':e.tone==='down'?'ov-dn':''}">${esc(e.title)}</b>${e.detail?` <span>${esc(ovClip(e.detail,120))}</span>`:''}${e.url && e.url!=='-'?` <a href="${ea(e.url)}" target="_blank" rel="noopener" title="Open the filing">↗</a>`:''}</span>
+      <span class="td-date">${esc(ovDay(e.date))}</span></li>`;
+  const rc=i=>`<li class="td-ev mw-rc"><span class="td-kind">Results</span>
+      <span class="td-what"><b>${esc(i.result)}</b> <span>${esc(rcIn(i.date))} · ${esc(rcStatusLabel(i))}</span></span>
+      <span class="td-date">${esc(ovDay(i.date))}</span></li>`;
+  const row=x=>`<li class="mw-row"><div class="td-co"><a href="#" data-co="${ea(x.d.code)}" class="td-name">${esc(x.d.name)}</a>
+        <small>${esc(shortT(base(x.d)))}${nz(x.d.price)!==null?` · ₹${fmt(x.d.price,x.d.price<100?2:0)}`:''}</small></div>
+      <ul class="td-evs">${x.ev.slice(0,2).map(ev).join('')}${x.ev.length>2?`<li class="td-ev td-moreev"><span class="td-kind"></span><span class="td-what nd">+${x.ev.length-2} more on its company page</span><span></span></li>`:''}${x.rc?rc(x.rc):''}</ul></li>`;
+  const sub=!MW.data ? 'Loading…'
+    : `${fmtI(mine.length)} starred · ${withNews?`${fmtI(withNews)} with something new in the last 7 days`:'nothing new in the last 7 days'}${soon?` · ${fmtI(soon)} reporting within 2 weeks`:''}`;
+  box.innerHTML=`<div class="td-head"><div><h3>My watchlist today</h3><p class="cp-sub">${sub}</p></div>
+      <div class="td-tools"><button type="button" class="btn" id="mw-open">Open watchlist →</button></div></div>`
+    + (shown.length ? `<ul class="td-list">${shown.map(row).join('')}</ul>` : '')
+    + (active.length>4 ? `<div class="td-foot"><button type="button" class="btn" id="mw-all">${MW.all?'Show fewer':`Show all ${fmtI(active.length)}`}</button></div>` : '')
+    + (quiet.length && MW.data ? `<p class="mw-quiet"><span>Quiet this week</span> ${quiet.map(x=>`<a href="#" data-co="${ea(x.d.code)}">${esc(x.d.name)}</a>`).join(' · ')}</p>` : '');
+  box.querySelectorAll('[data-co]').forEach(a=>a.onclick=e=>{ e.preventDefault(); openCompanyPage(a.dataset.co); });
+  document.getElementById('mw-open').onclick=()=>setView('watchlist');
+  const all=document.getElementById('mw-all'); if(all) all.onclick=()=>{ MW.all=!MW.all; renderMine(); };
+}
 /* ---------- Today: what changed, by company ----------
    The panels below are one list per source, so a company with a filing, a deal and a price move sits in
    three of them. This is the same information folded together by company and ranked on the server
@@ -32,6 +78,7 @@ async function tdLoad(){
 }
 function renderToday(){
   const box=document.getElementById('ov-today'); if(!box || !TD) return;
+  renderMine();
   const by=ovByCode(), j=TD.data;
   const pick=`<select class="gal-select" id="td-days" aria-label="Period">${[[1,'Latest day'],[3,'Last 3 days'],[7,'Last 7 days']].map(([v,l])=>`<option value="${v}"${TD.days===v?' selected':''}>${l}</option>`).join('')}</select>`;
   const head=(sub,tools)=>`<div class="td-head"><div><h3>What changed on the board</h3><p class="cp-sub">${sub}</p></div><div class="td-tools">${tools}</div></div>`;
@@ -66,7 +113,7 @@ function renderToday(){
 }
 
 async function ovLoad(){
-  tdLoad();
+  tdLoad(); mwLoad();
   await Promise.all(Object.keys(OV_URL).map(k=>fetchJSON(OV_URL[k]).then(j=>{ OV[k]=j; }).catch(()=>{})));
   if(!NEWS.data){ const j=await newsFetch().catch(()=>null); if(j && j.items) NEWS.data=j; }
   renderTiles(); renderOverviewPanels();
@@ -88,11 +135,9 @@ function renderOverviewPanels(){
     .sort((a,b)=>String(b.generated_at).localeCompare(String(a.generated_at))).slice(0,5);
   const ipos=((OV.ipo && OV.ipo.issues)||[]).filter(i=>i.status==='Active' || String(i.open_date)>=new Date().toISOString().slice(0,10)).slice(0,5);
   const rcSoon=rcUpcoming().filter(i=>i.status!=='deadline' || rcDays(i.date)<=10).slice(0,6);
-  const mine=[...WATCH].map(c=>by[c]).filter(Boolean).sort((a,b)=>(nz(b.final_score)||0)-(nz(a.final_score)||0)).slice(0,6);
 
   box.innerHTML =
-    (mine.length ? card('Your watchlist',null,'',list(mine.map(d=>li(co(d.code),esc(d.name),esc(shortT(base(d))),fmt(d.final_score,1))),'')) : '')
-    + card('Reporting soon','rescal','Results calendar',list(rcSoon.map(i=>li(co(i.code),esc(i.name),`${esc(i.result)} · ${rcStatusLabel(i)}`,`${esc(rcDayShort(i.date))}<small>${esc(rcIn(i.date))}</small>`)),OV.rescal?'No results due yet — the first notices arrive about a week before results season starts.':'Loading…'))
+    card('Reporting soon','rescal','Results calendar',list(rcSoon.map(i=>li(co(i.code),esc(i.name),`${esc(i.result)} · ${rcStatusLabel(i)}`,`${esc(rcDayShort(i.date))}<small>${esc(rcIn(i.date))}</small>`)),OV.rescal?'No results due yet — the first notices arrive about a week before results season starts.':'Loading…'))
     + card('Top ranked','filters','All screens',list(top.map(d=>li(co(d.code),esc(d.name),esc(shortT(base(d))),fmt(d.final_score,1))),'No scored companies yet.'))
     + card('Latest headlines','news','News Channel',list(news.map(it=>li(`data-ov-link="${esc(it.link)}"`,esc(it.title),`${esc(NEWS_COUNTRY[it.country]||it.country||'')} · ${esc(it.source||'')}`,esc(newsAgo(it.published)))),NEWS.data?'No headlines yet.':'Loading…'))
     + card('New research reports','reports','All reports',list(reps.map(r=>li(`data-ov-report="${esc(r.code)}"`,esc(r.name||r.code),`${esc(r.period_label||'')} — ${esc(ovClip(r.one_line,80))}`,esc(ovDay(String(r.generated_at).slice(0,10))))),OV.reports?'No reports yet.':'Loading…'))

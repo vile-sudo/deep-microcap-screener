@@ -146,3 +146,22 @@ table{font-feature-settings:"tnum","cv11"}
 .page-how summary:hover{text-decoration:underline}
 .page-how summary:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:3px}
 .page-how p{margin:6px 0 0}
+
+/* ---- My watchlist today: the reader's starred companies, above the count tiles ---- */
+.ov-mine{border:1px solid var(--grid);border-radius:var(--r-card);background:#fff;padding:16px 18px;margin:0 0 14px}
+.ov-mine[hidden]{display:none}
+.ov-mine .td-head h3{margin:0 0 3px;font-size:16px}
+.mw-row{display:grid;grid-template-columns:minmax(180px,250px) 1fr;gap:6px 22px;padding:11px 0;border-top:1px solid var(--grid)}
+.mw-rc .td-what b{font-weight:600}
+.mw-quiet{margin:0;padding-top:10px;border-top:1px solid var(--grid);font-size:13px;line-height:1.7;color:var(--muted)}
+.mw-quiet span{font-size:11px;text-transform:uppercase;letter-spacing:.05em;margin-right:8px}
+.mw-quiet a{color:var(--ink2);font-weight:600;text-decoration:none}
+.mw-quiet a:hover{color:var(--navy);text-decoration:underline}
+.ov-mine.mw-none{display:flex;justify-content:space-between;align-items:center;gap:10px 16px;flex-wrap:wrap;padding:12px 18px}
+.ov-mine.mw-none[hidden]{display:none}
+.mw-none p{margin:0;font-size:13.5px;color:var(--ink2)}
+.mw-none p b{color:var(--ink);margin-right:8px}
+@media (max-width:760px){
+  .overview-section>.ov-mine{order:1;margin:16px 0 0}
+  .mw-row{grid-template-columns:1fr}
+}

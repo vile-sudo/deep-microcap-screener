@@ -229,3 +229,23 @@ def test_overview_shows_what_changed(site, browser):
     assert page.locator("body").get_attribute("data-view") == "company"
     assert not errors, errors
     page.close()
+
+
+def test_overview_my_watchlist_today(site, browser):
+    """Above the tiles: a hint while nothing is starred, then the starred companies with what happened to them."""
+    page, errors = _open(browser, site + "/")
+    page.wait_for_selector("#ds-splash", state="detached", timeout=60000)
+    page.wait_for_selector(".td-row", timeout=30000)
+    assert page.locator("#ov-mine.mw-none").is_visible()
+    code = page.locator("#ov-today .td-name").first.get_attribute("data-co")
+    page.evaluate("c => localStorage.setItem('dms.watch', JSON.stringify([c]))", code)
+    page.reload(wait_until="load")
+    page.wait_for_selector("#ov-mine .mw-row", timeout=60000)
+    assert page.locator("#ov-mine h3").inner_text() == "My watchlist today"
+    assert page.locator("#ov-mine .mw-row").count() == 1
+    assert page.locator("#ov-mine .mw-row .td-ev").count() >= 1
+    assert page.locator("#ov-mine .td-name").get_attribute("data-co") == code
+    page.locator(".tile").first.click()            # a tile's company list replaces the panels
+    assert not page.locator("#ov-mine").is_visible()
+    assert not errors, errors
+    page.close()

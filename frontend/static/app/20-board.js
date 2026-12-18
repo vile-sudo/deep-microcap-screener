@@ -235,6 +235,7 @@ function renderResultsFrame(){
   const otherTab = VIEW==='filters' && FL.tab!=='filters';
   const head=document.getElementById('results-head'), cnt=document.getElementById('count');
   const ovg=document.getElementById('ov-grid'); if(ovg) ovg.hidden = VIEW!=='overview' || show;
+  const ovm=document.getElementById('ov-mine'); if(ovm && (VIEW!=='overview' || show)) ovm.hidden=true;
   const ovt=document.getElementById('ov-today'); if(ovt){ ovt.hidden = VIEW!=='overview' || show; if(!ovt.hidden) renderToday(); }   /* re-drawn so a watchlist change shows at once */
   document.getElementById('research').hidden=!show || asmeList || otherTab;
   cnt.hidden = !(show || HINT[VIEW]) || asmeList || otherTab;
