@@ -12,7 +12,6 @@ const mpuD=iso=>{ if(!iso) return 'n/a'; const [,m,d]=String(iso).split('-').map
 const mpuXd=iso=>{ const [,m,d]=String(iso).split('-').map(Number); return `${String(d).padStart(2,'0')}-${GMONTHS[m-1]}`; };   /* 16-Dec, as the workbook heads its columns */
 const mpuNum=(v,d=2)=> v==null ? '—' : (+v).toLocaleString('en-IN',{minimumFractionDigits:d,maximumFractionDigits:d});
 const mpuPct=(v,d=2)=> v==null ? '—' : `<span class="${v>0?'up':v<0?'dn':''}">${v>0?'+':''}${(+v).toFixed(d)}%</span>`;
-const mpuChg=v=> v==null ? '—' : `<span class="${v>0?'up':v<0?'dn':''}">${v>0?'+':''}${fmtI(v)}</span>`;
 const MPU_SIT={'Leveraged buying':'mpu-buy','Adding into fall':'mpu-warn','Unwinding':'mpu-sell','Deleveraging':'mpu-calm',
   'Pledge up, price flat':'mpu-flat','Pledge down, price flat':'mpu-flat','Flat':'mpu-flat'};
 const MPU_LEV={'Very high':'mpu-warn','High':'mpu-sell','Medium':'mpu-calm','Low':'mpu-flat'};
