@@ -1,18 +1,6 @@
 /* ---- branded top bar ---- */
 .brand{display:flex;align-items:center;gap:14px;min-width:0}
-.brand-mark{
-  width:42px;height:42px;border-radius:12px;display:flex;align-items:flex-end;justify-content:center;
-  background:linear-gradient(180deg,#67d9ff 0%,#2db6dd 100%);position:relative;overflow:hidden;
-  box-shadow:0 10px 25px rgba(45,182,221,.28), inset 0 0 12px rgba(255,255,255,.25);
-}
-.wave{
-  position:absolute;bottom:-8px;left:50%;transform:translateX(-50%);display:block;width:24px;height:12px;
-  border:2px solid rgba(255,255,255,.95);border-color:rgba(255,255,255,.9) transparent transparent transparent;
-  border-radius:50% 50% 0 0;
-}
-.wave-one{width:18px;height:10px;bottom:-3px;left:46%}
-.wave-two{width:28px;height:15px;bottom:-7px;left:54%}
-.wave-three{width:35px;height:18px;bottom:-12px;left:50%}
+.brand-mark{flex:none;width:42px;height:42px;background:url(/static/favicon.svg?v=2) center/cover no-repeat}
 @media (max-width:720px){
   .brand{width:100%}
 }

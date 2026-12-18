@@ -126,3 +126,13 @@ table{font-feature-settings:"tnum","cv11"}
 /* ---- MarginPulse: the sheet header in the masthead navy ---- */
 .mv-tablewrap .mv-table.mpu-table thead th{background:#0b2233;border-bottom-color:#0b2233;border-right-color:rgba(255,255,255,.16);text-transform:none;letter-spacing:0;font-size:12px}
 .mv-tablewrap .mv-table.mpu-table thead th:hover{background:#12314a}
+
+/* ---- tab rows scroll sideways inside themselves instead of widening the page ---- */
+.dl-tabs{max-width:100%;overflow-x:auto;scrollbar-width:none}
+.dl-tabs::-webkit-scrollbar{display:none}
+.dl-tabs .dl-tab{flex:none;white-space:nowrap}
+.nav .us-topbar .btn{white-space:nowrap}
+@media (max-width:640px){
+  .nav .us-topbar .us-topbar-right{gap:6px}
+  .nav .us-topbar .btn{padding-left:10px;padding-right:10px}
+}
