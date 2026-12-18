@@ -28,8 +28,8 @@
 @media (prefers-reduced-motion:reduce){ #ds-splash *{animation:none !important} .sp-bar i{left:30%} }
 </style>
 <link rel="preload" href="/static/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/static/style.css?v=132">
-<link rel="stylesheet" href="/static/dark.css?v=76">
+<link rel="stylesheet" href="/static/style.css?v=133">
+<link rel="stylesheet" href="/static/dark.css?v=77">
 </head>
 <body>
 <div id="ds-splash" role="status" aria-live="polite" aria-label="Loading Deep Sweep">
@@ -114,7 +114,7 @@
 
 
 <section class="overview-section" data-views="overview" aria-labelledby="overview-title">
-  <div class="section-heading"><div><span class="eyebrow">START</span><h1 id="overview-title">Company overview</h1><p class="section-copy">A concise view of the screened companies currently on the board, and what is happening to them — deals, filings, movers, headlines, new research. Click a tile to see the companies behind it; click any name below to open its scorecard.</p></div></div>
+  <div class="section-heading"><div><span class="eyebrow">START</span><h1 id="overview-title">Company overview</h1><p class="section-copy">What is happening to the companies on the board: deals, filings, movers, headlines and new research.</p><details class="page-how"><summary>How this works</summary><p>A concise view of the screened companies currently on the board, and what is happening to them — deals, filings, movers, headlines, new research. Click a tile to see the companies behind it; click any name below to open its scorecard.</p></details></div></div>
   <div class="tiles" id="tiles"></div>
   <div class="ov-today" id="ov-today"></div>
   <div class="ov-grid" id="ov-grid"></div>
@@ -185,7 +185,7 @@
 </section>
 
 <section class="dashboard-section gallery-section" data-views="gallery" aria-labelledby="gallery-title">
-  <div class="section-heading"><div><span class="eyebrow">SCREEN ANY CHART</span><h2 id="gallery-title">Screen any Chart</h2><p class="section-copy">Every actively traded company on the NSE and BSE, one chart each — candles from the exchanges' own end-of-day files, with the 50- and 200-day averages, volume, and X-ray: every base it ever built. Search any listed name; the board's own companies are in here too, marked and carrying their score. Updates itself every trading day. Click a chart for the full view.</p></div><span class="section-note" id="gallery-asof"></span></div>
+  <div class="section-heading"><div><span class="eyebrow">SCREEN ANY CHART</span><h2 id="gallery-title">Screen any Chart</h2><p class="section-copy">One chart for every actively traded NSE and BSE company, updated every trading day.</p><details class="page-how"><summary>How this works</summary><p>Every actively traded company on the NSE and BSE, one chart each — candles from the exchanges' own end-of-day files, with the 50- and 200-day averages, volume, and X-ray: every base it ever built. Search any listed name; the board's own companies are in here too, marked and carrying their score. Updates itself every trading day. Click a chart for the full view.</p></details></div><span class="section-note" id="gallery-asof"></span></div>
   <div class="gal-controls">
     <input id="gq" class="gal-search" type="search" autocomplete="off" spellcheck="false" placeholder="Search any NSE or BSE company">
     <select id="gscope" class="gal-select" aria-label="Which companies"></select>
@@ -206,12 +206,12 @@
 </section>
 
 <section class="dashboard-section ss-section" data-views="sstrength" aria-labelledby="ss-title">
-  <div class="section-heading"><div><span class="eyebrow">BREADTH</span><h2 id="ss-title">Sector Strength</h2><p class="section-copy">How broadly each sector is moving: of every listed company in it — NSE and BSE, main board and SME — how many rose over the last 1, 2, 3 and 5 sessions, against the Nifty 500. Updated every trading day.</p></div><span class="section-note" id="ss-asof"></span></div>
+  <div class="section-heading"><div><span class="eyebrow">BREADTH</span><h2 id="ss-title">Sector Strength</h2><p class="section-copy">How broadly each sector is moving against the Nifty 500, updated every trading day.</p><details class="page-how"><summary>How this works</summary><p>How broadly each sector is moving: of every listed company in it — NSE and BSE, main board and SME — how many rose over the last 1, 2, 3 and 5 sessions, against the Nifty 500. Updated every trading day.</p></details></div><span class="section-note" id="ss-asof"></span></div>
   <div id="ss-body"><p class="view-hint">Loading…</p></div>
 </section>
 
 <section class="dashboard-section mpu-section" data-views="mpulse" aria-labelledby="mpu-title">
-  <div class="section-heading"><div><span class="eyebrow">MARGIN TRADING · NSE</span><h2 id="mpu-title">MarginPulse</h2><p class="section-copy">How much of each company is held on borrowed money. For every share on NSE Clearing's approved-collateral list: the shares funded under the Margin Trading Facility (MTF), what that is as a share of the company, and how it moved over 3 days, 1 week and 1 month, beside the price over the same days. Built from NSE's own daily reports and refreshed after each trading day. NSE publishes the MTF report one trading day late, so the MTF figures are a day behind the latest price.</p></div><span class="section-note" id="mpu-asof"></span></div>
+  <div class="section-heading"><div><span class="eyebrow">MARGIN TRADING · NSE</span><h2 id="mpu-title">MarginPulse</h2><p class="section-copy">How much of each company is held on borrowed money (MTF), and how that is moving.</p><details class="page-how"><summary>How this works</summary><p>How much of each company is held on borrowed money. For every share on NSE Clearing's approved-collateral list: the shares funded under the Margin Trading Facility (MTF), what that is as a share of the company, and how it moved over 3 days, 1 week and 1 month, beside the price over the same days. Built from NSE's own daily reports and refreshed after each trading day. NSE publishes the MTF report one trading day late, so the MTF figures are a day behind the latest price.</p></details></div><span class="section-note" id="mpu-asof"></span></div>
   <div class="mpu-kpis" id="mpu-kpis"></div>
   <div class="dl-tabs" role="tablist">
     <button class="dl-tab on" type="button" data-mputab="master" role="tab" aria-selected="true">Master</button>
@@ -242,7 +242,7 @@
 </section>
 
 <section class="dashboard-section sectors-section" data-views="sectors" aria-labelledby="sectors-title">
-  <div class="section-heading" id="sc-heading"><div><span class="eyebrow">RESEARCH</span><h2 id="sectors-title">Sector &amp; Themes Research</h2><p class="section-copy">Deep, source-confirmed research on one sector or theme at a time: what is happening around the world, what is happening in India, and what it means for Indian listed companies across the value chain. Every figure is cited to official statistics, research houses, company disclosures or news; the research is refreshed weekly and the company numbers every day. Sectors are broad and hand-curated; themes are narrower, found from scratch and added roughly daily.</p></div></div>
+  <div class="section-heading" id="sc-heading"><div><span class="eyebrow">RESEARCH</span><h2 id="sectors-title">Sector &amp; Themes Research</h2><p class="section-copy">Source-cited research on one sector or theme at a time, and what it means for Indian listed companies.</p><details class="page-how"><summary>How this works</summary><p>Deep, source-confirmed research on one sector or theme at a time: what is happening around the world, what is happening in India, and what it means for Indian listed companies across the value chain. Every figure is cited to official statistics, research houses, company disclosures or news; the research is refreshed weekly and the company numbers every day. Sectors are broad and hand-curated; themes are narrower, found from scratch and added roughly daily.</p></details></div></div>
   <div id="sc-lib">
     <h3 class="sc-group-title" id="sc-group-sectors">Sectors</h3>
     <div class="sc-grid" id="sc-grid-sectors"></div>
@@ -253,7 +253,7 @@
 </section>
 
 <section class="dashboard-section deals-section" data-views="deals" aria-labelledby="deals-title">
-  <div class="section-heading"><div><span class="eyebrow">BULK &amp; BLOCK DEALS · INSIDER TRADES · ANNOUNCEMENTS</span><h2 id="deals-title">Deals</h2><p class="section-copy">Every bulk and block deal, every non-routine corporate announcement, and every insider trading / SAST disclosure (promoters, directors and KMPs' own buy/sell/pledge transactions), from NSE's own reports. Refreshed every night at 02:00 IST; NSE only ever serves the latest settled session for deals, so this page keeps its own history: the recent weeks load straight away, and the Period box goes back about three years — any of the last 3, 6 or 12 months, a calendar year, or your own dates. Board companies are marked and link to their scorecard.</p></div><span class="section-note" id="dl-asof"></span></div>
+  <div class="section-heading"><div><span class="eyebrow">BULK &amp; BLOCK DEALS · INSIDER TRADES · ANNOUNCEMENTS</span><h2 id="deals-title">Deals</h2><p class="section-copy">Bulk and block deals, corporate announcements and insider trades from NSE, going back about three years.</p><details class="page-how"><summary>How this works</summary><p>Every bulk and block deal, every non-routine corporate announcement, and every insider trading / SAST disclosure (promoters, directors and KMPs' own buy/sell/pledge transactions), from NSE's own reports. Refreshed every night at 02:00 IST; NSE only ever serves the latest settled session for deals, so this page keeps its own history: the recent weeks load straight away, and the Period box goes back about three years — any of the last 3, 6 or 12 months, a calendar year, or your own dates. Board companies are marked and link to their scorecard.</p></details></div><span class="section-note" id="dl-asof"></span></div>
 
   <div class="dl-tabs" role="tablist">
     <button class="dl-tab on" type="button" data-dltab="deals" role="tab" aria-selected="true">Deals</button>
@@ -340,7 +340,7 @@
 </section>
 
 <section class="dashboard-section news-section" data-views="news" aria-labelledby="news-title">
-  <div class="section-heading"><div><span class="eyebrow">NEWS</span><h2 id="news-title">News</h2><p class="section-copy">China, India, USA, Japan, South Korea and Taiwan news for the sectors each one dominates globally — a leading indicator for Indian listed companies downstream: a Chinese API price hike is a margin story for the bulk-drug makers who buy from it, a US tariff reroutes demand, a Taiwan foundry outage is a chip-supply story for every Indian electronics/auto maker waiting on parts, a China+1 shift is a tailwind for the Indian maker competing for that order. Refreshed every 5 minutes, from Google News and newsdata.io together.</p></div><span class="section-note" id="news-asof"></span></div>
+  <div class="section-heading"><div><span class="eyebrow">NEWS</span><h2 id="news-title">News</h2><p class="section-copy">Global news for the sectors that move Indian listed companies, refreshed every 5 minutes.</p><details class="page-how"><summary>How this works</summary><p>China, India, USA, Japan, South Korea and Taiwan news for the sectors each one dominates globally — a leading indicator for Indian listed companies downstream: a Chinese API price hike is a margin story for the bulk-drug makers who buy from it, a US tariff reroutes demand, a Taiwan foundry outage is a chip-supply story for every Indian electronics/auto maker waiting on parts, a China+1 shift is a tailwind for the Indian maker competing for that order. Refreshed every 5 minutes, from Google News and newsdata.io together.</p></details></div><span class="section-note" id="news-asof"></span></div>
   <div class="mv-toolbar">
     <input id="news-q" class="gal-search" type="search" autocomplete="off" spellcheck="false" placeholder="Search news by keyword — e.g. tariff, API, copper, defence" aria-label="Search news by keyword">
     <button class="btn" id="news-search" type="button" title="Search the headlines">Search</button>
@@ -362,7 +362,7 @@
 </section>
 
 <section class="dashboard-section reports-section" data-views="reports" aria-labelledby="reports-title">
-  <div class="section-heading" id="reports-heading"><div><span class="eyebrow">RESEARCH</span><h2 id="reports-title">Research Reports</h2><p class="section-copy">A full research report for every company on the board — business, moat, import substitution, financials, ownership, capex and guidance, chart and stage, score, risks and verification. Reports are built from the board's research and refresh with the daily update; a company that joins the board gets its report the same day. Open one to read, print or save it as a PDF.</p></div><span class="section-note" id="rp-note"></span></div>
+  <div class="section-heading" id="reports-heading"><div><span class="eyebrow">RESEARCH</span><h2 id="reports-title">Research Reports</h2><p class="section-copy">A full research report for every company on the board. Open one to read, print or save as a PDF.</p><details class="page-how"><summary>How this works</summary><p>A full research report for every company on the board — business, moat, import substitution, financials, ownership, capex and guidance, chart and stage, score, risks and verification. Reports are built from the board's research and refresh with the daily update; a company that joins the board gets its report the same day. Open one to read, print or save it as a PDF.</p></details></div><span class="section-note" id="rp-note"></span></div>
   <div id="rp-lib">
     <div class="gal-controls">
       <input id="rpq" class="gal-search" type="search" autocomplete="off" spellcheck="false" placeholder="Search reports — company, ticker, moat, risk…">
@@ -378,12 +378,12 @@
 </section>
 
 <section class="dashboard-section rpv-section" data-views="rpreview" aria-labelledby="rpv-title">
-  <div class="section-heading"><div><span class="eyebrow">RESULTS PREVIEW</span><h2 id="rpv-title">Results Preview</h2><p class="section-copy">For every company reporting in the next three weeks: how likely profit is to be up on a year ago and sales growth to speed up, the chart going in, and the reasons — what management said on the last earnings call, its guidance, new capacity, orders already won, input costs, peers that already reported, and last quarter's trend. It learns from every listed NSE and BSE company with results on file. Every prediction is graded once the result is out, beside a walk-forward backtest. A research preview, not a buy list.</p></div><span class="section-note" id="rpv-asof"></span></div>
+  <div class="section-heading"><div><span class="eyebrow">RESULTS PREVIEW</span><h2 id="rpv-title">Results Preview</h2><p class="section-copy">What to expect from companies reporting in the next three weeks, and why. A research preview, not a buy list.</p><details class="page-how"><summary>How this works</summary><p>For every company reporting in the next three weeks: how likely profit is to be up on a year ago and sales growth to speed up, the chart going in, and the reasons — what management said on the last earnings call, its guidance, new capacity, orders already won, input costs, peers that already reported, and last quarter's trend. It learns from every listed NSE and BSE company with results on file. Every prediction is graded once the result is out, beside a walk-forward backtest. A research preview, not a buy list.</p></details></div><span class="section-note" id="rpv-asof"></span></div>
   <div id="rpv-body"><p class="view-hint">Loading…</p></div>
 </section>
 
 <section class="dashboard-section rescal-section" data-views="rescal" aria-labelledby="rescal-title">
-  <div class="section-heading"><div><span class="eyebrow">RESULTS</span><h2 id="rescal-title">Results Calendar</h2><p class="section-copy">When companies report their next results, so you know what is coming before it lands. The calendar shows every NSE-listed company that has announced a results date (switch to <b>All listed</b>), plus the board's expected dates; tap &#128276; on a company to get a desktop notification the moment its results are filed. A date is <b>confirmed</b> when the company has told NSE its board will meet to approve results; until then it is <b>expected</b> (the date it reported this quarter last year) or, where there is no history, shown as the SEBI <b>deadline</b> — the latest it can report. Updated several times a day; results season notices arrive about a week ahead.</p></div><span class="section-note" id="rescal-asof"></span></div>
+  <div class="section-heading"><div><span class="eyebrow">RESULTS</span><h2 id="rescal-title">Results Calendar</h2><p class="section-copy">When companies report their next results. Tap the bell on a company to be notified the moment it files.</p><details class="page-how"><summary>How this works</summary><p>When companies report their next results, so you know what is coming before it lands. The calendar shows every NSE-listed company that has announced a results date (switch to <b>All listed</b>), plus the board's expected dates; tap &#128276; on a company to get a desktop notification the moment its results are filed. A date is <b>confirmed</b> when the company has told NSE its board will meet to approve results; until then it is <b>expected</b> (the date it reported this quarter last year) or, where there is no history, shown as the SEBI <b>deadline</b> — the latest it can report. Updated several times a day; results season notices arrive about a week ahead.</p></details></div><span class="section-note" id="rescal-asof"></span></div>
   <div class="mv-toolbar">
     <div class="rc-seg" role="group" aria-label="View"><button type="button" data-rcv="week">Week</button><button type="button" data-rcv="month">Month</button><button type="button" data-rcv="list">List</button></div>
     <select class="gal-select" id="rc-scope" aria-label="Companies"><option value="board">Board companies</option><option value="all">All listed companies</option></select>
@@ -406,7 +406,7 @@
 </section>
 
 <section class="dashboard-section ipor-section" data-views="ipor" aria-labelledby="ipor-title">
-  <div class="section-heading"><div><span class="eyebrow">RESEARCH</span><h2 id="ipor-title">Upcoming IPO Reports</h2><p class="section-copy">A research report on every mainboard and SME IPO before it lists — the DRHP/RHP, financials, objects of the issue, valuation against listed peers, promoters and risk factors, researched on the web and ending in an explicit call: invest, avoid, or track. Written automatically as soon as an issue opens for subscription, while there's still time to act on it.</p></div><span class="section-note" id="ipor-note"></span></div>
+  <div class="section-heading"><div><span class="eyebrow">RESEARCH</span><h2 id="ipor-title">Upcoming IPO Reports</h2><p class="section-copy">A research report on every mainboard and SME IPO before it lists, ending in a call: invest, avoid or track.</p><details class="page-how"><summary>How this works</summary><p>A research report on every mainboard and SME IPO before it lists — the DRHP/RHP, financials, objects of the issue, valuation against listed peers, promoters and risk factors, researched on the web and ending in an explicit call: invest, avoid, or track. Written automatically as soon as an issue opens for subscription, while there's still time to act on it.</p></details></div><span class="section-note" id="ipor-note"></span></div>
   <div id="ipor-lib">
     <h3 class="ipor-subh">IPO calendar — currently open</h3>
     <p class="view-hint">Every mainboard and SME issue NSE currently shows as open for subscription, straight from the exchange — whether or not its report has been written yet.</p>
@@ -497,7 +497,7 @@
   </div>
 
   <div id="fltab-movers" hidden>
-    <p class="section-copy">Every NSE stock that closed 4% or more up or down, one trading day at a time — not just the number, but why: filings, news coverage and bulk/block deals behind the move, checked against NSE's own disclosures. A corporate action going ex that day (a dividend, bonus or split) is adjusted out first, so the list shows what actually traded, not arithmetic. Board companies are marked and link to their scorecard.</p>
+    <p class="section-copy">Every NSE stock that closed 4% or more up or down, with the reason behind the move.</p><details class="page-how"><summary>How this works</summary><p>Every NSE stock that closed 4% or more up or down, one trading day at a time — not just the number, but why: filings, news coverage and bulk/block deals behind the move, checked against NSE's own disclosures. A corporate action going ex that day (a dividend, bonus or split) is adjusted out first, so the list shows what actually traded, not arithmetic. Board companies are marked and link to their scorecard.</p></details>
     <span class="section-note" id="mv-asof"></span>
     <div class="mv-toolbar">
       <select class="gal-select" id="mv-date" aria-label="Trading day"></select>

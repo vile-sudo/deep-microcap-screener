@@ -10,8 +10,8 @@
 <link rel="icon" href="/favicon.ico?v=3" sizes="48x48">
 <meta name="theme-color" content="#0b2233">
 <script>try{if(localStorage.getItem("dms.mode")==="dark")document.documentElement.dataset.mode="dark"}catch(e){}</script>
-<link rel="stylesheet" href="/static/style.css?v=70">
-<link rel="stylesheet" href="/static/dark.css?v=69">
+<link rel="stylesheet" href="/static/style.css?v=71">
+<link rel="stylesheet" href="/static/dark.css?v=70">
 <style>
   /* Phase 2 MVP: a smaller page than the India dashboard (see main.py's
      /us route comment for why) -- these are the few rules its simpler
@@ -269,7 +269,7 @@
 <section class="dashboard-section" id="us-tab-earnings" hidden>
   <div class="section-heading">
     <div><span class="eyebrow">EARNINGS</span><h1>Earnings calendar &amp; results</h1>
-      <p class="section-copy">When each company on the US board reports next, and how its last quarters compared with what analysts expected. Earnings are the moments a small company's price moves most, so the calendar is the list of dates to have in mind. Dates and estimates come from Finnhub and update every night; a date can still move until the company confirms it.</p>
+      <p class="section-copy">When each company on the US board reports next, and how its last quarters compared with estimates.</p><details class="page-how"><summary>How this works</summary><p>When each company on the US board reports next, and how its last quarters compared with what analysts expected. Earnings are the moments a small company's price moves most, so the calendar is the list of dates to have in mind. Dates and estimates come from Finnhub and update every night; a date can still move until the company confirms it.</p></details>
     </div>
     <span class="section-note" id="earn-asof"></span>
   </div>
@@ -334,7 +334,7 @@
 <section class="dashboard-section" id="us-tab-ipo" hidden>
   <div class="section-heading">
     <div><span class="eyebrow">IPO CALENDAR</span><h1>US IPOs</h1>
-      <p class="section-copy">Companies about to list, or that listed in the last 30 days, on US exchanges — the names that could reach this board next. Each row links to the company's SEC filings, where the prospectus (S-1 / 424B) has the business, the risks and the use of proceeds. IPOs are market-wide, not board companies. Dates and price ranges move until the deal prices.</p>
+      <p class="section-copy">Companies about to list, or listed in the last 30 days, on US exchanges.</p><details class="page-how"><summary>How this works</summary><p>Companies about to list, or that listed in the last 30 days, on US exchanges — the names that could reach this board next. Each row links to the company's SEC filings, where the prospectus (S-1 / 424B) has the business, the risks and the use of proceeds. IPOs are market-wide, not board companies. Dates and price ranges move until the deal prices.</p></details>
     </div>
     <span class="section-note" id="ipo-asof"></span>
   </div>
@@ -394,7 +394,7 @@
 <section class="dashboard-section" id="us-tab-insider" hidden>
   <div class="section-heading">
     <div><span class="eyebrow">BOARD DISCLOSURES</span><h1>Board Disclosures</h1>
-      <p class="section-copy">SEC filings for companies on the US board -- the closest free, automated US equivalent to India's Bulk &amp; Block Deals and Announcements, but genuinely different signals: NSE names the counterparty on <i>any</i> large trade and publishes a whole-exchange announcements feed; the US publishes neither. Insider Transactions (Form 4) only covers <i>insiders'</i> own trades; Announcements (Form 8-K) only covers this board's own companies, not the wider market.</p>
+      <p class="section-copy">SEC filings for companies on the US board: insider trades (Form 4) and announcements (Form 8-K).</p><details class="page-how"><summary>How this works</summary><p>SEC filings for companies on the US board -- the closest free, automated US equivalent to India's Bulk &amp; Block Deals and Announcements, but genuinely different signals: NSE names the counterparty on <i>any</i> large trade and publishes a whole-exchange announcements feed; the US publishes neither. Insider Transactions (Form 4) only covers <i>insiders'</i> own trades; Announcements (Form 8-K) only covers this board's own companies, not the wider market.</p></details>
     </div>
     <span class="section-note" id="ins-asof"></span>
   </div>
@@ -406,7 +406,7 @@
 
   <div id="inssub-insider">
     <div class="card">
-      <p class="section-copy">Every officer, director and 10%+ owner buy/sell disclosure, filed within two business days of the trade. "Purchase" and "Sale" are real open-market trades; other types (option exercises, tax withholding, awards, gifts) are also insider activity but not a market buy/sell.</p>
+      <p class="section-copy">Every officer, director and 10%+ owner buy or sell, filed within two business days of the trade.</p><details class="page-how"><summary>How this works</summary><p>Every officer, director and 10%+ owner buy/sell disclosure, filed within two business days of the trade. "Purchase" and "Sale" are real open-market trades; other types (option exercises, tax withholding, awards, gifts) are also insider activity but not a market buy/sell.</p></details>
       <div class="mv-toolbar">
         <div class="searchwrap" id="ins-swrap">
           <span class="ic">&#9906;</span>

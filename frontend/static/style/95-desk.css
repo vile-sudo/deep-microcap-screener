@@ -136,3 +136,13 @@ table{font-feature-settings:"tnum","cv11"}
   .nav .us-topbar .us-topbar-right{gap:6px}
   .nav .us-topbar .btn{padding-left:10px;padding-right:10px}
 }
+
+/* ---- page intro: one line, the full explanation behind "How this works" ---- */
+.page-how{max-width:760px;margin-top:6px;color:var(--muted);font-size:13.5px;line-height:1.55}
+.page-how summary{display:inline-flex;align-items:center;gap:5px;cursor:pointer;color:var(--acc);font-size:13px;font-weight:600;list-style:none;user-select:none}
+.page-how summary::-webkit-details-marker{display:none}
+.page-how summary::after{content:"";width:6px;height:6px;margin-top:-3px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg);transition:transform .15s}
+.page-how[open] summary::after{margin-top:3px;transform:rotate(225deg)}
+.page-how summary:hover{text-decoration:underline}
+.page-how summary:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:3px}
+.page-how p{margin:6px 0 0}
