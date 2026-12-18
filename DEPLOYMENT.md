@@ -107,110 +107,50 @@ server {
 
 Then `certbot --nginx -d your-domain.com` for HTTPS.
 
-## Option E — Your own AWS EC2 box + Hostinger domain (this project's setup)
+## Option E — A Windows server (this project's setup)
 
-This is Option D above, filled in with AWS/Hostinger specifics and wired
-into the existing GitHub Actions workflows so every automated data update
-(News Channel, Movers, deep-dive reports, ...) redeploys your box on every
-push — via `git pull && docker compose up -d --build` over SSH, not a raw
-systemd+venv setup. Skipped cleanly if `AWS_HOST`/`AWS_SSH_KEY` aren't set.
+The live site runs on a Windows machine with no Docker. `deploy/windows-server.ps1`,
+run once in an administrator PowerShell, sets everything up under `C:\screener-app`
+and registers two scheduled tasks:
 
-(This project ran AWS and Render in parallel for a while during the
-initial cutover -- each workflow briefly had both a "Trigger Render
-deploy" and a "Deploy to AWS" step. That's gone now that AWS is the one
-live deployment; if you ever want a second target again, the SSH deploy
-step below is the pattern to copy.)
+- **Screener Server** starts the site at boot and restarts it if it stops.
+- **Screener Update** runs every 10 minutes and pulls from GitHub.
 
-### 1. On the EC2 instance
+Nothing on GitHub connects to the server; the server pulls. (The earlier AWS EC2
+setup, where every workflow SSH-ed in to deploy, is gone, and so are the
+`AWS_HOST` / `AWS_SSH_KEY` / `AWS_SSH_USER` / `AWS_DEPLOY_PATH` repo secrets it
+used, which can be deleted under Settings → Secrets and variables → Actions.)
 
-Security group: allow inbound **22** (SSH, ideally locked to your own IP),
-**80** and **443** (HTTP/HTTPS, from anywhere) from the AWS console.
+### How a change reaches the site
 
-```bash
-# SSH in, then:
-sudo apt-get update && sudo apt-get install -y docker.io docker-compose-plugin nginx certbot python3-certbot-nginx
-sudo usermod -aG docker $USER && newgrp docker   # so `docker` works without sudo
+Data and code travel separately:
 
-sudo mkdir -p /opt/screener-app && sudo chown $USER /opt/screener-app
-git clone https://github.com/vile-sudo/deep-microcap-screener /opt/screener-app
-cd /opt/screener-app
-cp .env.example .env
-nano .env   # fill in ADMIN_EMAIL, ADMIN_PASSWORD, GH_DISPATCH_TOKEN, NEWSDATA_API_KEY, CRON_KEY -- whatever you use
+| | Comes from | Live within |
+|---|---|---|
+| **Data** (everything the scheduled jobs commit) | the tip of `main` | about 10 minutes |
+| **Code** (`backend/app`, `frontend`, `backend/requirements.txt`) | the `tested` branch | about 10 minutes after its tests pass |
 
-docker compose up -d --build
-curl localhost:8000/healthz   # should print {"status":"ok",...}
-```
+Pushing code to `main` starts the **Tests** workflow (`.github/workflows/tests.yml`).
+When it passes, the workflow moves the `tested` branch to that commit and the
+server picks it up on its next update. If the tests fail, `tested` does not move:
+the site keeps running the last code that passed, and keeps receiving new data.
 
-### 2. nginx + HTTPS for pkresearch.in
+- To see what the server did: `C:\screener-app\logs\update.log`. A line ending
+  "newer code is waiting for its tests" means a code push has not passed yet.
+- To put a commit live by hand (for example after fixing a data file that made
+  the tests fail): run **Tests** from the Actions tab.
+- To roll back: `git revert` the bad commit and push. The revert goes live once
+  its own tests pass.
+- After changing `deploy/windows-server.ps1`, run it again on the server (it is
+  safe to re-run) so the scheduled tasks use the new copy.
 
-```bash
-sudo cp deploy/nginx-pkresearch.in.conf /etc/nginx/sites-available/pkresearch.in
-sudo ln -s /etc/nginx/sites-available/pkresearch.in /etc/nginx/sites-enabled/
-sudo nginx -t && sudo systemctl reload nginx
-sudo certbot --nginx -d pkresearch.in -d www.pkresearch.in   # rewrites the site file to add HTTPS
-```
+### Not covered yet
 
-### 3. Hostinger DNS
+The database (`C:\screener-app\run\backend\data\screener.db`: accounts,
+watchlists, saved filters) has no automatic backup on this server. The old
+nightly backup workflow only worked against the AWS box and was removed with it.
 
-Hostinger → your domain → **DNS / Nameservers** → edit the **A record**:
-point `pkresearch.in` (host `@`) and `www` at the EC2 instance's public IP
-(use an **Elastic IP**, not the default public IP, so it survives a
-stop/start). DNS can take a few minutes to a few hours to propagate —
-until then the site is only reachable by the raw IP.
-
-### 4. Wire up the SSH auto-deploy (GitHub Actions)
-
-Every workflow that commits data (`daily.yml`, `news_channel.yml`,
-`movers.yml`, `charts.yml`, etc.) now has a **"Deploy to AWS"** step that
-SSHes in and runs `git pull --ff-only && docker compose up -d --build`.
-It's a no-op until these repo secrets exist (**Settings → Secrets and
-variables → Actions**):
-
-```bash
-# generate a deploy key with no passphrase (locally, not on the server)
-ssh-keygen -t ed25519 -f deploy_key -N ""
-# copy the PUBLIC half onto the server
-ssh-copy-id -i deploy_key.pub ubuntu@<your-ec2-ip>
-# (or: cat deploy_key.pub, paste it into ~/.ssh/authorized_keys on the box)
-```
-
-Then set:
-
-| Secret | Value |
-|---|---|
-| `AWS_HOST` | the EC2 instance's IP or `pkresearch.in` once DNS is live |
-| `AWS_SSH_KEY` | the *private* half, `cat deploy_key` — the whole file including the `BEGIN`/`END` lines |
-| `AWS_SSH_USER` | optional, defaults to `ubuntu` (Amazon Linux uses `ec2-user`) |
-| `AWS_DEPLOY_PATH` | optional, defaults to `/opt/screener-app` |
-
-Delete `deploy_key`/`deploy_key.pub` locally once `AWS_SSH_KEY` is saved —
-GitHub's secret store is now the only copy that matters.
-
-### 5. Verify, then cut over
-
-With both Render and AWS deploying on every push, open the EC2 box's IP
-(or your domain once DNS resolves) directly and confirm it matches
-Render's dashboard — same company count, same "Last fetched" times on
-News Channel/Movers. Once you're confident:
-
-- Point Hostinger's DNS fully at AWS (if you started with a subdomain for
-  testing) and give it time to propagate.
-- Remove the `RENDER_DEPLOY_HOOK` secret and the "Trigger Render deploy"
-  step from every workflow (each one only has "Deploy to AWS" left now —
-  see the note at the top of Option E) before you actually suspend or
-  delete the Render service. Do this first: with the Render step still
-  in place, a suspended Render's deploy hook returning an error would
-  fail that step, and GitHub Actions skips every step after a failed one
-  by default -- including "Deploy to AWS" right after it. Removing the
-  Render step avoids that trap entirely.
-
-Accounts created while both were live only exist on whichever database
-each was pointed at — Render's Postgres and AWS's SQLite (per `.env.example`)
-don't sync with each other. If you need existing sign-ups to carry over,
-export them from Render's Postgres and import into the new database before
-cutting over; the admin login itself (`ADMIN_EMAIL`/`ADMIN_PASSWORD`) is
-recreated fresh on every startup regardless of database, so that one just
-works on both.
+---
 
 ## Switching to Postgres (recommended once more than one instance runs)
 

@@ -2,13 +2,16 @@ name: Tests
 
 # Runs the whole test suite (backend/tests) whenever code changes: every read-only API route,
 # the saved data files, and every page of the India and US sites opened in a real browser.
-# Deploy code (deploy.yml) runs the API and data tests itself before it touches the server;
-# this run adds the browser check and reports on pull requests too.
+#
+# This is also the deploy gate. When a run on main passes, it moves the "tested" branch to that
+# commit, and the server only ever runs code from "tested" (deploy/windows-server.ps1, Update).
+# A commit that fails here stays off the site; the site keeps running the last code that passed.
+# To put a commit live by hand, run this workflow from the Actions tab.
 # The scheduled data jobs commit with GITHUB_TOKEN and so never trigger this; their output is
 # checked twice a day by Data freshness (data_freshness.yml).
 
 permissions:
-  contents: read
+  contents: write    # to move the "tested" branch
 
 on:
   push:
@@ -45,3 +48,7 @@ jobs:
       - name: Run the tests
         working-directory: ./backend
         run: python -m pytest -W ignore::DeprecationWarning
+
+      - name: Mark this commit as tested (the server deploys from this branch)
+        if: ${{ github.event_name != 'pull_request' && github.ref == 'refs/heads/main' }}
+        run: git push --force origin "$GITHUB_SHA:refs/heads/tested"
