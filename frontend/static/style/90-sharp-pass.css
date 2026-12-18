@@ -1,0 +1,115 @@
+/* ================================================================
+   Sharp pass — takes the decoration back off so the data leads.
+   One flat white plane, hairline borders, one corner radius, one
+   typeface for words and figures, colour only where it carries
+   meaning. Appended last so it wins over the layers above; delete
+   this block to get the ocean look back.
+   ================================================================ */
+:root,:root[data-theme="light"]{
+  --mono:"Inter","Segoe UI Variable Text","Segoe UI",system-ui,-apple-system,sans-serif;
+  --shadow-soft:none;
+  --shadow-lift:0 1px 2px rgba(16,24,40,.05), 0 6px 16px -10px rgba(16,24,40,.18);
+  --r-card:8px; --r-ctl:6px;
+}
+body{background:#fff}
+body::before{content:none}
+table,.tile .v,.bp-stage b{font-variant-numeric:tabular-nums}
+
+/* ---- top bar: one hairline, plain controls, text tabs with an underline ---- */
+.nav{background:#fff;box-shadow:none;backdrop-filter:none;border-bottom:1px solid var(--grid)}
+.nav::before{content:none}
+.nav-in{padding-bottom:0}
+.nav-search,.nav-clock,.nav-bell,.nav-market-link,.nav-user-btn{border-radius:var(--r-ctl)}
+.nav-search{height:36px;background:#f6f7f9}
+.nav-clock,.nav-bell,.nav-market-link{height:36px}
+.nav-bell{width:36px}
+.nav-clock{border-color:transparent;background:none;padding:0 4px;font-weight:500;color:var(--ink2)}
+.nav-clock svg{display:none}
+.nav-bell:hover,.nav-market-link:hover{box-shadow:none;border-color:var(--axis)}
+.nav-name small{color:var(--muted);font-weight:500}
+.nav-tabs{gap:2px;padding-bottom:0}
+.nav .nav-tabs .side-link svg{display:none}
+.nav .nav-tabs .side-link{min-height:38px;padding:0 10px;border-radius:0;font-size:13px;color:var(--ink2);border-bottom:2px solid transparent}
+.nav .nav-tabs .side-link:hover{background:none;color:var(--ink);border-bottom-color:var(--axis)}
+.nav .nav-tabs .side-link.active{background:none;box-shadow:none;color:var(--acc-dark);font-weight:600;border-bottom-color:var(--acc)}
+.nav .side-count,.nav .side-link.active .side-count{background:none;padding:0;color:var(--muted);font-weight:500}
+
+/* ---- page titles: a plain heading, not a banner ---- */
+.dashboard-main > .overview-section > .section-heading,
+.dashboard-main > .dashboard-section > .section-heading{
+  min-height:0;margin-bottom:18px;padding:0 0 14px;border-radius:0;align-items:flex-end;
+  background:none;box-shadow:none;border-bottom:1px solid var(--grid);overflow:visible}
+.dashboard-main > .overview-section > .section-heading::before,.dashboard-main > .overview-section > .section-heading::after,
+.dashboard-main > .dashboard-section > .section-heading::before,.dashboard-main > .dashboard-section > .section-heading::after{content:none}
+.dashboard-main .section-heading h1,.dashboard-main .section-heading h2{color:var(--ink);font-size:24px;font-weight:700;letter-spacing:-.02em;text-shadow:none}
+.dashboard-main .section-heading .section-copy{max-width:900px;margin-top:4px;color:var(--muted);font-size:13.5px;line-height:1.5}
+.dashboard-main .section-heading .section-note{flex:none;padding:0;border:0;border-radius:0;background:none;backdrop-filter:none;color:var(--muted);font-size:12.5px}
+@media (max-width:640px){
+  .dashboard-main > .overview-section > .section-heading,
+  .dashboard-main > .dashboard-section > .section-heading{padding:0 0 12px;border-radius:0}
+  .dashboard-main .section-heading h1,.dashboard-main .section-heading h2{font-size:21px}
+}
+.dashboard-main > [data-views]:not([hidden]){animation:none}
+
+/* ---- overview tiles: figure first, everything else quiet ---- */
+.tiles{gap:12px;grid-template-columns:repeat(auto-fill,minmax(190px,1fr))}
+@media (min-width:1180px){ .tiles{grid-template-columns:repeat(5,minmax(0,1fr))} }
+.tiles .tile{animation:none}
+.tile,button.tile{display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;padding:14px 16px;border-radius:var(--r-card);box-shadow:none}
+.tile::before{content:none}
+.tile-ic{width:28px;height:28px;border-radius:var(--r-ctl);box-shadow:none}
+.tile-ic .ic-svg{width:16px;height:16px}
+.tile .v{margin-top:10px;font-size:28px;line-height:1.1}
+.tile .k{margin-top:4px;font-size:13px}
+.tile .n{margin-top:4px;font-size:12px;font-style:normal;line-height:1.45}
+.tile .tbar{order:5;margin-top:10px;height:2px}
+button.tile::after{top:16px;right:14px;padding:0;background:none;border-radius:0;color:var(--muted);opacity:0;transition:opacity .12s}
+button.tile:hover::after,button.tile:focus-visible::after,button.tile.on::after{opacity:1;background:none;color:var(--acc)}
+button.tile:hover{transform:none;box-shadow:none;border-color:var(--axis)}
+button.tile.on{border:1px solid var(--acc);padding:14px 16px;background:var(--acc-soft);box-shadow:inset 0 0 0 1px var(--acc)}
+.ov-card{border-radius:var(--r-card)}
+
+/* ---- cards and panels: flat, hairline, no lift ---- */
+:root[data-theme="light"] .theme-panel,:root[data-theme="light"] .filter-panel,:root[data-theme="light"] .results-head,
+:root[data-theme="light"] .theme-results,:root[data-theme="light"] .asme-off-head{background:#fff;border-color:var(--grid);box-shadow:none}
+.tglab::before{width:3px;height:14px;border-radius:0;background:var(--acc)}
+:root[data-theme="light"] .company-file:hover,:root[data-theme="light"] .gcard:hover,:root[data-theme="light"] .asme-off:hover,
+:root[data-theme="light"] .theme-panel .chip:hover,.bp-stage:hover{transform:none;box-shadow:none;border-color:var(--axis)}
+.bpc,.gcard,.bpc:hover,.bp-feed,.bp-bwins,.bp-ix,.bp-stage,.tablewrap{box-shadow:none}
+.theme-ic,.stage-ic,.file-symbol{background:var(--acc-soft)!important;color:var(--acc)!important}
+.theme-ic,.stage-ic{border-radius:var(--r-ctl)}
+
+/* ---- buttons and fields: solid, square-ish, no glow ---- */
+:root[data-theme="light"] .btn.on,:root[data-theme="light"] .filter-panel .btn.on,
+.bp-mw,.bp-btn.on,.bp-bwin.on{background:#0a73a8;border-color:#0a73a8;box-shadow:none}
+.bp-mw:hover{background:#075a85}
+.btn:hover:not(:disabled),.bp-btn:hover{box-shadow:none}
+.co-search,.co-colbtn,.co-bar .gal-select,.gal-select,.gal-search,.bp-select,.bp-find,.dl-tab,.cm-pill,.bp-bwin,.rpv-bar,.ss-livebtn{border-radius:var(--r-ctl)}
+
+/* ---- tables: one header style everywhere, quiet rows ---- */
+th{background:#f6f7f9;color:var(--ink2)}
+.mv-table thead th,.dr-table thead th{background:#f6f7f9;color:var(--ink2);border-bottom:1px solid var(--grid)}
+tbody tr:hover,tbody tr:nth-child(even):hover{background:#f6f7f9}
+
+/* ---- Market view: the stage panel without the texture ---- */
+.bp-hero{background:#fff;border-color:var(--grid);box-shadow:none;border-radius:var(--r-card)}
+.bp-hero::before{content:none}
+.bp-hero h2{font-size:22px;color:var(--ink)}
+.bp-stage{border-radius:var(--r-card)}
+.bp-stage b{color:var(--ink)}
+.bp-stage.on{background:var(--acc-soft)}
+.bp-stage.on .stage-ic{background:var(--acc)!important;color:#fff!important}
+.bp-list-head h2 i{background:var(--acc);box-shadow:none}
+
+/* ---- empty states and footer ---- */
+.view-hint{border-style:solid;border-color:var(--grid);background:#fff;color:var(--muted);border-radius:var(--r-card)}
+.view-hint::before{content:none}
+.site-foot{padding-top:32px;background:#0b3954}
+@media (max-width:640px){ .site-foot{padding-top:28px} }
+/* a numeric last column needs no room to wrap, so the table fits its frame; rows separate by hairline, not stripes */
+.mv-table td.n:last-child,.mv-table th.n:last-child{min-width:0;white-space:nowrap}
+.mv-table tbody tr:nth-child(even) td{background:none}
+.mv-table tbody tr:hover td,.mv-table tbody tr:hover:nth-child(even) td{background:#f6f7f9}
+.mv-tablewrap{border-radius:var(--r-card)}
+.bp-stage small{font-style:normal}
+

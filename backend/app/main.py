@@ -316,6 +316,11 @@ if FRONTEND_DIR.exists():
     def app_js(request: Request):
         return app_bundle.response(request)
 
+    # The stylesheet likewise: one file per area in frontend/static/style/, joined in file-name order.
+    @app.get("/static/style.css", include_in_schema=False)
+    def style_css(request: Request):
+        return app_bundle.style_response(request)
+
     app.mount("/static", StaticFiles(directory=FRONTEND_DIR / "static"), name="static")
 
     @app.get("/favicon.ico", include_in_schema=False)

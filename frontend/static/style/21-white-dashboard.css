@@ -1,0 +1,72 @@
+/* ================================================================
+   White dashboard
+   The board renders on a white page (html data-theme="light"). The
+   light tokens at the top cover anything written with var(); this
+   block re-points the rules that were written with fixed dark colours.
+   ================================================================ */
+:root[data-theme="light"]{
+  --plane:#ffffff; --surface:#ffffff; --surface-2:#f7f9fa;
+  --ink:#111827; --ink2:#374151; --muted:#6b7280;
+  --grid:#e5e7eb; --axis:#d1d5db; --ring:#e5e7eb;
+  --acc:#0a73a8; --acc-soft:#e8f5fb; --acc-line:#c7e7f5;
+  --good:#16a34a; --good-ink:#15803d; --crit:#dc2626;
+  --s1:#2563eb; --s4:#d97706;
+}
+:root[data-theme="light"] body{background:#ffffff;color:var(--ink)}
+:root[data-theme="light"] .side-nav{background:#ffffff;border-color:var(--grid);box-shadow:none}
+:root[data-theme="light"] .side-brand{border-color:var(--grid)}
+:root[data-theme="light"] .side-brand strong{color:var(--ink)}
+:root[data-theme="light"] .side-brand small,:root[data-theme="light"] .side-foot small,:root[data-theme="light"] .side-label{color:#9ca3af}
+:root[data-theme="light"] .side-link{color:#374151}
+:root[data-theme="light"] .side-icon{color:#9ca3af}
+:root[data-theme="light"] .side-link:hover,:root[data-theme="light"] .side-link.active{background:var(--acc-soft);color:var(--acc)}
+:root[data-theme="light"] .side-link.active .side-icon,:root[data-theme="light"] .side-link:hover .side-icon{color:var(--acc)}
+:root[data-theme="light"] .side-foot{border-color:var(--grid);color:var(--ink2)}
+:root[data-theme="light"] .side-count,:root[data-theme="light"] .theme-panel .chip .tc{background:#f3f4f6;color:#374151}
+:root[data-theme="light"] .hero::after{background:linear-gradient(180deg,#f7faf8 0%,#f1f7f3 100%);border:1px solid var(--grid)}
+:root[data-theme="light"] .topbar{background:none;border-color:var(--grid)}
+:root[data-theme="light"] .market-box{background:#ffffff;border-color:var(--grid);box-shadow:none}
+:root[data-theme="light"] .brand-name{text-shadow:none}
+:root[data-theme="light"] .eyebrow{color:#6b7280}
+:root[data-theme="light"] .section-note,:root[data-theme="light"] .theme-back{color:var(--acc)}
+:root[data-theme="light"] .theme-panel,:root[data-theme="light"] .filter-panel,:root[data-theme="light"] .theme-results,
+:root[data-theme="light"] .results-head,:root[data-theme="light"] .asme-off-head{background:#f9fafb;border-color:var(--grid)}
+:root[data-theme="light"] .theme-panel .chip,:root[data-theme="light"] .filter-panel .btn,
+:root[data-theme="light"] .company-file,:root[data-theme="light"] .asme-off{background:#ffffff;border-color:var(--grid);color:var(--ink)}
+:root[data-theme="light"] .theme-panel .chip:hover,:root[data-theme="light"] .company-file:hover,:root[data-theme="light"] .asme-off:hover,
+:root[data-theme="light"] .gcard:hover{border-color:var(--acc);background:#ffffff}
+:root[data-theme="light"] .filter-panel .btn.on,:root[data-theme="light"] .theme-panel .chip.on{background:var(--acc-soft);border-color:var(--acc);color:var(--acc)}
+:root[data-theme="light"] .btn.on{background:var(--acc);border-color:var(--acc);color:#fff}
+:root[data-theme="light"] .folder-count{color:var(--acc);border-color:var(--acc-line)}
+:root[data-theme="light"] .file-symbol{background:var(--acc-soft);color:var(--acc)}
+:root[data-theme="light"] .file-pin,:root[data-theme="light"] .gc-pin{color:#9ca3af}
+:root[data-theme="light"] .file-pin:hover,:root[data-theme="light"] .gc-pin:hover{background:#fef3c7;color:#d97706}
+:root[data-theme="light"] .file-pin.on,:root[data-theme="light"] .gc-pin.on{color:#d97706}
+:root[data-theme="light"] .view-hint{border-color:#d1d5db}
+:root[data-theme="light"] .gal-search,:root[data-theme="light"] .gal-select,:root[data-theme="light"] .gal-select option{background:#ffffff;border-color:#d1d5db;color:var(--ink)}
+:root[data-theme="light"] .gal-search:focus,:root[data-theme="light"] .gal-select:focus{border-color:var(--acc);box-shadow:0 0 0 3px rgba(10,115,168,.12)}
+:root[data-theme="light"] .gc-tick{background:#f3f4f6;color:#111827}
+:root[data-theme="light"] .gc-chart,:root[data-theme="light"] .cm-chart{background:#ffffff;border:1px solid #f0f1f3}
+:root[data-theme="light"] .gc-skel{background:linear-gradient(90deg,transparent,rgba(17,24,39,.05),transparent);background-size:200% 100%}
+:root[data-theme="light"] .st-high{background:#dcfce7;color:#15803d}
+:root[data-theme="light"] .st-near{background:#ccfbf1;color:#0f766e}
+:root[data-theme="light"] .st-up{background:#dbeafe;color:#1d4ed8}
+:root[data-theme="light"] .st-flat{background:#f3f4f6;color:#4b5563}
+:root[data-theme="light"] .st-down{background:#fee2e2;color:#b91c1c}
+:root[data-theme="light"] .gc-stage-fresh{background:#ffedd5;color:#c2410c}
+:root[data-theme="light"] .gc-cross-bull{background:#dcfce7;color:#15803d}
+:root[data-theme="light"] .gc-cross-bear{background:#fee2e2;color:#b91c1c}
+:root[data-theme="light"] .gc-cross-forming{background:#fef3c7;color:#92400e}
+:root[data-theme="light"] .news-country-tag{background:#dbeafe;color:#1d4ed8}
+:root[data-theme="light"] .news-sector-tag{background:#f3f4f6;color:#4b5563}
+:root[data-theme="light"] .news-move-tag{background:#ffedd5;color:#c2410c}
+:root[data-theme="light"] .gc-chip{background:#dcfce7;color:#15803d}
+:root[data-theme="light"] .asme-tag{background:#fef3c7;color:#b45309}
+:root[data-theme="light"] .cs .cs-vol{fill:#cbd5e1;opacity:.9}
+:root[data-theme="light"] .cs .cs-hi,:root[data-theme="light"] .cs .cs-cross{stroke:#6b7280}
+:root[data-theme="light"] .lg-hi{border-top-color:#6b7280}
+:root[data-theme="light"] .lg-vol{background:#cbd5e1}
+:root[data-theme="light"] .scrim{background:rgba(17,24,39,.28)}
+:root[data-theme="light"] .modal{background:rgba(17,24,39,.35)}
+.up{color:var(--good-ink)}.dn{color:var(--crit)}
+

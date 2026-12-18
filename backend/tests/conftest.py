@@ -33,6 +33,9 @@ TEST_ENV = {
     "KITE_API_KEY": "", "KITE_API_SECRET": "", "KITE_ADMIN_KEY": "",
     "NEWSDATA_API_KEY": "", "GH_DISPATCH_TOKEN": "", "CRON_KEY": "",
     "FIREBASE_CREDENTIALS_JSON": "", "VAPID_PUBLIC_KEY": "", "VAPID_PRIVATE_KEY": "",
+    # The site started for the browser tests can reach the network; without this it would stop to
+    # download the 250 MB disclosures archive the first time a company page asks for history.
+    "DISCLOSURES_RELEASE": "no-such-release-for-tests",
 }
 os.environ.update(TEST_ENV)
 sys.path.insert(0, str(BACKEND))

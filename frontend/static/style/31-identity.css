@@ -1,0 +1,30 @@
+/* ================================================================
+   Deep Sweep identity — the ocean-blue of the wave logo as the accent.
+   Green and red are kept only where they carry meaning: price up/down,
+   candles, 52-week highs, Powering up / Cooling off.
+   ================================================================ */
+:root[data-theme="light"]{
+  --acc:#0a73a8; --acc-dark:#075a85; --acc-soft:#e8f5fb; --tab-on:#e3f2fa; --panel:#f6f9fb;
+  --s1:#0a73a8;
+}
+.nav .brand-mark.nav-logo{flex:none;width:40px;height:40px;border-radius:11px;box-shadow:0 4px 12px rgba(45,182,221,.32)}
+.nav-name b em{color:#0a73a8}
+.nav-name small{color:#5b7a8c}
+.nav .nav-tabs .side-link.active{background:var(--tab-on);color:var(--acc-dark);box-shadow:inset 0 -2px 0 #2db6dd}
+.nav .side-link.active .side-count{background:rgba(10,115,168,.12);color:var(--acc-dark)}
+.nav-search svg{stroke:#0a73a8}
+button.tile::after{content:"View ›"}
+.bp-stage .bp-tap{font-size:0}
+.bp-stage .bp-tap::after{content:"View ›";font-size:11px}
+.bp{--bp-green:#0a73a8}
+.bp-mw,.bp-btn.on,.bp-bwin.on{background:#0a73a8;border-color:#0a73a8}
+.bp-mw:hover{background:#075a85}
+.bp-stage.on,.bp-bwin.on{border-color:#0a73a8}
+.cs .cs-pivot{stroke:#0a73a8}
+.cs .cs-pivlab rect{fill:#0a73a8}
+.cs .cs-box{fill:rgba(45,182,221,.10);stroke:rgba(10,115,168,.55)}
+.cs .cs-boxlab{fill:#0a73a8}
+input[type=range]{accent-color:#0a73a8}
+/* the top bar already shows the scan date */
+.bp-bar .bp-upd{display:none}
+

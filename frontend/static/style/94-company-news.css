@@ -1,0 +1,19 @@
+/* ---- company page: headlines, long lists opened short, links that follow the theme ---- */
+.cp-news{list-style:none;margin:0;padding:0}
+.cp-news li{display:grid;grid-template-columns:78px 1fr;gap:10px;padding:9px 0;border-bottom:1px solid var(--grid);font-size:13.5px;line-height:1.4}
+.cp-news li:last-child{border-bottom:0}
+.cp-news li>span{color:var(--muted);font-size:13px}
+.cp-news small{display:block;margin-top:2px;color:var(--muted);font-size:12px}
+.cp-morerow{margin:10px 0 0}
+.cp-rt td{opacity:.5}
+#cp-body a:not(.btn):not(.mv-onboard){color:var(--acc-dark)}
+#cp-body .cp-crumb a{color:var(--muted)}
+#cp-body .cp-more{color:var(--acc-dark)}
+/* phones: what changed comes before the count tiles */
+@media (max-width:760px){
+  .overview-section{display:flex;flex-direction:column}
+  .overview-section>.section-heading{order:0}
+  .overview-section>.ov-today{order:1;margin-top:16px}
+  .overview-section>.tiles{order:2;margin-top:6px}
+  .overview-section>.ov-grid{order:3}
+}

@@ -1,0 +1,165 @@
+/* Sector Strength */
+.ss-bar{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin:4px 0 14px}
+.ss-heat{width:100%;border-collapse:separate;border-spacing:4px;font-variant-numeric:tabular-nums}
+.ss-heat th{font-size:12px;color:var(--muted);font-weight:700;padding:4px 8px;text-align:center}
+.ss-heat th.cur{color:var(--s1)}
+.ss-heat td{padding:8px 10px;border-radius:8px;text-align:center;min-width:92px}
+.ss-heat td:first-child{text-align:left;background:none;min-width:190px}
+.ss-heat td b{display:block;font-size:16px}
+.ss-heat td small{display:block;font-size:11px;color:var(--ink2)}
+.ss-heat td.cur{box-shadow:inset 0 0 0 2px var(--s1)}
+.ss-heat tbody tr[data-ss]{cursor:pointer}
+.ss-heat tbody tr[data-ss]:hover td:first-child b{color:var(--s1)}
+.ss-heat tr.ss-bench td:first-child b{color:var(--s1)}
+.ss-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px;margin-bottom:12px}
+.ss-card{cursor:pointer;margin:0;border-top:4px solid var(--ring)}
+.ss-card:hover{border-color:var(--s1)}
+.ss-card.ss-hot{border-top-color:#12a06f}
+.ss-card.ss-cold{border-top-color:#e5484d}
+.ss-big{font-size:26px;font-weight:800;font-variant-numeric:tabular-nums}
+.ss-line{font-size:13.5px;color:var(--ink2);margin:0 0 10px}
+.ss-kv{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;font-size:11.5px;color:var(--muted)}
+.ss-kv b{display:block;font-size:15px;color:var(--ink);margin-top:2px}
+.ss-sp{margin-top:10px}
+.ss-spark{width:100%;height:38px;display:block;margin-top:2px}
+.ss-spark polyline{fill:none;stroke:var(--s1);stroke-width:1.6;vector-effect:non-scaling-stroke}
+.ss-spark line.mid{stroke:var(--grid);stroke-dasharray:3 3;vector-effect:non-scaling-stroke}
+.ss-lead{margin:0;padding-left:18px;font-size:13px}
+.ss-lead li{margin:3px 0}
+.ss-lead li span{font-weight:700;margin-right:6px}
+.ss-lead li small{color:var(--muted);margin-right:6px}
+.ss-head td,.ss-head th{white-space:nowrap}
+.ss-tools{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:10px}
+.ss-tools .gal-search{max-width:280px}
+.ss-chips{display:flex;gap:6px;flex-wrap:wrap}
+.ss-chips button{border:1px solid var(--ring);background:var(--surface);color:var(--ink2);border-radius:999px;padding:4px 10px;font:inherit;font-size:12px;cursor:pointer}
+.ss-chips button.on{background:var(--s1);border-color:var(--s1);color:#fff}
+.ss-chips small{opacity:.7}
+.ss-table td.co-name{white-space:normal;min-width:240px}
+.ss-nm{font-weight:600}
+.ss-table td.co-name small{display:block;color:var(--muted);font-weight:400;font-size:11.5px}
+.ss-tag{display:inline-block;font-style:normal;font-size:10px;font-weight:700;border-radius:999px;padding:1px 7px;margin:3px 4px 0 0;background:var(--grid);color:var(--ink2);text-decoration:none}
+.ss-tag.sme{background:rgba(124,58,237,.14);color:#7c3aed}
+.ss-tag.board{background:rgba(10,115,168,.14);color:var(--s1)}
+.ss-table tr.ss-ill td{opacity:.55}
+.ss-table td.ss-curc{background:color-mix(in srgb,var(--s1) 7%,transparent)}
+.ss-table thead th small{display:block}
+@media (max-width:640px){ .ss-kv{grid-template-columns:1fr 1fr} .ss-heat td{min-width:70px;padding:6px} .ss-heat td:first-child{min-width:120px} }
+.ss-explain{margin:-6px 0 12px}
+.ss-bar .rc-seg button{white-space:nowrap}
+
+/* Sector Strength: comparison chart */
+.ssc-ctl{display:flex;gap:8px;flex-wrap:wrap}
+.ssc-legend{display:flex;gap:6px;flex-wrap:wrap;margin:2px 0 8px}
+.ssc-chip{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--ring);background:var(--surface);color:var(--ink);border-radius:999px;padding:3px 10px;font:inherit;font-size:12px;cursor:pointer}
+.ssc-chip.off{opacity:.4;text-decoration:line-through}
+.ssc-chip i{display:inline-block;width:14px;height:3px;border-radius:2px}
+.ssc-chip i.dash{background:repeating-linear-gradient(90deg,var(--ink) 0 4px,transparent 4px 7px)!important}
+.ssc-chip i.thin{height:1.5px;opacity:.6}
+.ssc-box{position:relative}
+.ssc-svg{display:block;overflow:visible}
+.ssc-grid line{stroke:var(--grid);stroke-width:1}
+.ssc-grid line.zero{stroke:var(--axis);stroke-width:1.2}
+.ssc-grid text,.ssc-x text{fill:var(--muted);font-size:11px;font-variant-numeric:tabular-nums}
+.ssc-lines path{fill:none;stroke-width:2;stroke-linejoin:round}
+.ssc-lines path.dash{stroke-dasharray:6 4;stroke-width:2.2}
+.ssc-lines path.thin{stroke-width:1.2;opacity:.55;stroke-dasharray:2 3}
+.ssc-tag text{fill:#fff;font-size:11px;font-weight:700}
+.ssc-cross{stroke:var(--muted);stroke-dasharray:3 3}
+.ssc-hit{fill:transparent;cursor:crosshair}
+.ssc-tip{position:absolute;top:8px;background:var(--surface);border:1px solid var(--ring);border-radius:10px;padding:8px 10px;font-size:12px;box-shadow:0 12px 30px -16px rgba(0,0,0,.5);pointer-events:none;min-width:190px;z-index:2}
+.ssc-tip b{display:block;margin-bottom:4px}
+.ssc-tip div{display:flex;align-items:center;gap:6px;padding:1px 0}
+.ssc-tip div span{margin-left:auto;font-variant-numeric:tabular-nums;font-weight:700}
+.ssc-tip i{display:inline-block;width:8px;height:8px;border-radius:50%}
+.ss-tag.ipo{background:rgba(202,138,4,.16);color:#a16207}
+
+.ss-heat tr.ss-grp td{background:none!important;text-align:left;font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);padding:12px 4px 2px;font-weight:700}
+.ss-grp-h{margin:18px 0 10px;font-size:16px}
+.ss-grp-h small{color:var(--muted);font-weight:500}
+.ssc-legrow{width:100%;display:flex;align-items:center;gap:10px;margin-top:4px}
+.ssc-legrow .cp-lab{margin:0}
+
+/* Share-of-stocks-up: dates and the Nifty 500 row stay in view while scrolling */
+.ss-heatwrap{overflow:visible}
+.ss-heat thead th{position:sticky;top:var(--ss-top,0);z-index:3;background:var(--surface);height:30px;box-shadow:0 -6px 0 var(--surface)}
+.ss-heat tr.ss-bench td{position:sticky;top:calc(var(--ss-top,0px) + 34px);z-index:2;background-color:var(--surface);box-shadow:0 6px 0 var(--surface),0 -4px 0 var(--surface)}
+.ss-heat tr.ss-bench td.ss-benchc:first-child{background:var(--surface)}
+@media (max-width:760px){
+  .ss-heatwrap{overflow:auto;max-height:72vh}
+  .ss-heat thead th{top:0}
+  .ss-heat tr.ss-bench td{top:34px}
+}
+
+.ss-vs{font-style:normal;font-size:10px;margin-left:5px;vertical-align:middle}
+.ss-vs.up{color:#15803d}
+.ss-vs.dn{color:#b91c1c}
+.ss-beatsel{min-width:200px}
+.ss-beatbar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:-2px 0 12px}
+.ss-beatbar .cp-lab{margin:0}
+.ss-datepick{display:inline-flex;align-items:center;gap:8px}
+.ss-datepick .cp-lab{margin:0}
+.ss-datepick select{min-width:170px}
+.ss-hday td{min-width:120px}
+
+.ss-live{display:flex;align-items:center;gap:8px;font-size:12.5px;color:var(--ink2);margin:-4px 0 10px}
+.ss-live i{width:8px;height:8px;border-radius:50%;background:var(--muted);display:inline-block}
+.ss-live.on i{background:#16a34a;box-shadow:0 0 0 3px rgba(22,163,74,.2);animation:sslive 1.6s infinite}
+.ss-live.off{color:var(--muted)}
+@keyframes sslive{50%{box-shadow:0 0 0 6px rgba(22,163,74,0)}}
+.ss-live i.ok{background:#16a34a}
+.ss-kitebtn{margin-left:6px;padding:4px 12px;font-size:12.5px}
+/* top menu: starts at the left edge and fits every tab on a normal laptop screen */
+@media (min-width:1101px){
+  .nav-tabs{margin-left:-9px;gap:0}
+  .nav .nav-tabs .side-link{padding:0 8px;gap:5px}
+}
+@media (min-width:1101px) and (max-width:1399px){
+  .nav .nav-tabs .side-link{padding:0 6px;gap:4px;font-size:12px}
+  .nav .nav-tabs .side-link svg{width:13px;height:13px}
+}
+
+.ss-livebtn{display:inline-flex;align-items:center;gap:7px;border:1px solid #16a34a;background:var(--surface);color:#15803d;border-radius:999px;padding:6px 12px;font:inherit;font-size:12.5px;font-weight:700;cursor:pointer}
+.ss-livebtn i{width:8px;height:8px;border-radius:50%;background:#16a34a}
+.ss-livebtn.on{background:#16a34a;color:#fff}
+.ss-livebtn.on i{background:#fff}
+
+.ss-tf td,.ss-tf th{text-align:center}
+.ss-tf td.ss-tfn,.ss-tf th:first-child{text-align:left}
+.ss-tf th{cursor:pointer;white-space:nowrap;font-size:12px}
+.ss-tf td small{display:block;color:var(--muted);font-size:11px;font-weight:400}
+.ss-rank{border-collapse:collapse;font-size:12px;width:max-content;min-width:100%}
+.ss-rank th{font-weight:600;color:var(--muted);padding:4px 5px;white-space:nowrap;font-size:11px}
+.ss-rank td{padding:4px 5px;text-align:center;border-bottom:1px solid var(--border);min-width:30px}
+.ss-rank td:first-child,.ss-rank th:first-child{text-align:left;position:sticky;left:0;background:var(--surface);z-index:1;white-space:nowrap}
+.ss-rank tbody tr{cursor:pointer}
+.ss-rank tbody tr:hover td:first-child{color:var(--accent,#2563eb)}
+.ss-trc{white-space:nowrap}
+.ss-tr{display:inline-block;font-style:normal;font-size:10.5px;font-weight:700;border-radius:4px;padding:1px 5px;margin-right:3px}
+.ss-tr.up{background:rgba(22,163,74,.14);color:#15803d}
+.ss-tr.dn{background:rgba(220,38,38,.12);color:#b91c1c}
+.ss-tr.hi{background:#16a34a;color:#fff}
+.ss-tr.lo{background:#dc2626;color:#fff}
+.ss-heat.ss-tf thead th{height:40px}
+.ss-heat.ss-tf tr.ss-bench td{top:calc(var(--ss-top,0px) + 44px)}
+@media (max-width:760px){ .ss-heat.ss-tf tr.ss-bench td{top:44px} }
+.ss-tf td small.ss-drv{color:#b45309;font-weight:600;white-space:normal;max-width:170px;margin:2px auto 0;line-height:1.25}
+.ss-table td small{display:block;font-size:11px;color:var(--muted)}
+.ss-tfbar{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 12px}
+.ss-tfnav{display:inline-flex;gap:6px}
+
+/* through the day + breadth history */
+.ssi-live{display:inline-flex;align-items:center;gap:5px;margin-left:8px;font-size:11px;font-weight:700;color:#15803d;text-transform:uppercase;letter-spacing:.06em;vertical-align:middle}
+.ssi-live i{width:7px;height:7px;border-radius:50%;background:#16a34a;animation:sslive 1.6s infinite}
+.ssi-daysel{min-width:120px;padding-top:5px;padding-bottom:5px}
+.ssi-add{width:auto;min-width:0;padding:3px 8px;font-size:12px;border-radius:999px}
+.ssi-x{border:0;background:none;color:var(--muted);font-size:14px;line-height:1;cursor:pointer;padding:0 0 0 2px;margin-left:2px}
+.ssi-x:hover{color:var(--ink)}
+.ssi-note{margin:6px 0 0;font-size:12px}
+.ssl-dot{stroke:var(--surface);stroke-width:2}
+.ssi .ssc-legend,.ssbh .ssc-legend{align-items:center}
+.ssi select.gal-select{height:30px;min-height:0;padding:2px 28px 2px 10px;font-size:12.5px;width:auto;border-radius:8px}
+.ssi .ssi-add{border-radius:999px;height:27px}
+.ssi .cp-card-h{flex-wrap:wrap;gap:8px}
+@media (max-width:640px){ .ssi .ssc-chip,.ssbh .ssc-chip{font-size:11.5px;padding:2px 8px} .ssi .ssc-legend{gap:4px} }
+

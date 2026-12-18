@@ -1,0 +1,41 @@
+/* ---- Company page: the board's own research card ---- */
+.cp-research{border-left:3px solid var(--ocean,#0a73a8)}
+.cp-research.cp-unrev{border-left-color:var(--ring)}
+.cp-research h3 .cg{margin-left:6px;vertical-align:middle;font-size:11px;font-weight:600}
+.cp-scorepill{color:var(--ink);font-weight:700}
+.cp-notes{display:grid;grid-template-columns:1fr 1fr;gap:16px 24px}
+.cp-notes p{margin:0;font-size:13.5px;line-height:1.55}
+.cp-notes .cp-lab{margin-bottom:5px}
+.cp-notes .cp-risk .cp-lab{color:var(--crit)}
+.cp-flags{margin:14px 0 0;padding:12px 0 0 18px;border-top:1px solid var(--grid);font-size:13px;line-height:1.5;color:var(--ink2)}
+.cp-more{background:none;border:0;padding:0;font:inherit;font-size:13px;color:var(--ocean,#0a73a8);cursor:pointer}
+.cp-more:hover{text-decoration:underline}
+a.mv-onboard{text-decoration:none;cursor:pointer}
+a.mv-onboard:hover{background:rgba(10,115,168,.22)}
+@media (max-width:760px){ .cp-notes{grid-template-columns:1fr} }
+
+/* ---- Overview: "What changed on the board" (one row per company, ranked) ---- */
+.ov-today{border:1px solid var(--ring);border-radius:var(--r-card,8px);background:var(--surface);padding:16px 18px;margin:6px 0 14px}
+.ov-today[hidden]{display:none}
+.td-head{display:flex;justify-content:space-between;align-items:flex-start;gap:14px;flex-wrap:wrap;margin-bottom:6px}
+.td-head h3{margin:0 0 3px;font-size:16px}
+.td-head .cp-sub{margin:0}
+.td-tools{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.td-list,.td-evs{list-style:none;margin:0;padding:0}
+.td-row{display:grid;grid-template-columns:minmax(180px,250px) 1fr;gap:6px 22px;padding:11px 0;border-top:1px solid var(--grid)}
+.td-name{font-weight:600;font-size:14px;color:var(--ink);text-decoration:none}
+.td-name:hover{color:var(--ocean,#0a73a8);text-decoration:underline}
+.td-co small{display:block;margin-top:2px;color:var(--muted);font-size:12px}
+.td-star{color:#d99a00;margin-right:4px}
+.td-ev{display:grid;grid-template-columns:86px 1fr auto;gap:10px;align-items:baseline;padding:2px 0;font-size:13px;line-height:1.45}
+.td-kind{font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
+.td-what span{color:var(--ink2)}
+.td-what a{text-decoration:none;color:var(--ocean,#0a73a8)}
+.td-date{color:var(--muted);font-size:12px;white-space:nowrap}
+.td-foot{padding-top:10px;border-top:1px solid var(--grid)}
+@media (max-width:760px){
+  .td-row{grid-template-columns:1fr}
+  .td-ev{grid-template-columns:64px 1fr}
+  .td-date{display:none}
+}
+

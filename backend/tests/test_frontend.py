@@ -30,7 +30,7 @@ INDIA_NAV = ["companies", "market", "filters", "gallery", "reports", "rescal", "
 def test_static_files_exist(page):
     html = (FRONTEND / page).read_text(encoding="utf-8")
     refs = re.findall(r'(?:src|href)="/static/([^"?#]+)', html)
-    refs = [r for r in refs if r != "app.js"]      # joined on request from static/app/ (see test_app_bundle.py)
+    refs = [r for r in refs if r not in ("app.js", "style.css")]      # joined on request (see test_app_bundle.py)
     missing = [r for r in refs if not (FRONTEND / "static" / r).exists()]
     assert not missing, f"{page} points at files that do not exist: {missing}"
 

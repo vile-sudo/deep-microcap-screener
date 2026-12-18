@@ -28,7 +28,7 @@ screener-app/
 ├── frontend/
 │   ├── index.html
 │   └── static/
-│       ├── style.css
+│       ├── style/           The stylesheet, one file per area, joined into /static/style.css
 │       └── app/             The board's script, one file per page. The server joins them
 │                            into /static/app.js on request (backend/app/app_bundle.py)
 ├── docker-compose.yml
@@ -583,7 +583,7 @@ admin, delete). Disabling or rejecting someone ends their sessions at once.
   Render web service is rebuilt on every deploy. See DEPLOYMENT.md.
 - **Account menu** (everything saved per person): **Dark mode** (follows the
   account to every device; `frontend/static/dark.css` is generated from
-  `style.css` by `python frontend/tools/build_dark_css.py` — re-run it after
+  the files in `frontend/static/style/` by `python frontend/tools/build_dark_css.py` — re-run it after
   CSS changes, hand fixes go in `dark-extra.css`), **Profile** (name, password —
   changing it logs out other devices; the main admin's password stays in the
   server settings), **Updates** (new companies, new deep-dive reports and new

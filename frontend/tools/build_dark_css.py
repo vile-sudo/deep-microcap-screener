@@ -18,7 +18,17 @@ import re
 from pathlib import Path
 
 STATIC = Path(__file__).resolve().parent.parent / "static"
-SRC, OUT = STATIC / "style.css", STATIC / "dark.css"
+SRC, OUT = STATIC / "style", STATIC / "dark.css"      # style.css is kept as the files in static/style/
+
+
+def read_style() -> str:
+    """The whole stylesheet: the files of static/style/ in file-name order, as the server joins them
+    into /static/style.css (backend/app/app_bundle.py)."""
+    out = []
+    for path in sorted(SRC.glob("*.css"), key=lambda p: p.name):
+        text = path.read_text(encoding="utf-8")
+        out.append(text if text.endswith("\n") or not text else text + "\n")
+    return "".join(out)
 PREFIX = 'html[data-mode="dark"]'
 
 HEX = re.compile(r"#([0-9a-fA-F]{6}|[0-9a-fA-F]{3})\b")
@@ -159,7 +169,7 @@ TOKENS_LINE = ("grid", "axis", "ring", "line")
 
 
 def main():
-    css = SRC.read_text(encoding="utf-8")
+    css = read_style()
     out_rules: dict[str | None, list[str]] = {}
     tokens: dict[str, str] = {}
     for media, sel, body in rules(css):

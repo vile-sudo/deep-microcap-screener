@@ -1,0 +1,392 @@
+/* ---- branded top bar ---- */
+.topbar{
+  display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;
+  padding:14px 0 18px;border-bottom:1px solid var(--grid);margin-bottom:18px;
+  background:linear-gradient(180deg,rgba(7,19,28,.55),rgba(7,19,28,0));
+}
+.brand{display:flex;align-items:center;gap:14px;min-width:0}
+.brand-mark{
+  width:42px;height:42px;border-radius:12px;display:flex;align-items:flex-end;justify-content:center;
+  background:linear-gradient(180deg,#67d9ff 0%,#2db6dd 100%);position:relative;overflow:hidden;
+  box-shadow:0 10px 25px rgba(45,182,221,.28), inset 0 0 12px rgba(255,255,255,.25);
+}
+.wave{
+  position:absolute;bottom:-8px;left:50%;transform:translateX(-50%);display:block;width:24px;height:12px;
+  border:2px solid rgba(255,255,255,.95);border-color:rgba(255,255,255,.9) transparent transparent transparent;
+  border-radius:50% 50% 0 0;
+}
+.wave-one{width:18px;height:10px;bottom:-3px;left:46%}
+.wave-two{width:28px;height:15px;bottom:-7px;left:54%}
+.wave-three{width:35px;height:18px;bottom:-12px;left:50%}
+.brand-copy{min-width:0}
+.brand-name{
+  font-size:28px;font-weight:700;letter-spacing:-.04em;line-height:1.1;color:var(--ink);
+  margin:0;text-shadow:0 0 12px rgba(119,214,255,.25);
+}
+.brand-tag{
+  font-size:14px;color:var(--ink2);margin-top:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+}
+.market-box{
+  min-width:360px;padding:10px 16px;border:1px solid var(--ring);border-radius:12px;
+  background:rgba(12,22,31,.8);box-shadow:inset 0 0 0 1px rgba(255,255,255,.02);
+  display:flex;flex-direction:column;align-items:flex-end;gap:2px;
+}
+.market-label{
+  font-size:10px;letter-spacing:.12em;color:var(--muted);text-transform:uppercase;font-weight:600;
+}
+.market-value{
+  font-size:15px;font-weight:600;letter-spacing:-.02em;color:var(--ink);display:flex;gap:8px;align-items:center;flex-wrap:wrap;justify-content:flex-end;
+}
+.market-value span{font-size:12px;color:var(--ink2);font-weight:500}
+@media (max-width:720px){
+  .topbar{align-items:flex-start}
+  .brand{width:100%}
+  .brand-tag{white-space:normal}
+  .market-box{width:100%;min-width:0;align-items:flex-start}
+  .market-value{justify-content:flex-start}
+}
+@media (max-width:980px){
+  /* minmax(0,…) so the sideways-scrolling link row scrolls inside the nav
+     instead of stretching the whole page past the screen */
+  .dashboard-shell{grid-template-columns:minmax(0,1fr);gap:12px}
+  .side-nav{position:relative;top:auto;min-height:0;min-width:0;padding:13px 14px}
+  .side-brand{padding-bottom:12px}
+  .side-links{display:flex;gap:5px;overflow:auto;padding-top:12px}
+  .side-label{display:none}.side-link{white-space:nowrap;min-height:34px;padding:7px 10px}
+  .side-foot{display:none}
+}
+@media (max-width:720px){
+  .section-heading{align-items:flex-start;flex-direction:column;gap:6px}
+  .section-note{text-align:left;white-space:normal}
+  .theme-panel,.filter-panel{padding:12px 10px}
+}
+
+/* ---- stat tiles ---- */
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:22px 0}
+.tile{background:var(--surface);border:1px solid var(--ring);border-radius:12px;padding:14px 16px}
+.tile .v{font-size:27px;font-weight:600;letter-spacing:-.02em;line-height:1.15}
+.tile .k{color:var(--ink2);font-size:11.5px;margin-top:3px}
+.tile .n{color:var(--muted);font-size:11px;margin-top:5px}
+/* share of the board — the denominator, drawn rather than written */
+.tile .tbar{height:3px;border-radius:2px;background:var(--grid);margin-top:8px;cursor:help}
+.tile .tbar i{display:block;height:100%;border-radius:2px}
+
+/* ---- filters ---- */
+.filters{margin:22px 0}
+.frow{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:14px}
+.chip{
+  border:1px solid var(--ring);background:var(--surface);color:var(--ink2);
+  border-radius:999px;padding:5px 12px;font-size:12px;cursor:pointer;user-select:none;
+  display:inline-flex;align-items:center;gap:6px;
+}
+.chip:hover{border-color:var(--axis)}
+.chip.on{color:var(--ink);border-color:currentColor;font-weight:500}
+.mk{width:13px;flex:none;color:var(--s1);font-size:11px;line-height:1}
+.chip.on .mk::before{content:"\2713";font-weight:700}
+.sliders{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:16px 22px}
+.sl label{display:flex;justify-content:space-between;font-size:11.5px;color:var(--ink2);margin-bottom:5px}
+.sl label b{color:var(--ink);font-weight:600;font-variant-numeric:tabular-nums}
+input[type=range]{width:100%;accent-color:var(--s1);height:18px}
+.toggles{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px;padding-top:14px;border-top:1px solid var(--grid)}
+.tglab{font-size:10.5px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);
+  width:100%;margin:6px 0 -4px;font-weight:600}
+
+svg{display:block;width:100%;overflow:visible}
+/* freshness chip — quiet while current, and only loud once a run has actually been missed */
+#fresh.due{border-color:var(--warn);color:var(--warn)}
+#fresh.stale{border-color:var(--crit);color:var(--crit)}
+.tk{fill:var(--muted);font-size:10.5px;font-variant-numeric:tabular-nums}
+
+/* ---- table ---- */
+.tablewrap{background:var(--surface);border:1px solid var(--ring);border-radius:12px;overflow:auto;max-height:86vh}
+table{border-collapse:separate;border-spacing:0;width:100%;font-size:12.5px}
+th{
+  position:sticky;top:0;z-index:2;background:var(--surface);
+  text-align:right;padding:11px 9px;font-size:10.5px;font-weight:600;color:var(--ink2);
+  letter-spacing:.03em;text-transform:uppercase;cursor:pointer;white-space:nowrap;
+  border-bottom:1px solid var(--axis);
+}
+th:first-child,th:nth-child(2){text-align:left}
+th:hover{color:var(--ink)}
+th .arw{color:var(--s1);font-size:9px}
+td{padding:9px;text-align:right;border-bottom:1px solid var(--grid);font-variant-numeric:tabular-nums;white-space:nowrap}
+td:first-child,td:nth-child(2){text-align:left}
+td.sig{text-align:left}
+tbody tr{cursor:pointer}
+tbody tr:hover{background:color-mix(in srgb, var(--s1) 7%, transparent)}
+.nm{font-weight:500;color:var(--ink);display:block;max-width:240px;overflow:hidden;text-overflow:ellipsis;text-decoration:none}
+.nm:hover{color:var(--s1);text-decoration:underline}
+.ext{color:var(--muted);font-size:9px;vertical-align:super}
+.links{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.lnk{font-size:11.5px;padding:5px 11px;border:1px solid var(--ring);border-radius:7px;color:var(--ink2);text-decoration:none}
+.lnk:hover{border-color:var(--s1);color:var(--s1)}
+.tierbadge{font-size:10.5px;padding:2px 8px;border-radius:5px;border:1px solid var(--ring);color:var(--ink2);margin-left:6px}
+.tc{color:var(--muted);font-size:10.5px;letter-spacing:.02em}
+.thm{font-size:11px;color:var(--ink2)}
+.sc{font-weight:600}
+/* Score bar. Magnitude is one hue, never the map's family colours — a v5-sweep name
+   is green on the maps and would otherwise pick up a second, contradictory meaning
+   here. The v4 rubric is not comparable with a v3 score, so it is marked with
+   texture rather than a colour, which would have implied it were another category. */
+.sbar{display:block;width:74px;height:3px;border-radius:2px;background:var(--grid);margin-top:5px}
+.sbar i{display:block;height:100%;border-radius:2px;background:var(--s1)}
+.sbar.v4 i{background:repeating-linear-gradient(115deg,var(--s1) 0 3px,color-mix(in srgb,var(--s1) 45%,transparent) 3px 6px)}
+.flag{font-size:10.5px;padding:1px 6px;border-radius:4px;border:1px solid var(--ring);margin-left:5px}
+.f-clean{color:var(--good-ink)} .f-caution{color:var(--serious)}
+.pen{font-size:10.5px;color:var(--crit);margin-left:5px;font-variant-numeric:tabular-nums}
+.badge{
+  display:inline-block;font-size:10px;line-height:1.5;padding:1px 6px;border-radius:5px;
+  border:1px solid currentColor;margin:0 4px 2px 0;white-space:nowrap;font-variant-numeric:tabular-nums;
+}
+.b-capex{color:var(--crit)}
+.b-guide{color:var(--good-ink)}
+.b-turn{color:var(--s1)}
+.b-heavy{color:var(--s4)}
+.b-user{color:var(--s2)}
+.b-deepsweep{color:#4ec8ff;background:rgba(78,200,255,.08)}
+.b-v3d{color:var(--s1)} .b-v3s{color:var(--s5)} .b-v4{color:var(--s6)}
+.b-v5{color:var(--s3)} .b-v6{color:var(--s4)} .b-v7{color:var(--s5)}.b-v8{color:var(--s2)} .b-tri{color:var(--muted)}
+.rub{font-size:9px;color:var(--s6);vertical-align:super;margin-left:2px;font-weight:600}
+.cg{display:inline-block;font-size:10px;padding:1px 7px;border-radius:5px;border:1px solid currentColor;white-space:nowrap}
+.cg-verified{color:var(--good-ink)} .cg-company{color:var(--ink2)}
+.cg-none{color:var(--muted)} .cg-debunked{color:var(--crit)}
+.pend{color:var(--muted);opacity:.55}
+.searchbar{display:flex;gap:10px;align-items:center;margin:0 0 18px;flex-wrap:wrap}
+.searchwrap{position:relative;flex:1;min-width:280px}
+.searchwrap input{
+  width:100%;font:inherit;font-size:14px;padding:11px 38px 11px 38px;
+  background:var(--surface);color:var(--ink);
+  border:1px solid var(--ring);border-radius:10px;
+}
+.searchwrap input:focus{outline:none;border-color:var(--s1);box-shadow:0 0 0 3px color-mix(in srgb,var(--s1) 18%,transparent)}
+.searchwrap .ic{position:absolute;left:13px;top:50%;transform:translateY(-50%);color:var(--muted);font-size:14px;pointer-events:none}
+.searchwrap .clr{position:absolute;right:10px;top:50%;transform:translateY(-50%);border:none;background:none;color:var(--muted);font-size:17px;cursor:pointer;line-height:1;display:none}
+.searchwrap .clr:hover{color:var(--ink)}
+.searchwrap.has .clr{display:block}
+.hits{font-size:11.5px;color:var(--muted);white-space:nowrap}
+.sugg{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+.sugg button{
+  font:inherit;font-size:11.5px;padding:4px 10px;border-radius:999px;cursor:pointer;
+  border:1px dashed var(--axis);background:none;color:var(--ink2);
+}
+.sugg button:hover{border-style:solid;border-color:var(--s1);color:var(--s1)}
+mark{background:color-mix(in srgb,var(--s4) 45%,transparent);color:inherit;border-radius:2px;padding:0 1px}
+.newbadge{color:var(--s3)}
+.vhist{margin:0;padding:0;list-style:none}
+.vhist li{border-left:2px solid var(--grid);padding:0 0 16px 16px;position:relative}
+.vhist li::before{content:"";position:absolute;left:-5px;top:4px;width:8px;height:8px;border-radius:50%;background:var(--axis)}
+.vhist li:first-child::before{background:var(--s1)}
+.vhist b{display:block;font-size:13px;margin-bottom:2px}
+.vhist .vd{font-size:11px;color:var(--muted);margin-bottom:6px}
+.vhist ul{margin:0;padding-left:16px;font-size:12.5px;color:var(--ink2);line-height:1.65}
+.nd{color:var(--muted)}
+
+/* ---- detail drawer ---- */
+.scrim{position:fixed;inset:0;background:rgba(0,0,0,.42);opacity:0;pointer-events:none;transition:opacity .18s;z-index:40}
+.scrim.on{opacity:1;pointer-events:auto}
+.drawer{
+  position:fixed;top:0;right:0;height:100%;width:min(580px,100%);z-index:50;
+  background:var(--surface);border-left:1px solid var(--ring);
+  transform:translateX(102%);transition:transform .22s ease;overflow-y:auto;
+}
+.drawer.on{transform:none}
+.dhead{padding:22px 24px 16px;border-bottom:1px solid var(--grid);position:sticky;top:0;background:var(--surface);z-index:2}
+.dbody{padding:20px 24px 60px}
+.close{position:absolute;top:16px;right:18px;border:none;background:none;color:var(--muted);font-size:22px;cursor:pointer;line-height:1}
+.close:hover{color:var(--ink)}
+.kv{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0 22px}
+.kv div span{display:block;font-size:10.5px;color:var(--muted);margin-bottom:2px}
+.kv div b{font-size:15px;font-weight:600;font-variant-numeric:tabular-nums}
+.sec{margin-top:22px}
+.sec h4{font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);margin:0 0 7px;font-weight:600}
+.sec p{margin:0;font-size:13px;color:var(--ink2);line-height:1.6}
+.quote{
+  margin:0 0 8px;font-size:13px;line-height:1.6;color:var(--ink);
+  padding:10px 13px;border-radius:8px;border-left:3px solid var(--good-ink);
+  background:color-mix(in srgb, var(--good-ink) 9%, transparent);
+}
+.qsrc{font-size:11.5px;color:var(--muted);margin:0}
+.bar{display:grid;grid-template-columns:118px 1fr 42px;align-items:center;gap:10px;margin-bottom:8px}
+.bar i{font-style:normal;font-size:11.5px;color:var(--ink2)}
+.track{height:9px;background:var(--grid);border-radius:4px;overflow:hidden}
+.fill{height:100%;border-radius:0 4px 4px 0;display:block}
+.bar b{font-size:11.5px;text-align:right;font-variant-numeric:tabular-nums;color:var(--ink)}
+.warns{margin:0;padding-left:0;list-style:none}
+.warns li{
+  font-size:12px;color:var(--ink2);padding:7px 10px;margin-bottom:6px;border-radius:7px;
+  background:color-mix(in srgb, var(--serious) 13%, transparent);
+  border-left:3px solid var(--serious);
+}
+.gates{margin:0;padding-left:0;list-style:none}
+.gates li{
+  font-size:12px;color:var(--ink2);padding:7px 10px;margin-bottom:6px;border-radius:7px;
+  background:color-mix(in srgb, var(--s2) 13%, transparent);
+  border-left:3px solid var(--s2);
+}
+.caveat{
+  font-size:12px;color:var(--ink2);padding:9px 11px;border-radius:7px;line-height:1.55;
+  background:color-mix(in srgb, var(--warn) 13%, transparent);border-left:3px solid var(--warn);
+}
+
+/* ---- view toolbar ---- */
+.toolbar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:16px;padding-top:14px;border-top:1px solid var(--grid)}
+.toolbar .spacer{margin-left:auto}
+.btn:disabled{opacity:.42;cursor:default}
+.btn:disabled:hover{border-color:var(--ring)}
+.popwrap{position:relative}
+.pop{
+  position:absolute;z-index:30;top:calc(100% + 6px);left:0;min-width:236px;max-height:344px;overflow:auto;
+  background:var(--surface);border:1px solid var(--axis);border-radius:10px;padding:10px;
+  box-shadow:0 8px 26px rgba(0,0,0,.18);display:none;
+}
+.pop.on{display:block}
+.pop label{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--ink2);padding:4px 4px;cursor:pointer;border-radius:5px}
+.pop label:hover{background:color-mix(in srgb,var(--s1) 8%,transparent);color:var(--ink)}
+.pop input{accent-color:var(--s1)}
+.pop .prow{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:9px;padding-bottom:9px;border-bottom:1px solid var(--grid)}
+.pop .prow button{font:inherit;font-size:11px;padding:3px 9px;border-radius:999px;border:1px solid var(--ring);background:none;color:var(--ink2);cursor:pointer}
+.pop .prow button:hover{border-color:var(--s1);color:var(--s1)}
+
+/* ---- watchlist ---- */
+th[data-k="pin"],td.pincell{text-align:center;padding-left:7px;padding-right:2px;width:26px}
+.pin{border:none;background:none;cursor:pointer;font-size:14px;line-height:1;color:var(--axis);padding:2px}
+.pin:hover{color:var(--s4)}
+.pin.on{color:var(--s4)}
+tbody tr.cursor{background:color-mix(in srgb,var(--s1) 13%,transparent);box-shadow:inset 3px 0 0 var(--s1)}
+/* ---- my watchlist ----
+   The pins live in localStorage, so this shelf is per-browser and per-device.
+   "Copy watchlist link" is how a list moves to another machine: the codes ride
+   in the URL, which applyState() reads back on load. */
+.wl{padding:15px 18px;margin-bottom:22px}
+.wlhead{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.wlhead h2{margin:0;font-size:15px;letter-spacing:-.01em}
+.wlacts{display:flex;gap:7px;flex-wrap:wrap;margin-left:auto}
+.wlacts .btn{font-size:11.5px;padding:5px 10px}
+.wlcar{border:none;background:none;color:var(--muted);cursor:pointer;font-size:10px;padding:3px 5px;border-radius:5px}
+.wlcar:hover{color:var(--ink)}
+.wlhint{font-size:12.5px;color:var(--muted);margin:0}
+.wlhint b{color:var(--ink);font-weight:600}
+.wltab{margin-top:13px}
+/* the board's th is sticky and sortable; this one is neither */
+.wltab th{position:static;cursor:default;padding:7px 9px}
+.wltab th:hover{color:var(--ink2)}
+.wltab td{padding:8px 9px}
+.wltab tr:last-child td{border-bottom:none}
+.wlx{border:none;background:none;color:var(--muted);cursor:pointer;font-size:13px;line-height:1;padding:2px 4px}
+.wlx:hover{color:var(--crit)}
+.wlgone{color:var(--muted)}
+/* ---- modal ---- */
+.modal{position:fixed;inset:0;z-index:70;background:rgba(0,0,0,.46);display:none;padding:34px 18px;overflow:auto}
+.modal.on{display:block}
+.mbox{position:relative;background:var(--surface);border:1px solid var(--ring);border-radius:14px;max-width:1120px;margin:0 auto;padding:24px 26px 30px}
+.mbox h3{margin:0 0 6px;font-size:19px;letter-spacing:-.015em}
+.cmp{width:100%;border-collapse:separate;border-spacing:0;font-size:12.5px;margin-top:18px}
+.cmp th,.cmp td{padding:9px 12px;border-bottom:1px solid var(--grid);text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.cmp th:first-child,.cmp td:first-child{text-align:left;color:var(--ink2);font-size:11.5px;white-space:normal}
+.cmp thead th{position:sticky;top:0;z-index:2;background:var(--surface);border-bottom:1px solid var(--axis);font-size:12px;font-weight:600}
+.cmp td.best{color:var(--good-ink);font-weight:600}
+.cmp td.best::after{content:" \2713";font-size:10px}
+.kbd{display:inline-block;min-width:22px;text-align:center;font:inherit;font-size:11px;padding:2px 6px;border-radius:5px;border:1px solid var(--axis);border-bottom-width:2px;color:var(--ink2);background:var(--plane)}
+.klist{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:11px 24px;margin-top:16px}
+.klist div{display:flex;gap:8px;align-items:baseline;font-size:12.5px;color:var(--ink2)}
+.klist div i{font-style:normal;margin-left:2px}
+
+/* ---- ASME Certified modal ---- */
+.asme-sort{display:flex;align-items:center;gap:8px;margin-top:16px;font-size:12.5px;color:var(--ink2)}
+.asme-sort .btn{padding:5px 11px;font-size:12px}
+.asme-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px;margin-top:12px}
+.asme-card{background:var(--plane);border:1px solid var(--ring);border-radius:10px;padding:10px 12px;transition:border-color .13s ease}
+.asme-card:hover{border-color:var(--axis)}
+.asme-name{font-size:13px;font-weight:600;letter-spacing:-.005em;line-height:1.3}
+.asme-meta{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin-top:7px}
+.asme-sym{font-variant-numeric:tabular-nums;letter-spacing:.01em}
+.asme-link{font-size:11px;color:var(--s1);text-decoration:none;margin-left:auto}
+.asme-link:hover{text-decoration:underline}
+.asme-certs{font-size:11px;color:var(--ink2);line-height:1.4;margin-top:6px;padding-top:6px;border-top:1px solid var(--ring)}
+.asme-since{font-size:11px;color:var(--muted);margin-top:4px}
+.b-nse{color:var(--s1)} .b-bse{color:var(--s3)} .b-sme{color:var(--s4)}
+
+/* ---- drawer nav ---- */
+.dnav{display:flex;gap:6px;align-items:center;position:absolute;top:15px;right:50px}
+.dnav button{border:1px solid var(--ring);background:none;color:var(--ink2);border-radius:7px;width:27px;height:27px;font-size:13px;line-height:1;cursor:pointer;padding:0}
+.dnav button:hover:not(:disabled){border-color:var(--s1);color:var(--s1)}
+.dnav button:disabled{opacity:.3;cursor:default}
+.dnav .dpin.on{color:var(--s4);border-color:var(--s4)}
+.dpos{font-size:11px;color:var(--muted);white-space:nowrap;margin-right:3px;font-variant-numeric:tabular-nums}
+
+/* ---- clickable stat tiles ---- */
+button.tile{font:inherit;color:inherit;text-align:left;width:100%;cursor:pointer;display:block}
+button.tile:hover{border-color:var(--axis)}
+button.tile.on{border-color:var(--s1);box-shadow:inset 0 0 0 1px var(--s1)}
+button.tile .k::after{content:" \2192";opacity:0;transition:opacity .12s}
+button.tile:hover .k::after{opacity:.5}
+.method{margin-top:34px}
+.method table{font-size:12.5px}
+.method td,.method th{text-align:left;padding:8px 12px 8px 0;white-space:normal}
+/* Caveats, collapsed by default: out of the way, but one click and one tab stop away
+   rather than deleted. <details> carries the keyboard and screen-reader behaviour on
+   its own, so there is no JS here that could drift out of step with the markup.
+   The padding moves off the container so the summary row can span the full width. */
+.disc{
+  margin-top:30px;border-radius:10px;font-size:12px;color:var(--ink2);
+  background:color-mix(in srgb, var(--warn) 12%, transparent);
+  border-left:3px solid var(--warn);line-height:1.6;
+}
+.disc>summary{
+  cursor:pointer;list-style:none;padding:13px 18px;display:flex;align-items:center;gap:10px;
+  font-weight:600;color:var(--ink2);border-radius:0 10px 10px 0;
+}
+.disc>summary::-webkit-details-marker{display:none}
+.disc>summary::after{content:"▸";margin-left:auto;color:var(--muted);transition:transform .15s}
+.disc[open]>summary::after{transform:rotate(90deg)}
+.disc>summary:hover{color:var(--ink)}
+.disc>summary:focus-visible{outline:2px solid var(--s1);outline-offset:-2px}
+.disc .discbody{padding:0 18px 16px}
+.empty{padding:40px;text-align:center;color:var(--muted)}
+
+/* ---- hero: a rotating investing quote behind the title ----
+   Two layers of the same line: a large, very faint watermark that sits
+   behind the header (masked so it fades out rather than colliding with
+   the build stamp), and a small attributed line under the h1 that is
+   actually meant to be read. quotes.js fills both and rotates them. */
+.hero{position:relative;isolation:isolate;padding:16px 0 28px;margin:-14px 0 -6px}
+.herobg{
+  position:absolute;inset:0;z-index:-1;overflow:hidden;pointer-events:none;
+  display:flex;align-items:flex-end;gap:.04em;padding-bottom:2px;
+  opacity:0;transition:opacity .5s ease;
+  /* quotes.js scales the line down until the whole of it fits this box,
+     so nothing is ever clipped; the tail fade is only a safety net for
+     the instant before that measurement runs. */
+  -webkit-mask-image:linear-gradient(90deg,#000 0%,#000 97%,transparent 100%);
+          mask-image:linear-gradient(90deg,#000 0%,#000 97%,transparent 100%);
+}
+.herobg.in{opacity:1}
+.hqmark{
+  font:700 clamp(58px,7.5vw,108px)/.72 Georgia,"Times New Roman",serif;
+  color:var(--s1);opacity:.32;flex:none;margin-top:.24em;
+}
+.hqtext{
+  font:italic 600 34px/1.3 Georgia,"Times New Roman",serif;
+  color:var(--ink);opacity:.20;white-space:nowrap;letter-spacing:-.015em;
+}
+:root[data-theme="dark"] .hqtext{opacity:.10}
+:root[data-theme="dark"] .hqmark{opacity:.26}
+
+.quoteline{
+  margin:8px 0 0;max-width:760px;font-size:13px;line-height:1.45;color:var(--ink2);
+  cursor:pointer;user-select:none;
+  opacity:0;transition:opacity .5s ease;
+}
+.quoteline.in{opacity:1}
+.quoteline .qt{font-style:italic}
+.quoteline .qa{color:var(--muted);font-style:normal;white-space:nowrap}
+.quoteline:hover .qa{color:var(--s1)}
+
+@media (max-width:720px){
+  .herobg{display:none}
+  .hero{padding:0;margin:0}
+}
+@media (prefers-reduced-motion:reduce){
+  .herobg,.quoteline{transition:none}
+}
+
