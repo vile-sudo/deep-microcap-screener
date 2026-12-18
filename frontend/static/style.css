@@ -2930,3 +2930,29 @@ a.mv-onboard:hover{background:rgba(10,115,168,.22)}
   .nav-sec{flex:1;padding:0 6px}
   .nav-pages .nav-tabs{padding-left:0;border-left:0}
 }
+
+/* ---- MarginPulse: MTF pledged shares, stock by stock ---- */
+.mpu-kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:14px 0 4px}
+.mpu-kpi{padding:12px 14px;border:1px solid var(--grid);border-radius:var(--r-card);background:#fff}
+.mpu-kpi b{display:block;font-size:18px;font-weight:650;color:var(--ink);font-variant-numeric:tabular-nums}
+.mpu-kpi>span{display:block;margin-top:2px;color:var(--muted);font-size:12px}
+.mpu-table thead th{cursor:pointer;user-select:none;white-space:nowrap;vertical-align:bottom}
+.mpu-table thead th:hover{color:var(--acc)}
+.mpu-table thead th small{display:block;font-weight:400;font-size:10.5px;color:var(--muted)}
+.mpu-table td.n{font-variant-numeric:tabular-nums}
+.mpu-table th,.mpu-table td{padding:8px 9px}
+.mpu-table td:first-child{min-width:170px}
+.mpu-table td:last-child,.mpu-table th:last-child{min-width:0;white-space:nowrap}
+.mpu-table .mv-badge{margin:0 0 0 4px}
+.mpu-table td:not(.n) .mv-badge:first-child{margin-left:0}
+.mpu-table tbody tr{cursor:default}
+.mpu-arrow{margin-left:4px;font-style:normal;font-size:9px;color:var(--acc)}
+.mpu-buy{background:rgba(22,163,74,.14);color:#15803d}
+.mpu-sell{background:rgba(220,38,38,.12);color:#b91c1c}
+.mpu-warn{background:rgba(217,119,6,.16);color:#a16207}
+.mpu-calm{background:rgba(10,115,168,.12);color:#0a73a8}
+.mpu-flat{background:rgba(107,116,128,.12);color:#4b5563}
+.mpu-dim{color:var(--muted)}
+.mpu-morewrap{margin:12px 0 0;text-align:center}
+.mpu-note{margin:14px 0 0;color:var(--muted);font-size:12.5px;line-height:1.5;max-width:900px}
+[hidden].mpu-stockonly{display:none}

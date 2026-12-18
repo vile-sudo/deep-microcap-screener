@@ -427,6 +427,12 @@ html[data-mode="dark"] .cp-more{color:var(--ocean,#a4dcf8)}
 html[data-mode="dark"] .td-name:hover{color:var(--ocean,#a4dcf8)}
 html[data-mode="dark"] .td-star{color:#f6d991}
 html[data-mode="dark"] .td-what a{color:var(--ocean,#a4dcf8)}
+html[data-mode="dark"] .mpu-kpi{background:#0e1418}
+html[data-mode="dark"] .mpu-buy{color:#b9f3cf}
+html[data-mode="dark"] .mpu-sell{color:#f09999}
+html[data-mode="dark"] .mpu-warn{color:#f8d8aa}
+html[data-mode="dark"] .mpu-calm{color:#a4dcf8}
+html[data-mode="dark"] .mpu-flat{color:#c6cdd2}
 /* hand-written additions to dark mode, appended to dark.css by build_dark_css.py */
 html[data-mode="dark"] .site-foot{background:no-repeat top center/100% 60px url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 60' preserveAspectRatio='none'%3E%3Cpath d='M0 0 H1440 V22 C1200 58 960 6 720 30 S240 52 0 18Z' fill='%230b141c'/%3E%3C/svg%3E"),linear-gradient(160deg,#0b3954,#08273a)}
 html[data-mode="dark"] .bp-stage b{color:#8fd0f0}
