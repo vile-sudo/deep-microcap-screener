@@ -143,3 +143,25 @@ def test_login_page_opens(site, browser):
     page.wait_for_timeout(500)
     assert not errors, errors
     page.close()
+
+
+def test_company_page_leads_with_the_research(site, browser):
+    """The company page shows the board's own research card, and "On the board" beside a name opens it."""
+    page, errors = _open(browser, site + "/#v=company&c=VIMTALABS")
+    page.wait_for_selector("#ds-splash", state="detached", timeout=60000)
+    page.wait_for_selector(".cp-research", timeout=30000)
+    assert "Our research" in page.inner_text(".cp-research")
+    assert page.locator(".cp-research .cp-notes > div").count() >= 1
+
+    page.click("#deals-link")
+    page.wait_for_selector("#dl-board", timeout=20000)
+    page.click("#dl-board")                      # board companies only, so a badge is on screen
+    badge = page.locator("a.mv-onboard:visible").first
+    badge.wait_for(timeout=20000)
+    code = badge.get_attribute("data-co")
+    badge.click()
+    page.wait_for_selector(".cp-head h2", timeout=20000)
+    assert page.locator("body").get_attribute("data-view") == "company"
+    assert f"c={code}" in page.evaluate("location.hash")
+    assert not errors, errors
+    page.close()

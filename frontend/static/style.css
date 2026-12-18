@@ -2871,3 +2871,19 @@ tbody tr:hover,tbody tr:nth-child(even):hover{background:#f6f7f9}
 .mv-table tbody tr:hover td,.mv-table tbody tr:hover:nth-child(even) td{background:#f6f7f9}
 .mv-tablewrap{border-radius:var(--r-card)}
 .bp-stage small{font-style:normal}
+
+/* ---- Company page: the board's own research card ---- */
+.cp-research{border-left:3px solid var(--ocean,#0a73a8)}
+.cp-research.cp-unrev{border-left-color:var(--ring)}
+.cp-research h3 .cg{margin-left:6px;vertical-align:middle;font-size:11px;font-weight:600}
+.cp-scorepill{color:var(--ink);font-weight:700}
+.cp-notes{display:grid;grid-template-columns:1fr 1fr;gap:16px 24px}
+.cp-notes p{margin:0;font-size:13.5px;line-height:1.55}
+.cp-notes .cp-lab{margin-bottom:5px}
+.cp-notes .cp-risk .cp-lab{color:var(--crit)}
+.cp-flags{margin:14px 0 0;padding:12px 0 0 18px;border-top:1px solid var(--grid);font-size:13px;line-height:1.5;color:var(--ink2)}
+.cp-more{background:none;border:0;padding:0;font:inherit;font-size:13px;color:var(--ocean,#0a73a8);cursor:pointer}
+.cp-more:hover{text-decoration:underline}
+a.mv-onboard{text-decoration:none;cursor:pointer}
+a.mv-onboard:hover{background:rgba(10,115,168,.22)}
+@media (max-width:760px){ .cp-notes{grid-template-columns:1fr} }

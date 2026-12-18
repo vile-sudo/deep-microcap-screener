@@ -2641,7 +2641,7 @@ function mvRowHtml(m){
   const badge=MV_WHY[why.confidence]||MV_WHY.none;
   const notChecked = !m.news_checked && why.confidence==='none';
   return `<tr data-mvrow="${esc(m.symbol)}" tabindex="0">
-    <td><b class="mv-tick">${esc(m.symbol)}</b><span class="mv-name">${esc(m.name||m.symbol)}</span>${m.board_code?'<span class="mv-onboard">On the board</span>':''}</td>
+    <td><b class="mv-tick">${esc(m.symbol)}</b><span class="mv-name">${esc(m.name||m.symbol)}</span>${m.board_code?`<a href="#" class="mv-onboard" data-co="${ea(m.board_code)}" title="Open this company's page">On the board ›</a>`:''}</td>
     <td class="n"><span class="${m.direction==='UP'?'up':'dn'}">${bpPct(m.pct_change)}</span>${m.corporate_action?` <i class="mv-hint" title="${esc(m.corporate_action)}">⚙</i>`:''}${mvSuspect(m)?' <i class="mv-hint" title="Check the price: past the 20% circuit limit with no reason found (a listing day, relisting or rights line), not an ordinary move">?</i>':''}</td>
     <td class="n">${bpInr(m.close,2)}</td>
     <td class="n">${bpInr(m.prev_close,2)}</td>
@@ -2661,7 +2661,7 @@ function mvOpenRow(symbol){
       ${e.source?`<small>${esc(e.source)}</small>`:''}
     </div>`).join('');
   smallModal(`
-    <div class="mv-mhead"><b class="mv-tick">${esc(m.symbol)}</b><h3>${esc(m.name||m.symbol)}</h3>${m.board_code?'<span class="mv-onboard">On the board</span>':''}</div>
+    <div class="mv-mhead"><b class="mv-tick">${esc(m.symbol)}</b><h3>${esc(m.name||m.symbol)}</h3>${m.board_code?`<a href="#" class="mv-onboard" data-co="${ea(m.board_code)}" title="Open this company's page">On the board ›</a>`:''}</div>
     <div class="mv-mstats">
       <div><span>Change</span><b class="${m.direction==='UP'?'up':'dn'}">${bpPct(m.pct_change)}</b>${m.raw_pct_change!=null && m.raw_pct_change!==m.pct_change?` <small>(${bpPct(m.raw_pct_change)} before the corporate action)</small>`:''}</div>
       <div><span>Close</span><b>${bpInr(m.close,2)}</b></div>
@@ -2841,7 +2841,7 @@ function dlRenderTable(){
 function dlRowHtml(d){
   return `<tr>
     <td>${esc(mvDay(d.date))}</td>
-    <td><b class="mv-tick">${esc(d.symbol)}</b><span class="mv-name">${esc(d.name||d.symbol)}</span>${d.board_code?'<span class="mv-onboard">On the board</span>':''}</td>
+    <td><b class="mv-tick">${esc(d.symbol)}</b><span class="mv-name">${esc(d.name||d.symbol)}</span>${d.board_code?`<a href="#" class="mv-onboard" data-co="${ea(d.board_code)}" title="Open this company's page">On the board ›</a>`:''}</td>
     <td><span class="mv-badge ${d.kind==='bulk'?'mv-high':'mv-med'}">${d.kind==='both'?'Bulk + Block':d.kind==='block'?'Block':'Bulk'}</span></td>
     <td>${esc(d.client||'—')}</td>
     <td><span class="${d.side==='BUY'?'up':d.side==='SELL'?'dn':''}">${esc(d.side||'—')}</span></td>
@@ -3149,7 +3149,7 @@ const anText=t=>String(t||'').replace(/&#(\d+);/g,(m,n)=>String.fromCodePoint(+n
 function anRowHtml(a){
   return `<tr>
     <td>${esc(mvDay(a.date))}</td>
-    <td><b class="mv-tick">${esc(a.symbol)}</b><span class="mv-name">${esc(a.name||a.symbol)}</span>${a.board_code?'<span class="mv-onboard">On the board</span>':''}</td>
+    <td><b class="mv-tick">${esc(a.symbol)}</b><span class="mv-name">${esc(a.name||a.symbol)}</span>${a.board_code?`<a href="#" class="mv-onboard" data-co="${ea(a.board_code)}" title="Open this company's page">On the board ›</a>`:''}</td>
     <td><span class="an-cat">${esc(a.kind)}</span>${anOrderSize(a)}${anFilingMove(a)}</td>
     <td class="an-summary">${a.url?`<a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(anText(a.summary||a.category))} ↗</a>`:esc(anText(a.summary||a.category))}</td>
   </tr>`;
@@ -3253,7 +3253,7 @@ function inRowHtml(t){
     ? `${(t.pre_pct*100).toFixed(2)}% → ${(t.post_pct*100).toFixed(2)}%` : '—';
   return `<tr>
     <td>${esc(mvDay(t.date))}</td>
-    <td><b class="mv-tick">${esc(t.symbol)}</b><span class="mv-name">${esc(t.name||t.symbol)}</span>${t.board_code?'<span class="mv-onboard">On the board</span>':''}</td>
+    <td><b class="mv-tick">${esc(t.symbol)}</b><span class="mv-name">${esc(t.name||t.symbol)}</span>${t.board_code?`<a href="#" class="mv-onboard" data-co="${ea(t.board_code)}" title="Open this company's page">On the board ›</a>`:''}</td>
     <td>${esc(t.person||'—')}</td>
     <td><span class="an-cat">${esc(t.category||'—')}</span></td>
     <td><span class="${cls}">${esc(t.transaction_type||'—')}</span></td>
@@ -6361,6 +6361,14 @@ function coListRender(){
 /* ---------- one company's page ---------- */
 const CO_TABS=[['overview','Overview'],['concall','Concall Summary'],['filings','Transcripts & Filings'],['financials','Financials'],
                ['ownership','Ownership'],['peers','Peers'],['documents','Documents']];
+/* "On the board" beside a name -- in Movers, Deals, Announcements, Insider Trading and the mover pop-up --
+   opens that company's page. Caught on the way down so the row's own click (a pop-up, a sort) does not also fire. */
+document.addEventListener('click', e=>{
+  const a=e.target.closest && e.target.closest('a.mv-onboard[data-co]'); if(!a) return;
+  e.preventDefault(); e.stopPropagation();
+  try{ closeModal(); }catch(x){}
+  openCompanyPage(a.dataset.co);
+}, true);
 function openCompanyPage(code, tab){
   CO.code=code; CO.tab=tab||'overview'; CO.call=null;
   if(VIEW!=='company') setView('company',{nav:'companies-link'}); else { coPageRender(); syncURL(); }
@@ -6407,7 +6415,7 @@ function coPageRender(){
   el.querySelectorAll('[data-co]').forEach(tr=>tr.onclick=()=>openCompanyPage(tr.dataset.co));
   document.getElementById('cp-watch').onclick=()=>{ togglePin(d.code); coPageRender(); };
   document.getElementById('cp-share').onclick=async e=>{ syncURL(); try{ await navigator.clipboard.writeText(location.href); flash(e.currentTarget,'✓'); }catch(x){} };
-  el.querySelectorAll('[data-cp-scorecard]').forEach(b=>b.onclick=()=>openDrawer(d));
+  el.querySelectorAll('[data-cp-scorecard]').forEach(b=>b.onclick=e=>{ e.preventDefault(); openDrawer(d); });
   el.querySelectorAll('[data-cp-chart]').forEach(b=>b.onclick=()=>openChart(d.code));
   el.querySelectorAll('[data-cp-call]').forEach(s=>s.onchange=()=>{ CO.call=s.value; coPageRender(); });
   el.querySelectorAll('[data-cp-range]').forEach(b=>b.onclick=()=>{ CO.range=b.dataset.cpRange; coPageRender(); });
@@ -6460,6 +6468,32 @@ function coTopicsHtml(top){
 }
 function coLatestCall(d){ const t=TR.cache[d.code]; return t && t.calls && t.calls.length ? t.calls[0] : null; }
 
+/* The board's own read of the company -- why it is here and what could break it -- ahead of the numbers.
+   Each note is cut to a few lines; the scorecard has all of it. */
+function coClip(t, n){ t=String(t||'').trim(); if(t.length<=n) return esc(t); const c=t.slice(0,n), i=Math.max(c.lastIndexOf('. '), c.lastIndexOf('; ')); return esc(i>n*0.55?c.slice(0,i+1):c.replace(/\s+\S*$/,'')+'…'); }
+function coResearch(d){
+  const full='<button type="button" class="cp-more" data-cp-scorecard>Full scorecard →</button>';
+  if(coUnreviewed(d)){
+    return `<div class="cp-card cp-research cp-unrev"><div class="cp-card-h"><h3>Our research <span class="cp-pill">Not reviewed yet</span></h3>${full}</div>
+      <p class="cp-sub">${d.screen==='auto'?`Added by the daily screen${d.added_on?' on '+esc(d.added_on):''}`:'Waiting in the candidates queue'}: it passes the board's number gates and states a moat in its own words. Nobody has checked that claim, so read it as a lead.</p>
+      ${d.moat_note?`<div class="cp-notes"><div><p class="cp-lab">The moat, as the company states it</p><p>${coClip(d.moat_note,420)}</p></div></div>`:''}</div>`;
+  }
+  const warns=(d.warnings||[]).filter(Boolean), score=d.final_score;
+  const notes=[
+    [d.screen==='v4-moat'||d.screen==='v4-triage'?'The exclusivity claim':'The moat', d.moat_note, ''],
+    ['Pricing power', d.pricing_power_note, ''],
+    ['Why the market ignores it', d.why_obscure, ''],
+    ['The biggest risk', d.risk_note, 'cp-risk'],
+  ].filter(n=>n[1]);
+  if(!notes.length && score==null) return '';
+  return `<div class="cp-card cp-research"><div class="cp-card-h"><h3>Our research
+        ${score!=null?`<span class="cp-pill cp-scorepill" title="The board's score after confidence and risk adjustments">${fmt(score,0)} / 100</span>`:''}
+        ${d.rank?`<span class="cp-pill">Rank ${esc(d.rank)}</span>`:''}
+        ${d.claim_grade?`<span class="cg ${CG[d.claim_grade]||'cg-none'}" title="How well the moat claim held up when checked">claim: ${esc(d.claim_grade)}</span>`:''}</h3>${full}</div>
+    ${notes.length?`<div class="cp-notes">${notes.map(([l,t,c])=>`<div class="${c}"><p class="cp-lab">${esc(l)}</p><p>${coClip(t,420)}</p></div>`).join('')}</div>`:''}
+    ${warns.length?`<ul class="cp-flags">${warns.slice(0,3).map(w=>`<li>${esc(w)}</li>`).join('')}${warns.length>3?`<li class="nd">+${warns.length-3} more in the scorecard</li>`:''}</ul>`:''}</div>`;
+}
+
 function coOverview(d,m){
   const r=coRes(d.code), q=r&&r.quarters, pr=coProf(d.code), act=coAct(d);
   const tiles=[
@@ -6493,7 +6527,7 @@ function coOverview(d,m){
   const next = rc && rcDays(rc.date)>=-1 ? `<div class="cp-card cp-next"><span class="cp-lab">Next results</span><b>${esc(rcDayLong(rc.date))}</b> <span class="cp-sub">${esc(rc.result)} · ${rc.status==='confirmed'?'confirmed board meeting':rc.status==='expected'?'expected (last year\'s date)':'SEBI deadline'} · ${esc(rcIn(rc.date))}</span></div>` : '';
   const anns=act.announcements.slice(0,6);
   return `<div class="cp-metrics">${tiles.map(t=>coTile(...t)).join('')}</div>
-    <div class="cp-grid"><div class="cp-main">${latest}${coPriceChart(d)}
+    <div class="cp-grid"><div class="cp-main">${coResearch(d)}${latest}${coPriceChart(d)}
       ${pr && (pr.pros.length||pr.cons.length) ? `<div class="cp-card"><div class="cp-card-h"><h3>Strengths &amp; concerns</h3><span class="cp-sub">screener.in's automatic checks</span></div><div class="cp-pc">
         <div><p class="cp-lab ov-up">Strengths</p><ul>${pr.pros.map(x=>`<li>${esc(x)}</li>`).join('')||'<li class="nd">None flagged</li>'}</ul></div>
         <div><p class="cp-lab ov-dn">Concerns</p><ul>${pr.cons.map(x=>`<li>${esc(x)}</li>`).join('')||'<li class="nd">None flagged</li>'}</ul></div></div></div>`:''}</div>
