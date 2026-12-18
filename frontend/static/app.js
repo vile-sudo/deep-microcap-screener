@@ -583,6 +583,7 @@ function renderResultsFrame(){
   const otherTab = VIEW==='filters' && FL.tab!=='filters';
   const head=document.getElementById('results-head'), cnt=document.getElementById('count');
   const ovg=document.getElementById('ov-grid'); if(ovg) ovg.hidden = VIEW!=='overview' || show;
+  const ovt=document.getElementById('ov-today'); if(ovt){ ovt.hidden = VIEW!=='overview' || show; if(!ovt.hidden) renderToday(); }   /* re-drawn so a watchlist change shows at once */
   document.getElementById('research').hidden=!show || asmeList || otherTab;
   cnt.hidden = !(show || HINT[VIEW]) || asmeList || otherTab;
   cnt.classList.toggle('view-hint', !show);
@@ -5875,13 +5876,62 @@ function ovBoardMoves(){
   const moves=(OV.movers && OV.movers.snapshot && OV.movers.snapshot.moves)||[];
   return moves.filter(x=>x.board_code);
 }
+/* ---------- Today: what changed, by company ----------
+   The panels below are one list per source, so a company with a filing, a deal and a price move sits in
+   three of them. This is the same information folded together by company and ranked on the server
+   (/api/today, app/today.py): several kinds of event on one name, heavier events and the latest day come
+   first. Watchlist names are lifted to the top here, since only the browser knows the watchlist. */
+var TD={data:null, days:3, all:false, mine:false, researched:true, seq:0};   /* var: render() can run before this line on page load */
+const TD_KIND={results:'Results due', filing:'Filing', insider:'Insider', deal:'Deal', move:'Price', signal:'Chart'};
+async function tdLoad(){
+  const seq=++TD.seq, j=await fetchJSON('/api/today?days='+TD.days).catch(()=>null);
+  if(seq!==TD.seq) return;
+  TD.data=j||{companies:[],count:0}; renderToday();
+}
+function renderToday(){
+  const box=document.getElementById('ov-today'); if(!box || !TD) return;
+  const by=ovByCode(), j=TD.data;
+  const pick=`<select class="gal-select" id="td-days" aria-label="Period">${[[1,'Latest day'],[3,'Last 3 days'],[7,'Last 7 days']].map(([v,l])=>`<option value="${v}"${TD.days===v?' selected':''}>${l}</option>`).join('')}</select>`;
+  const head=(sub,tools)=>`<div class="td-head"><div><h3>What changed on the board</h3><p class="cp-sub">${sub}</p></div><div class="td-tools">${tools}</div></div>`;
+  if(!j){ box.innerHTML=head('Loading…',''); return; }
+  let rows=(j.companies||[]).filter(c=>by[c.code]);
+  /* like the Companies page: names nobody has researched yet stay one click away (watchlist names always show) */
+  const unrev=rows.filter(c=>coUnreviewed(by[c.code]) && !WATCH.has(c.code)).length;
+  if(TD.researched) rows=rows.filter(c=>!coUnreviewed(by[c.code]) || WATCH.has(c.code));
+  const mineN=rows.filter(c=>WATCH.has(c.code)).length;
+  if(TD.mine && !mineN) TD.mine=false;
+  if(TD.mine) rows=rows.filter(c=>WATCH.has(c.code));
+  rows=rows.slice().sort((a,b)=>(WATCH.has(b.code)?1:0)-(WATCH.has(a.code)?1:0) || b.rank-a.rank);
+  const shown=TD.all?rows:rows.slice(0,10);
+  const ev=e=>`<li class="td-ev td-${esc(e.type)}"><span class="td-kind">${esc(TD_KIND[e.type]||e.type)}</span>
+      <span class="td-what"><b class="${e.tone==='up'?'ov-up':e.tone==='down'?'ov-dn':''}">${esc(e.title)}</b>${e.detail?` <span>${esc(ovClip(e.detail,150))}</span>`:''}${e.url?` <a href="${ea(e.url)}" target="_blank" rel="noopener" title="Open the filing">↗</a>`:''}</span>
+      <span class="td-date">${esc(ovDay(e.date))}</span></li>`;
+  const row=c=>{ const d=by[c.code];
+    return `<li class="td-row"><div class="td-co"><a href="#" data-co="${ea(c.code)}" class="td-name">${WATCH.has(c.code)?'<span class="td-star" title="On your watchlist">★</span>':''}${esc(d.name)}</a>
+        <small>${esc(shortT(base(d)))}${nz(d.final_score)!==null?` · score ${fmt(d.final_score,0)}`:''}${coUnreviewed(d)?' · not reviewed':''}</small></div>
+      <ul class="td-evs">${c.events.map(ev).join('')}${c.more?`<li class="td-ev td-moreev"><span class="td-kind"></span><span class="td-what nd">+${c.more} more on its company page</span><span></span></li>`:''}</ul></li>`; };
+  const span=j.as_of ? (j.from===j.as_of ? ovDay(j.as_of) : `${ovDay(j.from)} – ${ovDay(j.as_of)}`) : '';
+  box.innerHTML=head(j.as_of ? `${fmtI(rows.length)} ${TD.mine?'watchlist ':''}compan${rows.length===1?'y':'ies'} with a material filing, a deal, insider dealing, a 4%+ move, a chart signal or results due · ${esc(span)}` : 'Nothing on file yet.',
+      `${mineN?`<button type="button" class="btn${TD.mine?' on':''}" id="td-mine" aria-pressed="${TD.mine}">Watchlist only (${mineN})</button>`:''}
+       ${unrev?`<button type="button" class="btn${TD.researched?' on':''}" id="td-res" aria-pressed="${TD.researched}" title="Leave out auto-added names nobody has researched yet">Researched only${TD.researched?` · ${unrev} hidden`:''}</button>`:''}${pick}`)
+    + (shown.length ? `<ul class="td-list">${shown.map(row).join('')}</ul>` : `<p class="ov-empty">${j.as_of?'Nothing on these companies in this period.':'The feeds have not been built yet.'}</p>`)
+    + (rows.length>10 ? `<div class="td-foot"><button type="button" class="btn" id="td-all">${TD.all?'Show the top 10':`Show all ${fmtI(rows.length)}`}</button></div>` : '');
+  box.querySelectorAll('[data-co]').forEach(a=>a.onclick=e=>{ e.preventDefault(); openCompanyPage(a.dataset.co); });
+  const days=document.getElementById('td-days'); if(days) days.onchange=()=>{ TD.days=+days.value; TD.all=false; tdLoad(); };
+  const all=document.getElementById('td-all'); if(all) all.onclick=()=>{ TD.all=!TD.all; renderToday(); };
+  const mine=document.getElementById('td-mine'); if(mine) mine.onclick=()=>{ TD.mine=!TD.mine; TD.all=false; renderToday(); };
+  const res=document.getElementById('td-res'); if(res) res.onclick=()=>{ TD.researched=!TD.researched; TD.all=false; renderToday(); };
+}
+
 async function ovLoad(){
+  tdLoad();
   await Promise.all(Object.keys(OV_URL).map(k=>fetchJSON(OV_URL[k]).then(j=>{ OV[k]=j; }).catch(()=>{})));
   if(!NEWS.data){ const j=await newsFetch().catch(()=>null); if(j && j.items) NEWS.data=j; }
   renderTiles(); renderOverviewPanels();
 }
 function renderOverviewPanels(){
   const box=document.getElementById('ov-grid'); if(!box) return;
+  renderToday();
   const by=ovByCode();
   const card=(title,go,goLabel,inner)=>`<div class="ov-card"><h3><span>${title}</span>${go?`<button type="button" data-ov-go="${go}">${goLabel} →</button>`:''}</h3>${inner}</div>`;
   const list=(rows,empty)=>rows.length?`<ul class="ov-list">${rows.join('')}</ul>`:`<p class="ov-empty">${empty}</p>`;

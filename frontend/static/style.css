@@ -2887,3 +2887,28 @@ tbody tr:hover,tbody tr:nth-child(even):hover{background:#f6f7f9}
 a.mv-onboard{text-decoration:none;cursor:pointer}
 a.mv-onboard:hover{background:rgba(10,115,168,.22)}
 @media (max-width:760px){ .cp-notes{grid-template-columns:1fr} }
+
+/* ---- Overview: "What changed on the board" (one row per company, ranked) ---- */
+.ov-today{border:1px solid var(--ring);border-radius:var(--r-card,8px);background:var(--surface);padding:16px 18px;margin:6px 0 14px}
+.ov-today[hidden]{display:none}
+.td-head{display:flex;justify-content:space-between;align-items:flex-start;gap:14px;flex-wrap:wrap;margin-bottom:6px}
+.td-head h3{margin:0 0 3px;font-size:16px}
+.td-head .cp-sub{margin:0}
+.td-tools{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.td-list,.td-evs{list-style:none;margin:0;padding:0}
+.td-row{display:grid;grid-template-columns:minmax(180px,250px) 1fr;gap:6px 22px;padding:11px 0;border-top:1px solid var(--grid)}
+.td-name{font-weight:600;font-size:14px;color:var(--ink);text-decoration:none}
+.td-name:hover{color:var(--ocean,#0a73a8);text-decoration:underline}
+.td-co small{display:block;margin-top:2px;color:var(--muted);font-size:12px}
+.td-star{color:#d99a00;margin-right:4px}
+.td-ev{display:grid;grid-template-columns:86px 1fr auto;gap:10px;align-items:baseline;padding:2px 0;font-size:13px;line-height:1.45}
+.td-kind{font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
+.td-what span{color:var(--ink2)}
+.td-what a{text-decoration:none;color:var(--ocean,#0a73a8)}
+.td-date{color:var(--muted);font-size:12px;white-space:nowrap}
+.td-foot{padding-top:10px;border-top:1px solid var(--grid)}
+@media (max-width:760px){
+  .td-row{grid-template-columns:1fr}
+  .td-ev{grid-template-columns:64px 1fr}
+  .td-date{display:none}
+}

@@ -1,0 +1,133 @@
+"""
+The Today feed (app/today.py): what changed on board companies, one ranked row per company.
+The ranking rules are tested on small made-up feeds; the route is tested on the real data files.
+"""
+import json
+from datetime import date, timedelta
+
+import pytest
+
+
+@pytest.fixture()
+def feeds(tmp_path, monkeypatch, no_network):
+    from app import today as T
+
+    day, prev = "2026-12-17", "2026-12-16"
+    soon = (date.today() + timedelta(days=1)).isoformat()
+
+    def deal(d, sym, client, side, qty, cr):
+        return {"date": d, "symbol": sym, "name": sym + " LTD", "board_code": sym, "kind": "bulk", "client": client,
+                "side": side, "quantity": qty, "price": 100.0, "value_cr": cr}
+
+    def filing(d, sym, kind, weight, summary):
+        return {"date": d, "symbol": sym, "name": sym + " LTD", "board_code": sym, "category": kind, "kind": kind,
+                "weight": weight, "summary": summary, "url": "https://example.com/f.pdf"}
+
+    def trade(d, sym, side, mode, category, cr):
+        return {"date": d, "symbol": sym, "name": sym + " LTD", "board_code": sym, "person": "A PROMOTER",
+                "category": category, "side": side, "mode": mode, "value_cr": cr}
+
+    def move(sym, pct, headline=None, confidence="none"):
+        return {"symbol": sym, "name": sym + " LTD", "board_code": sym, "pct_change": pct, "corporate_action": None,
+                "why": {"headline": headline or "No disclosed reason", "confidence": confidence, "evidence": []}}
+
+    files = {
+        "companies": [{"code": c, "name": c + " Ltd"} for c in ("AAA", "BBB", "CCC", "DDD", "EEE", "FFF", "GGG")],
+        "deals": {"deals": [
+            deal(day, "AAA", "PATIENT FUND", "BUY", 500_000, 40.0),
+            deal(day, "BBB", "FAST TRADING LLP", "BUY", 100_000, 9.0),      # a same-day round trip: ignored
+            deal(day, "BBB", "FAST TRADING LLP", "SELL", 100_000, 9.0),
+            deal(day, "ZZZ", "SOMEONE", "BUY", 1, 500.0) | {"board_code": None},   # not a board company
+        ]},
+        "ann": {"announcements": [
+            filing(day, "AAA", "order win", 4, "AAA Limited has informed the Exchange regarding receipt of a large order"),
+            filing(day, "AAA", "order win", 4, "AAA Limited has informed the Exchange regarding receipt of a large order"),
+            filing(day, "CCC", "investor meeting", 1, "Analyst meet"),       # low weight: ignored
+            filing(prev, "DDD", "results", 5, "Financial results for the quarter"),
+        ]},
+        "insider": {"trades": [
+            trade(day, "EEE", "BUY", "Market Purchase", "Promoter", 3.2),
+            trade(day, "FFF", "BUY", "Gift", "Promoter", 50.0),               # a gift, not a market trade: ignored
+        ]},
+        "rescal": {"items": [{"code": "GGG", "name": "GGG Ltd", "date": soon, "status": "confirmed", "result": "Q3 results"}]},
+        "setups": {"as_of": day, "feed": [{"code": "AAA", "kind": "breakout", "chg_pct": 6.0, "text": "broke out of its base."}]},
+    }
+    for key, content in files.items():
+        path = tmp_path / f"{key}.json"
+        path.write_text(json.dumps(content), encoding="utf-8")
+        monkeypatch.setitem(T.FILES, key, path)
+    movers = tmp_path / "movers"
+    movers.mkdir()
+    (movers / f"{day}.json").write_text(json.dumps({"trade_date": day, "moves": [
+        move("AAA", 7.5, "Order win disclosed to the exchange", "high"),
+        move("CCC", 45.0),                                                    # huge, unexplained: a data artefact
+    ]}), encoding="utf-8")
+    monkeypatch.setattr(T, "MOVERS_DIR", movers)
+    monkeypatch.setattr(T, "board_map", lambda: {})
+    return T
+
+
+def by_code(result):
+    return {c["code"]: c for c in result["companies"]}
+
+
+def test_events_fold_into_one_row_per_company(feeds):
+    res = feeds.build(3)
+    rows = by_code(res)
+    assert res["as_of"] == "2026-12-17" and res["from"] == "2026-12-15"
+    assert rows["AAA"]["kinds"] == ["filing", "deal", "move", "signal"]
+    assert len([e for e in rows["AAA"]["events"] if e["type"] == "filing"]) == 1     # the duplicate filing is merged
+    assert rows["AAA"]["events"][0]["detail"] == "Receipt of a large order"          # boilerplate trimmed
+
+
+def test_the_company_with_most_going_on_comes_first(feeds):
+    res = feeds.build(3)
+    assert res["companies"][0]["code"] == "AAA"
+    ranks = [c["rank"] for c in res["companies"]]
+    assert ranks == sorted(ranks, reverse=True)
+
+
+def test_noise_is_left_out(feeds):
+    rows = by_code(feeds.build(3))
+    assert "BBB" not in rows          # only a round-trip deal
+    assert "CCC" not in rows          # a routine filing and an unexplained 45% "move"
+    assert "FFF" not in rows          # a gift between insiders
+    assert "ZZZ" not in rows          # not on the board
+
+
+def test_insiders_and_results(feeds):
+    rows = by_code(feeds.build(3))
+    assert rows["EEE"]["events"][0]["title"].startswith("Promoter bought") and rows["EEE"]["events"][0]["tone"] == "up"
+    assert rows["GGG"]["kinds"] == ["results"]
+
+
+def test_the_window(feeds):
+    one = by_code(feeds.build(1))
+    assert "DDD" not in one and "AAA" in one         # yesterday's results filing is outside a one-day window
+    assert "DDD" in by_code(feeds.build(3))
+
+
+def test_older_events_count_for_less(feeds):
+    rows = by_code(feeds.build(3))
+    assert rows["DDD"]["events"][0]["weight"] == pytest.approx(5 * 0.7)
+
+
+def test_no_feeds_at_all(tmp_path, monkeypatch, no_network):
+    from app import today as T
+    for key in T.FILES:
+        monkeypatch.setitem(T.FILES, key, tmp_path / "missing.json")
+    monkeypatch.setattr(T, "MOVERS_DIR", tmp_path / "none")
+    assert T.build(3) == {"as_of": None, "from": None, "days": 3, "count": 0, "companies": []}
+
+
+def test_route_on_the_real_data(client):
+    r = client.get("/api/today")
+    assert r.status_code == 200
+    doc = r.json()
+    assert doc["days"] == 3 and doc["count"] == len(doc["companies"]) > 0
+    codes = {c["code"] for c in client.get("/api/companies").json()}
+    for c in doc["companies"]:
+        assert c["events"] and {"type", "date", "title", "detail", "tone", "url", "weight"} <= set(c["events"][0])
+    assert sum(1 for c in doc["companies"] if c["code"] in codes) > 0.9 * doc["count"]
+    assert client.get("/api/today", params={"days": 0}).status_code == 422
+    assert client.get("/api/today", params={"days": 99}).status_code == 422

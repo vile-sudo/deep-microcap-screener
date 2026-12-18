@@ -165,3 +165,21 @@ def test_company_page_leads_with_the_research(site, browser):
     assert f"c={code}" in page.evaluate("location.hash")
     assert not errors, errors
     page.close()
+
+
+def test_overview_shows_what_changed(site, browser):
+    """The Overview opens with the Today feed: one row per company, each opening its company page."""
+    page, errors = _open(browser, site + "/")
+    page.wait_for_selector("#ds-splash", state="detached", timeout=60000)
+    page.wait_for_selector(".td-row", timeout=30000)
+    assert 1 <= page.locator(".td-row").count() <= 10
+    assert page.locator(".td-row .td-ev").count() >= page.locator(".td-row").count()
+    code = page.locator(".td-name").first.get_attribute("data-co")
+    page.select_option("#td-days", "7")
+    page.wait_for_timeout(1500)
+    assert page.locator(".td-row").count() >= 1
+    page.locator(f'.td-name[data-co="{code}"], .td-name').first.click()
+    page.wait_for_selector(".cp-head h2", timeout=20000)
+    assert page.locator("body").get_attribute("data-view") == "company"
+    assert not errors, errors
+    page.close()
