@@ -11309,7 +11309,7 @@
      ]
     }
    },
-   "profiled_on": "2026-12-17"
+   "profiled_on": "2026-12-18"
   }
  },
  {
@@ -29614,6 +29614,513 @@
     }
    },
    "profiled_on": "2026-12-17"
+  }
+ },
+ {
+  "sym": "545069",
+  "name": "Oravel Stays Ltd",
+  "board": "BSE",
+  "isin": "INE561T01021",
+  "listed": null,
+  "hint": null,
+  "why": "sector unknown, SME platform",
+  "plausible": false,
+  "verdict": null,
+  "seen_on": "2026-12-18",
+  "source": "new-listing",
+  "moat_signal": true,
+  "moat_evidence": [
+   "monopoly claim: \"• According to 1Lattice, we rank first in India by number of hotel storefronts, with 16,269 hotel storefronts as of June 30, 2026, and are among the leading players by number of storefronts across Southeast Asia, the United States and Europe.\" (prospectus, company-stated)",
+   "monopoly claim: \"As of June 30, 2026, we rank first in India by number of hotel storefronts with 16,269 hotel storefronts and are among the leading players by number of storefronts across Southeast Asia with approximately 4,100 hotel storefronts,\" (prospectus, company-stated)",
+   "monopoly claim: \"Notes: (1) As of June 30, 2026, we rank first in India by number of hotel storefronts with 16,269 hotel storefronts and are among the leading players by number of storefronts across Southeast Asia with approximately 4,100 hotel storefronts,\" (prospectus, company-stated)"
+  ],
+  "profile": {
+   "symbol": "545069",
+   "company": "Oravel Stays Limited",
+   "isin": "INE561T01021",
+   "board": "BSE",
+   "source": {
+    "document": "final prospectus",
+    "url": "https://nsearchives.nseindia.in/corporate/FP_INE561T01021_16DEC2026.pdf",
+    "filed": "16-Dec-2026",
+    "pdf_bytes": 11754564,
+    "extracted_chars": 4058760
+   },
+   "grade": "company-stated",
+   "verified_against": null,
+   "claims": {
+    "monopoly_claim": {
+     "count": 3,
+     "dropped_as_industry_commentary": 0,
+     "terms": [
+      "first in India"
+     ],
+     "evidence": [
+      {
+       "match": "first in India",
+       "sentence": "• According to 1Lattice, we rank first in India by number of hotel storefronts, with 16,269 hotel storefronts as of June 30, 2026, and are among the leading players by number of storefronts across Southeast Asia, the United States and Europe."
+      },
+      {
+       "match": "first in India",
+       "sentence": "As of June 30, 2026, we rank first in India by number of hotel storefronts with 16,269 hotel storefronts and are among the leading players by number of storefronts across Southeast Asia with approximately 4,100 hotel storefronts,"
+      },
+      {
+       "match": "first in India",
+       "sentence": "Notes: (1) As of June 30, 2026, we rank first in India by number of hotel storefronts with 16,269 hotel storefronts and are among the leading players by number of storefronts across Southeast Asia with approximately 4,100 hotel storefronts,"
+      }
+     ]
+    },
+    "ip": {
+     "count": 41,
+     "dropped_as_industry_commentary": 56,
+     "terms": [
+      "trademark",
+      "trademarks",
+      "patents",
+      "Trademark",
+      "proprietary technology",
+      "patent"
+     ],
+     "evidence": [
+      {
+       "match": "trademark",
+       "sentence": "As on the date of this Prospectus, our Company has certain pending trademark applications, including for ‘PRISM’."
+      },
+      {
+       "match": "trademarks",
+       "sentence": "We hold intellectual property across multiple jurisdictions, including registered and unregistered trademarks, copyrights, patents, and domain names."
+      },
+      {
+       "match": "trademarks",
+       "sentence": "Certain trademarks associated with acquired businesses (including “checkmyguest”, “STUDIO 6”, “Motel 6”, “BELVILLA”, “MadeComfy”, “Traum Ferienwohnungen” and “DanCenter”) are owned by our Subsidiaries (K&J Consulting, G6 Hospitality IP LLC, Belvilla AG, Key Flickers Pty Ltd, Traum Ferienwohnungen GmbH and DanCenter A/S)."
+      }
+     ]
+    }
+   },
+   "risk_factors": {
+    "promoter_litigation": {
+     "count": 30,
+     "dropped_as_industry_commentary": 0,
+     "terms": [
+      "Criminal proceedings",
+      "Criminal Proceedings",
+      "criminal proceedings",
+      "criminal complaint",
+      "proceedings involving our Promoters"
+     ],
+     "evidence": [
+      {
+       "match": "Criminal proceedings",
+       "sentence": "For more details, please see “Outstanding Litigation And Material Developments – Litigation involving our Subsidiaries – Criminal proceedings against our Subsidiaries – OYO Hotels and Homes Private Limited (OHHPL)” on page 1077."
+      },
+      {
+       "match": "Criminal proceedings",
+       "sentence": "For further details in relation to the matter, see “Outstanding Litigation and Material Developments - Litigation involving our Subsidiaries - Criminal proceedings against our Subsidiaries - OYO Hotels and Homes Private Limited” and “Outstanding Litigation and Material Developments Litigation involving our Company - Criminal proceedings against our Company” on page 1077 and 1071, respectively."
+      },
+      {
+       "match": "Criminal Proceedings",
+       "sentence": "beginning on page 1070, in terms of the SEBI ICDR Regulations as of the date of this Prospectus is set out below: Name of the entity Material civil litigations Criminal Proceedings Company By our Nil Company Against our 1 Company Subsidiaries By our 4 Subsidiaries Against our 17 Subsidiaries Directors By our Nil Directors Against our Nil Directors Promoters By our Nil Promoters Against our Nil Promoters Key Managerial Personnels (KMPs) By our N."
+      }
+     ]
+    },
+    "related_party": {
+     "count": 46,
+     "dropped_as_industry_commentary": 0,
+     "terms": [
+      "RELATED PARTY TRANSACTIONS",
+      "related party transactions",
+      "Related Party Transactions",
+      "Related party transactions",
+      "Related Party Transaction"
+     ],
+     "evidence": [
+      {
+       "match": "RELATED PARTY TRANSACTIONS",
+       "sentence": "138 SUMMARY OF RELATED PARTY TRANSACTIONS ."
+      },
+      {
+       "match": "related party transactions",
+       "sentence": "We have entered into, and will continue to enter into, related party transactions which may potentially involve conflicts of interest."
+      },
+      {
+       "match": "related party transactions",
+       "sentence": "For details regarding our related party transactions for the three months ended June 30, 2026 and June 30, 2025, and Fiscals 2026, 2025 and 2024 (post intercompany eliminations)."
+      }
+     ]
+    }
+   },
+   "objects_of_the_issue": {
+    "offer_for_sale": {
+     "count": 1,
+     "dropped_as_industry_commentary": 0,
+     "terms": [
+      "Offer for Sale"
+     ],
+     "evidence": [
+      {
+       "match": "Offer for Sale",
+       "sentence": "Company Telephone: Parekh Hospital, Satelite, Secretary and +91 70110 99322 Ahmedabad 380 015 Compliance Gujarat, India Officer OUR PROMOTERS: RITESH AGARWAL, RA HOSPITALITY HOLDINGS (CAYMAN) AND SVF INDIA HOLDINGS (CAYMAN) LIMITED DETAILS OF THE ISSUE Type Size of Fresh Offer for Sale size Total Issue Eligibility and share reservation among Eligible Issue size Employees, QIBs, NIBs and RIBs Fresh 2,576,987,179* Not Applicable 2,576,987,179* The Issue was made pursuan"
+      }
+     ]
+    },
+    "fresh_issue": {
+     "count": 12,
+     "dropped_as_industry_commentary": 0,
+     "terms": [
+      "FRESH ISSUE",
+      "Fresh Issue",
+      "fresh issue"
+     ],
+     "evidence": [
+      {
+       "match": "FRESH ISSUE",
+       "sentence": "” OR THE “COMPANY” OR THE “ISSUER”) FOR CASH AT A PRICE OF ₹13^ PER EQUITY SHARE (INCLUDING A PREMIUM OF ₹12^ PER EQUITY SHARE) (THE “ISSUE PRICE”) BY WAY OF A FRESH ISSUE AGGREGATING TO ₹ 33,500."
+      },
+      {
+       "match": "Fresh Issue",
+       "sentence": "The slip or document issued by the relevant Designated Intermediary to a Bidder as proof of registration of the Bid cum Application Form Unless the context otherwise requires, allotment of the Equity Shares pursuant to the Fresh Issue A note or advice or intimation of Allotment sent to each successful Bidder who has been or is to be Allotted the Equity Shares after the Basis of Allotment has been approved by the Designa"
+      },
+      {
+       "match": "Fresh Issue",
+       "sentence": "^ Escrow Account(s) Escrow Collection Bank(s) First Bidder or Sole Bidder Floor Price Fresh Issue Account(s) opened with the Escrow Collection Bank(s) and in whose favor the Anchor Investors transferred money through direct credit or NACH or NEFT or RTGS in respect of the Bid Amount wh"
+      }
+     ]
+    },
+    "capital_expenditure": {
+     "count": 36,
+     "dropped_as_industry_commentary": 0,
+     "terms": [
+      "capital expenditure",
+      "expansion of our",
+      "Capital expenditure"
+     ],
+     "evidence": [
+      {
+       "match": "capital expenditure",
+       "sentence": "Further, changes in the policies of the state or local governments of these regions, or the Government of India, could require us to incur significant capital expenditure and change our business strategy."
+      },
+      {
+       "match": "expansion of our",
+       "sentence": "The loss of qualified employees, or an inability to attract, retain, and motivate employees required for the planned expansion of our business could materially and adversely affect our business, results of operations and financial condition and impair our ability to grow."
+      },
+      {
+       "match": "capital expenditure",
+       "sentence": "tracting of commercial operations without consent of the lessor, we will be unable to utilize such properties and we may be unable to benefit from the existing capital expenditure and investments made by us in such properties."
+      }
+     ]
+    },
+    "working_capital": {
+     "count": 4,
+     "dropped_as_industry_commentary": 0,
+     "terms": [
+      "working capital requirements",
+      "working capital requirement"
+     ],
+     "evidence": [
+      {
+       "match": "working capital requirements",
+       "sentence": "Our ability to pay dividends in the future will depend upon our future results of operations, financial condition, cash flows, sufficient profitability, working capital requirements and capital expenditure requirements and other factors considered relevant by our Directors and Shareholders."
+      },
+      {
+       "match": "working capital requirements",
+       "sentence": "es, employee and other personnel expenses, strengthening marketing capabilities and brand building exercises, interest payments and other debt servicing costs, working capital requirements incurred in the ordinary course of business including salaries and wages, general and administrative expenses such as rent and insurance related expenses and ongoing general corporate contingencies such as payment of taxes and duties."
+      },
+      {
+       "match": "working capital requirement",
+       "sentence": "Further, our shareholders should not expect dividend in certain circumstances including growth opportunities which require our Company to allocate a significant amount of capital, in the event of a higher working capital requirement for business operations or otherwise, inadequacy of cash flow available for distribution, inadequacy or absence of profits, utilization of surplus cash for buyback of secur"
+      }
+     ]
+    },
+    "general_corporate": {
+     "count": 18,
+     "dropped_as_industry_commentary": 0,
+     "terms": [
+      "general corporate purposes",
+      "General corporate purposes",
+      "General Corporate Purposes"
+     ],
+     "evidence": [
+      {
+       "match": "general corporate purposes",
+       "sentence": "ss, thereby reducing funds available for working capital, capital expenditures, acquisitions, product development, execution of our business strategy and other general corporate purposes, increase our cost of borrowing, expose us to the risk of increased interest rates as our borrowings are, and may in the future be, at variable interest rates, limit our abi"
+      },
+      {
+       "match": "general corporate purposes",
+       "sentence": "l funds for working capital, capital expenditures, acquisitions, refinancing existing and future debt obligations, execution of our business strategy and other general corporate purposes, limit our flexibility in planning for, or reacting to, changes in our business and industry, restrict us from exploiting business opportunities and place us at a competitive disadvantage relative to peers with lower indebtedness."
+      },
+      {
+       "match": "general corporate purposes",
+       "sentence": "BRE/Everbright M6 Borrower, LLC’s balance sheet, working capital and general corporate purposes."
+      }
+     ]
+    }
+   },
+   "profiled_on": "2026-12-18"
+  }
+ },
+ {
+  "sym": "545070",
+  "name": "Atomberg Technologies Ltd",
+  "board": "BSE",
+  "isin": "INE0PF101013",
+  "listed": null,
+  "hint": "it & software services",
+  "why": "sector ruled out",
+  "plausible": false,
+  "verdict": null,
+  "seen_on": "2026-12-18",
+  "source": "new-listing",
+  "moat_signal": true,
+  "moat_evidence": [
+   "monopoly claim: \"As a result, we are among the few scaled consumer appliance companies in India that has developed in-house capabilities across critical manufacturing processes, including BLDC motor manufacturing, PCB assembly, in-house firmware development and paint-shop (Source: Redseer Report, page 47).\" (prospectus, company-stated)"
+  ],
+  "profile": {
+   "symbol": "545070",
+   "company": "Atomberg Technologies Limited",
+   "isin": "INE0PF101013",
+   "board": "BSE",
+   "source": {
+    "document": "final prospectus",
+    "url": "https://nsearchives.nseindia.in/corporate/FP_INE0PF101013_16DEC2026.pdf",
+    "filed": "16-Dec-2026",
+    "pdf_bytes": 10394958,
+    "extracted_chars": 2387794
+   },
+   "grade": "company-stated",
+   "verified_against": null,
+   "claims": {
+    "accreditation": {
+     "count": 6,
+     "dropped_as_industry_commentary": 15,
+     "terms": [
+      "BIS",
+      "ISO 45001",
+      "ISO 14001"
+     ],
+     "evidence": [
+      {
+       "match": "BIS",
+       "sentence": "Our products are subject to a range of statutory and regulatory requirements in India, including energy efficiency standards prescribed by the Bureau of Energy Efficiency (“BEE”), product safety and quality certifications issued by the Bureau of Indian Standards (“BIS”), and environmental regulations such as e-waste management and extended producer responsibility obligations."
+      },
+      {
+       "match": "BIS",
+       "sentence": "In particular, regulatory developments such as BEE star-rating mandates and BIS certification requirements are driving increased compliance obligations and may require us to undertake product redesign, additional testing and certification processes, and ongoing monitoring to ensure continued compliance."
+      },
+      {
+       "match": "ISO 45001",
+       "sentence": "tions Nature of ownership Lease tenure ISO 9001:2015 ISO 45001:2018 ISO 14001:2015 Bureau of Indian Standards Leased June 1, 2022 to May 31, 2032 ISO 9001:2025 ISO 45001:2018 ISO 14001:2025 Leased April 16, 2024 to April 15, 2039 Chakan Facility Our consumer appliances manufacturing facility at Chakan, Pune, Maharashtra, commenced operations in the Financial Year 2023."
+      }
+     ]
+    },
+    "monopoly_claim": {
+     "count": 1,
+     "dropped_as_industry_commentary": 0,
+     "terms": [
+      "among the few scaled consumer appliance companies"
+     ],
+     "evidence": [
+      {
+       "match": "among the few scaled consumer appliance companies",
+       "sentence": "As a result, we are among the few scaled consumer appliance companies in India that has developed in-house capabilities across critical manufacturing processes, including BLDC motor manufacturing, PCB assembly, in-house firmware development and paint-shop (Source: Redseer Report, page 47)."
+      }
+     ]
+    },
+    "ip": {
+     "count": 37,
+     "dropped_as_industry_commentary": 29,
+     "terms": [
+      "proprietary technology",
+      "proprietary technologies",
+      "patents",
+      "patent",
+      "trademark",
+      "patented",
+      "Proprietary technology"
+     ],
+     "evidence": [
+      {
+       "match": "proprietary technology",
+       "sentence": "Our products rely on proprietary technology and energy-efficient designs, and any failure to maintain technological differentiation or keep pace with competing technologies may adversely affect our business, results of operations, financial condition and cash flows."
+      },
+      {
+       "match": "proprietary technologies",
+       "sentence": "Our ability to register and protect our proprietary technologies, designs and trademarks may be limited, and any infringement, misappropriation or inability to enforce our intellectual property rights may adversely affect our business, results of operations, financial condition and cash flows."
+      },
+      {
+       "match": "patents",
+       "sentence": "We rely on a combination of patents, design registrations, trademarks, trade secrets and other intellectual property protections to safeguard our technology, product designs and brand."
+      }
+     ]
+    }
+   },
+   "risk_factors": {
+    "promoter_litigation": {
+     "count": 11,
+     "dropped_as_industry_commentary": 0,
+     "terms": [
+      "criminal complaint",
+      "Criminal proceedings",
+      "criminal proceedings",
+      "criminal complaints"
+     ],
+     "evidence": [
+      {
+       "match": "criminal complaint",
+       "sentence": "No criminal complaint or civil proceeding has been initiated by our Company against the resigned employee."
+      },
+      {
+       "match": "Criminal proceedings",
+       "sentence": "Name of Entity Criminal proceedings Tax proceedings Statutory or regulatory proceedings Disciplinary actions by the SEBI or Stock Exchanges against our Promoter Company By the Company 5 N/A N/A Against the Company N"
+      },
+      {
+       "match": "criminal proceedings",
+       "sentence": "482 SECTION VI: LEGAL AND OTHER INFORMATION OUTSTANDING LITIGATION AND MATERIAL DEVELOPMENTS Except as disclosed in this section, as on the date of this Prospectus, there are no outstanding (i) criminal proceedings (including first information reports even if no/some cognizance has been taken by any court or judicial authority) involving our Company, Subsidiaries, Directors, Promoters (toget"
+      }
+     ]
+    },
+    "related_party": {
+     "count": 42,
+     "dropped_as_industry_commentary": 0,
+     "terms": [
+      "RELATED PARTY TRANSACTIONS",
+      "related party transactions",
+      "Related Party Transactions",
+      "Related party transactions",
+      "Related Party transactions",
+      "Related Party transaction"
+     ],
+     "evidence": [
+      {
+       "match": "RELATED PARTY TRANSACTIONS",
+       "sentence": "94 SUMMARY OF RELATED PARTY TRANSACTIONS ."
+      },
+      {
+       "match": "related party transactions",
+       "sentence": "We may enter into related party transactions with this subsidiary or be required to provide further financial or operational support, which may adversely affect our business, results of operations, financial condition and cash flows."
+      },
+      {
+       "match": "related party transactions",
+       "sentence": "To the extent our Company provides financial, operational or other support to AIPL, including through loans, guarantees, capital contributions, supply arrangements, shared services, purchase or sale transactions, reimbursements or other related party transactions, such support may benefit all shareholders of AIPL, including our Promoters in their capacity as shareholders of AIPL."
+      }
+     ]
+    }
+   },
+   "objects_of_the_issue": {
+    "offer_for_sale": {
+     "count": 50,
+     "dropped_as_industry_commentary": 0,
+     "terms": [
+      "OFFER FOR SALE",
+      "Offer for Sale",
+      "offer for sale"
+     ],
+     "evidence": [
+      {
+       "match": "OFFER FOR SALE",
+       "sentence": "com THE PROMOTERS OF OUR COMPANY ARE MANOJ KUMAR MEENA AND SIBABRATA DAS DETAILS OF THE OFFER TO THE PUBLIC TYPE FRESH ISSUE SIZE SIZE OF THE OFFER FOR SALE TOTAL OFFER SIZE ELIGIBILITY AND RESERVATION ^ Fresh Issue and Offer for 33,472,253 Equity Shares 71,225,656^ Equity Shares 104,697,909^ Equity Shares of face The Offer was made pursuan"
+      },
+      {
+       "match": "OFFER FOR SALE",
+       "sentence": "DETAILS OF THE OFFER FOR SALE BY THE SELLING SHAREHOLDERS NAME OF THE SHAREHOLDERS SELLING TYPE MAXIMUM NUMBER OF EQUITY WEIGHTED AVERAGE COST OF SHARES OFFERED OF FACE VALUE OF ACQUISITION PER EQUITY SHARE ₹10 EACH"
+      },
+      {
+       "match": "Offer for Sale",
+       "sentence": "The Employee Reservation Portion shall be Allocated/ adjusted towards Fresh Issue and Offer for Sale proportionately."
+      }
+     ]
+    },
+    "fresh_issue": {
+     "count": 56,
+     "dropped_as_industry_commentary": 0,
+     "terms": [
+      "FRESH ISSUE",
+      "Fresh Issue",
+      "Fresh issue",
+      "fresh issue"
+     ],
+     "evidence": [
+      {
+       "match": "FRESH ISSUE",
+       "sentence": "com THE PROMOTERS OF OUR COMPANY ARE MANOJ KUMAR MEENA AND SIBABRATA DAS DETAILS OF THE OFFER TO THE PUBLIC TYPE FRESH ISSUE SIZE SIZE OF THE OFFER FOR SALE TOTAL OFFER SIZE ELIGIBILITY AND RESERVATION ^ Fresh Issue and Offer for 33,472,253 Equity Shares 71,225,656^ Equity Shares 104,697,909^ Equity Shares of fa"
+      },
+      {
+       "match": "Fresh Issue",
+       "sentence": "The Employee Reservation Portion shall be Allocated/ adjusted towards Fresh Issue and Offer for Sale proportionately."
+      },
+      {
+       "match": "FRESH ISSUE",
+       "sentence": "58 MILLION^ COMPRISING A FRESH ISSUE OF 33,472,253 EQUITY SHARES OF FACE VALUE OF ₹10 EACH AGGREGATING TO ₹4,250."
+      }
+     ]
+    },
+    "capital_expenditure": {
+     "count": 31,
+     "dropped_as_industry_commentary": 0,
+     "terms": [
+      "capital expenditure",
+      "expansion of our",
+      "setting up of"
+     ],
+     "evidence": [
+      {
+       "match": "capital expenditure",
+       "sentence": "Our cash flows may continue to fluctuate significantly due to the timing of inventory purchases, collections from customers, payments to suppliers, capital expenditure, financing arrangements and investments in growth initiatives."
+      },
+      {
+       "match": "capital expenditure",
+       "sentence": "We have entered into debt financing arrangements with financial institutions and other lenders to support our capital expenditure, working capital requirements and expansion initiatives."
+      },
+      {
+       "match": "capital expenditure",
+       "sentence": "In addition, regulatory frameworks governing our products are subject to change, and any tightening of standards or introduction of new regulatory requirements may require us to incur additional capital expenditure or operating costs to ensure compliance."
+      }
+     ]
+    },
+    "working_capital": {
+     "count": 18,
+     "dropped_as_industry_commentary": 0,
+     "terms": [
+      "working capital requirements"
+     ],
+     "evidence": [
+      {
+       "match": "working capital requirements",
+       "sentence": "54 Our negative operating cash flows in the six month period ended September 30, 2026 and the Financial Years 2026 and 2024 were primarily attributable to operating losses and working capital requirements, including increases in inventories and trade receivables."
+      },
+      {
+       "match": "working capital requirements",
+       "sentence": "We have entered into debt financing arrangements with financial institutions and other lenders to support our capital expenditure, working capital requirements and expansion initiatives."
+      },
+      {
+       "match": "working capital requirements",
+       "sentence": "If the obligations under any of our financing agreements are accelerated, we may have to dedicate a substantial portion of our cash flow from operations to make payments under such financing documents, thereby reducing the availability of cash for our working capital requirements and other general corporate purposes."
+      }
+     ]
+    },
+    "general_corporate": {
+     "count": 13,
+     "dropped_as_industry_commentary": 0,
+     "terms": [
+      "general corporate purposes",
+      "General corporate purposes"
+     ],
+     "evidence": [
+      {
+       "match": "general corporate purposes",
+       "sentence": "If the obligations under any of our financing agreements are accelerated, we may have to dedicate a substantial portion of our cash flow from operations to make payments under such financing documents, thereby reducing the availability of cash for our working capital requirements and other general corporate purposes."
+      },
+      {
+       "match": "general corporate purposes",
+       "sentence": "Up to 25% of the Gross Proceeds will be used for general corporate purposes."
+      },
+      {
+       "match": "general corporate purposes",
+       "sentence": "59% Further, up to 25% of the Gross Proceeds is proposed to be utilized towards general corporate purposes, to be determined by our Board in accordance with applicable law."
+      }
+     ]
+    }
+   },
+   "profiled_on": "2026-12-18"
   }
  }
 ]

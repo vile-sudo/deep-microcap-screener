@@ -1,28 +1,56 @@
 {
- "updated": "2026-12-18T05:32+05:30",
+ "updated": "2026-12-19T05:33+05:30",
  "figures": [
   {
-   "label": "Brent crude (settle)",
-   "value": "$86.18/bbl",
-   "as_of": "2026-12-16",
-   "note": "+3.62% on the day; about $87.56 early 17 Dec",
+   "label": "Brent crude (ICE Feb futures)",
+   "value": "$89.66/bbl",
+   "as_of": "2026-12-17",
+   "note": "Settle, +4.04% on the day; $83.17 on 15 Dec",
    "source": {
-    "publisher": "HeyGoTrade (Reuters-sourced)",
-    "url": "https://www.heygotrade.com/en/news/oil-price-jumps-tanker-attacks-us-crude-draw/"
+    "publisher": "Admiral Markets",
+    "url": "https://admiralmarkets.com/analytics/traders-blog/oil-price-brent-90-tanker-attacks"
    }
   },
   {
-   "label": "WTI crude (settle)",
-   "value": "$78.34/bbl",
-   "as_of": "2026-12-16",
-   "note": "+2.97% on the day",
+   "label": "WTI (NYMEX Jan futures)",
+   "value": "$81.51/bbl",
+   "as_of": "2026-12-17",
+   "note": "Settle, +4.05% on the day",
    "source": {
-    "publisher": "HeyGoTrade (Reuters-sourced)",
-    "url": "https://www.heygotrade.com/en/news/oil-price-jumps-tanker-attacks-us-crude-draw/"
+    "publisher": "Admiral Markets",
+    "url": "https://admiralmarkets.com/analytics/traders-blog/oil-price-brent-90-tanker-attacks"
    }
   }
  ],
  "items": [
+  {
+   "date": "2026-12-18",
+   "title": "Brent heads for ~5% weekly gain as Iran hits at least eight tankers in a day",
+   "text": "Reuters, as cited by CNBC, reports Iran struck at least eight oil tankers across the Middle East in 24 hours, the most in one day since the war began on 28 February, including two loading near Iraq's Basra. Brent settled at $89.66 on 17 December (+4.04%), up from the four-month low of $83.17 on 15 December, and oil was on course for a weekly gain of more than 5%. Higher crude helps realisations for upstream producers such as ONGC and Oil India, but raises India's import bill and the under-recovery pressure on oil marketing companies.",
+   "tone": "watch",
+   "companies": [
+    "ONGC",
+    "OIL",
+    "IOC",
+    "BPCL",
+    "HINDPETRO"
+   ],
+   "sources": [
+    {
+     "publisher": "CNBC",
+     "title": "Oil prices: Brent and WTI in focus amid spike in Iran tanker attacks",
+     "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
+     "date": "2026-12-18"
+    },
+    {
+     "publisher": "Admiral Markets",
+     "title": "Oil Price 18 Dec 2026: Brent Near $90 After Tanker Attacks",
+     "url": "https://admiralmarkets.com/analytics/traders-blog/oil-price-brent-90-tanker-attacks",
+     "date": "2026-12-18"
+    }
+   ],
+   "added": "2026-12-19"
+  },
   {
    "date": "2026-12-17",
    "title": "Brent extends rebound to about $87.56 after Iran's IRGC announces 'new phase' of Hormuz control",
@@ -978,34 +1006,6 @@
     }
    ],
    "added": "2026-11-05"
-  },
-  {
-   "date": "2026-11-03",
-   "title": "Brent settles at $103.60, down $1.17, for a second daily fall on US-Iran deal hopes",
-   "text": "Brent settled at $103.60/bbl and WTI at $96.09 on 3 November, after Monday's sell-off of more than 7%. Qatar is mediating and President Trump said Tehran wants a deal, but Iran's Foreign Ministry rejected diplomacy based on coercion, and at least four ship attacks have occurred since the start of the month. Iran has reportedly proposed a two-day Hormuz reopening plan tied to sanctions relief, which the US has not publicly accepted. Lower crude eases India's import bill and marketing-company costs but trims realisations for producers such as ONGC and Oil India.",
-   "tone": "watch",
-   "companies": [
-    "ONGC",
-    "OIL",
-    "IOC",
-    "BPCL",
-    "HINDPETRO"
-   ],
-   "sources": [
-    {
-     "publisher": "CNBC",
-     "title": "Crude oil prices fall for second day as market hopes for diplomatic resolution to Iran war",
-     "url": "https://cnbc.com/2026/11/03/oil-prices-climb-after-us-reportedly-strikes-irans-qeshm-island.html",
-     "date": "2026-11-03"
-    },
-    {
-     "publisher": "Mitrade",
-     "title": "Brent slips to $111 as a two-day Hormuz plan lands",
-     "url": "https://www.mitrade.com/insights/commodity-analysis/oil-news/brent-111-hormuz-two-day-plan-premium-20261102J1102",
-     "date": "2026-11-02"
-    }
-   ],
-   "added": "2026-11-04"
   }
  ]
 }
