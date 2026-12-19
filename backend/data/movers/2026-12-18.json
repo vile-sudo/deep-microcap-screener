@@ -1,13 +1,13 @@
 {
  "trade_date": "2026-12-18",
  "threshold_percent": 4.0,
- "generated_at": "2026-12-19T12:28:56+05:30",
+ "generated_at": "2026-12-19T15:57:24+05:30",
  "stats": {
   "scanned": 3462,
-  "flagged": 365,
+  "flagged": 364,
   "missing": 0,
-  "adjusted": 0,
-  "mechanical_only": 0
+  "adjusted": 1,
+  "mechanical_only": 1
  },
  "moves": [
   {
@@ -545,16 +545,9 @@
    "raw_pct_change": 9.99,
    "corporate_action": null,
    "why": {
-    "headline": "Fundraise Or Deal (Scanx)",
-    "confidence": "low",
+    "headline": "Bulk deal of Rs 4.2 crore",
+    "confidence": "medium",
     "evidence": [
-     {
-      "tier": "news",
-      "kind": "fundraise or deal",
-      "detail": "Manaksia Coated Metals gets trading approval for ₹150 crore QIP shares",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdkRZVlZ0N0lZa0pVUHVjNDlsOWgtVi1lVjN3RGp6XzNvRVhBenZUbjY1T1FJWU11eTlpTzBJUTlPMFpFajNRcGFnaHlvQW9EWW9tZkxpZmItcURUT2prTDJzcE5TVXBRRnl3QnY4Q19iaTg5UUYxdC1xVS0ySUNPXzVGbEM0eGlNYjUzWGtLcmljNzdMUDh3c0ptVlBsN085czRPU0t6UVVIbHlxRmZ2RjJUaG10Nm90bkdYSk1LVnFLMzla?oc=5",
-      "source": "Scanx"
-     },
      {
       "tier": "deal",
       "kind": "bulk deal",
@@ -2127,24 +2120,9 @@
    "raw_pct_change": 5.41,
    "corporate_action": null,
    "why": {
-    "headline": "Fundraise Or Deal (Sahi)",
-    "confidence": "low",
-    "evidence": [
-     {
-      "tier": "news",
-      "kind": "fundraise or deal",
-      "detail": "Aeroflex Industries to Consider Fundraising and Expansion Plans at Board Meeting on December 23",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTTFTWFNjZ2lIZW1mclZoZk4ybnRqdHBMTjE0U2JVRTNXbHlKY1RobFNDRjJZUVRDQWI5RlJBVjNTU1ZySW9Tb1ZjcWFZM1J5U0NONFFBZ0hXQ1d2a0ZReWFWSmhWVnVpMUlnMlB6cDcyWkRtSWZaS3BCMS0wSHV0TTRzcGwtazZpUTBWTFRSOFhkTHFFaklaM1RkdzFpMUVSYXdMbl9HdlktMDJYSGpaSFFoMlpJTFExeWIyWW13?oc=5",
-      "source": "Sahi"
-     },
-     {
-      "tier": "news",
-      "kind": "fundraise or deal",
-      "detail": "Aeroflex Industries to Discuss Fundraising and Expansion on Dec 23",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOU9xUTZmWGxfdWkyVWc5aXFUMzVKNDloaVNDZ1FrN0o4c2J3WVk2WVVNeUloQldyMlNIS2lheWxvdjRjVzU3U2NhLUlBdmlzQi1RZWk1d3M4TVJXMUpwMW9HLWJ4LWpTeVcxeUlBdmxXeDNNaWRyT2N3REllODVhalY4ZGxuU0lEWHBNdGtjVklrZjFzRkRJbzVlWXRtWlJfSkFkc3ZfSm9zSnVPY0VQMG5zTzd1SzE5RDVJ?oc=5",
-      "source": "Scanx"
-     }
-    ]
+    "headline": "No disclosed reason",
+    "confidence": "none",
+    "evidence": []
    },
    "news_checked": true
   },
@@ -2300,15 +2278,15 @@
      {
       "tier": "news",
       "kind": "regulatory or legal",
-      "detail": "Shree Renuka Sugars sees ₹4.75 crore tax penalty cancelled by CIT(A)",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVHlUY250anR6bEJXaEUyQjM5QzU0Sk9YellpOWpkMWxlNk1HQ2dZdWI3SnJPb0U0YU1HaDI3TEhxcVZoQ01VNkFXd1JnMDc5YUgwNTUydHZYWVN0aU5TektPY0trMUY0eXd4TXZLSWNiRGp2MVJRX1hqNG5NdGM4WUF6OXRxM3lHN3Y4dEpwcHZNV2NHcWVad0FuSl92M3l6ZFAyMWJqWEU3MzY2WFpDVTZZYTQtZ2VfX0E?oc=5",
+      "detail": "Shree Renuka Sugars receives ₹1.52 crore income tax penalty for AY 2020-21",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPaU1ESjJiaVpLUkJJdUx4UWFnLV8wdjNuWWtYZ2RLRHd6XzBVR29FbFdGbDRaRnlwczAwSk1aUDlxX0h5VXFSMjdiUUFGeEMtMTRtQnVFUGhUT1J2MW4wbUd6SlEtQWpUODIydEduc1BydmEyeTBhUFlGTzM1SHZjRjhtT1k3SGcyZVYtLVdxbTM4MDVaa3dQOEJxNVoydGR6RVRHdEg3SGRGbm1icTBoVHVpcXhxZTVzZlJhaFFzSlpzX0VQ?oc=5",
       "source": "Scanx"
      },
      {
       "tier": "news",
       "kind": "regulatory or legal",
-      "detail": "Shree Renuka Sugars receives ₹1.52 crore income tax penalty for AY 2020-21",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPaU1ESjJiaVpLUkJJdUx4UWFnLV8wdjNuWWtYZ2RLRHd6XzBVR29FbFdGbDRaRnlwczAwSk1aUDlxX0h5VXFSMjdiUUFGeEMtMTRtQnVFUGhUT1J2MW4wbUd6SlEtQWpUODIydEduc1BydmEyeTBhUFlGTzM1SHZjRjhtT1k3SGcyZVYtLVdxbTM4MDVaa3dQOEJxNVoydGR6RVRHdEg3SGRGbm1icTBoVHVpcXhxZTVzZlJhaFFzSlpzX0VQ?oc=5",
+      "detail": "Shree Renuka Sugars sees ₹4.75 crore tax penalty cancelled by CIT(A)",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVHlUY250anR6bEJXaEUyQjM5QzU0Sk9YellpOWpkMWxlNk1HQ2dZdWI3SnJPb0U0YU1HaDI3TEhxcVZoQ01VNkFXd1JnMDc5YUgwNTUydHZYWVN0aU5TektPY0trMUY0eXd4TXZLSWNiRGp2MVJRX1hqNG5NdGM4WUF6OXRxM3lHN3Y4dEpwcHZNV2NHcWVad0FuSl92M3l6ZFAyMWJqWEU3MzY2WFpDVTZZYTQtZ2VfX0E?oc=5",
       "source": "Scanx"
      }
     ]
@@ -2382,7 +2360,7 @@
       "tier": "news",
       "kind": "fundraise or deal",
       "detail": "Capri Global Capital shares fall 3% as NBFC launches QIP; sets floor price at Rs 225.59 per share",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQZlBvLV9IVENLNjJ2NnBJcFBmaVNhS1NSR3pnX3BYTkxJUDdEMGRjQlhJbkwtTnZwcWpYTVg4aTR2QjRNZmQ0a2tENFAxVzYyeU13T2I4cGxzRTZiT010QkJsZGtJenU5STZyY0JGcUNqRlpkUTI1LUxJaXVqak1iTGNWN0ZJSmRTdlp1VlFjSDd1TnpOam9UTDZzSEdtWUFmaUM5R0FRdFRLT2tEY3kzOGdSeDVPTjUtalFSRVZYejlqTldTR0QycGtwaEtaVVJnZElKRmxXdUxGcHhlNVBuZ3E2cUFncXk4MFhKajgzSnNpd9IB9wFBVV95cUxPWUptbFBodVVnWEZlTzRZQXB1a2k3WGVicXRyXzV5dFhsMDYwdFItZDV4V3dIYzhkQjhjQjVRWERrblpTRnNnT1hSb3MxdG9KNUExNWhsUXZkeW1FV20zcU96a3VyMWR3UlFyYi1mUmhWRWFDa3lJWWpWN1ZkOWFVVzlIY0lod1V4YUpQYklLQWFuYWlKbV9sNzlzcjdYVUhMc3VQeVhpNHZhY3NxbGZJYlJaZXpSY1dwcGpweFUtQ3lhRW03R0hib0VZY2gzX3lFUUdiMkRBc0J3Y2dRdXZBdG43SjR1ME4xQW9lRXJMT0xRd1Q5OE9Z?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQZlBvLV9IVENLNjJ2NnBJcFBmaVNhS1NSR3pnX3BYTkxJUDdEMGRjQlhJbkwtTnZwcWpYTVg4aTR2QjRNZmQ0a2tENFAxVzYyeU13T2I4cGxzRTZiT010QkJsZGtJenU5STZyY0JGcUNqRlpkUTI1LUxJaXVqak1iTGNWN0ZJSmRTdlp1VlFjSDd1TnpOam9UTDZzSEdtWUFmaUM5R0FRdFRLT2tEY3kzOGdSeDVPTjUtalFSRVZYejlqTldTR0QycGtwaEtaVVJnZElKRmxXdUxGcHhlNVBuZ3E2cUFncXk4MFhKajgzSnNpdw?oc=5",
       "source": "Moneycontrol"
      },
      {
@@ -2550,17 +2528,9 @@
    "raw_pct_change": 5.0,
    "corporate_action": null,
    "why": {
-    "headline": "M&A Or Stake (Scanx)",
-    "confidence": "low",
-    "evidence": [
-     {
-      "tier": "news",
-      "kind": "M&A or stake",
-      "detail": "Anupam Rasayan India makes open offer for Bliss GVS Pharma stake",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQSEN2MFNoQzdvRWkzZjd1R3FoaUQ0Z0xkdmpPcm96T2l5YjJtVS1Oc1loSjAySWxubFpURmVRQ1R2NTM2TUJXN0pneE1CWnZseXZzekJYU2lTVzN6OTd6OE5jOUxsOHZzM1FJdDBHNk1uX18xV0d0TDEyajA2VS1fQ0szZHZzV19palJ2VGVHSXBoNEVpS2FWSTRYRTVPSGdhWXR4MnBCSmVRVG1sb0lmblVSZVNvUU9QdXdrcWQ0N1VIb2ZP?oc=5",
-      "source": "Scanx"
-     }
-    ]
+    "headline": "No disclosed reason",
+    "confidence": "none",
+    "evidence": []
    },
    "news_checked": true
   },
@@ -2643,7 +2613,7 @@
       "tier": "news",
       "kind": "operations",
       "detail": "E2E Networks adds 1,000-plus NVIDIA GPUs to expand its AI computing capacity",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOS3ludExXNFJUZW5tdGxEdnZsaW1fTFRnVWIyTVVLWUhjVnFBdXJnNmxTOW1FZHZHV1lZV1FPeE96czREQ2RESXRuSFdWNWhLbUxrQTlzMWVoR3ZyMXgxS0xDbEFSUGlQZ1NYV3RhVDJjZDlTUGJzSjZBSTJlU01sc2oyWmJMRDdsdEtSMFpIa0tiUTVkdl9Ma2w5VFB6WHo1aEJiVzVyRVVfZUZHSkVkbGN1NS1oR3Bib0hpVWxCd3MyajRxaFHSAcsBQVVfeXFMTUhPdGMzX2Vqcmo4bTRMU1FYRUU0M3BaSkJJMzR3NmxveUNNVFVWcGd1dUUxYUFPSTNSUmlpVFBEaG5NWmpZZXBfWnctODNTMmRVaFVhN2VHYWQwN1VIeExtemNmS1c3eWdham9tZ3dsd0xLakJERWpYMGtXZ1doUEllZmpIT0tVUk1LbjZHQmxnOTF6RHczWlpFaGdxNGlwVVJFelFQN3dadDM1NGh2Z2JxVGFYX1dBb0tWdmdoYUd0Z1c2QmEzLU1YcTg?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOS3ludExXNFJUZW5tdGxEdnZsaW1fTFRnVWIyTVVLWUhjVnFBdXJnNmxTOW1FZHZHV1lZV1FPeE96czREQ2RESXRuSFdWNWhLbUxrQTlzMWVoR3ZyMXgxS0xDbEFSUGlQZ1NYV3RhVDJjZDlTUGJzSjZBSTJlU01sc2oyWmJMRDdsdEtSMFpIa0tiUTVkdl9Ma2w5VFB6WHo1aEJiVzVyRVVfZUZHSkVkbGN1NS1oR3Bib0hpVWxCd3MyajRxaFE?oc=5",
       "source": "CNBC TV18"
      },
      {
@@ -4231,9 +4201,17 @@
    "raw_pct_change": 4.27,
    "corporate_action": null,
    "why": {
-    "headline": "No disclosed reason",
-    "confidence": "none",
-    "evidence": []
+    "headline": "Order Win (Sahi)",
+    "confidence": "low",
+    "evidence": [
+     {
+      "tier": "news",
+      "kind": "order win",
+      "detail": "AvenuesAI Gets NCLT First Motion Order Approval For Neuromind Merger",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQVlBQ3dQV1BQdDU5dW5YWnRMLXp3Z2JicW42REI5Y3VoYVYtZldETVZKRDJPaW82d2swRlVYWEsya1g3UGlCRXdYeFk5XzhsaUp2cUM0SWJPaGdzYlJLTjFHYmJ4T3pOeGYtQ3hYeHNiRTJXMTdXZE5RdUhlcDdHNXpFbXdPeXpySlhnbUF4OWVCODdfR2t3YmRR?oc=5",
+      "source": "Sahi"
+     }
+    ]
    },
    "news_checked": true
   },
@@ -4975,17 +4953,9 @@
    "raw_pct_change": -4.11,
    "corporate_action": null,
    "why": {
-    "headline": "Management Change (Scanx)",
-    "confidence": "low",
-    "evidence": [
-     {
-      "tier": "news",
-      "kind": "management change",
-      "detail": "JK Tyre & Industries seeks shareholder approval for Dr. Arun Kumar Bajoria re-appointment",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNb3d3YWd1YWJCWDFBMjgxZllfVmxlU0M2ZVBvWi1NYVVmNmhVRkpOZUJfc2pZd29QdllJRXR4MTdJSGlBZ1RUVm1VejEydDBSUE9TVk1oM0ZONjJfTEtWSU5FdXIxR2g4OEYzemNqR0JEcXlEVkJlOEJFSDZPV3VoOTZpUXZ0SENkaUxlcFV4RHRTVjMzMHlIbVZpT2pFZFd6dnlUaV9xZG9aRERRZDN3LTNNU0FUWUNDZm1WZ2ZwbHpQdw?oc=5",
-      "source": "Scanx"
-     }
-    ]
+    "headline": "No disclosed reason",
+    "confidence": "none",
+    "evidence": []
    },
    "news_checked": true
   },
@@ -5151,13 +5121,6 @@
       "kind": "management change",
       "detail": "MIC Electronics approves ₹10 lakh defence subsidiary, accepts director resignation",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQW5LUVgzOWJ1WHJQU1lXY0ViSkUyc0llM0VOYlpfSHMwRVRZQTVUT0Z1VXYxQ2cwUWthY1dBcFdEUzZrS0ViWHVXd1EzbWR6UXh2ZHpKOWR5WU9MdHd1NG5yTmhEWmNkVEg2bkVULVhkLVh0R0NzY1pISmhJTmZXNVZQdjFzQkx4WS1XNWMwdHJ5cTVBbk9Ud3NTcktNa29iVEkybDk5VGxHQTk3NjdJM3RsVEhSc05JWVV2V0NfbHVwd2ZHaHhDdw?oc=5",
-      "source": "Scanx"
-     },
-     {
-      "tier": "news",
-      "kind": "order win",
-      "detail": "Mic Electronics wins Rs 1.56 crore order from Indian Railways",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQejE0dFpJUTdCWlFtOG9tbEJjbGVkdDl4V1FCSUpnZWlwcUxXSC0yX2JLdVJlLTZadzA3WEZtZFVmdDRxME1zYTJnem9oSlF1YnA4Z3RjelhUUndiMC1pcnVncUVwc2pEZGhILXZLR1R5b1hKd1poZk9GNWlIT3ozSTFrVU1vOURoSXlReFJsWTJIMXpnVmhuVjRSdFZBVGZKdWRhSEdSa1ZNc25EMVhHekVVcw?oc=5",
       "source": "Scanx"
      }
     ]
@@ -6268,9 +6231,17 @@
    "raw_pct_change": -4.85,
    "corporate_action": null,
    "why": {
-    "headline": "No disclosed reason",
-    "confidence": "none",
-    "evidence": []
+    "headline": "M&A Or Stake (Scanx)",
+    "confidence": "low",
+    "evidence": [
+     {
+      "tier": "news",
+      "kind": "M&A or stake",
+      "detail": "Oriana Power approves sale of 74% stake in subsidiaries for ₹954 crore",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQamlQa1pHYmhVV2FQX0V0QlhXckV6NjJJbTBERFd4X3ZHSzlDZnJoUml5TVhvc0I4TGVadzYyQXVTUFNtb0pBejBCbVk5TlpQYmFXYUNTc3c5Uk4xajNKOUlRakFUN2ZkWUdGdkFmVW9HUHpYd3g5SVE2a3owNDRGTnBMZDZvVU1RdkJONFVFZU1aVm9mcnJYd1pjQ21TSlZkTmdMNkNBVDluZVJYRFpNM0thSDM3U2U0LXc?oc=5",
+      "source": "Scanx"
+     }
+    ]
    },
    "news_checked": true
   },
@@ -6909,6 +6880,20 @@
       "detail": "Yogiraj Powertech Q2 Results 2026 - Find Yogiraj Powertech Q2 Earnings Result | YOGIRAJ Q2 results",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORG9TbFVIWWwyUGRacTFuMzFXMW5CWkd1bFgzcFV1Ni05TlByWmNVWGRLSUpDVWxjeVgtd2dLaVhmSWRNZkRWUXR1dUdNdXRuR1o0REh5RVdLZ1YzTjhiOWJTaUJ5Wk1NbjM4LXhnYjRaN1hkeWp5TE5CYXBXQVZacU1KNUdDRWM0enc?oc=5",
       "source": "Mint"
+     },
+     {
+      "tier": "news",
+      "kind": "results",
+      "detail": "Yogiraj Powertech Profit and Loss Reports",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUEo2VVlZV0F4ZEpXX0N0eUVnS2c5QndLcnVTNTJ1dVlNTWs4MmZueW9ycEhCZUhTY3dwU3MxdHV5SlB4YVdwc1E5SVlNOEhwQjN1QkY5eEx4UGp1bEVVOU0zZWloVXcxMjU4cTR0cHRWeEVtLUhwdWktSURjVEJVV2ZkVWxERHQ3NE50dzVB?oc=5",
+      "source": "Economic Times"
+     },
+     {
+      "tier": "news",
+      "kind": "results",
+      "detail": "Yogiraj Powertech Nine Monthly Results, Nine Monthly Earnings for Yogiraj Powertech",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaUZHaXBGTjVpM09rYXhOc1ViaXhGSTZ6RF9hR0NiWWlMQ280cXJ5TUJHbHlGUE9reG5PWlRyTGExV1VtQklBWXhfaTV2cW9hUmsxc3QwT0ttWHB2NnZkNVotdk00OS1FQ3J1RU83c3ZvVlYwUXhVYm1lMUk0d3JLUHJsYnFFbjBGTzdr?oc=5",
+      "source": "Economic Times"
      }
     ]
    },
@@ -7829,9 +7814,17 @@
    "raw_pct_change": -6.99,
    "corporate_action": null,
    "why": {
-    "headline": "No disclosed reason",
-    "confidence": "none",
-    "evidence": []
+    "headline": "Results (Scanx)",
+    "confidence": "low",
+    "evidence": [
+     {
+      "tier": "news",
+      "kind": "results",
+      "detail": "TruAlt Bioenergy Q2FY27 Results: Net profit turns positive to ₹35 crore",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPczNqVzE1ZFNGZjBJNWYySk52OWVvdHlERndhMlVUMURaaUV0UVR3NDZVMmMzVld2QkZNNG9kTTQwd19GS2J3NmcwVDhheFJkZEQxeUk2ZUI5OC1zRUcwMmhVdXEzdVQ5RXp3ajU4aF9OZUZ4ZUREREVSbzZxdnF0VmlrLVE3UjdBMXV2OUtTckh3N09zdlF5T01kQ1FLY3QxVEJINEVpbVFFM2VYci1iWlJPaV9xS2c?oc=5",
+      "source": "Scanx"
+     }
+    ]
    },
    "news_checked": true
   },
@@ -8255,33 +8248,6 @@
     "headline": "No disclosed reason",
     "confidence": "none",
     "evidence": []
-   },
-   "news_checked": true
-  },
-  {
-   "symbol": "CHOICEIN",
-   "name": "CHOICE INTERNATIONAL",
-   "board_code": null,
-   "series": "EQ",
-   "direction": "DOWN",
-   "pct_change": -49.47,
-   "close": 390.75,
-   "prev_close": 773.25,
-   "delivery_percent": 21.56,
-   "raw_pct_change": -49.47,
-   "corporate_action": null,
-   "why": {
-    "headline": "Capital Action (Scanx)",
-    "confidence": "low",
-    "evidence": [
-     {
-      "tier": "news",
-      "kind": "capital action",
-      "detail": "Choice International sets EGM date Dec 5 to approve 1:1 bonus issue",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQlFWd1dVUmpMWi1LTHBEak81Vk9iR3hNem53eG9Cb29LSnpQMGR2VkZ3M0MwT1BrT1B2ZXZ3VTg2aFVXN3hJYnhtV1RvQjcybWdBd2N3TW16ZmZPTWkyU0FfREVETnpWVjhwVkNzdGNubHV2SEhxQjFqLU9ZWU8xQm9hRTFiZXVWTlZoVlFPOTVfQm9XM2c2S0dYOWVqS3RKRWNzMmNOVmNDUEtzMl9LdGpuVlZveHZ3SmRuZEpoS1lUTE0?oc=5",
-      "source": "Scanx"
-     }
-    ]
    },
    "news_checked": true
   }
