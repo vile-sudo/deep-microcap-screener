@@ -215,9 +215,16 @@ def _claude(work: Path, prompt: str, tools: str = TOOLS, timeout: int | None = N
     # stream events to session.log so a long session can be followed (tail it, or watch the CI log heartbeat)
     log_path = work / "session.log"
     start, last_beat, tools, res, tail = time.time(), time.time(), 0, {}, []
+    # Claude Code prefers an API key over the subscription token. The workflow also carries ANTHROPIC_API_KEY
+    # (for the paid `api` engine and the results read), so with both set every session answered
+    # "Invalid API key" and no report was written. This engine is the subscription one: sign in with the token.
+    env = dict(os.environ)
+    if env.get("CLAUDE_CODE_OAUTH_TOKEN"):
+        env.pop("ANTHROPIC_API_KEY", None)
+        env.pop("ANTHROPIC_AUTH_TOKEN", None)
     with open(log_path, "a", encoding="utf-8") as log, subprocess.Popen(
             cmd, cwd=work, stdin=subprocess.DEVNULL, stdout=subprocess.PIPE, stderr=subprocess.STDOUT,
-            text=True, encoding="utf-8", errors="replace") as proc:
+            text=True, encoding="utf-8", errors="replace", env=env) as proc:
         timer = threading.Timer(timeout, proc.kill)
         timer.start()
         try:
