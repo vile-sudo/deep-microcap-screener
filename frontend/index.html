@@ -28,8 +28,8 @@
 @media (prefers-reduced-motion:reduce){ #ds-splash *{animation:none !important} .sp-bar i{left:30%} }
 </style>
 <link rel="preload" href="/static/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/static/style.css?v=136">
-<link rel="stylesheet" href="/static/dark.css?v=80">
+<link rel="stylesheet" href="/static/style.css?v=137">
+<link rel="stylesheet" href="/static/dark.css?v=81">
 </head>
 <body>
 <div id="ds-splash" role="status" aria-live="polite" aria-label="Loading Deep Sweep">
@@ -490,6 +490,7 @@
       <button class="btn" data-tg="haslens">Only names with the new data pulled</button>
       <button class="btn" data-tg="ipo" title="Names whose own research note calls them an SME IPO or a recent listing.">&#127381; Recent listing / SME IPO</button>
       <button class="btn" data-tg="asme" data-label="ASME certified" title="Board companies that hold an active ASME certificate (boiler, pressure vessel, nuclear component stamps), from the weekly scan of ASME's own directory.">&#9878; ASME certified <span class="tc" id="asme-filter-n"></span></button>
+      <button class="btn" data-tg="smid" data-label="Small &amp; mid cap" title="The small &amp; mid cap tier: companies with more than 40,000 shareholders or a market cap above ₹10,000 crore. They state a moat like the rest of the board but are not hidden companies.">Small &amp; mid cap tier</button>
       <button class="btn" data-tg="auto" data-label="Auto-added" title="Companies the daily 7 AM screen added: they pass the board's gates and state a moat, but nobody has researched them yet.">&#9881; Auto-added <span class="tc" id="auto-filter-n"></span></button>
     </div>
     <div class="slider-heading"><span class="tglab">NUMERIC FILTERS</span></div>
@@ -658,6 +659,6 @@
 <script src="/static/clock.js?v=1" defer></script>
 <script src="/static/asme-certified.js?v=5" defer></script>
 <script src="/static/navhist.js?v=1" defer></script>
-<script src="/static/app.js?v=168" defer></script>
+<script src="/static/app.js?v=169" defer></script>
 </body>
 </html>

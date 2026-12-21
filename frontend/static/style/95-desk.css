@@ -210,3 +210,5 @@ table{font-feature-settings:"tnum","cv11"}
 /* cmp-nowrap-first */
 @media (min-width:761px){ .cmp-wrap .cmp td:first-child{white-space:nowrap} }
 .cmp-pick .cmp-link{padding:8px 13px;font-size:13px;white-space:nowrap}
+/* ---- the small & mid cap tier label on a board row ---- */
+.smid-tag{color:#7c3aed;font-size:10px;letter-spacing:.04em}

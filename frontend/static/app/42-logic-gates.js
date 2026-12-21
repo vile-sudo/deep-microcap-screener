@@ -11,13 +11,14 @@ const LG_NUM = [
     ['hard_gates','shareholders_max_tier2','Shareholders under (Tier 2)','']]],
   ['Size & obscurity', [['hard_gates','market_cap_min_cr','Market cap at least','₹cr'], ['hard_gates','market_cap_max_tier1_cr','Market cap under (Tier 1)','₹cr'],
     ['hard_gates','market_cap_max_tier2_cr','Market cap under (Tier 2)','₹cr']]],
+  ['Small & mid cap tier', [['hard_gates','smid_shareholders_max','Shareholders under',''], ['hard_gates','smid_market_cap_max_cr','Market cap under','₹cr']]],
   ['PE & CWIP (capex)', [['flags','pe_overhang_min','P/E above','x'], ['flags','cwip_overhang_min_pct','+ CWIP at least (overhang)','%'],
     ['flags','cwip_heavy_min_pct','CWIP at least, any P/E (heavy)','%'], ['flags','pe_penalty_min','Score penalty when P/E above','x']]],
   ['Management guidance', [['flags','guidance_over_pct','Flag "guides above"','%']]],
   ['PAT turnaround', [['flags','pat_turnaround_lookback_periods','Loss in any of the last N periods','periods']]],
 ];
 const LG_KEYWORDS = [['import_substitution','Import substitution'], ['leading_maker',"India's leading/largest maker"],
-  ['market_share','A stated India market share'], ['sole_maker','Only / one of few Indian makers'], ['first_mover','First / pioneer in India']];
+  ['market_share','A stated India market share'], ['sole_maker','Only / one of few Indian makers'], ['first_mover','First / pioneer in India'], ['backward_integration','Backward integration']];
 
 async function openLogicGates(){
   openModal('<p class="view-hint">Loading Logic Gates…</p>');

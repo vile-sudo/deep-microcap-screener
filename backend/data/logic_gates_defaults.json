@@ -9,7 +9,9 @@
   "roe_min_pct": 5,
   "institutional_tier1_min_pct": 1,
   "shareholders_max_tier1": 25000,
-  "shareholders_max_tier2": 40000
+  "shareholders_max_tier2": 40000,
+  "smid_market_cap_max_cr": 35000,
+  "smid_shareholders_max": 300000
  },
  "flags": {
   "pe_overhang_min": 40,
@@ -25,7 +27,8 @@
   "leading_maker": [],
   "market_share": [],
   "sole_maker": [],
-  "first_mover": []
+  "first_mover": [],
+  "backward_integration": []
  },
  "import_substitution_materials": [
   "active pharmaceutical ingredients",

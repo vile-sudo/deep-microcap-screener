@@ -54,6 +54,8 @@ they're what "hidden" actually means:
      a stated India market share         ("35% market share", "market share of about 40%")
      only / one of few Indian makers     ("only manufacturer in India", "among the few ...")
      first / pioneer in India            ("first company in India to ...", "pioneer in ...")
+     backward integration                ("backward integrated", "backward integration into ...",
+                                          "vertically integrated", "integrated manufacturing facility")
      a niche segment WITH a qualification (the company calls its segment "niche", plus RDSO,
                                            DRDO, ISRO, USFDA, EU-GMP, NABL, AS9100, ASME...)
 2. Management guidance above GUIDANCE_OVER_PCT (15%) -- a self-referencing,
@@ -147,6 +149,10 @@ CAP_MIN, CAP_MAX_T1, CAP_MAX_T2 = 120, 7500, 10000
 PROMOTER_MIN, PUBLIC_MAX, ROCE_MIN, ROE_MIN = 40, 60, 12, 5
 INST_TIER1_MIN = 1
 HOLDERS_MAX_T1, HOLDERS_MAX_T2 = 25000, 40000
+# The small & mid cap tier: a company too widely held to be "hidden" is still added, marked
+# segment "smid", when it is under these two limits AND states a moat. Kept apart from the
+# hidden board on the dashboard (a filter and a label), never mixed into it unmarked.
+SMID_CAP_MAX, SMID_HOLDERS_MAX = 35000, 300000
 PE_OVERHANG_MIN, CWIP_OVERHANG_MIN, CWIP_HEAVY_MIN = 40, 15, 25
 GUIDANCE_OVER_PCT, PAT_LOOKBACK, PE_PENALTY_MIN = 15, 3, 60
 # Checked against PC Jeweller's own screener.in numbers (Mar 2024-26: borrowings Rs 4,150cr ->
@@ -219,6 +225,10 @@ EVIDENCE = {
     "sole_maker": re.compile(r"\b(?:only|sole|one of (?:the )?(?:only|few|two|three|four|handful of)|among (?:the )?(?:few|only|handful))\b"
                              r"\s+(?:[\w-]+\s+){0,7}" + _MAKER + r"\b(?:\s+[\w-]+){0,8}?\s+(?:in india|in the country|indian|domestic)", re.I),
     "first_mover": re.compile(r"\b(?:first|pioneer(?:ed|s|ing)?)\b\s+(?:[\w-]+\s+){0,6}(?:in india|in the country|indian (?:company|manufacturer))", re.I),
+    # the company makes its own inputs: it keeps the supplier's margin and is harder to squeeze on supply
+    "backward_integration": re.compile(r"\bbackward(?:ly)?[- ]integrat\w+|\bvertical(?:ly)?[- ]integrat\w+|"
+                                       r"\b(?:fully|completely) integrated\s+(?:[\w-]+\s+){0,3}(?:manufactur\w+|facilit\w+|plants?|operations?|player|producer)|"
+                                       r"\bintegrated manufacturing (?:facilit\w+|plants?|units?|operations?|capabilit\w+)", re.I),
 }
 STRONG = ("leading_maker", "market_share", "sole_maker", "first_mover")
 NICHE = re.compile(r"\bniche\b", re.I)
@@ -229,9 +239,11 @@ APPROVAL = re.compile(r"\b(RDSO|DRDO|ISRO|HAL|BEL|BHEL|NPCIL|BARC|DGQA|CEMILAC|D
 SELF = re.compile(r"\b(?:the company|your company|our company|we|our|us|the group)\b", re.I)
 LABEL = {"import_substitution": "import substitution", "leading_maker": "India's leading/largest maker",
          "market_share": "a stated India market share", "sole_maker": "only / one of few Indian makers",
-         "first_mover": "first / pioneer in India", "niche": "a niche segment with a qualification"}
+         "first_mover": "first / pioneer in India", "backward_integration": "backward integration",
+         "niche": "a niche segment with a qualification"}
 PDFTOTEXT = shutil.which("pdftotext")
 AR_PAGES = 90
+PROSPECTUS_PAGES = 300          # a prospectus puts "Our Business" far deeper in than an annual report does
 # a guidance statement has to be self-referencing too, and either give a number
 # or use unmistakably forward-looking language -- an order book or a capacity
 # expansion is not guidance (see frontend/index.html's own "Guide %" caveat)
@@ -328,6 +340,7 @@ def apply_gates(cfg: dict) -> None:
     import_substitution_materials, not layered -- an admin's list is
     the whole list, not an addition to the built-in fallback)."""
     global CAP_MIN, CAP_MAX_T1, CAP_MAX_T2, PROMOTER_MIN, PUBLIC_MAX, ROCE_MIN, ROE_MIN, INST_TIER1_MIN
+    global SMID_CAP_MAX, SMID_HOLDERS_MAX
     global HOLDERS_MAX_T1, HOLDERS_MAX_T2, PE_OVERHANG_MIN, CWIP_OVERHANG_MIN, CWIP_HEAVY_MIN
     global GUIDANCE_OVER_PCT, PAT_LOOKBACK, PE_PENALTY_MIN, DEBT_DECLINE_MIN_PCT, IMPORT_MATERIALS, LEGACY_BRAND
     hg, fl = cfg.get("hard_gates") or {}, cfg.get("flags") or {}
@@ -341,6 +354,8 @@ def apply_gates(cfg: dict) -> None:
     INST_TIER1_MIN = hg.get("institutional_tier1_min_pct", INST_TIER1_MIN)
     HOLDERS_MAX_T1 = hg.get("shareholders_max_tier1", HOLDERS_MAX_T1)
     HOLDERS_MAX_T2 = hg.get("shareholders_max_tier2", HOLDERS_MAX_T2)
+    SMID_CAP_MAX = hg.get("smid_market_cap_max_cr", SMID_CAP_MAX)
+    SMID_HOLDERS_MAX = hg.get("smid_shareholders_max", SMID_HOLDERS_MAX)
     PE_OVERHANG_MIN = fl.get("pe_overhang_min", PE_OVERHANG_MIN)
     CWIP_OVERHANG_MIN = fl.get("cwip_overhang_min_pct", CWIP_OVERHANG_MIN)
     CWIP_HEAVY_MIN = fl.get("cwip_heavy_min_pct", CWIP_HEAVY_MIN)
@@ -523,6 +538,16 @@ def known_to_public(p: dict, tier: int) -> str | None:
     return None
 
 
+def smid_blocked(p: dict) -> str | None:
+    """Why a widely-held company cannot enter the small & mid cap tier either, or None if it can."""
+    holders, cap = p.get("num_shareholders"), p.get("market_cap_cr")
+    if holders is not None and holders >= SMID_HOLDERS_MAX:
+        return f"{holders:,} shareholders, over the small & mid cap tier's {SMID_HOLDERS_MAX:,} limit"
+    if cap is not None and cap > SMID_CAP_MAX:
+        return f"market cap {cap} cr, over the small & mid cap tier's Rs {SMID_CAP_MAX:,} cr limit"
+    return None
+
+
 def gates(p: dict) -> tuple[list[str], int]:
     fails = []
     inst = (p.get("fii_pct") or 0) + (p.get("dii_pct") or 0)
@@ -645,7 +670,7 @@ def annual_report_link(soup: BeautifulSoup) -> tuple[str, str] | None:
     return None
 
 
-def annual_report_text(url: str) -> str:
+def annual_report_text(url: str, pages: int = AR_PAGES) -> str:
     if not PDFTOTEXT:
         return ""
     r = requests.get(url, headers=EXCHANGE_HEADERS | {"Accept": "application/pdf,*/*"}, timeout=90)
@@ -656,7 +681,7 @@ def annual_report_text(url: str) -> str:
     try:
         os.write(fd, r.content)
         os.close(fd)
-        out = subprocess.run([PDFTOTEXT, "-q", "-l", str(AR_PAGES), pdf, "-"], capture_output=True, timeout=120)
+        out = subprocess.run([PDFTOTEXT, "-q", "-l", str(pages), pdf, "-"], capture_output=True, timeout=120)
         return out.stdout.decode("utf-8", "ignore")
     finally:
         try:
@@ -665,16 +690,19 @@ def annual_report_text(url: str) -> str:
             pass
 
 
-def moat_evidence(p: dict, soup: BeautifulSoup | None = None) -> tuple[dict[str, dict], dict | None, dict | None, dict | None]:
+def moat_evidence(p: dict, soup: BeautifulSoup | None = None, prospectus: str | None = None) -> tuple[dict[str, dict], dict | None, dict | None, dict | None]:
     found = find_evidence(p.get("about", "") + " " + p.get("key_points", ""), p.get("name"),
                           "screener.in company profile", need_self=False)
     if any(k in found for k in STRONG) or soup is None:
         return found, None, None, None
-    link = annual_report_link(soup)
+    link, pages = annual_report_link(soup), AR_PAGES
+    if not link and prospectus:
+        # a fresh listing has no annual report yet: its prospectus is the company describing itself
+        link, pages = (prospectus, "Prospectus"), PROSPECTUS_PAGES
     if not link:
         return found, None, None, None
     try:
-        text = annual_report_text(link[0])
+        text = annual_report_text(link[0], pages)
     except (requests.RequestException, subprocess.SubprocessError, OSError):
         return found, None, None, None
     for key, val in find_evidence(text, p.get("name"), link[1], need_self=True).items():
@@ -856,6 +884,7 @@ def load_json(path: Path, default):
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--max-add", type=int, default=10)
+    ap.add_argument("--max-add-smid", type=int, default=5, help="most small & mid cap tier companies to add in one run")
     ap.add_argument("--budget", type=int, default=400, help="most company pages to fetch in one run")
     ap.add_argument("--dry-run", action="store_true")
     args = ap.parse_args()
@@ -874,7 +903,12 @@ def main() -> int:
         for k in ("code", "nse_code", "bse_code"):
             if c.get(k):
                 on_board.add(str(c[k]).upper())
-    ruled_out = {str(q.get("sym")).upper() for q in load_json(QUEUE, []) if q.get("verdict") == "ruled_out"}
+    # ruled out of the queue only for being widely held: not hidden, but the small & mid cap tier may take it
+    ruled_out = {str(q.get("sym")).upper() for q in load_json(QUEUE, []) if q.get("verdict") == "ruled_out"
+                 and not str(q.get("verdict_reason") or "").startswith("Not hidden:")}
+    # prospectus links the new-listings discovery scan already found, for companies with no annual report yet
+    prospectus = {q.get("isin"): ((q.get("profile") or {}).get("source") or {}).get("url") for q in load_json(QUEUE, [])
+                  if ((q.get("profile") or {}).get("source") or {}).get("url")}
     state = load_json(STATE, {"checked": {}, "runs": []})
     recheck_before = (date.fromisoformat(today) - timedelta(days=RECHECK_DAYS)).isoformat()
 
@@ -884,7 +918,8 @@ def main() -> int:
         if keys & on_board or keys & ruled_out or SKIP_NAME.search(cand["name"] or "") or LEGACY_BRAND.search(cand["name"] or ""):
             continue
         seen = state["checked"].get(cand["isin"])
-        if seen and (seen["result"] == "added" or seen["on"] >= recheck_before):
+        # "known to the public" is the verdict from before the small & mid cap tier existed: look again now
+        if seen and (seen["result"] == "added" or (seen["on"] >= recheck_before and seen["result"] != "known to the public")):
             continue
         pool.append(cand)
     # never-checked first, recent SME listings before the rest, then the longest-unchecked
@@ -918,33 +953,48 @@ def main() -> int:
             outcomes[cand["isin"]] = ("legacy brand", "")
             continue
         known = known_to_public(p, tier)
+        smid = False
         if known:
-            outcomes[cand["isin"]] = ("known to the public", known)
-            continue
+            # too widely held to be hidden; the small & mid cap tier has its own, looser limits
+            too_big = smid_blocked(p)
+            if too_big:
+                outcomes[cand["isin"]] = ("too widely held", too_big)
+                continue
+            smid = True
+            fails = [f for f in fails if f != known and not (f.startswith("market cap") and (p.get("market_cap_cr") or 0) >= CAP_MIN)]
         theme = theme_for(p)
         if not theme:
             outcomes[cand["isin"]] = ("sector", " / ".join(p.get("sector_path") or []) or "no sector")
             continue
-        ev, guidance, capacity_util, product_pivot = moat_evidence(p, soup)
+        ev, guidance, capacity_util, product_pivot = moat_evidence(p, soup, prospectus.get(cand["isin"]))
         turned = pat_turnaround(p.get("pat_series_cr") or [])
         guidance_pct = guidance.get("pct") if guidance else None
         over_guidance = guidance_pct is not None and guidance_pct > GUIDANCE_OVER_PCT
+        if smid and not ev:          # this tier is entered on a stated moat only, not on guidance or a turnaround
+            outcomes[cand["isin"]] = ("small/mid cap, no moat evidence", known)
+            continue
         if not (ev or turned or over_guidance or capacity_util or product_pivot):
             outcomes[cand["isin"]] = ("no moat, guidance, PAT turnaround, capacity util or product pivot",
                                        "; ".join(fails) if fails else "")
             continue
         rec = record(code, cand, p, ev, tier, theme, today, guidance, fails, capacity_util, product_pivot)
+        if smid:
+            rec["segment"] = "smid"
+            rec["segment_note"] = f"Small & mid cap tier: {known.split(' -- ')[0]}, so not a hidden company."
         passes.append((rec, cand))
         why = ', '.join(ev) or ('PAT turnaround' if turned else
               'capacity utilisation' if capacity_util else 'product pivot' if product_pivot else f'guidance {guidance_pct}%')
-        print(f"  PASS {code:<12} {rec['name'][:40]:<40} score {rec['final_score']:>5}  {theme}  [{why}]"
+        print(f"  PASS {code:<12} {rec['name'][:40]:<40} score {rec['final_score']:>5}  {theme}  [{why}]{'  [small & mid cap tier]' if smid else ''}"
               + (f"  GATES FAILED: {'; '.join(fails)}" if fails else ""))
 
     passes.sort(key=lambda x: -x[0]["final_score"])
-    added = passes[:args.max_add]
+    # the two tiers have separate daily allowances, so a run of well-known names never crowds out hidden ones
+    hidden = [x for x in passes if x[0].get("segment") != "smid"]
+    wider = [x for x in passes if x[0].get("segment") == "smid"]
+    added = hidden[:args.max_add] + wider[:args.max_add_smid]
     for rec, cand in added:
         outcomes[cand["isin"]] = ("added", rec["code"])
-    for rec, cand in passes[args.max_add:]:
+    for rec, cand in hidden[args.max_add:] + wider[args.max_add_smid:]:
         outcomes[cand["isin"]] = ("passed, not added today", f"score {rec['final_score']}")
 
     counts: dict[str, int] = {}

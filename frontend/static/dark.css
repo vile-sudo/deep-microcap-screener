@@ -452,6 +452,7 @@ html[data-mode="dark"] .cmp-hits{background:#0e1418}
 html[data-mode="dark"] .cmp-stars button{background:#0e1418}
 html[data-mode="dark"] .cmp-wrap .cmp thead th{background:#0e1418}
 html[data-mode="dark"] .cmp-wrap .cmp th:first-child,html[data-mode="dark"] .cmp-wrap .cmp tbody tr:not(.cmp-grp) td:first-child{background:#0e1418}
+html[data-mode="dark"] .smid-tag{color:#9c6af1}
 /* hand-written additions to dark mode, appended to dark.css by build_dark_css.py */
 html[data-mode="dark"] .site-foot{background:no-repeat top center/100% 60px url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 60' preserveAspectRatio='none'%3E%3Cpath d='M0 0 H1440 V22 C1200 58 960 6 720 30 S240 52 0 18Z' fill='%230b141c'/%3E%3C/svg%3E"),linear-gradient(160deg,#0b3954,#08273a)}
 html[data-mode="dark"] .bp-stage b{color:#8fd0f0}
@@ -480,4 +481,5 @@ html[data-mode="dark"] .cmp-wrap .cmp thead th a:hover,
 html[data-mode="dark"] .mw-quiet a:hover{color:#dbe7ef}
 html[data-mode="dark"] .cmp-stars button:hover{color:#dbe7ef;border-color:#dbe7ef}
 html[data-mode="dark"] .cmp-add input:focus{outline-color:#dbe7ef}
+html[data-mode="dark"] .smid-tag{color:#c4b5fd}
 

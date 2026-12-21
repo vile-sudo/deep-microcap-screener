@@ -211,7 +211,7 @@ function listingYear(d){
 }
 
 const TG = {overhang:false, heavycap:false, guide15:false, guideany:false, turn:false, debtfix:false, caputil:false, pivot:false,
-            haslens:false, ipo:false, asme:false, auto:false,
+            haslens:false, ipo:false, asme:false, auto:false, smid:false,
             nolens:false, watch:false,
             nosme:false, nopledge:false, realsub:false, cheap:false, ongate:false};
 /* The watchlist is the one piece of state that belongs to the reader rather than to the
@@ -239,7 +239,10 @@ let sortKey='final_score', sortDir=-1;
 const VIEWS=['overview','companies','company','themes','market','filters','gallery','reports','rescal','rpreview','ipor','sectors','sstrength','mpulse','deals','news','method'];
 const NAV={'overview-link':'overview','companies-link':'companies','market-link':'market',
            'filters-link':'filters','gallery-link':'gallery','reports-link':'reports','rescal-link':'rescal','rpv-link':'rpreview','ipor-link':'ipor','sectors-link':'sectors','sstrength-link':'sstrength','mpulse-link':'mpulse','deals-link':'deals','news-link':'news','watchlist-link':'watchlist'};
-const LENSES=['overhang','heavycap','guide15','guideany','turn','debtfix','caputil','pivot','haslens','ipo','asme','auto'];
+const LENSES=['overhang','heavycap','guide15','guideany','turn','debtfix','caputil','pivot','haslens','ipo','asme','auto','smid'];
+/* The small & mid cap tier: companies the screen marked (segment 'smid'), plus older board names that are
+   as widely held or as large. Everything else is the hidden-company board the site started as. */
+function isSmid(d){ return d.segment==='smid' || (d.num_shareholders||0)>=40000 || (d.market_cap_cr||0)>10000; }
 const TILE_LABEL={all:'Companies on the board',overhang:'High P/E + heavy CWIP',guide15:'Management guides > 15%',
                   turn:'PAT turned positive',debtfix:'Debt restructuring + turning profitable',
                   caputil:'Capacity utilisation ramping up',pivot:'Product-mix pivot',

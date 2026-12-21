@@ -231,6 +231,19 @@ def test_overview_shows_what_changed(site, browser):
     page.close()
 
 
+def test_small_and_mid_cap_tier_filter(site, browser):
+    """The Screens page can narrow the board to the small & mid cap tier, and every row left carries its label."""
+    page, errors = _open(browser, site + "/#v=filters")
+    page.wait_for_selector("#ds-splash", state="detached", timeout=60000)
+    page.evaluate("document.querySelector('[data-tg=\"smid\"]').click()")
+    page.wait_for_selector("a.nm", timeout=30000)
+    rows, tagged = page.locator("a.nm").count(), page.locator(".smid-tag").count()
+    assert 0 < rows and rows == tagged, f"{rows} rows, {tagged} carry the tier label"
+    assert page.locator("[data-tg='smid'].on").count() == 1
+    assert not errors, f"JavaScript errors: {errors}"
+    page.close()
+
+
 def test_overview_my_watchlist_today(site, browser):
     """Above the tiles: a hint while nothing is starred, then the starred companies with what happened to them."""
     page, errors = _open(browser, site + "/")

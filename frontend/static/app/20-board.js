@@ -147,6 +147,7 @@ function pass(d){
   if(TG.ipo      && !isRecentListing(d)) return false;
   if(TG.asme     && !ASME_BY_CODE[d.code]) return false;
   if(TG.auto     && d.screen!=='auto') return false;
+  if(TG.smid     && !isSmid(d)) return false;
   if(TG.ongate   && (d.gate_failures||[]).length) return false;
   if(TG.nosme && (nz(d.num_shareholders)!==null && d.num_shareholders<3000)) return false;
   if(TG.nopledge && (nz(d.promoter_pledge_pct)||0)>0.5) return false;
@@ -177,7 +178,7 @@ const COLS=[
      f:d=>`<button class="pin${WATCH.has(d.code)?' on':''}" data-pin="${esc(d.code)}" title="${WATCH.has(d.code)?'Remove from':'Add to'} watchlist" aria-label="Pin ${esc(d.name)}">${WATCH.has(d.code)?'★':'☆'}</button>`,
      sortf:d=>WATCH.has(d.code)?1:0},
   {k:'rank',  l:'#',        f:d=>d.rank ?? '<span class="nd" title="Auto-added: scored by the daily screen, not ranked with the researched board">auto</span>'},
-  {k:'name',  l:'Company',  f:d=>`<a class="nm" href="${scrURL(d)}" target="_blank" rel="noopener" onclick="event.stopPropagation()" title="Open on screener.in">${hl(d.name)} <span class="ext">↗</span></a><span class="tc">${hl(d.code||'')}${d.tier===2?' · Tier 2':''}${d.added_on===BUILD_NEW?' · <b class="newbadge">NEW</b>':''}${ASME_BY_CODE[d.code]?' · <b class="asme-tag" title="Holds an active ASME certificate">ASME</b>':''}${d.screen==='auto'?' · <b class="auto-tag" title="Auto-added by the daily 7 AM screen; not yet researched by hand">AUTO-ADDED</b>':''}</span>`},
+  {k:'name',  l:'Company',  f:d=>`<a class="nm" href="${scrURL(d)}" target="_blank" rel="noopener" onclick="event.stopPropagation()" title="Open on screener.in">${hl(d.name)} <span class="ext">↗</span></a><span class="tc">${hl(d.code||'')}${d.tier===2?' · Tier 2':''}${d.added_on===BUILD_NEW?' · <b class="newbadge">NEW</b>':''}${ASME_BY_CODE[d.code]?' · <b class="asme-tag" title="Holds an active ASME certificate">ASME</b>':''}${isSmid(d)?' · <b class="smid-tag" title="Small &amp; mid cap tier: too large or too widely held to count as a hidden company">SMALL &amp; MID CAP</b>':''}${d.screen==='auto'?' · <b class="auto-tag" title="Auto-added by the daily 7 AM screen; not yet researched by hand">AUTO-ADDED</b>':''}</span>`},
   {k:'theme', l:'Theme',    f:d=>`<span class="thm">${shortT(base(d))}</span>`},
   {k:'final_score',l:'Score', f:d=>{
       if(d.final_score===null||d.final_score===undefined)

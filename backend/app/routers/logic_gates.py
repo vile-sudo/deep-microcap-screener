@@ -44,11 +44,12 @@ KEY = "LOGIC_GATES"
 NUMERIC_FIELDS = {
     "hard_gates": ["market_cap_min_cr", "market_cap_max_tier1_cr", "market_cap_max_tier2_cr", "promoter_min_pct",
                    "public_max_pct", "roce_min_pct", "roe_min_pct", "institutional_tier1_min_pct",
-                   "shareholders_max_tier1", "shareholders_max_tier2"],
+                   "shareholders_max_tier1", "shareholders_max_tier2",
+                   "smid_market_cap_max_cr", "smid_shareholders_max"],
     "flags": ["pe_overhang_min", "cwip_overhang_min_pct", "cwip_heavy_min_pct", "guidance_over_pct",
               "pat_turnaround_lookback_periods", "pe_penalty_min", "debt_decline_min_pct"],
 }
-KEYWORD_CATEGORIES = ["import_substitution", "leading_maker", "market_share", "sole_maker", "first_mover"]
+KEYWORD_CATEGORIES = ["import_substitution", "leading_maker", "market_share", "sole_maker", "first_mover", "backward_integration"]
 
 
 @lru_cache(maxsize=1)
