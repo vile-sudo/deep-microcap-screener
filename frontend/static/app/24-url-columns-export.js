@@ -11,7 +11,6 @@ function syncURL(){
   if(VIEW==='sectors' && SC.slug){ p.set('s',SC.slug); if(SC.edition) p.set('se',SC.edition); }
   if(VIEW==='sstrength'){ if(SS.slug) p.set('ss',SS.slug); if(SS.sel!=='r3') p.set('sw',SS.sel); }
   if(VIEW==='ipor' && IPR.symbol) p.set('ip',IPR.symbol);
-  if(VIEW==='mpulse' && MPU.tab!=='master') p.set('mp',MPU.tab);
   if(VIEW==='rpreview' && RPV.tab!=='upcoming') p.set('pt',RPV.tab);
   if(VIEW==='deals' && DL.tab && DL.tab!=='deals') p.set('dt',DL.tab);
   if(VIEW==='company' && CO.code){ p.set('c',CO.code); if(CO.tab!=='overview') p.set('ct',CO.tab); }
@@ -29,7 +28,7 @@ function syncURL(){
   const h=p.toString(), url=location.pathname+location.search+(h?'#'+h:'');
   /* Moving to another page (a different view, sector, company, tab, report...) adds a browser-history entry,
      so the browser's Back button returns to where you were; a filter or sort change only updates the link. */
-  const page=q=>['v','s','se','ss','c','ct','r','ip','dt','mp'].map(k=>q.get(k)||'').join('|');
+  const page=q=>['v','s','se','ss','c','ct','r','ip','dt'].map(k=>q.get(k)||'').join('|');
   const was=new URLSearchParams(location.hash.replace(/^#/,''));
   try{
     if(!window.__navRestoring && !BUSY && page(p)!==page(was)) history.pushState(null,'',url);
@@ -42,7 +41,7 @@ window.addEventListener('popstate', e=>{
   window.__navRestoring=true;
   try{
     closeModal('hist'); closeDrawer('hist');
-    SS.slug=null; CO.tab='overview'; RP.code=null; SC.slug=null; SC.edition=null; FL.tab='filters'; IPR.symbol=null; DL.pendingTab='deals'; MPU.tab='master';
+    SS.slug=null; CO.tab='overview'; RP.code=null; SC.slug=null; SC.edition=null; FL.tab='filters'; IPR.symbol=null; DL.pendingTab='deals';
     BUSY=true; clearFilters(); VIEW='overview'; applyState(); BUSY=false;
     setView(VIEW,{keep:true, nav: VIEW==='company' ? 'companies-link' : undefined});
   }finally{ window.__navRestoring=false; }
@@ -56,7 +55,6 @@ function applyState(){
   if(get('r')) RP.code=get('r');
   if(get('ss') && /^[a-z0-9-]+$/.test(get('ss'))) SS.slug=get('ss');
   if(get('ip') && /^[A-Za-z0-9&_.-]{1,40}$/.test(get('ip'))) IPR.symbol=get('ip');
-  if(MPU_TABS.includes(get('mp'))) MPU.tab=get('mp');
   if(/^(r[1235]|d[0-4]|live)$/.test(get('sw')||'')){ SS.sel=get('sw'); if(SS.sel!=='live') SS.mode=SS.sel[0]==='d'?'day':'cum'; }
   if(get('c')){ CO.code=get('c'); if(CO_TABS.some(t=>t[0]===get('ct'))) CO.tab=get('ct'); }
   if(['ann','ins','deals'].includes(get('dt'))) DL.pendingTab=get('dt');   /* a filing-alert notification opens the Announcements tab */

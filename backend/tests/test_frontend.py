@@ -23,7 +23,7 @@ from conftest import BACKEND, FRONTEND, TEST_ENV
 
 PAGES = ["index.html", "us.html", "login.html", "privacy.html"]
 INDIA_NAV = ["companies", "market", "filters", "gallery", "reports", "rescal", "rpv", "ipor",
-             "sectors", "sstrength", "mpulse", "deals", "news", "overview"]
+             "sectors", "sstrength", "deals", "news", "overview"]
 
 
 @pytest.mark.parametrize("page", PAGES)
@@ -171,44 +171,6 @@ def test_company_page_leads_with_the_research(site, browser):
     page.wait_for_selector(".cp-head h2", timeout=20000)
     assert page.locator("body").get_attribute("data-view") == "company"
     assert f"c={code}" in page.evaluate("location.hash")
-    assert not errors, errors
-    page.close()
-
-
-def test_marginpulse_page(site, browser):
-    """MarginPulse opens on the Master sheet, laid out as the workbook is; its other tabs each show a table."""
-    page, errors = _open(browser, site + "/#v=mpulse")
-    page.wait_for_selector("#ds-splash", state="detached", timeout=60000)
-    page.wait_for_selector(".mpu-table tbody tr", timeout=30000)
-    assert page.locator("#mpulse-link.active").count() == 1
-    assert page.locator(".mpu-kpi").count() >= 4
-    assert "MTF as of" in page.inner_text("#mpu-asof")
-    heads = [h.split("(")[0].strip(" ▲▼") for h in page.locator(".mpu-xl thead th").all_inner_texts()]
-    assert heads == ["Symbol", "Company", "ISIN", "Total issued shares", "MTF pledged shares", "MTF pledged chg %",
-                     "MTF pledged chg %", "MTF pledged chg %", "% of issued shares pledged now",
-                     "% of issued shares pledged 2 days earlier", "% of issued shares pledged 3 days earlier",
-                     "% of issued shares pledged 5 days earlier"], heads
-    assert page.locator(".mpu-table tbody tr").count() > 500          # every stock, no "show all" step
-    symbols = page.locator(".mpu-table tbody td:first-child").all_inner_texts()
-    assert symbols == sorted(symbols), "the Master sheet is not in symbol order"
-    assert not page.locator("#mpu-sit").is_visible()      # the swing screen's filters stay off the sheet
-    page.click("th[data-mpusort='chg3']")
-    assert page.locator("th[data-mpusort='chg3']").get_attribute("aria-sort") == "descending"
-    page.fill("#mpu-q", "RELIANCE")
-    page.wait_for_timeout(400)
-    assert "RELIANCE" in page.inner_text(".mpu-table tbody tr:first-child")
-    page.fill("#mpu-q", "")
-    page.click("[data-mputab='swing']")
-    assert "mp=swing" in page.evaluate("location.hash")
-    assert page.locator("#mpu-sit").is_visible()
-    hidden = page.locator(".mpu-table tbody tr").count()
-    page.click("[data-mpuon='size']")            # small positions back in
-    page.click("#mpu-more")
-    assert page.locator(".mpu-table tbody tr").count() > max(hidden, 500)
-    page.click("[data-mputab='report']")
-    assert page.locator(".mpu-table tbody tr").count() > 100
-    assert "mp=report" in page.evaluate("location.hash")
-    assert not page.locator("#mpu-sit").is_visible()      # the report has no stock filters
     assert not errors, errors
     page.close()
 

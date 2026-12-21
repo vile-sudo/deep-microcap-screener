@@ -414,14 +414,6 @@ html[data-mode="dark"] .cp-more{color:var(--ocean,#a4dcf8)}
 html[data-mode="dark"] .td-name:hover{color:var(--ocean,#a4dcf8)}
 html[data-mode="dark"] .td-star{color:#f6d991}
 html[data-mode="dark"] .td-what a{color:var(--ocean,#a4dcf8)}
-html[data-mode="dark"] .mpu-kpi{background:#0e1418}
-html[data-mode="dark"] .mpu-buy{color:#b9f3cf}
-html[data-mode="dark"] .mpu-sell{color:#f09999}
-html[data-mode="dark"] .mpu-warn{color:#f8d8aa}
-html[data-mode="dark"] .mpu-calm{color:#a4dcf8}
-html[data-mode="dark"] .mpu-flat{color:#c6cdd2}
-html[data-mode="dark"] .mv-tablewrap .mv-table.mpu-table thead th{border-right:1px solid rgba(43,49,54,.3)}
-html[data-mode="dark"] .mpu-table.mpu-xl tbody td:first-child{background:#0e1418}
 html[data-mode="dark"][data-theme="light"] body,html[data-mode="dark"] body{background:#131c22}
 html[data-mode="dark"] .nav-search{border-color:rgba(43,49,54,.14)}
 html[data-mode="dark"] .nav-search svg{stroke:rgba(43,49,54,.7)}
@@ -445,7 +437,6 @@ html[data-mode="dark"] tbody tr:hover,html[data-mode="dark"] tbody tr:nth-child(
 html[data-mode="dark"] .dashboard-main table{background:#0e1418}
 html[data-mode="dark"] .nav .us-topbar .btn{border-color:rgba(43,49,54,.16)}
 html[data-mode="dark"] .nav .us-topbar .btn:hover{border-color:rgba(43,49,54,.3)}
-html[data-mode="dark"] .mv-tablewrap .mv-table.mpu-table thead th{border-right-color:rgba(43,49,54,.16)}
 html[data-mode="dark"] .ov-mine{background:#0e1418}
 html[data-mode="dark"] .cmp-add input{background:#0e1418}
 html[data-mode="dark"] .cmp-hits{background:#0e1418}
@@ -469,7 +460,6 @@ html[data-mode="dark"] .switch i{background:#fff}
 /* Desk look: in dark mode "selected" is a light pill, since navy would vanish into the page */
 html[data-mode="dark"] .btn.on,html[data-mode="dark"][data-theme="light"] .btn.on,html[data-mode="dark"][data-theme="light"] .filter-panel .btn.on,html[data-mode="dark"] .dl-tab.on,html[data-mode="dark"] .cp-tabs button.on,html[data-mode="dark"] .rc-seg button.on,html[data-mode="dark"] .cp-range button.on,html[data-mode="dark"] .ss-chips button.on,html[data-mode="dark"] .bp-btn.on,html[data-mode="dark"] .bp-bwin.on,html[data-mode="dark"] .cm-pill.on,html[data-mode="dark"] .bp-mw{background:#dbe7ef;border-color:#dbe7ef;color:#0b2233}
 html[data-mode="dark"] .nav{background:#081824;border-bottom-color:#1d2a35}
-html[data-mode="dark"] .mv-tablewrap .mv-table.mpu-table thead th{background:#12314a;border-bottom-color:#12314a}
 html[data-mode="dark"] .nav-search{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.14)}
 html[data-mode="dark"] .nav-search svg{stroke:rgba(255,255,255,.7)}
 html[data-mode="dark"] .nav-search:focus-within{background:#0f1c26;border-color:#6ccbf5}

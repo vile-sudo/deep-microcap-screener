@@ -11,7 +11,7 @@ Nothing is added between them, so the joined stylesheet is exactly these files e
   "pass" files, the look, identity and design layers, and `90-sharp-pass.css`, which resets much of
   the decoration. If a change seems to have no effect, a later file is probably overriding it.
 - **Where to put a new rule.** A page's own styles go in that page's file (`63-companies.css`,
-  `93-marginpulse.css`, ...). Files numbered above `90` come after the sharp pass, so rules there are
+  ...). Files numbered above `90` come after the sharp pass, so rules there are
   not overridden by it; a new page's file belongs there too.
 - **The current look is `95-desk.css`.** It sets the typeface (Inter, served from `static/fonts/`),
   the navy masthead, the page and panel colours, and what "selected" looks like on buttons and tabs.

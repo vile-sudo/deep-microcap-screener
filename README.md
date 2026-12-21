@@ -636,7 +636,7 @@ cadence viable; newsdata.io, the second source, is kept under its own
 200-request/day ceiling by `DAILY_CAP` regardless of how often the workflow
 fires (see the News Channel section above).
 
-**MarginPulse** also runs separately (`marginpulse.yml`): on weekday evenings
+**MarginPulse** is no longer on the website (removed 21 Dec 2026) and its schedule is off; the job below can still be run by hand. It ran separately (`marginpulse.yml`): on weekday evenings
 at 21:45 IST and midnight, and every morning at 06:30 and 07:45 IST, so the
 page is current before 09:00 IST. NSE publishes the MTF report for a trading
 day late on the next trading day and at no fixed time, hence the several tries. `backend/scripts/run_marginpulse.py` downloads NSE's MTF report,

@@ -236,9 +236,9 @@ let sortKey='final_score', sortDir=-1;
      method    - how the scores work
    Moving to another page clears whatever was picked on the last one, so a theme
    chosen on Themes never quietly narrows what Screens shows. */
-const VIEWS=['overview','companies','company','themes','market','filters','gallery','reports','rescal','rpreview','ipor','sectors','sstrength','mpulse','deals','news','method'];
+const VIEWS=['overview','companies','company','themes','market','filters','gallery','reports','rescal','rpreview','ipor','sectors','sstrength','deals','news','method'];
 const NAV={'overview-link':'overview','companies-link':'companies','market-link':'market',
-           'filters-link':'filters','gallery-link':'gallery','reports-link':'reports','rescal-link':'rescal','rpv-link':'rpreview','ipor-link':'ipor','sectors-link':'sectors','sstrength-link':'sstrength','mpulse-link':'mpulse','deals-link':'deals','news-link':'news','watchlist-link':'watchlist'};
+           'filters-link':'filters','gallery-link':'gallery','reports-link':'reports','rescal-link':'rescal','rpv-link':'rpreview','ipor-link':'ipor','sectors-link':'sectors','sstrength-link':'sstrength','deals-link':'deals','news-link':'news','watchlist-link':'watchlist'};
 const LENSES=['overhang','heavycap','guide15','guideany','turn','debtfix','caputil','pivot','haslens','ipo','asme','auto','smid'];
 /* The small & mid cap tier: companies the screen marked (segment 'smid'), plus older board names that are
    as widely held or as large. Everything else is the hidden-company board the site started as. */
@@ -284,7 +284,6 @@ function setView(v, opts){
   if(VIEW==='rpreview'){ const pt=new URLSearchParams(location.hash.slice(1)).get('pt'); if(pt) RPV.tab=pt; openRPreview(); }
   if(VIEW==='companies') openCompanies();
   if(VIEW==='sstrength') openSStrength();
-  if(VIEW==='mpulse') openMarginPulse();
   if(VIEW==='company') coPageRender();
   if(VIEW==='ipor') openIpoReports();
   if(VIEW==='news') openNews();

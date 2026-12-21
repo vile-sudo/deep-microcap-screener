@@ -23,12 +23,10 @@ name: MarginPulse
 permissions:
   contents: write
 
+# The MarginPulse page was taken off the website on 21 Dec 2026, so the schedule is switched off: this now
+# runs only when started by hand (Actions -> MarginPulse -> Run workflow). To bring the page back, restore
+# the schedule here and the page from git history (frontend/static/app/71-marginpulse.js and its section).
 on:
-  schedule:
-    - cron: '15 16 * * 1-5'    # 21:45 IST, Monday to Friday
-    - cron: '30 18 * * 1-5'    # 00:00 IST, in case NSE published late
-    - cron: '0 1 * * *'        # 06:30 IST, every day
-    - cron: '15 2 * * *'       # 07:45 IST, every day: the backup for 06:30
   workflow_dispatch:
 
 concurrency:
