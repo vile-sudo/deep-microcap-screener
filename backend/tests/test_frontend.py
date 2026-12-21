@@ -269,7 +269,17 @@ def test_compare_companies_side_by_side(site, browser):
     page.wait_for_function("document.querySelectorAll('.cmp thead th a').length === 2")
     assert page.locator(".cmp tr.cmp-grp").count() >= 5
     assert page.locator(".cmp tbody tr").count() > 20
+    codes = page.evaluate("() => [...document.querySelectorAll('.cmp thead th a')].map(a => a.dataset.co)")
+    assert page.locator("#cmp-link").is_visible()
     page.locator(".cmp-x").first.click()
     assert page.locator(".cmp thead th a").count() == 1
+    assert not page.locator("#cmp-link").count()          # nothing to share with one company
+    assert not errors, errors
+    page.close()
+    # a shared link reopens the same comparison
+    page, errors = _open(browser, site + "/#cmp=" + ",".join(codes))
+    page.wait_for_selector("#ds-splash", state="detached", timeout=60000)
+    page.wait_for_selector(".cmp thead th a", timeout=30000)
+    assert page.evaluate("() => [...document.querySelectorAll('.cmp thead th a')].map(a => a.dataset.co)") == codes
     assert not errors, errors
     page.close()

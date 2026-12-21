@@ -181,7 +181,8 @@ const CMPROWS=[
   {l:'Last 7 days',        dir: 0, v:null, wrap:true,                 t:d=>cmpEvents(d)},
 ];
 const CMP_MAX=4;
-var CMP={codes:[], q:''};
+/* link: the companies named by a #cmp=A,B,C link, read before anything rewrites the address */
+var CMP={codes:[], q:'', link:(new URLSearchParams(location.hash.replace(/^#/,'')).get('cmp')||'').split(',').filter(c=>/^[A-Za-z0-9&_.-]{1,40}$/.test(c))};
 function cmpInst(d){ const f=nz(d.fii_pct), i=nz(d.dii_pct); return f===null && i===null ? null : (f||0)+(i||0); }
 function cmpNextResults(d){
   const i=rcItems().find(x=>x.code===d.code && rcDays(x.date)>=-2);
@@ -194,10 +195,11 @@ function cmpEvents(d){
   return ev.slice(0,2).map(e=>`<div><small>${esc(TD_KIND[e.type]||e.type)}</small> <b class="${e.tone==='up'?'ov-up':e.tone==='down'?'ov-dn':''}">${esc(ovClip(e.title,40))}</b></div>`).join('')
     + (ev.length>2?`<div><small>+${ev.length-2} more</small></div>`:'');
 }
-/* seed: a company code (from its page) joins what was last compared; anything else starts from the watchlist */
+/* seed: a company code (from its page) joins what was last compared; a list (from a shared link) is taken as it is;
+   anything else starts from the watchlist */
 function openCompare(seed){
   const by={}; DATA.forEach(d=>{ by[d.code]=d; });
-  let codes = typeof seed==='string' ? [seed, ...CMP.codes.filter(c=>c!==seed)] : [...WATCH];
+  let codes = Array.isArray(seed) ? seed : typeof seed==='string' ? [seed, ...CMP.codes.filter(c=>c!==seed)] : [...WATCH];
   if(typeof seed!=='string' && !codes.filter(c=>by[c]).length) codes=CMP.codes;
   CMP.codes=codes.filter(c=>by[c]).slice(0,CMP_MAX); CMP.q='';
   openModal('<div id="cmp-box"></div>'); cmpRender();
@@ -226,6 +228,7 @@ function cmpRender(focus){
     <p class="sub">Up to ${CMP_MAX} companies side by side. A ✓ marks the best value in a row, only where better has a direction — market cap, institutional holding and CWIP are shown without a winner.</p>
     <div class="cmp-pick">
       <div class="cmp-add"><input type="search" id="cmp-q" autocomplete="off" placeholder="${full?`${CMP_MAX} is the most — remove one to add another`:'Add a company by name or code'}"${full?' disabled':''} aria-label="Add a company to compare"><div class="cmp-hits" id="cmp-hits"></div></div>
+      ${list.length>1?'<button type="button" class="btn cmp-link" id="cmp-link" title="Copy a link that reopens this comparison">Copy link</button>':''}
       ${stars.length && !full?`<div class="cmp-stars"><span>From your watchlist</span>${stars.slice(0,8).map(c=>`<button type="button" data-cmp-add="${ea(c)}">+ ${esc(by[c].name)}</button>`).join('')}</div>`:''}
     </div>
     ${mixed?'<p class="caveat" style="margin-top:12px">These companies are scored on different rubrics, so their scores are not comparable and the score row has no winner.</p>':''}`;
@@ -256,6 +259,9 @@ function cmpRender(focus){
   box.querySelectorAll('[data-cmp-add]').forEach(b=>b.onclick=()=>cmpAdd(b.dataset.cmpAdd));
   box.querySelectorAll('[data-cmp-del]').forEach(b=>b.onclick=()=>{ CMP.codes=CMP.codes.filter(c=>c!==b.dataset.cmpDel); cmpRender(); });
   box.querySelectorAll('[data-co]').forEach(a=>a.onclick=e=>{ e.preventDefault(); const c=a.dataset.co; closeModal(); openCompanyPage(c); });
+  const lk=document.getElementById('cmp-link');
+  if(lk) lk.onclick=async ()=>{ const url=location.origin+location.pathname+'#cmp='+CMP.codes.map(encodeURIComponent).join(',');
+    try{ await navigator.clipboard.writeText(url); flash(lk,'✓ Copied'); }catch(e){ prompt('Copy this link', url); } };
   const q=document.getElementById('cmp-q');
   q.oninput=()=>{ CMP.q=q.value; cmpHits(); };
   q.onkeydown=e=>{ if(e.key==='Enter'){ const m=cmpMatches(); if(m.length){ e.preventDefault(); cmpAdd(m[0].code); } } };
