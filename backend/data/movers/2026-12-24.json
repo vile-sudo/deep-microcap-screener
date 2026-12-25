@@ -1,7 +1,7 @@
 {
  "trade_date": "2026-12-24",
  "threshold_percent": 4.0,
- "generated_at": "2026-12-24T17:31:37+05:30",
+ "generated_at": "2026-12-25T13:39:06+05:30",
  "stats": {
   "scanned": 3464,
   "flagged": 358,
@@ -61,9 +61,24 @@
    "raw_pct_change": 18.93,
    "corporate_action": null,
    "why": {
-    "headline": "No disclosed reason",
-    "confidence": "none",
-    "evidence": []
+    "headline": "Bulk deal of Rs 23.8 crore",
+    "confidence": "medium",
+    "evidence": [
+     {
+      "tier": "deal",
+      "kind": "bulk deal",
+      "detail": "MICROCURVES TRADING PRIVATE LIMITED sell 256,078 shares (Rs 23.8 crore)",
+      "url": "",
+      "source": ""
+     },
+     {
+      "tier": "deal",
+      "kind": "bulk deal",
+      "detail": "MICROCURVES TRADING PRIVATE LIMITED buy 249,070 shares (Rs 23.1 crore)",
+      "url": "",
+      "source": ""
+     }
+    ]
    },
    "news_checked": true
   },
@@ -141,7 +156,7 @@
    "raw_pct_change": 15.04,
    "corporate_action": null,
    "why": {
-    "headline": "Updates disclosed to the exchange",
+    "headline": "Operations, reported by Sahi",
     "confidence": "high",
     "evidence": [
      {
@@ -150,6 +165,13 @@
       "detail": "TruAlt Bioenergy Limited has informed the Exchange regarding ''.",
       "url": "https://nsearchives.nseindia.in/corporate/TRUALTNSE123_23122026210127_PIT_Intimation_NHPL-Sd.pdf",
       "source": "23 Dec 21:04"
+     },
+     {
+      "tier": "news",
+      "kind": "operations",
+      "detail": "Trualt Bioenergy Subsidiary Secures ₹75 Crore Support For Greenfield CBG Plants In Karnataka",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbFNKd01XbWFsRTBUbUlqY2dYcUpCWUp0UlhqTHYtdnNzSU5ZSy1EX3ljb2VwYkhQN0QtSjVTMGlVdkVsbllTLTlPdEpLYjc5Rzdmd3NVc3hzeUNDaGZNTU9WYUVzX2JlbDYtYVVIZGljTHdEaUFEQnJBVk9Vb0NjQjJRcVU5R3F4WjFGNER1Q3MtU2t5bjRZY1NhN0xlY24xbVFDdWhnSHF1T1NnMndUeWFBTzdzZ2pI?oc=5",
+      "source": "Sahi"
      }
     ]
    },
@@ -209,9 +231,23 @@
      {
       "tier": "news",
       "kind": "order win",
-      "detail": "Jubilant Ingrevia subsidiary to receive up to $58.5 million under amended contract manufacturing agreement",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQbFB0cW9zYW9yWFpTSW5uQnF6WXplTk9BamxYME5lTjVaWVNuSFdxYzNnb21WZGNnRkFwTkNBa2VIbE8tY0JEcVl2VjgtVWNvS05SZjZMeElJb3FQdWtNazVsZVNza3BlbFRDTE9hV0dCeW11cFk0ak5MWHoxTkIwRTEtRnVqX1JMVDFkWl9KcE9CWGdBSDgzaFk5eEpNclk1dGlrR3dGLWJjTWFkR3UyS0twSldTN18zR2R1WWdqUEJXbnpiSFdKMk1QazctbGhud1phb0hSYW1PVmhXWmpWMTBlUC1fekhs?oc=5",
-      "source": "Business Upturn"
+      "detail": "High-value contract set to boost revenue visibility at Jubilant Ingrevia",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQVFE1NjUxak11NDI3dDh5YjlZV1VJMnd1YzNLc2NDOWROUGQ2R1o3am1mZTlyZkEtYUxKdTlJVnFwTFhwMHVSVk9ISkdZazAzZ3FOQjRuRFd1M2FLOGlLZWxUTmo0QVRYcnBXNFB0clhhaDlIb0FhSmhmcU0xYTdUSjRKVTktMkFWY1pfem9kckJ6MGhndXdQbVk3ekxWZ29Cd0Y0TVBicWdSUGZlZXBzcnkzOTJDN0thWE1lZmtLZjBsa1V0N1V5a0gySlpHRHowQV9SdjB30gHbAUFVX3lxTFBPZ1BaRWNSNFhENEpiZVFfemdlTFJkMHhYaWJhWU1ZaGVwUlBqWWRjOWhTRWVVY2hQVlF3Y1IyT0lSLUtlLWhZMHRYanhENHdsTklFYl9pUXZGOTFuR08wbUZraDNXMDRMSDBna1pDenVBWm9xczNIdy1CVS1UN3BVZlZUZk43RjA3YXhtcE9fay1RQVpBYkxhdGZPWU5tSlBlR0xhQUltU1NsU25zWTJyZWhxMUxhYzR2MTJhOXY1TnV5WTRzc291bFBWeWJJLUpGZG1Uako2ODcxQQ?oc=5",
+      "source": "Business Standard"
+     },
+     {
+      "tier": "deal",
+      "kind": "bulk deal",
+      "detail": "MICROCURVES TRADING PRIVATE LIMITED sell 1,122,287 shares (Rs 74.5 crore)",
+      "url": "",
+      "source": ""
+     },
+     {
+      "tier": "deal",
+      "kind": "bulk deal",
+      "detail": "MICROCURVES TRADING PRIVATE LIMITED buy 1,122,287 shares (Rs 74.5 crore)",
+      "url": "",
+      "source": ""
      }
     ]
    },
@@ -277,6 +313,20 @@
       "detail": "Indoco Remedies cuts debt to ₹930 crore, targets double-digit EBITDA margins",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOb0ZMZmpPdno0bXBVX09PUXY1VV8xaEV5SDkzN3F3di0zR01Rdk9NdjRpZWI5dDhLRThWZTNZMmdvMWFNQjVwc0tpcFY4ZmFMSU1ISHhfSDVqMHFTYjZMQUMzeFBpaG82R0owbFRLdkJpY1dRNnVVUW14eFYwazYxRkU1VnRDdlZ1WE8tbEFGeUY4RVo0c24xVXpjTHMybE12WmNhalVDRGN4Ry1YVGNpSjd6UDNDYV9ra3c?oc=5",
       "source": "Scanx"
+     },
+     {
+      "tier": "deal",
+      "kind": "bulk deal",
+      "detail": "J4S FINANCIAL SOLUTIONS LLP sell 589,449 shares (Rs 14.8 crore)",
+      "url": "",
+      "source": ""
+     },
+     {
+      "tier": "deal",
+      "kind": "bulk deal",
+      "detail": "J4S FINANCIAL SOLUTIONS LLP buy 589,449 shares (Rs 14.8 crore)",
+      "url": "",
+      "source": ""
      }
     ]
    },
@@ -314,9 +364,24 @@
    "raw_pct_change": 11.57,
    "corporate_action": null,
    "why": {
-    "headline": "No disclosed reason",
-    "confidence": "none",
-    "evidence": []
+    "headline": "Bulk deal of Rs 23.2 crore",
+    "confidence": "medium",
+    "evidence": [
+     {
+      "tier": "deal",
+      "kind": "bulk deal",
+      "detail": "MICROCURVES TRADING PRIVATE LIMITED sell 2,213,163 shares (Rs 23.2 crore)",
+      "url": "",
+      "source": ""
+     },
+     {
+      "tier": "deal",
+      "kind": "bulk deal",
+      "detail": "MICROCURVES TRADING PRIVATE LIMITED buy 2,213,163 shares (Rs 23.2 crore)",
+      "url": "",
+      "source": ""
+     }
+    ]
    },
    "news_checked": true
   },
@@ -460,9 +525,24 @@
    "raw_pct_change": 9.98,
    "corporate_action": null,
    "why": {
-    "headline": "No disclosed reason",
-    "confidence": "none",
-    "evidence": []
+    "headline": "Management Change (Scanx)",
+    "confidence": "low",
+    "evidence": [
+     {
+      "tier": "news",
+      "kind": "management change",
+      "detail": "Fusion CX accepts resignations of two directors effective Dec 24",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVm1Vb3JSdXNGYkd6OFEwVTNuanRmTlVGSUpIVVU5ZTNYRmQ0UUhlOWpwTm9MQnAwa2xqWnExeHFuMUh4UHdxdkNMQm1TaW52WF9qemxvb2FaV25SazRHenlqTHRNZEYtMlk1d1l6dE9yM3ZsR1dhVk4yR2ZlcWpDdGRra005S2tyRkZfQ2dJc0Q4VHNGTm1Xb1oya3JEMzFzUWVtQ2tUMlB6QkgyTkcxeDVsRXEyZU95d2c?oc=5",
+      "source": "Scanx"
+     },
+     {
+      "tier": "news",
+      "kind": "operations",
+      "detail": "Fusion CX subsidiary Omind launches Mekaniks for Physical AI",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTHJuY2JsZjhCTDk0dE41cWhNTVZNOFdkN3lkMnZNNGJTeDR0SFlvb1ZfcjNoZUNkRlcxLTJxUTBRNndKS2RtQ0p6OGhTQ056SjN6SlZBeUlzZ1dwRjBYTGMwWHl4QVZMSlBXTnNWWE9iVUEzU25mUlI0TC1qZlhHY19yaXNVaXBhWUdESmdpX3lZODlKZGhTMDNoMFB1OGxHLVRlZlh5VjhrQ2J2NDE1MmFrUQ?oc=5",
+      "source": "Scanx"
+     }
+    ]
    },
    "news_checked": true
   },
@@ -517,9 +597,24 @@
    "raw_pct_change": 9.06,
    "corporate_action": null,
    "why": {
-    "headline": "No disclosed reason",
-    "confidence": "none",
-    "evidence": []
+    "headline": "Bulk deal of Rs 36.2 crore",
+    "confidence": "medium",
+    "evidence": [
+     {
+      "tier": "deal",
+      "kind": "bulk deal",
+      "detail": "MICROCURVES TRADING PRIVATE LIMITED buy 2,152,396 shares (Rs 36.2 crore)",
+      "url": "",
+      "source": ""
+     },
+     {
+      "tier": "deal",
+      "kind": "bulk deal",
+      "detail": "MICROCURVES TRADING PRIVATE LIMITED sell 2,141,042 shares (Rs 36.1 crore)",
+      "url": "",
+      "source": ""
+     }
+    ]
    },
    "news_checked": true
   },
@@ -647,7 +742,7 @@
    "raw_pct_change": 8.0,
    "corporate_action": null,
    "why": {
-    "headline": "Order Win, reported by Sahi",
+    "headline": "Order Win, reported by Economic Times",
     "confidence": "high",
     "evidence": [
      {
@@ -660,9 +755,37 @@
      {
       "tier": "news",
       "kind": "order win",
-      "detail": "Panacea Biotec Secures UNICEF Supply Contract For EasyFive-TT Vaccine",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZ0ZKakl5b0lvc1VJX3JaT0ppejlRVlFmUko4bWdnVDRIalRVVTcyWHNxY2Z1VXlRVnRkRFJDM3I4QnY0MzZSOF84TXdMOE1WcjI2QXFMRWRQYzlCY1JNbDJFNWJRNmI1VjJ3RUxvQXdxaGJsbldHclVHRjJfeUk5LW5tdTVuQlNrWUNNMndWakVRTlFfYnVCX3FEYw?oc=5",
-      "source": "Sahi"
+      "detail": "Panacea Biotec bags ₹350 crore infant vaccine contract from UNICEF",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNd3dPWTNKaWlNbmVDRTh3a3RjQlBCTGhVcWtReTQzemt1bUdxeUU5azR3amVUUVhwRktYOHp3RXhfc3c2bkZpd193bS0zakZyN1R0YmFOWkhRSlE1QkRKVkVsX2VnTWV2TlV0U2NpbFJiTHJCRXZBMzJyMVVKNUc5RTVqd21hSDl6b2tLWXh1OXFDZVRTU2Jac0Y5dGRUbVhsTFlKZThDRFQyQlVmSTl6RGFGbnJHWmxpQ1NRNGNqMDFvVXBqZzc5QmJxRkFaUF9TaFdtVUZNWdIB3AFBVV95cUxOSjVkOVZ0TFhLd0dxUThrNUE5cFdlNDYwNzZfVUc2cXR3MzgxajNKYVM2bHAzaURmbzNERm9Mdk5FemdvNW9VNF9ncDRGQTkxeFVuOHNkYVNaMWdnMklEeVg4ZFQtQzZoVjl3LUJNeUFIN1VtUzYyNWVfMHZGaF9OdFJlempjM0w4UDFwLV9GMnA4YnQwRWVBVDdGemo4WmRPLVZrUjRza3J4aEZBSnFFUWFkbnJ0dWEyYTJrOFZXTktiaWhnbWJKelBzNnFUVmxwVnZjYkM1eExMV0FD?oc=5",
+      "source": "Economic Times"
+     },
+     {
+      "tier": "news",
+      "kind": "order win",
+      "detail": "Panacea Biotec stock surges on ₹350 cr. UNICEF vaccine order",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMjlyTzRHc01acUlhSmlPTFVYNGxBOWYwOGhvU3ZmZXluRlg1amgzOU0zYTlSbDBORXFlbXdBSjRRN2JUbFItOXM3TGlOdUVuUnhTR2lSdktPODJ4RXVCSjNtZl81SzQtX1VwZkp0WEJNVTd6OFRtZGFPNHJIOVN1c3gzTHV5Qkl3SGpWV0FOVG9xa1RZTzlMcTVxMWlJOHlkMndzYnQ5aWtlYW9lZ3dKUVpR0gG4AUFVX3lxTE15WXZvU25oc3cxd0hIdFZWdm5GekMzX2FHRU83RWV6cHFuV2lKeE8xN00ySGV1WnhMLURkT2FOY1JBaXhBeWFfcDF0blZ2cEljaUVxQUhQanR4a1FsV2ppYjM2dUdZOVk4NnlvVDNrT1R5ME93SzVqMUJ4cVVHbDB6bVlnRWZCcTVrRGJGZ19JVkpGZ3pWQnA5QzdweFYtdlZRb2tQTlFVTDhHMlNIRmxGbHBwZlA0NVY?oc=5",
+      "source": "The Hindu"
+     },
+     {
+      "tier": "news",
+      "kind": "order win",
+      "detail": "Panacea Biotech wins $37.68 million UNICEF order for Easyfive-TT pentavalent vaccine",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPN255WnlMV3dwc1FTUk9jYzg1bG14YXZUNDRHcWc4QU91R3FFOVZGeDFUZTNoRWUtVzNSZTVMcTJuZWhBMGRtWnhleHVSSGt0aHJMVmlkQ081MkZCWUktWEVFZ2pOWVNsc1dtcGRJaHYyd296UnJSMTdHUUxLVDRtdGFEcHl0WVVTdDh3azNWMFVaLWpEZ2ZDUGltRWVtb2pfbTN3dlZRNVlid19QMlJxLS1IUFpmd0Q3eTQ3RWcwdVYwNy02bHZxckRMSzcwaE9wQ1cxYllxeHR2ZnpxdXVhQUV2cE9WeWtENXVLNklwVVoxUUJnRGlOStIB_gFBVV95cUxPcDNwN0o3SzNRdUhNWHZTN3dzUkZRSWdIUEN2R3JOclh4QXhkdURRX1UyUkNOT1lWNXRSWE1HdXRtdzJ4S2JRWnBLdnVEY2UxYXIzUVgxNndZaG1Eb1Fndko2SnY0eklQd0Rac0dwS0ZvamNsUXhLUmx0ZzNrODF0UUZTc3ZLNGlBaUtWRmN0N1NNZWdMMzNhRTRCUXo0eGZqS2NXWjJLelItYng1bzZnVG92RG9EUy1JSlJfMGZ6Uk9fYlpYWDB3R2RBSzMyLU53ZVBTdVE2X0RkcmpER1Q5SUUwV0ZhOWwwd1kzZVBsejlkTXZEa2wzSWVhTl9uZw?oc=5",
+      "source": "Economic Times"
+     },
+     {
+      "tier": "deal",
+      "kind": "bulk deal",
+      "detail": "MICROCURVES TRADING PRIVATE LIMITED sell 325,329 shares (Rs 12.3 crore)",
+      "url": "",
+      "source": ""
+     },
+     {
+      "tier": "deal",
+      "kind": "bulk deal",
+      "detail": "MICROCURVES TRADING PRIVATE LIMITED buy 325,329 shares (Rs 12.3 crore)",
+      "url": "",
+      "source": ""
      }
     ]
    },
@@ -700,9 +823,24 @@
    "raw_pct_change": 7.96,
    "corporate_action": null,
    "why": {
-    "headline": "No disclosed reason",
-    "confidence": "none",
-    "evidence": []
+    "headline": "Bulk deal of Rs 24.0 crore",
+    "confidence": "medium",
+    "evidence": [
+     {
+      "tier": "deal",
+      "kind": "bulk deal",
+      "detail": "MICROCURVES TRADING PRIVATE LIMITED sell 1,377,834 shares (Rs 24.0 crore)",
+      "url": "",
+      "source": ""
+     },
+     {
+      "tier": "deal",
+      "kind": "bulk deal",
+      "detail": "MICROCURVES TRADING PRIVATE LIMITED buy 1,377,834 shares (Rs 23.9 crore)",
+      "url": "",
+      "source": ""
+     }
+    ]
    },
    "news_checked": true
   },
@@ -757,15 +895,22 @@
    "raw_pct_change": 7.72,
    "corporate_action": null,
    "why": {
-    "headline": "M&A Or Stake (Scanx)",
-    "confidence": "low",
+    "headline": "Bulk deal of Rs 5.7 crore",
+    "confidence": "medium",
     "evidence": [
      {
-      "tier": "news",
-      "kind": "M&A or stake",
-      "detail": "Time Technoplast approves TPL Plastech merger, ₹50 crore venture",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeW1mV3d5N1RXYVVDblZvQk9SVFJEeVBJNEZpZDZCLVBoQWdLMnNIak1GM0FXM0dTMklUOG5CZ0d1dWNDOVNkZ2pqM25La1VoNWtGYTA3TGJfTzA1a0FaQjdqV3QwZTBkd1FxRS10NUxlRVdSM214MTRZUmlUdmJmVjlTZHlZZzlwaUl1RllLdTVoOFNnQWMtM1pibjNfTFA2Mk9EM253by1sSlhqanJCaDhlNA?oc=5",
-      "source": "Scanx"
+      "tier": "deal",
+      "kind": "bulk deal",
+      "detail": "MICROCURVES TRADING PRIVATE LIMITED buy 652,612 shares (Rs 5.7 crore)",
+      "url": "",
+      "source": ""
+     },
+     {
+      "tier": "deal",
+      "kind": "bulk deal",
+      "detail": "MICROCURVES TRADING PRIVATE LIMITED sell 652,612 shares (Rs 5.7 crore)",
+      "url": "",
+      "source": ""
      }
     ]
    },
@@ -863,9 +1008,24 @@
    "raw_pct_change": 7.47,
    "corporate_action": null,
    "why": {
-    "headline": "No disclosed reason",
-    "confidence": "none",
-    "evidence": []
+    "headline": "Order Win (Scanx)",
+    "confidence": "low",
+    "evidence": [
+     {
+      "tier": "news",
+      "kind": "order win",
+      "detail": "Vascon Engineers Wins ₹131.58 Crore Contract From Reliance Industries for Jamnagar Project",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUUx5VTVEOEVzdmJabVhkZ3E2dFB1RmJ2YmxScXFkbVpTUWhXQTZ4Y29ibFJBMGdvOGtONVQycWtjMTdVNkY1NjFNYlZzek1ObWVYUVV0NWJEck1Kb2tUd0F4UkFhdnRya20wdkRYb25HeDdzajloSW5HejFlREJYYlRPVmZpNFlWbGQ4aWRWNFpPUDZ1TFQ3b3pXUzVXOEdOQzdEWXlCcEkwei1LbUVmNUVWR0Q1cHJwSC0ySzB1SnVobU5uMEo0VE9ZMUVmckFMckE?oc=5",
+      "source": "Scanx"
+     },
+     {
+      "tier": "deal",
+      "kind": "bulk deal",
+      "detail": "NAVRATRI SHARE TRADING PRIVATE LIMITED buy 1,800,000 shares (Rs 5.8 crore)",
+      "url": "",
+      "source": ""
+     }
+    ]
    },
    "news_checked": true
   },
@@ -891,6 +1051,20 @@
       "detail": "Gujarat Mineral Development Corporation Limited has informed the Exchange regarding a press release dated December 24, 2026, titled \"GMDC Secures CareEdge s Highest ESG Rating, Score Rises to 80.1\".",
       "url": "https://nsearchives.nseindia.in/corporate/GMDCLTD_24122026141737_stock_exchange_letter_esg_rating_2.pdf",
       "source": "24 Dec 14:17"
+     },
+     {
+      "tier": "deal",
+      "kind": "bulk deal",
+      "detail": "MICROCURVES TRADING PRIVATE LIMITED sell 2,006,322 shares (Rs 95.1 crore)",
+      "url": "",
+      "source": ""
+     },
+     {
+      "tier": "deal",
+      "kind": "bulk deal",
+      "detail": "MICROCURVES TRADING PRIVATE LIMITED buy 2,006,322 shares (Rs 95.1 crore)",
+      "url": "",
+      "source": ""
      }
     ]
    },
@@ -1004,9 +1178,17 @@
    "raw_pct_change": 6.99,
    "corporate_action": null,
    "why": {
-    "headline": "No disclosed reason",
-    "confidence": "none",
-    "evidence": []
+    "headline": "Results (Economic Times)",
+    "confidence": "medium",
+    "evidence": [
+     {
+      "tier": "news",
+      "kind": "results",
+      "detail": "Lalbaba Engineering Nine Monthly Results, Nine Monthly Earnings for Lalbaba Engineering",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQllyRjNQVjhqS29FMDg0MTAwUXBvdk9rcDI3dUE5LTB3b1h2U29oRnRDbGRxSWl1Qnd2UUhvMDlnTWJpZ1lpaEhvS2QweGc4M04tU2RzY3hqSW5ObjJvS2RVUE5kUXJTRFRLWG5DNm1BVFVSZVczN0ktR0tRbWNJOXBnUGVveEtvT2dydXJ3?oc=5",
+      "source": "Economic Times"
+     }
+    ]
    },
    "news_checked": true
   },
@@ -1062,16 +1244,16 @@
      {
       "tier": "news",
       "kind": "order win",
-      "detail": "Bondada Engineering bags ₹5,601 crore order for BharatNet phase-III project in Gujarat",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPa0dMT1pfd3V1Y2ZmdG00bWR0dDIzY0U4dmd0NE9yeng2TFJ6QjRrWGJDeXZ2Um1Md196Q3JpMFNqMzVEOXlzcXdJc3M4ZEtVOGltRXNqYmtsLTQ5YzVOaVNYbXhtTEt6d3Z4QVZNcXo2Uk5UcUQ5ZkhqY25iSWUyTnh4R2tkNk0xTHNkanNIejljTVNNdjVwZDUycTdxeUgtbzZ3dVBzTDdZdkM5WUR6SHlBLVQ2d05OT3Z3OU5vcEV4ZmozMXNzXzhqWURBQl9hOERJWmQwNHhxdk01SnlZ0gHmAUFVX3lxTE5YWWRPZ2xDV1ZXRlV5eWFwUks3SEUxYmIwdWFYS1M3ZDNZalVGUlBmWlJSMFlTZEs1U25iNEd0b3dWNWl2OUlHbDZ1OTd2aGlVVjlJWE9UU25LaWp0bFU3akx0UkRhRFdaMVU3Q2lmVHctaVJ3VTJCVjlYX2NoMnRwalpUNVoyQVl0Y1plRnFrSVVDTkdUNXQySUI3QWNtQ3RqOXJxOUJhcmluZF9YeXVwUnNkVFlHWDJmRlg5RWJuU0lOQWUwME9VQU1VcGRyOXlCYWg3WVl6Zlg5T2pEWks4NnJqaVpB?oc=5",
-      "source": "Hindu BusinessLine"
+      "detail": "Bondada Engineering shares jump 17% on largest-ever order from Gujarat govt",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQazlCQUFpblZ1cFc0ekhrUUU2M1dPd3M1ZWRDT2JlbzVfempzQmVOVTBLWnFvV2xLNGFuOUNWekIwX1FaWmJWZEFaMHU3OHU0S2pNRTFBVG1JZk5RU3hJell3R0NLLWotQVFpZ2IyZXk3ZlFGZ2IwNFlUQ1l2THNXcFByV2d4Z2wxdkJUTkZkZnZFejBVU1JXWVJFV2NPcFpTS1hnVWtzR0JXd213SEY3QjJtbTd3cy14TW1RWjB3YUJVeEZrZTNSNmxDVWJCY2I3d3UwM2gzTHkwV1ZHak5uRjF1YjhWNGJGQmfSAe8BQVVfeXFMUG9OMm5ZMlRuZHFwcVIyVmZCN3pMeGdOQWxfcTdVWmNyLUV4NnQzc3JWY2xvZDhJQ2VGWWtvcElJUGs1dlFMdmZiYjhycTJjQ3VQMFE3SExLY2dsYXdQZDFEWWt3aERqWWdqQUlISkxkNENMSy12bXJ0Vnh6SmU4UFJZUVJyMlc5Z2V2U1VJVXVCY3YzQS1WOWI2WDFfMEI3UjdSM0JZM19WUDBEcU1aVzBsaGNDYVpmMGdLa2JZc1E3Z0VDSmNsYW5DSFdjVk9ycWo2TC0xaWxfbEtpUGRsRVAwVjZ0U3hVQkJHZGMwNjg?oc=5",
+      "source": "CNBC TV18"
      },
      {
       "tier": "news",
       "kind": "order win",
-      "detail": "Bondada Engineering shares jump 17% on largest-ever order from Gujarat govt",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQazlCQUFpblZ1cFc0ekhrUUU2M1dPd3M1ZWRDT2JlbzVfempzQmVOVTBLWnFvV2xLNGFuOUNWekIwX1FaWmJWZEFaMHU3OHU0S2pNRTFBVG1JZk5RU3hJell3R0NLLWotQVFpZ2IyZXk3ZlFGZ2IwNFlUQ1l2THNXcFByV2d4Z2wxdkJUTkZkZnZFejBVU1JXWVJFV2NPcFpTS1hnVWtzR0JXd213SEY3QjJtbTd3cy14TW1RWjB3YUJVeEZrZTNSNmxDVWJCY2I3d3UwM2gzTHkwV1ZHak5uRjF1YjhWNGJGQmfSAe8BQVVfeXFMUG9OMm5ZMlRuZHFwcVIyVmZCN3pMeGdOQWxfcTdVWmNyLUV4NnQzc3JWY2xvZDhJQ2VGWWtvcElJUGs1dlFMdmZiYjhycTJjQ3VQMFE3SExLY2dsYXdQZDFEWWt3aERqWWdqQUlISkxkNENMSy12bXJ0Vnh6SmU4UFJZUVJyMlc5Z2V2U1VJVXVCY3YzQS1WOWI2WDFfMEI3UjdSM0JZM19WUDBEcU1aVzBsaGNDYVpmMGdLa2JZc1E3Z0VDSmNsYW5DSFdjVk9ycWo2TC0xaWxfbEtpUGRsRVAwVjZ0U3hVQkJHZGMwNjg?oc=5",
-      "source": "CNBC TV18"
+      "detail": "Bondada Engineering bags ₹5,601 crore order for BharatNet phase-III project in Gujarat",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPa0dMT1pfd3V1Y2ZmdG00bWR0dDIzY0U4dmd0NE9yeng2TFJ6QjRrWGJDeXZ2Um1Md196Q3JpMFNqMzVEOXlzcXdJc3M4ZEtVOGltRXNqYmtsLTQ5YzVOaVNYbXhtTEt6d3Z4QVZNcXo2Uk5UcUQ5ZkhqY25iSWUyTnh4R2tkNk0xTHNkanNIejljTVNNdjVwZDUycTdxeUgtbzZ3dVBzTDdZdkM5WUR6SHlBLVQ2d05OT3Z3OU5vcEV4ZmozMXNzXzhqWURBQl9hOERJWmQwNHhxdk01SnlZ0gHmAUFVX3lxTE5YWWRPZ2xDV1ZXRlV5eWFwUks3SEUxYmIwdWFYS1M3ZDNZalVGUlBmWlJSMFlTZEs1U25iNEd0b3dWNWl2OUlHbDZ1OTd2aGlVVjlJWE9UU25LaWp0bFU3akx0UkRhRFdaMVU3Q2lmVHctaVJ3VTJCVjlYX2NoMnRwalpUNVoyQVl0Y1plRnFrSVVDTkdUNXQySUI3QWNtQ3RqOXJxOUJhcmluZF9YeXVwUnNkVFlHWDJmRlg5RWJuU0lOQWUwME9VQU1VcGRyOXlCYWg3WVl6Zlg5T2pEWks4NnJqaVpB?oc=5",
+      "source": "Hindu BusinessLine"
      }
     ]
    },
@@ -1227,9 +1409,31 @@
    "raw_pct_change": 6.61,
    "corporate_action": null,
    "why": {
-    "headline": "No disclosed reason",
-    "confidence": "none",
-    "evidence": []
+    "headline": "M&A Or Stake (Business Standard)",
+    "confidence": "medium",
+    "evidence": [
+     {
+      "tier": "news",
+      "kind": "M&A or stake",
+      "detail": "Yes Bank shares jump nearly 7% as SMFG keeps door open to higher stake",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVGZyUDVITEVNdkd1b29VQnRlOE40RXNtQzl0MFJsVE95VTdpYmc3UlBSbEJ5cFNoV05yVHJ5U0N0dGJheVZUUVNNNFNpOXBraGxBT1VWd2UyYWNBa05uaGdFSzNzeGpEdV8tWDlFU1ZvMGdDaUsyZ25zN0lFTWFId2pFeWlDeXJIWWNVTHVhSmZjb0wzVUdndkl3alFRcU5QZXpoR2pRSTI1RjN5dWVHVDlLekxJbFdmd0EwVVF4RUNsQUZKWmNnMThyQVk3ZHU1b0HSAdcBQVVfeXFMT1BmeC1JMGNPd1BBa3pXRm0zc29qTFBLZk1pNFVTU2dwVVF4cTl0dWNrZkxhb3BYb3VSbkI0ZWpyV2VkczlnSFlGV1JYVHJZNWNqTFFqLTZUSWRQQ2o5cE1HTV9YVHRzMjBMY2RPYkxhbHB3U0RkVVJrdkRKZUZOVTBnem5pMnRWeDN1aG5pMkhOa0FxbGFMcHIyOTJBRDVoTnBlWmdtUVhXT3F5dnU1RHdxOGIyNDVpdi03T3hPRTlWajY3RUp5dE5xWkRHZ3NUdEUtYWZwbTQ?oc=5",
+      "source": "Business Standard"
+     },
+     {
+      "tier": "news",
+      "kind": "M&A or stake",
+      "detail": "SMBC eyes over 51% stake in Yes Bank, plans Rs 40,000 crore capital infusion",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNeWNBa1BGblBfeFlyemdFYzJFbkZFcHlyUUNuN1BkTTE3U19jQkt3Z1dhLVZweU9YUVdHN2hteFBkdzFES0UzUDJGNEVpcVFtR2JCMEJaR1I5dU4yLXB1WnVCWXVCMGxUWmFPVlhsc2FSbEVqRDNBM1JhcTYta1NCa0t3OEtxejFXcUpmeVh3V1NNSDFNNkNGdGtQRFIxTG9QNDg1SG13YTlHdGxWY0RkM3ZibFZMZWlrLWRoUTl2b1kwb0pVZGVsZWRoWG9CeXPSAdQBQVVfeXFMUENaYVJ3bGctT0s3RGJ0cjRNeWc1Sl9mQ2M2Y002d2pnTUtuR2w3amxyNE9PZzQ5YUM1V1ZKX2VSNWI3c21xUVB2UkN5MzFTeS15Q2hwOXZ3eTZiem9tc2EyQU51RHhhbnhuLXRlenRMcC04RUhDbmp1Z3VWbDhib1RtVnE4c1RmUWpDSEpKVk9hTlhFX3dla01fRmxYdXI5S1Z3UHdwVkVPdGQwZGRXUV9OczVFR1dsNXFTSXhaMzh5enVSTWdQbkpFRUs5alFCQ0xoaHo?oc=5",
+      "source": "Economic Times"
+     },
+     {
+      "tier": "news",
+      "kind": "M&A or stake",
+      "detail": "Japan's Sumitomo Mitsui Financial Group open to raising Yes Bank stake beyond 25%: Report",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPQ0xRMmZlMUprWVp5NDlVRExNLThZZS1rZ3BpMVpIUHB4RVdWbFNhMER3aEhhVWkwd1JDeEZxSUZYNE1QcjREa1BVQjVqMnBwZjRSYW1MVkc0MW80d3l5ZkxyNURPUi1JVmVGSHBSbUg5dVZ6T3FwWlE4ZFY5eGVuM1lqTFE3bFBGWmlPdGh6cDlySWQyVklaOEhYaTNtU2VhQTg0QkR1ZXk0Y2pIa1I0YkFoRURMV2dsaW16TDYyVkJ5bUtVWW1SWTFvcjdVemJwWnc2Wl9raks1aWtnaFdaeGl5WHdoejBKUk1ia1c0enhWT293NTFCcXozYVU2dGJGTFNN0gGIAkFVX3lxTE1QSGx5OE1RNGkyZVpJMGpvN2RicG9UeE1Td2FqanNPYko3U21ySks0UmNna2VVaU5vclNGUkJFREpMNXhZYjRnbmdwNXRXTUkyVVlpWjBIQy0zc2VwZXN6dWc0OGRWRmNKVmk3VFQwQjNKUDNOX2diNnNfd2t5cFlmNk5ZZWZMdEZjclhqUVlVU25GbW0xWXpNU2JBUlNZMEVfMmtNOTRTMzRfaTRZeDlPNF82TlNvWl9rSUczS25nWnpFZU9zczZTZ3VqU0dwTm5QRzhZeFVGSWVZall3UTcyY1RBSFdBMEVZRDcxaVlPRkRtTzZhSHhlajBtUWtBSHRORDRWM2ttVg?oc=5",
+      "source": "Economic Times"
+     }
+    ]
    },
    "news_checked": true
   },
@@ -1262,6 +1466,13 @@
       "detail": "Manaksia Coated Metals schedules Q1FY27 earnings call for July 15",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVXNHb3h6WXhDOGtRTFFkTTlselRIR21MZUFneWUtVy1MdmJxMXhRZkxST09PckJWa3Z2V1RCQmlvaDMyYW5XUGhOZjFMNFZ2ZGtvTGZhTG54TEhycXA3ekR2aDdmeVgxZE1pRjBQMU9OV1dUNk9pNFhCek1hUkUwWjFkc2VpLXZKYXlpMGQ1dUkyOVNMT2c3S2kzR1Rza3hEb0dSNExlTjdlR0dZSlZ6N185SGdoYXozM0hqNkF6VQ?oc=5",
       "source": "Scanx"
+     },
+     {
+      "tier": "deal",
+      "kind": "bulk deal",
+      "detail": "CAPRI GLOBAL VENTURES PRIVATE LIMITED buy 1,030,000 shares (Rs 14.5 crore)",
+      "url": "",
+      "source": ""
      }
     ]
    },
@@ -1640,9 +1851,24 @@
    "raw_pct_change": 5.52,
    "corporate_action": null,
    "why": {
-    "headline": "No disclosed reason",
-    "confidence": "none",
-    "evidence": []
+    "headline": "Capital Action (Scanx)",
+    "confidence": "low",
+    "evidence": [
+     {
+      "tier": "news",
+      "kind": "capital action",
+      "detail": "Shardul Securities approves ₹115.2 crore buyback at ₹60 per share",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYmUxUHdfajl3YW9HSVhEMlNBaFJvMWZ5Z1JtYnVoZUhhN1hzbmNlbGVGOW1SZzNZM0RTZDhCdEp5Qk50bFdqdXQwLVB3Nm9LX2E1bFZDZ1o4UzU2TkxIZ0tGRm1lR2ZDTy16azJyNDV1Uld1ZDdpd1JneXkteVpwZlhpN2tGZDB4aXZSOHhwM2VkVFZiS2RvUVd5Tlg0VGFhM3VpY0V6SGxlenJyZVBucFVnRkRYd0toY1J0N01TMWlXQQ?oc=5",
+      "source": "Scanx"
+     },
+     {
+      "tier": "news",
+      "kind": "capital action",
+      "detail": "Shardul Securities shareholders approve ₹115.2 crore buyback at ₹60 per share",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPT1U3N2tjMjc5Mm5iN3lNQnA3VllPc1NueS11N3JsODNGeFBCY2RpMXZ6YzM4bktZeTBzREVaSHlSWWlBcHhhTzdxemFzYTRCVjFHWXZWQ3dRUVpCMk5PTVlrU2FKWFhCN0JLOG9NR2NUaWNCaVFwdjNIXzNJVWo0aXNNMUZwVlhhNlljQVJqTTEtenV2cWdqOENRUVJ3ZDdwMDRQcGFwb2JEV19hM25SRGhlWVpnNmwzZjdZ?oc=5",
+      "source": "Scanx"
+     }
+    ]
    },
    "news_checked": true
   },
@@ -1659,9 +1885,17 @@
    "raw_pct_change": 5.45,
    "corporate_action": null,
    "why": {
-    "headline": "No disclosed reason",
-    "confidence": "none",
-    "evidence": []
+    "headline": "Results (Scanx)",
+    "confidence": "low",
+    "evidence": [
+     {
+      "tier": "news",
+      "kind": "results",
+      "detail": "Spel Semiconductor Q4FY26 Results: Loss widens to ₹134 lakh",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVXpYNkgySHE1ejZOZjJpbV9vQ3NEaEh2NlpDR3IySkNUT1NscU1TbEFjSEwtcmlMcmE4WWpOeUtYUExWRkMtXzNwQmZMMmlPck9qV0VOUHlpV0NKYWZqeEZfY0tlRlZINHRpbTA1Tzczbk1qbkcyQWl0SWp2c3kyU3JGOF9ta0c1TUNMVjY3elVMcWxIdk81dDZ2TzhzOGdQZWlSMmlBbk9xeXFxTlZhaA?oc=5",
+      "source": "Scanx"
+     }
+    ]
    },
    "news_checked": true
   },
@@ -2259,9 +2493,17 @@
    "raw_pct_change": 4.97,
    "corporate_action": null,
    "why": {
-    "headline": "No disclosed reason",
-    "confidence": "none",
-    "evidence": []
+    "headline": "Results (Economic Times)",
+    "confidence": "medium",
+    "evidence": [
+     {
+      "tier": "news",
+      "kind": "results",
+      "detail": "Esconet Tech Nine Monthly Results, Nine Monthly Earnings for Esconet Tech",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOLTBMUnk0dWRGSE9CcU1YZ2NrdHhPZnE5VDZNSzhnV1dKVHdzVDFndFdRYzFid2tneE1iSVJIR1JESS1ZSUJZazN3Ykt4aHVCbGFtRDFfOXlzQTZRSnBUT29Vb3YzUlh4TTlsNUZ6cElWSXl4Rm1qelEyUWZzYU9yb3BQZWtUM0w3b1RBU3ptaERxaVU3c2IzalFsZ09MQQ?oc=5",
+      "source": "Economic Times"
+     }
+    ]
    },
    "news_checked": true
   },
@@ -2278,9 +2520,24 @@
    "raw_pct_change": 4.95,
    "corporate_action": null,
    "why": {
-    "headline": "No disclosed reason",
-    "confidence": "none",
-    "evidence": []
+    "headline": "Bulk deal of Rs 2.8 crore",
+    "confidence": "medium",
+    "evidence": [
+     {
+      "tier": "deal",
+      "kind": "bulk deal",
+      "detail": "RGSL INVESTMENT LVF 1 sell 362,000 shares (Rs 2.8 crore)",
+      "url": "",
+      "source": ""
+     },
+     {
+      "tier": "deal",
+      "kind": "bulk deal",
+      "detail": "AMIT RAJENDRA PRASAD AGARWAL buy 310,000 shares (Rs 2.4 crore)",
+      "url": "",
+      "source": ""
+     }
+    ]
    },
    "news_checked": true
   },
@@ -2875,9 +3132,17 @@
    "raw_pct_change": 4.55,
    "corporate_action": null,
    "why": {
-    "headline": "No disclosed reason",
-    "confidence": "none",
-    "evidence": []
+    "headline": "Results (Economic Times)",
+    "confidence": "medium",
+    "evidence": [
+     {
+      "tier": "news",
+      "kind": "results",
+      "detail": "Platinum Industries Nine Monthly Results, Nine Monthly Earnings for Platinum Industries",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVVNlVnU3c25jcEZEUUJzRWFzdldVQ1hCV2NRUXM0SnVxaUg4TTFwNzRQbHduWVJ6cE5Pb09ZOXZaVk5QSlJBdVozSmNYYXZNRWhQS1luckRpZVRmcVppR1V0Q1I1ZU9zdUlmbjFjcGxja1Frb214TjZUWUV4eUFFX2JfT3QxeTRGUk1kaGs5UlUzY29xdlJRaHk2LWI?oc=5",
+      "source": "Economic Times"
+     }
+    ]
    },
    "news_checked": true
   },
@@ -3216,9 +3481,24 @@
    "raw_pct_change": 4.3,
    "corporate_action": null,
    "why": {
-    "headline": "No disclosed reason",
-    "confidence": "none",
-    "evidence": []
+    "headline": "Bulk deal of Rs 4.6 crore",
+    "confidence": "medium",
+    "evidence": [
+     {
+      "tier": "deal",
+      "kind": "bulk deal",
+      "detail": "SKA ASSET SOLUTIONS LLP sell 132,285 shares (Rs 4.6 crore)",
+      "url": "",
+      "source": ""
+     },
+     {
+      "tier": "deal",
+      "kind": "bulk deal",
+      "detail": "SKA ASSET SOLUTIONS LLP buy 132,285 shares (Rs 4.6 crore)",
+      "url": "",
+      "source": ""
+     }
+    ]
    },
    "news_checked": true
   },
@@ -3418,6 +3698,20 @@
       "detail": "Kalyani Steels CFO Bal Mukand Maheshwari Resigns After 13 Years of Service",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSVhzQkNrZkxzU0NWbkNGam5kaG9jcnhMT09HZEsyOHJrbXpranJoSlVOMWZWTXpaUkxDX1JVNExpcjFXSEZXSGFqLVY0MUprZXQxY1JydGp6QXFQYVEtRUg1LUxMX3N2NXhJMllNQ1MzQ3ZHZWNxbUpNQlZ3RVBUR2s1SGgyY2VYa0l2aGwwa0xaX0VmWmlqUHNPTVdNZEFmLWNKc1htUVkyenZCcldpcFRRdVA4Z1NyZzlfOC1tMWZHWTM1SHg1dmFsVQ?oc=5",
       "source": "Scanx"
+     },
+     {
+      "tier": "deal",
+      "kind": "bulk deal",
+      "detail": "MICROCURVES TRADING PRIVATE LIMITED sell 1,178,890 shares (Rs 17.2 crore)",
+      "url": "",
+      "source": ""
+     },
+     {
+      "tier": "deal",
+      "kind": "bulk deal",
+      "detail": "MICROCURVES TRADING PRIVATE LIMITED buy 1,178,890 shares (Rs 17.2 crore)",
+      "url": "",
+      "source": ""
      }
     ]
    },
@@ -3596,9 +3890,17 @@
    "raw_pct_change": 4.0,
    "corporate_action": null,
    "why": {
-    "headline": "No disclosed reason",
-    "confidence": "none",
-    "evidence": []
+    "headline": "Bulk deal of Rs 1.3 crore",
+    "confidence": "medium",
+    "evidence": [
+     {
+      "tier": "deal",
+      "kind": "bulk deal",
+      "detail": "BELLWETHER CAPITAL PRIVATE LIMITED buy 192,275 shares (Rs 1.3 crore)",
+      "url": "",
+      "source": ""
+     }
+    ]
    },
    "news_checked": true
   },
@@ -3661,9 +3963,24 @@
    "raw_pct_change": -4.01,
    "corporate_action": null,
    "why": {
-    "headline": "No disclosed reason",
-    "confidence": "none",
-    "evidence": []
+    "headline": "Operations (Scanx)",
+    "confidence": "low",
+    "evidence": [
+     {
+      "tier": "news",
+      "kind": "operations",
+      "detail": "Zen Technologies Launches AI Anti-Drone System and Six New Products",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQbGY1X1dia1lhRGpMazVSNDB5WkRnTEhsYlVoZy02MmZGMHZwSHRqTG9IUG5XbHFNTl9tenpIOENuU2JXeFVRazRvQ1dJTENITThobGpkaHF1VHZRYnFLVEpOcllmYi02bEJtazJuaFMteVZkYi1ZanBLQi1hQXJmTThfRmFjRjA1d0tRRmY0bTFkc3R2NDhxRVRzVktrQVk3YWUzRDg2ck9pNjRScldWRTVPZGY0Uk1fTldsd0FSX2lUemJLZlNIN2lXVi1NbTMzR0EwNThCdXhtdVhNSHluSUViV0ZHcW9HRzItR3hROXFfRk1tZVg5WUh1ckJoTTVBYTFVU3JLbw?oc=5",
+      "source": "Scanx"
+     },
+     {
+      "tier": "news",
+      "kind": "results",
+      "detail": "Zen Technologies Q1FY27: Revenue falls 10%, PAT rises 9% on fixed costs",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMm9IVXVreFRUMWE4eDQzQUwwU0JockxYZVJGckZhSldGdzBwUWZOcmVweEdleVUyWGhScDRoTXlHWHY2dHQyWWJFWHVlal9JMk9xY0kyYWJ4S2tzVzRzNTh1eTNFd1RFdnlfT3F0dGhNWE1yWkNmTDFnSnN1Sm1mRG5laFZLYXNHWW5BVV9peTJDaUtSUHJxOUpqRkxuUkRlWXVPWTMyREwzSzdOREY3VkJUajU3M1JTZXpiSGp2Zw?oc=5",
+      "source": "Scanx"
+     }
+    ]
    },
    "news_checked": true
   },
@@ -4012,13 +4329,6 @@
       "detail": "Ola Electric uploads Q1 FY27 earnings call audio for investors",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMFh2NEprOVY1aFBuUWNySE8yZnB4MHV1bHh4TUx5cWtiN0ZFa1I0RGFmRnpjR29jbm1iLTB0MldzVi1yTHB6UENwNjJkamgtNlNmc3pveHJQNXNFQjlRczBIZVRHQVFFQnlzZFhsSlk3akpxd003bmZxRlQyV2RfeUxQaDU3SVM2anlNbU9PdFRZR3RwM1NmVFVWOXpVY2FvLUs5ZzF4QnB3WDJWYVlTdmViRzBkMFllcF8zTTNvdXM?oc=5",
       "source": "Scanx"
-     },
-     {
-      "tier": "news",
-      "kind": "results",
-      "detail": "Ola Electric narrows FY26 loss to ₹1,833 Cr, revenue declines",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPNDdGT3BhUnRLd2VjRUZDY0NfZlNzalZjZUg5aFVVTVVrV1MxVlVzcjdJcmRuU2lJakNNemw2MjBHVHVYYzlrRDZOOWdnVC1fOTIzNGg5d2pkdUZDRTJZZ0Q3YlJPTFZZS29mYUdNNEhVTFVzTzNxN2hhS0UtV0E3MVV2VHdPT05FdlltTHk1RXZWNENwbUdYclBwZUVsVDhKMFRoYUVzZi1wcnR5dDZBS0Z0S2I5Tkc2ZXNCNlpvZUhLbnpKRU9lYURZQnVuTlZKYmVONUFOdjdBYTltTGdSSFBsZ0hHdw?oc=5",
-      "source": "Scanx"
      }
     ]
    },
@@ -4309,22 +4619,15 @@
      {
       "tier": "news",
       "kind": "capital action",
-      "detail": "Shankara Buildpro sets October 8 record date for equity share split",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT3M3R2VhT1ZIOHlEc21ON210QzBTdmhTTERVX3FNeVd5UGxvb0FOb2ZQenFkV2c4Ul9RZDh4VVhKdXlubDFoeFFSVUNDc055NFNVbDctSFJOa0tLMlZUQmVDLWNJV1M0bHRVU0V5SGJuQmZRN1lOZ1Y2bFRudUhjNTc3bS1QV3NoZkpmTG02c3ludjhrRU9oSVFxOF9aZHVfZFZjRUJaOHY1Q2ZEbzN4b3ptSHY?oc=5",
-      "source": "Scanx"
-     },
-     {
-      "tier": "news",
-      "kind": "capital action",
       "detail": "Shankara Buildpro seeks shareholder approval for 1:5 stock split by Sept 10",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTzNpWFZ2NFhQNnRKYTZoc0NqSHhUemFLV0JVUTRxMlBpRU9ieE5mbUo0RFNnY0Jva2VuMTI3b2FrUVMtQmxYZThGUGRqZENQenpNUk1BRHZmNjVKVF9XUDNFZy1DWDM4TnBRM1V2dloyei0tRnk0Wms3YklnS3NlRE1FZEJnRldtbjBMV2VOYmc0RWt1S0lGZjgwNmlqQ3lraVNLeFViU1VVTEM3cGRDUjd2UG1RQ0NhMmh6cU1QUHRzZw?oc=5",
       "source": "Scanx"
      },
      {
       "tier": "news",
-      "kind": "results",
-      "detail": "Shankara Building Products returns to profit in FY26",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTlFna0ZwUktFbkdqcnlfeV93VTQwdVdERVJCeE9acjVjUzhjSlA0dzdoTjZPMFp0aWlvOHJrem9BakliTjV0SnJaTEpTT0dDWEIwdkZvckdFQ1YzZnFLTHVUYmFqY2JxM0J5Z0dPTGt0ZC1MSmxqMVVWWkFmMi0tTGlNMVc5MVlERzZDRGZURDk2VU9UNWZlYzA2VzJ1c0ctY0xTRVVtNE9oYnlOUGFoZnZkWGZrbnhBU0E?oc=5",
+      "kind": "capital action",
+      "detail": "Shankara Buildpro sets October 8 record date for equity share split",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT3M3R2VhT1ZIOHlEc21ON210QzBTdmhTTERVX3FNeVd5UGxvb0FOb2ZQenFkV2c4Ul9RZDh4VVhKdXlubDFoeFFSVUNDc055NFNVbDctSFJOa0tLMlZUQmVDLWNJV1M0bHRVU0V5SGJuQmZRN1lOZ1Y2bFRudUhjNTc3bS1QV3NoZkpmTG02c3ludjhrRU9oSVFxOF9aZHVfZFZjRUJaOHY1Q2ZEbzN4b3ptSHY?oc=5",
       "source": "Scanx"
      }
     ]
@@ -4627,6 +4930,13 @@
       "detail": "Double Dhamaka! Shukra Medtech announces bonus issue and dividend payout; stock rockets 250% in 2026",
       "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPb0JYWDl2ZVVrbHplQ0w5Z0JwNGs5VFlwXy1sYV9IVEZKZWoyVUFmcnZCaUJKTkktcDRlcWZEQTFjclBSczIzbU1MLVRmaExhdHhmVG1xdWt0aV82RFRMRWs2UllOUG93UDVXcHVwanhUZDN5SktlMFg1alpJNHpYdDZxS2xfYlluSS1nOXVQdno0dTNDN3lmQkhybWluUUlsN1UyeUtoYm9NS3dYY0s0emswdWRCU1BHTnNNUmxPRHRUejZpcm12VEdSRVdOY3V5YTVLTTFZX0o4OFF1Y3pRV0c1REx2enNJWjJhblI2ZVlmeUlGT3lkVzZ2UdIBgAJBVV95cUxORU5BRzQ0RFVLQ2VTZXhuUHNWV3N6SW1abnJIdlMwbVhjeXhhdkNRU1BCWThuNFZNYkpEelhFSXBhMmlTeUp2Z0tCUkY5cE9Oel81UzRaUlo2cFB4ZjE5Vmk1TnZJdDFhc256ejJTaWNtU01NcTZ2bGpLdGdfeEMzYU5taDMxLUlJSThKRGpRT01TalIzNkh3RWNuZi16SWJJeUZiOWxidk1rR09WZUlWMFNjbUdxYXJERVh1WDNrT3JuUFUzQ3laRDlxbHp5MnNnWWJJQ3V2cDdfQS10MF9oTUVfVXhPeGFNMTN2bFNUZ2hSZ3hfV0RoQjZ4OUVuSXJw?oc=5",
       "source": "Mint"
+     },
+     {
+      "tier": "news",
+      "kind": "capital action",
+      "detail": "Shukra Medtech recommends 1:1 bonus issue",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMEhMY1J5dWE2ejFCS2U3QTJJOFFGc3lXSmtueVdJMkFXY05RSzFLdGRqZzNvZ01OV3NUTWlOSjZXNnQ3d0xLc2lIaW01MnQzX1RTYklMQmdUeGVGYkI4T0Q5akppVkdoQUs3Wm5RMkNWdE9KODJhVkdQZXhDT3c2alpjUlBHQWlZR09aNF9YRHNOYjNMaVZVNVRndVlaNHRGWld3b2NQTGdTZGlFQklUREtIOTdENzdUd19UNUZOWTNzcDVFTU5JNUZZek9hTTMxVkdjcg?oc=5",
+      "source": "Economic Times"
      }
     ]
    },
@@ -4854,17 +5164,9 @@
    "raw_pct_change": -4.66,
    "corporate_action": null,
    "why": {
-    "headline": "Results (Scanx)",
-    "confidence": "low",
-    "evidence": [
-     {
-      "tier": "news",
-      "kind": "results",
-      "detail": "Sagility Q2FY27 Results: Net profit up 13.1%; raises margin guide to 26%",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYjlmSHE5d3Jybzc4VG9rMWNDSVJ5c2N5eWpHd0lCTFFMZ19yQW9fcG4zblpsRk12YWhfRDdJZlV5NjdGU3I2WjdnU2cyUnpsUVhqQzBnZEZhakR1QjJCckJ2Z01RUGdsWlpUQmxxMEV1NWFabkkwY3NfYWN5WHVYdUV6VEN6OHRTWVVzZnhXa0NFdmJNdzRwWUhCSFVLRTBsNE5NNEQwd0N1c18xb2h1djlFdV8?oc=5",
-      "source": "Scanx"
-     }
-    ]
+    "headline": "No disclosed reason",
+    "confidence": "none",
+    "evidence": []
    },
    "news_checked": true
   },
@@ -4976,7 +5278,7 @@
    "raw_pct_change": -4.72,
    "corporate_action": null,
    "why": {
-    "headline": "Agreement, reported by Business Today",
+    "headline": "Agreement, reported by NDTV Profit",
     "confidence": "high",
     "evidence": [
      {
@@ -4988,17 +5290,17 @@
      },
      {
       "tier": "news",
-      "kind": "operations",
-      "detail": "Coforge launches new AI platform for financial institutions; key details here",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQc2lHNXoxUVBCRm83WnVPRGVvcC1EdTN3YS1JQWs5TlJOT0JhVTlLUXBPMng0elloczJPTTJjRXlhZHJpcjgwaFExYlpTMnVEUl9nSEZXSWJIVzFFaVhPR2hZOEE2elNIWHNCRUhhSkp5bWtoS1pPWXpqV3RFU1FtUE1RdHZ1Zk1pai1QTkJlbVpoWG5UVEdHclVuTS1rWXYtVGpuM0lPQjFBLW1ZV2k3R1l1RXYzOWViMjZHX05tdk5xaGV6VjZTdUFUbng4d2wyS3RfZ2JXUXhrSTEy0gHiAUFVX3lxTFBiNk0yaXRIeEpsVWJJM082bHJid25EMEhQTXV0a0ltamt4ekdFQk5KZnByNnVobjk0bWM5amQ3YjNTX0xmYkhoek5Xb1lzQVFPdEhDS2Q5S1N5NjhhWHVIOExjOXZGbEFWZy1QSEpSek51NXY5T0FPMDJTX3VfRGJxV09nV2pWUW45R1BWcVZYdEU4cU9YbTRBdzNjQVZlWFJ3N00tNlVIWEtmREc5Nkk5SUtzWTJJOHZUWnB2UTJJOVk5V3dRR0pmYk02cHNJaXhQbFZweS1IeFhZRC0zak1sa1E?oc=5",
-      "source": "Business Today"
-     },
-     {
-      "tier": "news",
       "kind": "results",
       "detail": "25% Upside In Coforge Shares? Motilal Oswal Bets On AI Boom, Says $5 Billion Revenue Target Is Ahead Of Plan",
       "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPNTJBQjB6VEZRT0hXaDI3QjNZbzhURzZNTzUzeE9DVmRLLTRTbnZiZXNhTmRWeHI0cFl1YXAzTDkwd2VSSElwalFvZnRYZjV6VVZjUGNXbEM4aUtBZXBlQVRudnA5NFJzeHdkTFdKam9PZ0pNOV9SdDYyQTMyY01uQVNQVndxZ1ZvNDhVazdvalkxWGlxZ3RUaFpDQW9SZ3NFSTR2YnhLbmo3TGluSW1SU2IzS0ZlOUJXZXViVWVwZjduU01MQU5WZTdSSW1pQXl2QVRvdXFLdUtISGktYnpwcUR5Y0lZZWdrVHJ6NGlGTGltQjE1S0dqQkdjcU9OVS1BQnJ3QnloV0NvYU1NYm1wWlF0VUFHemhkcE1mOFZR0gGmAkFVX3lxTE1KUVl4VzdwSTRUVjdOSGtrR1ZPRkE3RzI2Z1FnR0I5UTRGRFc0eVA2c0UxNDBEcGhLdUc4dmNYZExYWkZsRnY1TnZ6YVBCM2xZVzdDRGRaT2VrQUEtNlZtU3h1ZDZORGotWkNkUTZRTHRTOXc5YVR2OHV2V0Y5Z0hsMFdIOHNtVW50NnlGUFdEbGNTUnJBQWhEQmVieGNPMnRUT2JSM0tVZThIbElEbHlpQ3ExS2gzeENVWGNIUEpTazhCcjZ5TnRkenZRWFVGUkdsNFFhaUxlYTQ2ckR4VGtsU2wzclo4VW1XWllwN3U4MkdKNHVYR2hSQ2I4TjJ2c0N2LTI3bUowMU1LeGVwX2FBSkNmRDFlcjN5ZkduQVRsUENFZWtDdw?oc=5",
       "source": "NDTV Profit"
+     },
+     {
+      "tier": "news",
+      "kind": "operations",
+      "detail": "Coforge launches new AI platform for financial institutions; key details here",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQc2lHNXoxUVBCRm83WnVPRGVvcC1EdTN3YS1JQWs5TlJOT0JhVTlLUXBPMng0elloczJPTTJjRXlhZHJpcjgwaFExYlpTMnVEUl9nSEZXSWJIVzFFaVhPR2hZOEE2elNIWHNCRUhhSkp5bWtoS1pPWXpqV3RFU1FtUE1RdHZ1Zk1pai1QTkJlbVpoWG5UVEdHclVuTS1rWXYtVGpuM0lPQjFBLW1ZV2k3R1l1RXYzOWViMjZHX05tdk5xaGV6VjZTdUFUbng4d2wyS3RfZ2JXUXhrSTEy0gHiAUFVX3lxTFBiNk0yaXRIeEpsVWJJM082bHJid25EMEhQTXV0a0ltamt4ekdFQk5KZnByNnVobjk0bWM5amQ3YjNTX0xmYkhoek5Xb1lzQVFPdEhDS2Q5S1N5NjhhWHVIOExjOXZGbEFWZy1QSEpSek51NXY5T0FPMDJTX3VfRGJxV09nV2pWUW45R1BWcVZYdEU4cU9YbTRBdzNjQVZlWFJ3N00tNlVIWEtmREc5Nkk5SUtzWTJJOHZUWnB2UTJJOVk5V3dRR0pmYk02cHNJaXhQbFZweS1IeFhZRC0zak1sa1E?oc=5",
+      "source": "Business Today"
      },
      {
       "tier": "news",
@@ -5439,7 +5741,7 @@
    "raw_pct_change": -4.89,
    "corporate_action": null,
    "why": {
-    "headline": "Results, reported by Scanx",
+    "headline": "Allotment Of Securities disclosed to the exchange",
     "confidence": "high",
     "evidence": [
      {
@@ -5448,13 +5750,6 @@
       "detail": "Lodha Developers Limited has informed the Exchange regarding allotment of 42161 securities pursuant to ESOP",
       "url": "https://nsearchives.nseindia.in/corporate/LODHA_23122026173717_Allotment_under_ESOP_23122026.pdf",
       "source": "23 Dec 17:39"
-     },
-     {
-      "tier": "news",
-      "kind": "results",
-      "detail": "Lodha Developers FY26 Results: ₹34,307 Cr Profit, ₹4.25 Dividend",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZEtUWWk2UW0zbUFrWl9BRmw3eWFWMzFybU5LMzF6QzJQRWY3THVsNThHRGlDTHZlV280LWh3LU1NX1hWcm5zTjMtNk1zeEhtMWNreXlZNEdvMWR0LVkyaFFsQmFqVUxPdlRXdUFoai1FUDZHNmRtU2VhRUNBNmh4WGpOQS15S1lweUk4N1c4djYxVy13U2QxOEk0eDJoQWxIeTNmV2tkZkFtV0E?oc=5",
-      "source": "Scanx"
      }
     ]
    },
@@ -5511,17 +5806,9 @@
    "raw_pct_change": -4.92,
    "corporate_action": null,
    "why": {
-    "headline": "Results (Mint)",
-    "confidence": "medium",
-    "evidence": [
-     {
-      "tier": "news",
-      "kind": "results",
-      "detail": "Yogiraj Powertech Q2 Results 2026 - Find Yogiraj Powertech Q2 Earnings Result | YOGIRAJ Q2 results",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORG9TbFVIWWwyUGRacTFuMzFXMW5CWkd1bFgzcFV1Ni05TlByWmNVWGRLSUpDVWxjeVgtd2dLaVhmSWRNZkRWUXR1dUdNdXRuR1o0REh5RVdLZ1YzTjhiOWJTaUJ5Wk1NbjM4LXhnYjRaN1hkeWp5TE5CYXBXQVZacU1KNUdDRWM0enc?oc=5",
-      "source": "Mint"
-     }
-    ]
+    "headline": "No disclosed reason",
+    "confidence": "none",
+    "evidence": []
    },
    "news_checked": true
   },
@@ -5717,9 +6004,17 @@
    "raw_pct_change": -4.96,
    "corporate_action": null,
    "why": {
-    "headline": "No disclosed reason",
-    "confidence": "none",
-    "evidence": []
+    "headline": "Management Change (Scanx)",
+    "confidence": "low",
+    "evidence": [
+     {
+      "tier": "news",
+      "kind": "management change",
+      "detail": "SGL Resources accepts resignation of two non-executive directors",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQ0VqakwtNFFabEM4Z05GSTZHNEtyR01mNzhudjlZOU84bkxJd0NQcWdkVmtwc3E0Z2FKS1NmZkF6V3JpM19YWmFNLTFrWU4wczlSMUJXOEhleVNKbl9KMjBzeEJ2U0tobFp5eFUzOEhIc0hmYXF2VV9OVE9ndEx0QWdHTWttYlBOWFhVQVNscXI5bFdnRGZwbXdWZ0xOUEMzZXQtRWV5SzJqclRjTGhJczNZVXJJWjFpcGc?oc=5",
+      "source": "Scanx"
+     }
+    ]
    },
    "news_checked": true
   },
@@ -6619,7 +6914,7 @@
    "raw_pct_change": -5.36,
    "corporate_action": null,
    "why": {
-    "headline": "Capacity Or Plant, reported by Sahi",
+    "headline": "Capacity Or Plant, reported by Scanx",
     "confidence": "high",
     "evidence": [
      {
@@ -6628,6 +6923,13 @@
       "detail": "Dev Accelerator Limited has informed the Exchange about Disclosure Under Regulation 30 Of SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015 - Capacity Addition",
       "url": "https://nsearchives.nseindia.in/corporate/DEVACCE_23122026194125_SE_CapacityAddition.pdf",
       "source": "23 Dec 19:41"
+     },
+     {
+      "tier": "news",
+      "kind": "results",
+      "detail": "Dev Accelerator Q2FY27 Results: Net profit jumps 213% to ₹5.5 crore",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObG9mRlh0d2RKZGN3alh3a01FWUN6T2ZFbVcwb1ljYjJ2WXlRS0RMZ21XQlUtcDZ5aVhjaVF3ajBnNW9reS1jVXZQM0R6Y21XeGdRX3ptUWNmaFdEX1NBWW1LODhMY0pjQnd3NndGSWFfajR3VHVDOEN1WVByeXFKSTdCWXdQQ0VJWnZ0WVFqLWJUek8yZlRuWXJiQkFlemhXTnFrem1malQza1FHUGc?oc=5",
+      "source": "Scanx"
      },
      {
       "tier": "news",
@@ -6767,9 +7069,16 @@
    "raw_pct_change": -5.69,
    "corporate_action": null,
    "why": {
-    "headline": "Results (CNBC TV18)",
+    "headline": "Results (Business Standard)",
     "confidence": "medium",
     "evidence": [
+     {
+      "tier": "news",
+      "kind": "results",
+      "detail": "Black Box plans acquisitions to support $2 bn revenue target by 2030",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbUhONjNTUkdWcmJPNWg2WHNNV3dtbmZuNHRacXpoZ3Z4ZS1BLWZvWHNhb2lKc2xyMXRfMnVYRXFzYjhldmJFWEZsYVZvWUlLbjJRZXF5MWhOeDFvcDd5YWVQNHROOW5ZM1ZmUGJnb01RZmZsR0tHb2VSSm1reDQ3TWRsZXYyOTN5NloxUzNmcWZiRUt5U0NQWlRrRjBGTWFHMTRYUGpKenZQams0SHZwVzVIbllxQVRwcENHOXoxTkhueHZaZklKM1NpRTlNRnpQUXfSAdcBQVVfeXFMTVJNTGFHZ1hBMzJoNmRRNUQxMm4xeVVMRlZxOExIbzhZTUQzeXBBRV9sQUgxOWZvWHEwNmt5elFpQjZkRkxEUVl5N0xyVXJmdGtwYnRLWlVfdjRxOWNVSW9vdjBpampJMmo5UXRRX2JkS0NWeWVpSGpnbTJMeGw5R18xeExzdk1YVEZOZ3dSUllaTkJ0QW9Ma0xpMDAycWQ4djVnVHYyaFBxdHlOLS1WbWctRmtnQUx5VkJ0cEd0a25kcGt1Q1otbUJwMTk5QW0zNlZ4VFI0WFk?oc=5",
+      "source": "Business Standard"
+     },
      {
       "tier": "news",
       "kind": "results",
@@ -6914,7 +7223,7 @@
      {
       "tier": "news",
       "kind": "explainer",
-      "detail": "Paytm, Pine Labs, One Mobikwik shares fall sharply; here's why",
+      "detail": "Paytm, Pine Labs, One Mobikwik shares fall 5% each; here's why",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZUZOdkNaaTdXNEJDZm91ckhWN3ZyMFdnVzVrd2hhcGRxOHNhRklibFF0TUpxU2lKdG5rcUFnamdLbkdVZ2lIV0FnSnB3cnl2SkltZkJ6QUlFelpsdXpRMXBoWkkyWGFyaEVSRGRONGFaZnNKQnZ2MWlHcFVOY3QzeE9YeXRrUlp0dDhObHJnT040bVRnS0JCdWFsWm1SY0trd1JtTXZ4WExWNG1qZjlleHNOTzBzSUtUSkRDalhfZUhzaW1V0gHKAUFVX3lxTE5keUVHSFZHdkNYSVlmME84cm0zeElVR0N5RjRpOTRBTVk0N054Q3JNby1zeWhWLVVHTHlMa3hiaTdZdlVta0tFQ0tpZFMwUzZkdXE4UkhBdzJldjNGY0ZXcDlPMTg5eEJocTlxYjhCSjVONGx2SEdncjhNNFVJUmt2b1NlRE5nREdsbGJNWUlZQjZpRFlKOXFMMk5JTGg1ZDlkblJvaDdlbXRLb3d4dEN1S1lnbldBOWJVYWZrMVZPN1NsbFJwWmZfQXc?oc=5",
       "source": "Business Today"
      }
@@ -7054,6 +7363,20 @@
       "detail": "TVS Supply Chain Solutions Limited has informed the Exchange about approval of Business Collaboration Agreement",
       "url": "https://nsearchives.nseindia.in/corporate/CSCOMPLIANCE_23122026173344_TVS_SCS_Sankyu_BCA-LODR_Disclosure-23Dec2026__Clean_sd.pdf",
       "source": "23 Dec 17:36"
+     },
+     {
+      "tier": "deal",
+      "kind": "bulk deal",
+      "detail": "MAHOGANY SINGAPORE COMPANY PTE. LIMITED sell 18,114,625 shares (Rs 186.3 crore)",
+      "url": "",
+      "source": ""
+     },
+     {
+      "tier": "deal",
+      "kind": "bulk deal",
+      "detail": "PELICAN PORTFOLIO SERVICES PRIVATE LIMITED buy 2,901,000 shares (Rs 30.1 crore)",
+      "url": "",
+      "source": ""
      }
     ]
    },
@@ -7118,9 +7441,24 @@
    "raw_pct_change": -6.56,
    "corporate_action": null,
    "why": {
-    "headline": "No disclosed reason",
-    "confidence": "none",
-    "evidence": []
+    "headline": "Bulk deal of Rs 3.4 crore",
+    "confidence": "medium",
+    "evidence": [
+     {
+      "tier": "deal",
+      "kind": "bulk deal",
+      "detail": "RUSHABH VINAY NISAR HUF buy 182,500 shares (Rs 3.4 crore)",
+      "url": "",
+      "source": ""
+     },
+     {
+      "tier": "deal",
+      "kind": "bulk deal",
+      "detail": "SETU SECURITIES PVT LTD buy 160,716 shares (Rs 3.0 crore)",
+      "url": "",
+      "source": ""
+     }
+    ]
    },
    "news_checked": true
   },
@@ -7428,6 +7766,20 @@
       "detail": "Mic Electronics wins Rs 2.70 crore work order from Kota Division of West Central Railway",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbzVaeW9CdF80YUpfQV9Wa3lmNUZZVmJ5TkE4eFYyeHNEVUV4WURlUDF6VmR2aXBuUXgtTy1TU2JVR3I0WlpXbmw0MVUxanFnNl9TYWU0SUxUbFJ6Qlh4T0J6QUVKZGJCNmFISE1wZVNVNGt3SGRWbDh4VjBfV0NpSl9JN05YUDVKRVEwR3ZEdmZHMU90UXFDUEkxWGpCS0NwcW9RVUdneWhQRUdLdXRDNHp3am01blJnZU05T3FR?oc=5",
       "source": "Scanx"
+     },
+     {
+      "tier": "deal",
+      "kind": "bulk deal",
+      "detail": "SKA ASSET SOLUTIONS LLP buy 2,056,670 shares (Rs 6.5 crore)",
+      "url": "",
+      "source": ""
+     },
+     {
+      "tier": "deal",
+      "kind": "bulk deal",
+      "detail": "SKA ASSET SOLUTIONS LLP sell 2,056,670 shares (Rs 6.5 crore)",
+      "url": "",
+      "source": ""
      }
     ]
    },
@@ -7465,9 +7817,24 @@
    "raw_pct_change": -8.75,
    "corporate_action": null,
    "why": {
-    "headline": "No disclosed reason",
-    "confidence": "none",
-    "evidence": []
+    "headline": "Bulk deal of Rs 13.9 crore",
+    "confidence": "medium",
+    "evidence": [
+     {
+      "tier": "deal",
+      "kind": "bulk deal",
+      "detail": "ZEAL GLOBAL OPPORTUNITIES FUND buy 1,216,800 shares (Rs 13.9 crore)",
+      "url": "",
+      "source": ""
+     },
+     {
+      "tier": "deal",
+      "kind": "bulk deal",
+      "detail": "GENZ INVESTMENT ADVISORS PRIVATE LIMITED buy 832,800 shares (Rs 9.4 crore)",
+      "url": "",
+      "source": ""
+     }
+    ]
    },
    "news_checked": true
   },
@@ -7577,6 +7944,20 @@
       "detail": "Motisons Jewellers Limited has informed the Exchange about Rumour Verification - Regulation 30(11)",
       "url": "https://nsearchives.nseindia.in/corporate/MOTISONS_24122026084928_Intimation_to_SE_Ru_Signed.pdf",
       "source": "24 Dec 08:50"
+     },
+     {
+      "tier": "deal",
+      "kind": "bulk deal",
+      "detail": "NEO APEX SHARE BROKING SERVICES LLP buy 22,721,817 shares (Rs 16.1 crore)",
+      "url": "",
+      "source": ""
+     },
+     {
+      "tier": "deal",
+      "kind": "bulk deal",
+      "detail": "NEO APEX SHARE BROKING SERVICES LLP sell 17,530,955 shares (Rs 12.4 crore)",
+      "url": "",
+      "source": ""
      }
     ]
    },
@@ -7829,15 +8210,22 @@
    "raw_pct_change": -10.0,
    "corporate_action": null,
    "why": {
-    "headline": "Order Win (IANS)",
+    "headline": "Order Win (Economic Times)",
     "confidence": "medium",
     "evidence": [
      {
       "tier": "news",
       "kind": "order win",
-      "detail": "IND vs SL 1st T20I report: Axar’s four-fer; Abhishek and Ishan’s blitz seal win for Men in Blue",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQa2dYS3Z0XzNVeFlTa3JacWlYcUVrQ1hfTmc3U0dNRnItc0ZrV0Jpc0lqckFURjJCVm9LZGtTQlRUeWJZWlNZc3VGUC1GZ3BDREEweDJvSmFBeUZvR3F3a0owM0N1WWIzX1pTME9EUXVjNXlpQUFXOE80ZHBycU93bFItVGp6RkRsUkpVdkZ1VUp1V09CWWc?oc=5",
-      "source": "IANS"
+      "detail": "Ishan Kishan's 82, India's bowling blitz sink SL as hosts win by 30 runs to seal T20 series 2-0",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNU043QS1lSVJ0dUtDSmhUaHhmQmZLdm9XclBILXJTYVdNNTB3anFvYUd3TlZCMjZ5T0JMeUtlM3ZWbkV6QzBBQlRENjJwQkV5Y1MydnlkV0gtb3hDUWNrSHFDd2NNSkxiQTl0QmI5ak5YWWRIWl90MHlBRFhUMm95YjNuSXBteTBTWVg5ZkN4S2hqeXQ1UmVHa0NzSkRoc2w0eW1tUUc3X1ZfZTFpci05cmpVcUpFX2VseHVib25RREFFMHMyYWF1d2RRbkJCbmtNam1acUtjU3JwemtrTFYzRjBTdVB2MUFkN0l3bDAzckdBdHV3Z3NQS1RvMGotd9IBgwJBVV95cUxPUDFPaS04Vi1YRUxLbFpSTzhCMkQ1dGRPNmhiUUVwY3FfZTM0NzNXOGhxb0pPZGRtXzlGd3ZxSjZzdnQ5eW1vbTQwcmNRQ3ZjWVRPRXVfSWdFQjVpVmhxMk10SHlNOG1pRE5qUVFlSWkxLXl4RGM4QUdRSHpOWnEtTG9ZTWpnbkVGWFFmQUFpMFZEVHF2Q2dSVWFRYlFYT29pTW5SeGoxd18yTkplcV9VNDJjLWNXc0loVGNhcjhWcXVBODF6UXZFWHN5V255ZGhZVzYyNS1kWFg3bzlRZDZtckpFM0hKWW9TVWowTWdRMG5ic0hWNVROOTlMLXZqdGJlZlVj?oc=5",
+      "source": "Economic Times"
+     },
+     {
+      "tier": "news",
+      "kind": "order win",
+      "detail": "India script history as Ishan Kishan's 82 powers record eighth straight T20I win over Sri Lanka; seal ser",
+      "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxNZ3pBbmhERmV2dmkxQW1kYzRBaER5blpxQjcwOTBNeHhlUVhvVUtUNWQ3Rkg5Y3Y4ZmZMaXAzNG9DOFJoX2pkQk1HRHBJQ2RyWVRpcTF1bDNycWxpQW9feUdEVFE5VmxKNkpTZlFxb1ZSZFMwb3g0enBMVDhyTGZ4TE9sdWRwcF9IYWlUVFNRRUZNanBaRE5DbTVWSVFVX1RjU3hrM3ZnLXVUNUtvTXpMaVU3UUhtR0pWVHZnRnBSVE1vSXRNejcwX0Ryb292cEY1QUluLXpfcENXbkNRWGNSLU1OTnhKeUlNNE4tMjVHd2YwbmwwNFlXZHFwVVpJTnZiaW9iNlRaWGVxSzd1dmJIM2FBdU9HaXVqdXJYeU96NDlHWDVvTURlR09FV2F5QUHSAbQCQVVfeXFMTjJMTDdjaGZ2WjJMbThTSFdsVEJmUWpTUmVwTEJodlNTcExhcHNvSTVNUWl4Qm5Jb1NvWjVHWHEta3ZsenhPdm5RVF8wdHZqV2JsckxfSUFUNV8tQm5nSTlwMmdsYzVIWXBlT2wtTFgyYnkyUERTSUZWblZlYmtjVHF5OFlrOXo3RmtKc0tCa1M4dGtwVUFNdDFPZDZrTUJZa2FtMEladkFTRTFUSVQtQWFFUTZ3OXRKRmM2R1RUdm1KM0xWamRjZTRraHFHazkzTjFjOVNiQlBya3R4ZTRUTlFNdTFWdWNpMEFPT0djMEQ3YU1RY1VMYUdVNUxWVVpIdFhEUFo5aWlSQm9PN3JodG9vWHpWX1pxWXExQlZ0RFhxamhIM19VSkFRVHlSMThsVkNBMjE?oc=5",
+      "source": "Times of India"
      }
     ]
    },
@@ -7895,16 +8283,16 @@
      {
       "tier": "news",
       "kind": "capital action",
-      "detail": "Bosch shares crash 6% after bonus shares, stock split record date; opportunity to buy or wait for more correction?",
-      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNSXgwbHYzeXRYalUzdDhDT1VmNnhSX0RnYlBnNXU3WVllUk5IMjNvVm91NFF1VUc4eU5RS3ZPVDFQQ3h0dDItY1JSY3B6WGwtUm00U3Z1eF84cmNNR1h0aVV5aXF1ajlkTDIxSFRvN0RreEhLU2x0ektEeXBFSDlwTzNCaTNSTDdBMEdYMVFEdV9Vejl3c1BwQkd1ZG93cXBtNVBWUWdvdEZVZ3JPa3JmVUY3eE9TTXA0WjlQblYtSHNFMWJxWFBHRGkwejF0VzR6MUk4MlM2eDQxcnFfRENIaE1mTzVfSXBvanJoZG9icExYd3JDVEgxTGtzR1BJRFBlMlg1eUlPR21FNVZw0gGSAkFVX3lxTE5RVTdkTEdIMldUYmxPUlRBa3lxR0J0ZVRvdm9waDZoZ1hnbGVLaWNRVVk2ak1JZE45YjdVX0xHd2VoT1pxOXdnckROTkpiMHpoMno5OHp6WHlVcmtDbFpnWnhaQnBZOWItd2kyZU0xNUdVemdTczBRR1lxSjV0Yi1GSmNCZDN1WUk0Z2FvcUhkZTB1YXZuQWdYQ1dvVFZBT0JrWkNTY3RxcXNCYThPa000Qk1Ua0VreUFRc2pWWGxfcFVTQXdPX25mVjR4Y1ZUcVVKT00zZlRuYW5WT2RONzZ6dTBIdkRIcmpwaWRtQkZfdWxBYnFETDZ5ZlZVS2RNdENzdnVJWWE3UnJXTzlQRkxkQ0E?oc=5",
+      "detail": "Bosch shares hit 52-week high after split, bonus issue: Why did the stock crash 95%? Buy, sell or hold?",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPQm82cnYtQzNNb0FEYkZIdnhwWTdVSThpT3JOM3BzYlQzaFpyYjFlVTBSSGQ2RW1Sdy1jRDJWbkkxc0wwTjhJTk1WeGN1aGlkSnhLOVZXa0F1STVKYTJCRU9YLXFfeW1CVzE0TGpZV3RnQ1ptd2NjTWU3eENKbTc3WUlsaEdwT095MU9QNzZ0VDF4elp2UEVNSlN4MkZ4M2RzdFpvVmpVN1Jxd0Mtd2JaeHZYeXhOWERhRkFzVW1ZRHE2dG1pazIzQ0VrQUdEbEpNMG9LRGFXRWpvNWpNUC1JcGZ1SXVUb1FaRzlfdllhbkNHdDhjQ2RPcXd0a9IBgAJBVV95cUxPRGZKZ0VuS1NIS2dRejQ3aDJwR1lYX1FnbE9jUTEzYng2UXFrM1p1LVc1cHotMTFQLXRLWUU4Y21LSHh4VVdXbFlkWWZUZlNiUjFOXzJBbEZoYXhXYXVFRk10U3JDaTM0VVNmYnd4RXNTT0tNbmd2aURKRXd6Q0g2ZFB4WnRURmx3bVlySmNfbzBwaTNoaWhuQ3otaktDVUlINmhvMERXR2o1WmFJQS1DdUJ4dEhQdXNUVDJ4UzNKYXJkT19jSk1famNQTUZrdmoyWmFQQ2ZPdkFkNVh2Qy1oSmdfa2Z5NlNOQzJzZmoxb1VSRXhreF9GNXVjVU0wMHNV?oc=5",
       "source": "Mint"
      },
      {
       "tier": "news",
       "kind": "capital action",
-      "detail": "Did Bosch shares really crash 95%? Here's how the bonus and split math works",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQeUlMRFh5R21sNkR2N0ROaE93TnNCYUdvNkQ5ZTd2QkdmdjhmZlZBVzF6S1JqSVVmQ1NIcXJCaFgzM1JhT0dwWXY1c1ZtUlItVndzNHdTQWlxLV9qY05mMzFzT09SQkw4X29DN3JjVHJvRDdPRnRZZDNaYkx5Wk9vQWZsN1hKME50MmVvSkUxenFWQ1NRaWR5X1FwbE93TXh4cGNiYVQ0ckVJTlE2VU84TUxTekNOTkZEMk1zaEpLTWZQVFFxenhYcWtkN2doenZJal9mWWxpYVQzLW5aYkNpR01CTmlGY3JaXzZJVzFR0gHzAUFVX3lxTE12Sld1ajZIOTlFTWpndWRDWFo3cWZQdE03b0hYcndQWnBKQ21sZGNLSy1pV2RhOHRDOGl6dVlLRDBLajNDSHhwSUQtSThfMGNjNk45RXpta2tDdzJpM3RaRlZhWDZ4T19ZV3QtWkxYQU81QTEtVkpkcWFYWHZBeE44c193cWUwejNia3g2VVI4SVd5UzZrZ0JjN2pCWGNPeHBOWC1TYTd2VzJ6Zl85d25vbFNMSWstYTl4am9SSFRVUkJ5VS05S1FiQ1Y0dEh1dDhaUDN2bF9aM2wyenhXcWJEMjFobGRTMXJNUlZnazZLZlloSQ?oc=5",
-      "source": "Economic Times"
+      "detail": "Bosch shares gain 6% after adjusting for bonus, stock split - What shareholders need to know",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMUxQV2R4ZzdSdWNjMF9MN1B6NlFlendKb2ZvazlfSUszc0k5cloyUmVvMVJRaUwwaHpTTGRKWHNQZTRYNFllaWpmOHdEZkVwRFJ5YzF1SUtseGhkSzg5RnZkT1BEMVgzeW1oZzJWeDYtelRxWFJrTVI5YUhqR21PWFJFZWRQTjlucWx1bWxLWmRsV19wZjJYV0lrckJqZ1pvbVVRN0RTZHRqRE1rRTJ1OUJQejJ6eHY2ZHZPemN2SGFFaFpZckxsZGhXX3pRdXMzMFhuQVlB0gHbAUFVX3lxTE9XZW1IV1RsMF92VDZWdzVLaUpvZFJhbEd6c1pFUGVkNXY1blU4UTZkakxQSjRYU0xiSFJyaVdydXhtcE5EYmRrcDdyQzJPdGh4Yi1PMzdQdTc1T3hRZEhieUtPNFNaaXFFTUxIQ0ZDbTUyR3h2M1lHUE82Si04OGxCNW9aT3p6amdsUXpsUEVZWi1IejJybVR4ZDZjakg4YVNtZlQ2d1Y3V2xqaWhSQmVzd0Vmck1jM2lnVElCOXhGdDB3ZWVocTFudUhvLV92ZHkyc0w4OFB4UGxEbw?oc=5",
+      "source": "CNBC TV18"
      }
     ]
    },
@@ -7988,9 +8376,24 @@
    "raw_pct_change": -18.96,
    "corporate_action": null,
    "why": {
-    "headline": "No disclosed reason",
-    "confidence": "none",
-    "evidence": []
+    "headline": "Bulk deal of Rs 70.7 crore",
+    "confidence": "medium",
+    "evidence": [
+     {
+      "tier": "deal",
+      "kind": "bulk deal",
+      "detail": "FIELDKRAFT TRADING PRIVATE LIMITED buy 6,614,469 shares (Rs 70.7 crore)",
+      "url": "",
+      "source": ""
+     },
+     {
+      "tier": "deal",
+      "kind": "bulk deal",
+      "detail": "FIELDKRAFT TRADING PRIVATE LIMITED sell 6,119,803 shares (Rs 65.1 crore)",
+      "url": "",
+      "source": ""
+     }
+    ]
    },
    "news_checked": true
   }
