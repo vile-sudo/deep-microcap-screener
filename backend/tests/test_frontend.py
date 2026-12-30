@@ -267,6 +267,36 @@ def test_insider_value_filter(site, browser):
     page.close()
 
 
+def test_insider_bought_on_filter(site, browser):
+    """The Bought buttons keep the companies whose promoters last bought recently; the heading flips the order."""
+    page, errors = _open(browser, site + "/#v=deals")
+    page.wait_for_selector("#ds-splash", state="detached", timeout=60000)
+    page.evaluate("document.querySelector(\"[data-dltab='ins']\").click()")
+    page.wait_for_selector("#in-body table", timeout=30000)
+    assert not page.locator("#in-when").is_visible()                  # only on the promoter summary
+    page.click("#in-prom")
+    page.wait_for_selector(".in-prom-row", timeout=30000)
+    heads = "() => [...document.querySelectorAll('.in-prom-day td')].map(td => Date.parse(td.firstChild.textContent.replace('Last bought on ', '')))"
+    everything, all_days = page.locator(".in-prom-row").count(), page.evaluate(heads)
+    page.click("[data-in-when='1']")
+    assert page.evaluate(heads) == [max(all_days)] and 0 < page.locator(".in-prom-row").count() < everything
+    page.click("[data-in-when='0']")
+    page.click("#in-th-when")                                         # oldest buying first
+    assert page.evaluate(heads) == sorted(all_days)
+    page.click("#in-th-when")
+    assert page.evaluate(heads) == sorted(all_days, reverse=True)
+    page.select_option("#in-sort", "value")
+    page.click("#in-th-when")                                         # from another sort, back to latest first
+    assert page.input_value("#in-sort") == "date" and page.evaluate(heads) == sorted(all_days, reverse=True)
+    page.click("[data-in-when='7']")
+    week = page.evaluate(heads)
+    assert all(d >= max(all_days) - 40 * 86400000 for d in week) and len(week) <= len(all_days)
+    page.click("#in-clear")
+    assert page.locator("[data-in-when].on").get_attribute("data-in-when") == "0" and not page.locator("#in-when").is_visible()
+    assert not errors, f"JavaScript errors: {errors}"
+    page.close()
+
+
 def test_insider_starred_companies_are_followed(site, browser):
     """A star keeps a company in a panel of its own, and trades filed since the last visit are flagged as new."""
     page, errors = _open(browser, site + "/#v=deals")
