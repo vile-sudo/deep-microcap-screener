@@ -128,13 +128,14 @@
 #dltab-ins .mv-toolbar .dh-period{flex:0 1 auto;min-width:0;flex-wrap:nowrap}
 #dltab-ins .mv-toolbar .btn,#dltab-ins .mv-toolbar .theme-back{flex:none;white-space:nowrap}
 @media(max-width:1240px){#dltab-ins .mv-toolbar{flex-wrap:wrap}}
+@media(max-width:1430px){#dltab-ins .mv-toolbar.in-prom-bar{flex-wrap:wrap}}
 /* ...and the whole table inside the page: long names wrap instead of pushing the last columns off the side */
 #in-body .mv-table td:nth-child(3){white-space:normal;overflow-wrap:anywhere;min-width:150px}
 #in-body .mv-table td:nth-child(2){white-space:normal}
 #in-body .mv-table td:last-child,#in-body .mv-table th:last-child{min-width:0;white-space:nowrap}
 #in-body .an-cat{white-space:normal;display:inline-block}
-#dltab-ins .mv-toolbar{gap:7px}
-#dltab-ins .mv-toolbar #in-sort,#dltab-ins .mv-toolbar #in-val,#dltab-ins .mv-toolbar #in-when,#dltab-ins .mv-toolbar #in-dpct,#dltab-ins .mv-toolbar #in-odlv,#dltab-ins .mv-toolbar #in-bdays{flex:none;max-width:none}
+#dltab-ins .mv-toolbar{gap:5px}
+#dltab-ins .mv-toolbar #in-sort,#dltab-ins .mv-toolbar #in-val,#dltab-ins .mv-toolbar #in-when,#dltab-ins .mv-toolbar #in-dpct,#dltab-ins .mv-toolbar #in-odlv,#dltab-ins .mv-toolbar #in-bdays,#dltab-ins .mv-toolbar #in-qty{flex:none;max-width:none}
 #dltab-ins .mv-toolbar #in-period,#dltab-ins .mv-toolbar #in-type{max-width:122px}
 #dltab-ins .mv-toolbar #in-date{max-width:128px}
 #dltab-ins .mv-toolbar #in-cat{max-width:148px}

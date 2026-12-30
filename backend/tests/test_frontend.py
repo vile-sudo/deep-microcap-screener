@@ -407,12 +407,26 @@ def test_insider_share_of_delivery(site, browser):
     assert page.input_value("#in-sort") == "date" and page.locator(".in-prom-day").count() > 1
     page.select_option("#in-bdays", "0")
     assert page.locator(".in-prom-row").count() == len(pcts)
+    page.select_option("#in-qty", "100000")                           # the quantity filter and heading
+    nq = "() => [...document.querySelectorAll('.in-prom-row td:nth-child(6)')].map(td => +td.textContent.replace(/,/g, ''))"
+    big = page.evaluate(nq)
+    assert 0 < len(big) < len(pcts) and min(big) >= 100000, big
+    page.click("#in-th-qty")
+    assert page.input_value("#in-sort") == "qty"
+    page.click("#in-th-when"); page.click("#in-th-when")              # no date grouping: one ranking
+    ranked = page.evaluate(nq)
+    assert ranked == sorted(ranked, reverse=True) and len(ranked) == len(big)
+    page.click("#in-th-when"); page.click("#in-th-qty")
+    assert page.input_value("#in-sort") == "date" and page.locator(".in-prom-day").count() > 1
+    page.select_option("#in-qty", "0")
+    assert page.locator(".in-prom-row").count() == len(pcts)
     page.select_option("#in-odlv", "25")                              # the share-of-delivery filter
     share = [c for c in page.evaluate(cells)]
     assert 0 < len(share) < len(pcts) and all(c.startswith("over") or float(c.rstrip("%")) >= 25 for c in share), share
     page.click("#in-clear")
     assert page.input_value("#in-odlv") == "0" and not page.locator("#in-odlv").is_visible()
     assert page.input_value("#in-bdays") == "0" and not page.locator("#in-bdays").is_visible()
+    assert page.input_value("#in-qty") == "0" and not page.locator("#in-qty").is_visible()
     page.click("#in-prom")
     page.wait_for_selector(".in-prom-row", timeout=30000)
     assert page.locator(".in-prom-row").count() == len(pcts)

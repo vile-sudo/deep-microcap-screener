@@ -28,7 +28,7 @@
 @media (prefers-reduced-motion:reduce){ #ds-splash *{animation:none !important} .sp-bar i{left:30%} }
 </style>
 <link rel="preload" href="/static/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/static/style.css?v=146">
+<link rel="stylesheet" href="/static/style.css?v=147">
 <link rel="stylesheet" href="/static/dark.css?v=87">
 </head>
 <body>
@@ -301,10 +301,11 @@
         <option value="value">Biggest value</option>
       </select>
       <select class="gal-select" id="in-val" aria-label="Smallest value to show" title="Smallest value to show, in ₹ crore"><option value="0">Any value</option><option value="1">₹1 cr+</option><option value="5">₹5 cr+</option><option value="10">₹10 cr+</option><option value="25">₹25 cr+</option></select>
-      <select class="gal-select" id="in-when" aria-label="How recently the promoters last bought" title="How recently the promoters last bought" style="display:none"><option value="0">Bought any time</option><option value="1">Bought latest day</option><option value="7">Bought in 7 days</option><option value="30">Bought in 30 days</option></select>
+      <select class="gal-select" id="in-when" aria-label="How recently the promoters last bought" title="How recently the promoters last bought" style="display:none"><option value="0">Any time</option><option value="1">Latest day</option><option value="7">Last 7 days</option><option value="30">Last 30 days</option></select>
       <select class="gal-select" id="in-dpct" aria-label="Smallest delivery percent on the buying days" title="Keep companies where at least this much of the traded volume was taken as delivery on the promoters' buying days" style="display:none"><option value="0">Any delivery %</option><option value="25">Delivery 25%+</option><option value="50">Delivery 50%+</option><option value="75">Delivery 75%+</option></select>
       <select class="gal-select" id="in-odlv" aria-label="Smallest share of delivery bought by the promoters" title="Keep companies where the promoters' buying was at least this share of all shares delivered on their buying days" style="display:none"><option value="0">Of delivery: any</option><option value="5">Of delivery 5%+</option><option value="10">Of delivery 10%+</option><option value="25">Of delivery 25%+</option><option value="50">Of delivery 50%+</option></select>
-      <select class="gal-select" id="in-bdays" aria-label="Fewest separate days the promoters bought on" title="Keep companies whose promoters bought on at least this many separate days" style="display:none"><option value="0">3+ buying days</option><option value="4">4+ buying days</option><option value="5">5+ buying days</option><option value="7">7+ buying days</option><option value="10">10+ buying days</option></select>
+      <select class="gal-select" id="in-bdays" aria-label="Fewest separate days the promoters bought on" title="Keep companies whose promoters bought on at least this many separate days" style="display:none"><option value="0">3+ days</option><option value="4">4+ days</option><option value="5">5+ days</option><option value="7">7+ days</option><option value="10">10+ days</option></select>
+      <select class="gal-select" id="in-qty" aria-label="Smallest number of shares the promoters bought" title="Keep companies whose promoters bought at least this many shares in all" style="display:none"><option value="0">Any qty</option><option value="10000">Qty 10,000+</option><option value="50000">Qty 50,000+</option><option value="100000">Qty 1 lakh+</option><option value="500000">Qty 5 lakh+</option><option value="1000000">Qty 10 lakh+</option></select>
       <button class="btn" id="in-board" type="button" aria-pressed="false" title="Only companies that are on the board">Board only</button>
       <button class="btn" id="in-prom" type="button" aria-pressed="false" title="Companies whose promoters bought their own shares in the open market on 3 or more separate days, with no promoter selling">Promoters buying repeatedly<span id="in-prom-new" title="New insider trades on the companies you starred" hidden></span></button>
       <button class="theme-back" id="in-clear" type="button">Clear</button>
@@ -633,6 +634,6 @@
 <script src="/static/clock.js?v=1" defer></script>
 <script src="/static/asme-certified.js?v=5" defer></script>
 <script src="/static/navhist.js?v=1" defer></script>
-<script src="/static/app.js?v=182" defer></script>
+<script src="/static/app.js?v=183" defer></script>
 </body>
 </html>
