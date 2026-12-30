@@ -222,6 +222,9 @@ def test_insider_promoters_buying_repeatedly(site, browser):
     assert page.locator(".in-prom-row").count() == sum(page.evaluate("() => [...document.querySelectorAll('.in-prom-day span')].map(s => parseInt(s.textContent.replace(/\\D+/, '')))"))
     page.select_option("#in-sort", "days")
     got = page.evaluate(days)
+    assert page.locator(".in-prom-day").count() > 1                   # ranked inside each date, the dates stay
+    page.click("#in-th-when"); page.click("#in-th-when")              # no date grouping: one ranking
+    got = page.evaluate("() => [...document.querySelectorAll('.in-prom-row td:nth-child(4)')].map(td => +td.textContent)")
     assert got == sorted(got, reverse=True) and not page.locator(".in-prom-day").count(), got
     assert not page.locator("#in-date").is_visible() and not page.locator("#in-cat").is_visible()
     symbol = page.locator(".in-prom-row .mv-tick").first.inner_text()
@@ -253,11 +256,22 @@ def test_insider_value_filter(site, browser):
     assert kept and min(kept) >= 5
     page.select_option("#in-val", "0")
     assert page.locator(".in-prom-row").count() > len(kept)
-    page.click("#in-th-val")                                          # the Value heading sorts by value, and back
+    groups = """n => { const out = []; document.querySelectorAll('#in-body tbody tr').forEach(tr => {
+        if (tr.classList.contains('in-prom-day')) out.push([]);
+        else out[out.length - 1].push(parseFloat(tr.children[n].textContent.replace(/,/g, ''))); }); return out; }"""
+    days = page.locator(".in-prom-day").count()
+    page.click("#in-th-val")                                          # the Value heading ranks inside each date
+    by_day = page.evaluate(groups, 6)
+    assert page.input_value("#in-sort") == "value" and len(by_day) == days > 1
+    assert all(g == sorted(g, reverse=True) for g in by_day) and any(len(g) > 1 for g in by_day)
+    page.click("#in-th-when"); page.click("#in-th-when")              # oldest first, then no date grouping
     got = page.evaluate(num, ".in-prom-row td:nth-child(7)")
-    assert got == sorted(got, reverse=True) and page.input_value("#in-sort") == "value"
+    assert got == sorted(got, reverse=True) and not page.locator(".in-prom-day").count()
+    assert page.input_value("#in-sort") == "value"
+    page.click("#in-th-when")                                         # the dates come back and the value ranking stays
+    assert page.input_value("#in-sort") == "value" and page.locator(".in-prom-day").count() == days
     page.click("#in-th-val")
-    assert page.input_value("#in-sort") == "date" and page.locator(".in-prom-day").count() > 1
+    assert page.input_value("#in-sort") == "date" and page.locator(".in-prom-day").count() == days
     page.select_option("#in-val", "25")
     page.click("#in-clear")
     assert page.input_value("#in-val") == "0" and not page.locator(".in-prom-row").count()
@@ -283,11 +297,16 @@ def test_insider_bought_on_filter(site, browser):
     page.select_option("#in-when", "0")
     page.click("#in-th-when")                                         # oldest buying first
     assert page.evaluate(heads) == sorted(all_days)
-    page.click("#in-th-when")
+    page.click("#in-th-when"); page.click("#in-th-when")              # off, then latest first again
     assert page.evaluate(heads) == sorted(all_days, reverse=True)
-    page.select_option("#in-sort", "value")
-    page.click("#in-th-when")                                         # from another sort, back to latest first
-    assert page.input_value("#in-sort") == "date" and page.evaluate(heads) == sorted(all_days, reverse=True)
+    page.select_option("#in-sort", "value")                           # ranking by value keeps the date order
+    assert page.evaluate(heads) == sorted(all_days, reverse=True)
+    page.click("#in-th-when")
+    assert page.input_value("#in-sort") == "value" and page.evaluate(heads) == sorted(all_days)
+    page.click("#in-th-when")                                         # third click: no date grouping
+    assert not page.locator(".in-prom-day").count()
+    page.select_option("#in-sort", "date")                            # the first choice puts the dates back
+    assert page.evaluate(heads) == sorted(all_days, reverse=True)
     page.select_option("#in-when", "7")
     week = page.evaluate(heads)
     assert all(d >= max(all_days) - 40 * 86400000 for d in week) and len(week) <= len(all_days)
@@ -356,7 +375,9 @@ def test_insider_share_of_delivery(site, browser):
     got = page.evaluate(cells)
     assert sum(c != "—" for c in got) > len(got) * 0.8, got[:10]
     page.click("#in-th-dlv")
-    assert page.input_value("#in-sort") == "dlv" and not page.locator(".in-prom-day").count()
+    assert page.input_value("#in-sort") == "dlv" and page.locator(".in-prom-day").count() > 1
+    page.click("#in-th-when"); page.click("#in-th-when")              # no date grouping: one ranking for the whole list
+    assert not page.locator(".in-prom-day").count()
     def num(c):
         return 101.0 if c.startswith("over") else 0.05 if c.startswith("under") else -1.0 if c == "—" else float(c.rstrip("%"))
     ordered = [num(c) for c in page.evaluate(cells)]
