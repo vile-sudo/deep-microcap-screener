@@ -220,7 +220,7 @@ def test_insider_promoters_buying_repeatedly(site, browser):
     heads = page.evaluate("() => [...document.querySelectorAll('.in-prom-day td')].map(td => Date.parse(td.firstChild.textContent.replace('Last bought on ', '')))")
     assert len(heads) > 1 and heads == sorted(heads, reverse=True) and len(set(heads)) == len(heads), heads
     assert page.locator(".in-prom-row").count() == sum(page.evaluate("() => [...document.querySelectorAll('.in-prom-day span')].map(s => parseInt(s.textContent.replace(/\\D+/, '')))"))
-    page.select_option("#in-sort", "days")
+    page.click("#in-th-days")
     got = page.evaluate(days)
     assert page.locator(".in-prom-day").count() > 1                   # ranked inside each date, the dates stay
     page.click("#in-th-when"); page.click("#in-th-when")              # no date grouping: one ranking
@@ -299,13 +299,14 @@ def test_insider_bought_on_filter(site, browser):
     assert page.evaluate(heads) == sorted(all_days)
     page.click("#in-th-when"); page.click("#in-th-when")              # off, then latest first again
     assert page.evaluate(heads) == sorted(all_days, reverse=True)
-    page.select_option("#in-sort", "value")                           # ranking by value keeps the date order
+    assert not page.locator("#in-sort").is_visible()                  # the headings do the sorting here
+    page.click("#in-th-val")                                          # ranking by value keeps the date order
     assert page.evaluate(heads) == sorted(all_days, reverse=True)
     page.click("#in-th-when")
     assert page.input_value("#in-sort") == "value" and page.evaluate(heads) == sorted(all_days)
     page.click("#in-th-when")                                         # third click: no date grouping
     assert not page.locator(".in-prom-day").count()
-    page.select_option("#in-sort", "date")                            # the first choice puts the dates back
+    page.click("#in-th-when")                                         # one more click puts the dates back
     assert page.evaluate(heads) == sorted(all_days, reverse=True)
     page.select_option("#in-when", "7")
     week = page.evaluate(heads)
@@ -420,6 +421,20 @@ def test_insider_share_of_delivery(site, browser):
     assert page.input_value("#in-sort") == "date" and page.locator(".in-prom-day").count() > 1
     page.select_option("#in-qty", "0")
     assert page.locator(".in-prom-row").count() == len(pcts)
+    np_ = """() => [...document.querySelectorAll('.in-prom-row td:nth-child(3)')].map(td => {
+        const more = td.textContent.match(/\\+(\\d+) more/); return more ? 2 + +more[1] : td.textContent.split(', ').length; })"""
+    page.select_option("#in-ppl", "2")                                # the number-of-promoters filter and heading
+    many = page.locator(".in-prom-row").count()
+    page.select_option("#in-ppl", "1")
+    one = page.locator(".in-prom-row").count()
+    assert many and one and many + one == len(pcts), (many, one, len(pcts))
+    page.select_option("#in-ppl", "3")
+    assert page.locator(".in-prom-row").count() <= many and all("more" in t for t in page.locator(".in-prom-row td:nth-child(3)").all_inner_texts())
+    page.select_option("#in-ppl", "0")
+    page.click("#in-th-ppl")
+    assert page.input_value("#in-sort") == "ppl"
+    page.click("#in-th-ppl")
+    assert page.input_value("#in-sort") == "date" and page.locator(".in-prom-row").count() == len(pcts)
     page.select_option("#in-odlv", "25")                              # the share-of-delivery filter
     share = [c for c in page.evaluate(cells)]
     assert 0 < len(share) < len(pcts) and all(c.startswith("over") or float(c.rstrip("%")) >= 25 for c in share), share
@@ -427,6 +442,7 @@ def test_insider_share_of_delivery(site, browser):
     assert page.input_value("#in-odlv") == "0" and not page.locator("#in-odlv").is_visible()
     assert page.input_value("#in-bdays") == "0" and not page.locator("#in-bdays").is_visible()
     assert page.input_value("#in-qty") == "0" and not page.locator("#in-qty").is_visible()
+    assert page.input_value("#in-ppl") == "0" and not page.locator("#in-ppl").is_visible()
     page.click("#in-prom")
     page.wait_for_selector(".in-prom-row", timeout=30000)
     assert page.locator(".in-prom-row").count() == len(pcts)
