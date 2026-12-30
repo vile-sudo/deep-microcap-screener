@@ -20,7 +20,9 @@ Where candidates come from
 BSE's active-scrip list (which carries market cap) narrowed to the board's
 size band, plus NSE's main-board and SME lists for listings BSE doesn't have,
 minus anything already on the board, already ruled out in the discovery
-queue, or checked here in the last RECHECK_DAYS. New listings go first, then
+queue, or checked here in the last RECHECK_DAYS (EARLY_RECHECK_DAYS for a
+check that could not judge the company: a failed fetch, or a new listing
+screener.in had no page or sector for yet). New listings go first, then
 the names checked longest ago. Finance, realty, hospitality, media, software
 and known legacy/PSU-brand names (LEGACY_BRAND) are skipped by name before
 any page is fetched.
@@ -141,6 +143,11 @@ EXCHANGE_HEADERS = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) App
                     "Referer": "https://www.bseindia.com/", "Origin": "https://www.bseindia.com", "Accept": "application/json,text/csv,*/*"}
 DELAY = 2.0
 RECHECK_DAYS = 90
+# A verdict that says "could not judge yet", not "judged and rejected": screener.in had no page or no
+# sector for a company in its first days of listing (Tieramet, checked on its listing day), or the fetch
+# failed. Those are looked at again after a week instead of a quarter.
+EARLY_RECHECK_DAYS = 7
+NEW_LISTING_DAYS = 180
 
 # Defaults below; overridden at startup by load_gates() from the dashboard's
 # /api/meta/logic-gates (Logic Gates, in the account menu's Admin section),
@@ -670,6 +677,33 @@ def annual_report_link(soup: BeautifulSoup) -> tuple[str, str] | None:
     return None
 
 
+def concall_link(soup: BeautifulSoup) -> tuple[str, str] | None:
+    """The newest concall transcript screener.in lists, else the newest investor presentation. A company
+    listed through a demerger has no prospectus and, for its first year, no annual report: the call is
+    the only place it has described its own business."""
+    links = [(a.get_text(" ", strip=True).lower(), a.get("href") or "") for a in soup.select("#documents .concalls a, .concalls a")]
+    for want, label in (("transcript", "Concall transcript"), ("ppt", "Investor presentation")):
+        for text, href in links:
+            if text == want and href.lower().startswith("http"):
+                return href, label
+    return None
+
+
+def unjudged(seen: dict, listed: str | None, today: str) -> bool:
+    """True when an earlier check could not judge the company and a week has passed, so it is due again."""
+    if seen["on"] > (date.fromisoformat(today) - timedelta(days=EARLY_RECHECK_DAYS)).isoformat():
+        return False
+    if seen["result"] == "error":
+        return True
+    if seen["result"] == "not on screener" or (seen["result"] == "sector" and seen.get("detail") == "no sector"):
+        try:
+            age = (date.fromisoformat(today) - datetime.strptime((listed or "").title(), "%d-%b-%Y").date()).days
+        except ValueError:
+            return False
+        return age <= NEW_LISTING_DAYS
+    return False
+
+
 def annual_report_text(url: str, pages: int = AR_PAGES) -> str:
     if not PDFTOTEXT:
         return ""
@@ -695,10 +729,13 @@ def moat_evidence(p: dict, soup: BeautifulSoup | None = None, prospectus: str | 
                           "screener.in company profile", need_self=False)
     if any(k in found for k in STRONG) or soup is None:
         return found, None, None, None
-    link, pages = annual_report_link(soup), AR_PAGES
+    link, pages, call = annual_report_link(soup), AR_PAGES, False
     if not link and prospectus:
         # a fresh listing has no annual report yet: its prospectus is the company describing itself
         link, pages = (prospectus, "Prospectus"), PROSPECTUS_PAGES
+    if not link:
+        # neither: a demerged company in its first year. Its concall is the company describing itself
+        link, pages, call = concall_link(soup), AR_PAGES, True
     if not link:
         return found, None, None, None
     try:
@@ -707,6 +744,10 @@ def moat_evidence(p: dict, soup: BeautifulSoup | None = None, prospectus: str | 
         return found, None, None, None
     for key, val in find_evidence(text, p.get("name"), link[1], need_self=True).items():
         found.setdefault(key, {**val, "url": link[0]})
+    if call:
+        # a call also carries analysts' questions ("we have clear guidance, but..."): too loose to read
+        # guidance, capacity or a pivot from, so a call can only supply the moat statement
+        return found, None, None, None
     # guidance, capacity-utilisation and product-pivot statements can only be read
     # from the annual report -- the profile/key-points blurb is too short to carry
     # a genuine forward-looking statement
@@ -919,7 +960,8 @@ def main() -> int:
             continue
         seen = state["checked"].get(cand["isin"])
         # "known to the public" is the verdict from before the small & mid cap tier existed: look again now
-        if seen and (seen["result"] == "added" or (seen["on"] >= recheck_before and seen["result"] != "known to the public")):
+        if seen and (seen["result"] == "added" or (seen["on"] >= recheck_before and seen["result"] != "known to the public"
+                                                  and not unjudged(seen, cand.get("listed"), today))):
             continue
         pool.append(cand)
     # never-checked first, recent SME listings before the rest, then the longest-unchecked
