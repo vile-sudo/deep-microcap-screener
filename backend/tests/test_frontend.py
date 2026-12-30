@@ -394,11 +394,25 @@ def test_insider_share_of_delivery(site, browser):
     assert page.input_value("#in-sort") == "date"
     page.select_option("#in-dpct", "0")
     assert page.locator(".in-prom-row").count() == len(pcts)
+    page.select_option("#in-bdays", "5")                              # the buying-days filter and heading
+    nd = "() => [...document.querySelectorAll('.in-prom-row td:nth-child(4)')].map(td => +td.textContent)"
+    five = page.evaluate(nd)
+    assert 0 < len(five) < len(pcts) and min(five) >= 5, five
+    page.click("#in-th-days")
+    assert page.input_value("#in-sort") == "days"
+    page.click("#in-th-when"); page.click("#in-th-when")              # no date grouping: one ranking
+    got_days = page.evaluate(nd)
+    assert got_days == sorted(got_days, reverse=True) and len(got_days) == len(five)
+    page.click("#in-th-when"); page.click("#in-th-days")
+    assert page.input_value("#in-sort") == "date" and page.locator(".in-prom-day").count() > 1
+    page.select_option("#in-bdays", "0")
+    assert page.locator(".in-prom-row").count() == len(pcts)
     page.select_option("#in-odlv", "25")                              # the share-of-delivery filter
     share = [c for c in page.evaluate(cells)]
     assert 0 < len(share) < len(pcts) and all(c.startswith("over") or float(c.rstrip("%")) >= 25 for c in share), share
     page.click("#in-clear")
     assert page.input_value("#in-odlv") == "0" and not page.locator("#in-odlv").is_visible()
+    assert page.input_value("#in-bdays") == "0" and not page.locator("#in-bdays").is_visible()
     page.click("#in-prom")
     page.wait_for_selector(".in-prom-row", timeout=30000)
     assert page.locator(".in-prom-row").count() == len(pcts)

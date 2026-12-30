@@ -452,7 +452,7 @@ function anRowHtml(a){
    transactions (scripts/run_insider_trades.py), a different SEBI regulation than bulk/block deals but
    the same "who's doing what, disclosed" shape, so it lives as a third tab here rather than its own
    section. */
-const IN={data:null, built:false, boardOnly:false, prom:false, minVal:0, when:0, minDay:0, minDlv:0, byDate:true, oldestFirst:false, pendingQuery:null};
+const IN={data:null, built:false, boardOnly:false, prom:false, minVal:0, when:0, minDay:0, minDlv:0, minDays:0, byDate:true, oldestFirst:false, pendingQuery:null};
 
 /* jump straight to the Insider Trading tab pre-filtered to one symbol -- used by the Alerts bell's
    insider-cluster rows ("Insider trades" button), same pattern as openDealsFor() above. */
@@ -514,6 +514,7 @@ function inBuildControls(){
   document.getElementById('in-when').onchange=e=>{ inSetWhen(+e.target.value); inRenderTable(); };
   document.getElementById('in-dpct').onchange=e=>{ inSetDay(+e.target.value); inRenderTable(); };
   document.getElementById('in-odlv').onchange=e=>{ inSetDlv(+e.target.value); inRenderTable(); };
+  document.getElementById('in-bdays').onchange=e=>{ inSetDays(+e.target.value); inRenderTable(); };
   /* the three-year history is filtered on the server, which has no value filter: hide the buttons there */
   const perSel=document.getElementById('in-period'); if(perSel) perSel.addEventListener('change', inValShow);
   document.getElementById('in-clear').onclick=()=>{
@@ -522,7 +523,7 @@ function inBuildControls(){
     document.getElementById('in-type').value=''; document.getElementById('in-cat').value=''; document.getElementById('in-mode').value='';
     document.getElementById('in-sort').value='date';
     IN.boardOnly=false; boardBtn.classList.remove('on'); boardBtn.setAttribute('aria-pressed','false');
-    inSetProm(false); inSetMinVal(0); inSetWhen(0); inSetDay(0); inSetDlv(0); IN.byDate=true; IN.oldestFirst=false;
+    inSetProm(false); inSetMinVal(0); inSetWhen(0); inSetDay(0); inSetDlv(0); inSetDays(0); IN.byDate=true; IN.oldestFirst=false;
     inRenderTable();
   };
 }
@@ -546,6 +547,11 @@ function inSetDay(v){
 function inSetDlv(v){
   IN.minDlv=v||0;
   const el=document.getElementById('in-odlv'); if(el) el.value=String(IN.minDlv);
+}
+/* promoter summary only: the fewest separate buying days (0 = the summary's own minimum) */
+function inSetDays(v){
+  IN.minDays=v||0;
+  const el=document.getElementById('in-bdays'); if(el) el.value=String(IN.minDays);
 }
 function inValShow(){ const el=document.getElementById('in-val'); if(el) el.style.display=(!IN.prom && dhActive('ins'))?'none':''; }
 
@@ -698,13 +704,13 @@ function inSetProm(on){
   /* the day, type, category and period boxes do not apply to the summary */
   ['in-date','in-type','in-cat','in-mode'].forEach(id=>{ const el=document.getElementById(id); if(el) el.style.display=IN.prom?'none':''; });
   const per=document.querySelector('#dltab-ins .dh-period'); if(per) per.style.display=IN.prom?'none':'';
-  ['in-when','in-dpct','in-odlv'].forEach(id=>{ const el=document.getElementById(id); if(el) el.style.display=IN.prom?'':'none'; });
+  ['in-when','in-dpct','in-odlv','in-bdays'].forEach(id=>{ const el=document.getElementById(id); if(el) el.style.display=IN.prom?'':'none'; });
   const so=document.getElementById('in-sort');
   if(so){
     so.options[0].textContent=IN.prom?'Latest buying first':'Most recent';
     let d=so.querySelector('option[value="days"]');
     if(IN.prom && !d){ d=document.createElement('option'); d.value='days'; d.textContent='Most buying days'; so.appendChild(d);
-      const e=document.createElement('option'); e.value='dlv'; e.textContent='Biggest share of delivery'; so.appendChild(e);
+      const e=document.createElement('option'); e.value='dlv'; e.textContent='Highest of delivery'; so.appendChild(e);
       const g=document.createElement('option'); g.value='daypct'; g.textContent='Highest delivery %'; so.appendChild(g); }
     if(!IN.prom && d){ if(['days','dlv','daypct'].includes(so.value)) so.value='date'; d.remove(); ['dlv','daypct'].forEach(v=>{ const e=so.querySelector(`option[value="${v}"]`); if(e) e.remove(); }); }
   }
@@ -725,7 +731,7 @@ function inPromRows(){
   Object.entries(by).forEach(([sym,list])=>{
     if(sold.has(sym)) return;
     const days=[...new Set(list.map(t=>t.date))].sort().reverse();
-    if(days.length<IN_PROM_DAYS) return;
+    if(days.length<Math.max(IN_PROM_DAYS, IN.minDays)) return;
     if(since && days[0]<since) return;
     const people={}; list.forEach(t=>{ const k=t.person||'—'; people[k]=(people[k]||0)+(t.value_cr||0); });
     const names=Object.keys(people).sort((a,b)=>people[b]-people[a]);
@@ -781,15 +787,16 @@ function inRenderProm(){
   body.innerHTML=inwPanelHtml()
     + `<p class="view-hint in-prom-note">Promoters bought in the open market on ${IN_PROM_DAYS} or more separate days and did not sell in the market in the same period. Only purchases NSE records as “Market Purchase” count: preferential allotments, warrant conversions, ESOPs, gifts, pledges and transfers between promoters do not. “Of delivery” is their buying as a share of every share delivered on NSE on those days: a high figure means the promoters were most of the real buying. “Delivery %” is how much of the stock's traded volume on those days was taken as delivery. Click the star beside a company to follow it: any new insider buy or sell on it is flagged here every day.</p>`
     + (rows.length ? `<div class="mv-tablewrap"><table class="mv-table"><thead><tr>
-      <th></th><th>Company</th><th>Promoters buying</th><th class="n">Buying days</th><th><button type="button" class="in-th-sort${IN.byDate?' on':''}" id="in-th-when" title="${!IN.byDate?'Group by the last buying date, latest first':IN.oldestFirst?'Stop grouping by date':'Oldest buying first'}">Bought on ${!IN.byDate?'&#8597;':IN.oldestFirst?'&#9650;':'&#9660;'}</button></th><th class="n">Quantity</th><th class="n"><button type="button" class="in-th-sort${sort==='value'?' on':''}" id="in-th-val" title="${sort==='value'?'Stop sorting by value':IN.byDate?'Biggest value first, inside each date':'Biggest value first'}">Value ₹cr ${sort==='value'?'&#9660;':'&#8597;'}</button></th><th class="n"><button type="button" class="in-th-sort${sort==='dlv'?' on':''}" id="in-th-dlv" title="The promoters' buying as a share of all shares delivered on NSE on their buying days. Click to sort${IN.byDate?' inside each date':''}.">Of delivery ${sort==='dlv'?'&#9660;':'&#8597;'}</button></th><th class="n"><button type="button" class="in-th-sort${sort==='daypct'?' on':''}" id="in-th-day" title="Shares delivered as a percent of shares traded on NSE, over the promoters' buying days. Click to sort${IN.byDate?' inside each date':''}.">Delivery % ${sort==='daypct'?'&#9660;':'&#8597;'}</button></th><th></th>
+      <th></th><th>Company</th><th>Promoters buying</th><th class="n"><button type="button" class="in-th-sort${sort==='days'?' on':''}" id="in-th-days" title="${sort==='days'?'Stop sorting by buying days':IN.byDate?'Most buying days first, inside each date':'Most buying days first'}">Buying days ${sort==='days'?'&#9660;':'&#8597;'}</button></th><th><button type="button" class="in-th-sort${IN.byDate?' on':''}" id="in-th-when" title="${!IN.byDate?'Group by the last buying date, latest first':IN.oldestFirst?'Stop grouping by date':'Oldest buying first'}">Bought on ${!IN.byDate?'&#8597;':IN.oldestFirst?'&#9650;':'&#9660;'}</button></th><th class="n">Quantity</th><th class="n"><button type="button" class="in-th-sort${sort==='value'?' on':''}" id="in-th-val" title="${sort==='value'?'Stop sorting by value':IN.byDate?'Biggest value first, inside each date':'Biggest value first'}">Value ₹cr ${sort==='value'?'&#9660;':'&#8597;'}</button></th><th class="n"><button type="button" class="in-th-sort${sort==='dlv'?' on':''}" id="in-th-dlv" title="The promoters' buying as a share of all shares delivered on NSE on their buying days. Click to sort${IN.byDate?' inside each date':''}.">Of delivery ${sort==='dlv'?'&#9660;':'&#8597;'}</button></th><th class="n"><button type="button" class="in-th-sort${sort==='daypct'?' on':''}" id="in-th-day" title="Shares delivered as a percent of shares traded on NSE, over the promoters' buying days. Click to sort${IN.byDate?' inside each date':''}.">Delivery % ${sort==='daypct'?'&#9660;':'&#8597;'}</button></th><th></th>
     </tr></thead><tbody>${trs}</tbody></table></div>`
-    : `<p class="view-hint">No company matches — clear the search, pick a smaller value, a lower delivery figure or a longer time, or turn off "Board only".</p>`);
+    : `<p class="view-hint">No company matches — clear the search, pick a smaller value, fewer buying days, a lower delivery figure or a longer time, or turn off "Board only".</p>`);
   body.querySelectorAll('[data-in-prom]').forEach(b=>b.onclick=()=>{ inSetProm(false); document.getElementById('in-q').value=b.dataset.inProm; inRenderTable(); });
   body.querySelectorAll('[data-in-star]').forEach(b=>b.onclick=()=>{ inwToggle(b.dataset.inStar); inRenderProm(); });
   const thw=document.getElementById('in-th-when'); if(thw) thw.onclick=()=>{ /* latest first, then oldest first, then no date grouping; the ranking is left alone */
     if(!IN.byDate){ IN.byDate=true; IN.oldestFirst=false; } else if(!IN.oldestFirst) IN.oldestFirst=true; else { IN.byDate=false; IN.oldestFirst=false; }
     inRenderProm(); };
   const thp=document.getElementById('in-th-day'); if(thp) thp.onclick=()=>{ document.getElementById('in-sort').value=sort==='daypct'?'date':'daypct'; inRenderProm(); };
+  const thb=document.getElementById('in-th-days'); if(thb) thb.onclick=()=>{ document.getElementById('in-sort').value=sort==='days'?'date':'days'; inRenderProm(); };
   const thd=document.getElementById('in-th-dlv'); if(thd) thd.onclick=()=>{ document.getElementById('in-sort').value=sort==='dlv'?'date':'dlv'; inRenderProm(); };
   const thv=document.getElementById('in-th-val'); if(thv) thv.onclick=()=>{ document.getElementById('in-sort').value=sort==='value'?'date':'value'; inRenderProm(); };
 }
