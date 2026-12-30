@@ -435,6 +435,13 @@ def test_insider_share_of_delivery(site, browser):
     assert page.input_value("#in-sort") == "ppl"
     page.click("#in-th-ppl")
     assert page.input_value("#in-sort") == "date" and page.locator(".in-prom-row").count() == len(pcts)
+    page.click("#in-th-name")                                         # the Company heading: A to Z
+    assert page.input_value("#in-sort") == "name" and page.locator(".in-prom-day").count() > 1
+    page.click("#in-th-when"); page.click("#in-th-when")              # no date grouping: one list
+    syms = page.locator(".in-prom-row .mv-tick").all_inner_texts()
+    assert len(syms) == len(pcts) and syms == sorted(syms, key=str.upper) or syms == sorted(syms), syms[:8]
+    page.click("#in-th-when"); page.click("#in-th-name")
+    assert page.input_value("#in-sort") == "date"
     page.select_option("#in-odlv", "25")                              # the share-of-delivery filter
     share = [c for c in page.evaluate(cells)]
     assert 0 < len(share) < len(pcts) and all(c.startswith("over") or float(c.rstrip("%")) >= 25 for c in share), share
