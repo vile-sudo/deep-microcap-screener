@@ -586,6 +586,9 @@ const IN_PROM_DAYS=3;
    or selling the disclosed trade could account for. NSE only: a trade done on BSE is measured against the
    wrong pool, and a disclosure can carry a date a day off -- hence 'over 100%' rather than a number. */
 const inDlv=t=>t.dlv && t.dlv[1]>0 && t.quantity>0 ? t.quantity/t.dlv[1]*100 : null;
+/* the stock's own delivery that day: delivered shares as a percent of traded shares */
+const inDayPct=t=>t.dlv && t.dlv[0]>0 ? Math.min(100, t.dlv[1]/t.dlv[0]*100) : null;
+const inDayTip=(dlv,traded)=>`${fmtI(dlv)} of the ${fmtI(traded)} shares traded on NSE were taken as delivery; the rest was squared off the same day.`;
 const inDlvTxt=p=>p==null?'':p>100?'over 100%':p<0.1?'under 0.1%':p.toFixed(p<10?1:0)+'%';
 function inDlvTip(qty, dlv, traded){ return `${fmtI(qty)} shares against ${fmtI(dlv)} delivered${traded?` (${fmtI(traded)} traded)`:''} on NSE. Delivery names no one: this is how much of the real buying or selling the disclosed trade could be. BSE trades are not in NSE's figure.`; }
 const inIsProm=t=>/promoter/i.test(t.category||'');
@@ -717,12 +720,12 @@ function inPromRows(){
     if(IN.boardOnly && !first.board_code) return;
     if(q && !(sym.toLowerCase()+' '+(first.name||'').toLowerCase()+' '+names.join(' ').toLowerCase()).includes(q)) return;
     const value=list.reduce((s,t)=>s+(t.value_cr||0),0);
-    const dq={}, dd={}; list.forEach(t=>{ if(t.dlv && t.dlv[1]>0){ dq[t.date]=(dq[t.date]||0)+(t.quantity||0); dd[t.date]=t.dlv[1]; } });
-    const dlvQty=Object.values(dq).reduce((s,v)=>s+v,0), dlvDel=Object.values(dd).reduce((s,v)=>s+v,0);
+    const dq={}, dd={}, dt={}; list.forEach(t=>{ if(t.dlv && t.dlv[1]>0){ dq[t.date]=(dq[t.date]||0)+(t.quantity||0); dd[t.date]=t.dlv[1]; dt[t.date]=t.dlv[0]; } });
+    const dlvQty=Object.values(dq).reduce((s,v)=>s+v,0), dlvDel=Object.values(dd).reduce((s,v)=>s+v,0), dlvTr=Object.values(dt).reduce((s,v)=>s+v,0);
     if(IN.minVal && value<IN.minVal) return;
     out.push({symbol:sym, name:first.name, board_code:first.board_code, days:days.length, dates:days, last:days[0],
       people:names, qty:list.reduce((s,t)=>s+(t.quantity||0),0), value, dlvQty, dlvDel, dlvDays:Object.keys(dd).length,
-      dlv:dlvDel>0?dlvQty/dlvDel*100:null});
+      dlv:dlvDel>0?dlvQty/dlvDel*100:null, dlvTr, dayPct:dlvTr>0?Math.min(100,dlvDel/dlvTr*100):null});
   });
   const sort=(document.getElementById('in-sort')||{}).value||'date';
   /* two separate choices: the Bought-on order (latest, oldest, or off) and, inside it, what to rank by.
@@ -747,7 +750,7 @@ function inRenderProm(){
   const trs=rows.map(r=>{
     let head='';
     if(IN.byDate && r.last!==day){ day=r.last;
-      head=`<tr class="in-prom-day"><td colspan="9">Last bought on ${esc(mvDay(day))}<span> · ${perDay[day]} compan${perDay[day]===1?'y':'ies'}</span></td></tr>`; }
+      head=`<tr class="in-prom-day"><td colspan="10">Last bought on ${esc(mvDay(day))}<span> · ${perDay[day]} compan${perDay[day]===1?'y':'ies'}</span></td></tr>`; }
     return head+`<tr class="in-prom-row">
       <td class="in-prom-star">${inwStar(r.symbol)}</td>
       <td><b class="mv-tick">${esc(r.symbol)}</b><span class="mv-name">${esc(r.name||r.symbol)}</span>${r.board_code?`<a href="#" class="mv-onboard" data-co="${ea(r.board_code)}" title="Open this company's page">On the board ›</a>`:''}</td>
@@ -756,12 +759,13 @@ function inRenderProm(){
       <td class="in-prom-dates" title="${ea(r.dates.map(d=>mvDay(d)).join(', '))}">${esc(r.dates.slice(0,4).map(inShortDay).join(', '))}${r.dates.length>4?` <span>+${r.dates.length-4} earlier</span>`:''}</td>
       <td class="n">${fmtI(r.qty)}</td><td class="n">${fmt(r.value,2)}</td>
       <td class="n in-prom-dlv"${r.dlv!=null?` title="${ea(inDlvTip(r.dlvQty,r.dlvDel)+` Over ${r.dlvDays} buying day${r.dlvDays===1?'':'s'}.`)}"`:''}>${r.dlv!=null?inDlvTxt(r.dlv):'—'}</td>
+      <td class="n in-prom-day-pct"${r.dayPct!=null?` title="${ea(inDayTip(r.dlvDel,r.dlvTr)+` Over ${r.dlvDays} buying day${r.dlvDays===1?'':'s'}.`)}"`:''}>${r.dayPct!=null?r.dayPct.toFixed(0)+'%':'—'}</td>
       <td><button type="button" class="btn" data-in-prom="${ea(r.symbol)}">See trades</button></td>
     </tr>`; }).join('');
   body.innerHTML=inwPanelHtml()
-    + `<p class="view-hint in-prom-note">Promoters bought in the open market on ${IN_PROM_DAYS} or more separate days and did not sell in the market in the same period. Only purchases NSE records as “Market Purchase” count: preferential allotments, warrant conversions, ESOPs, gifts, pledges and transfers between promoters do not. “Of delivery” is their buying as a share of every share delivered on NSE on those days: a high figure means the promoters were most of the real buying. Click the star beside a company to follow it: any new insider buy or sell on it is flagged here every day.</p>`
+    + `<p class="view-hint in-prom-note">Promoters bought in the open market on ${IN_PROM_DAYS} or more separate days and did not sell in the market in the same period. Only purchases NSE records as “Market Purchase” count: preferential allotments, warrant conversions, ESOPs, gifts, pledges and transfers between promoters do not. “Of delivery” is their buying as a share of every share delivered on NSE on those days: a high figure means the promoters were most of the real buying. “Delivery %” is how much of the stock's traded volume on those days was taken as delivery. Click the star beside a company to follow it: any new insider buy or sell on it is flagged here every day.</p>`
     + (rows.length ? `<div class="mv-tablewrap"><table class="mv-table"><thead><tr>
-      <th></th><th>Company</th><th>Promoters buying</th><th class="n">Buying days</th><th><button type="button" class="in-th-sort${IN.byDate?' on':''}" id="in-th-when" title="${!IN.byDate?'Group by the last buying date, latest first':IN.oldestFirst?'Stop grouping by date':'Oldest buying first'}">Bought on ${!IN.byDate?'&#8597;':IN.oldestFirst?'&#9650;':'&#9660;'}</button></th><th class="n">Quantity</th><th class="n"><button type="button" class="in-th-sort${sort==='value'?' on':''}" id="in-th-val" title="${sort==='value'?'Stop sorting by value':IN.byDate?'Biggest value first, inside each date':'Biggest value first'}">Value ₹cr ${sort==='value'?'&#9660;':'&#8597;'}</button></th><th class="n"><button type="button" class="in-th-sort${sort==='dlv'?' on':''}" id="in-th-dlv" title="The promoters' buying as a share of all shares delivered on NSE on their buying days. Click to sort${IN.byDate?' inside each date':''}.">Of delivery ${sort==='dlv'?'&#9660;':'&#8597;'}</button></th><th></th>
+      <th></th><th>Company</th><th>Promoters buying</th><th class="n">Buying days</th><th><button type="button" class="in-th-sort${IN.byDate?' on':''}" id="in-th-when" title="${!IN.byDate?'Group by the last buying date, latest first':IN.oldestFirst?'Stop grouping by date':'Oldest buying first'}">Bought on ${!IN.byDate?'&#8597;':IN.oldestFirst?'&#9650;':'&#9660;'}</button></th><th class="n">Quantity</th><th class="n"><button type="button" class="in-th-sort${sort==='value'?' on':''}" id="in-th-val" title="${sort==='value'?'Stop sorting by value':IN.byDate?'Biggest value first, inside each date':'Biggest value first'}">Value ₹cr ${sort==='value'?'&#9660;':'&#8597;'}</button></th><th class="n"><button type="button" class="in-th-sort${sort==='dlv'?' on':''}" id="in-th-dlv" title="The promoters' buying as a share of all shares delivered on NSE on their buying days. Click to sort${IN.byDate?' inside each date':''}.">Of delivery ${sort==='dlv'?'&#9660;':'&#8597;'}</button></th><th class="n" title="Shares delivered as a percent of shares traded on NSE, over the promoters' buying days">Delivery %</th><th></th>
     </tr></thead><tbody>${trs}</tbody></table></div>`
     : `<p class="view-hint">No company matches — clear the search, pick a smaller value or a longer time, or turn off "Board only".</p>`);
   body.querySelectorAll('[data-in-prom]').forEach(b=>b.onclick=()=>{ inSetProm(false); document.getElementById('in-q').value=b.dataset.inProm; inRenderTable(); });
@@ -783,7 +787,7 @@ function inRowHtml(t){
     <td>${esc(t.person||'—')}</td>
     <td><span class="an-cat">${esc(t.category||'—')}</span></td>
     <td><span class="${cls}">${esc(t.transaction_type||'—')}</span></td>
-    <td class="in-how">${esc(t.mode||'—')}${inDlv(t)!=null?`<small class="in-dlv" title="${ea(inDlvTip(t.quantity,t.dlv[1],t.dlv[0]))}">${inDlvTxt(inDlv(t))} of the day's delivery</small>`:''}</td>
+    <td class="in-how">${esc(t.mode||'—')}${inDlv(t)!=null?`<small class="in-dlv" title="${ea(inDlvTip(t.quantity,t.dlv[1],t.dlv[0]))}">${inDlvTxt(inDlv(t))} of the day's delivery</small>`:''}${inDayPct(t)!=null?`<small class="in-dlv" title="${ea(inDayTip(t.dlv[1],t.dlv[0]))}">Day's delivery ${inDayPct(t).toFixed(0)}% of volume</small>`:''}</td>
     <td class="n">${fmtI(t.quantity)}</td>
     <td class="n">${fmt(t.value_cr,2)}</td>
     <td class="n">${holding}</td>

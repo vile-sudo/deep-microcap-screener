@@ -365,7 +365,8 @@ def test_insider_share_of_delivery(site, browser):
     page.wait_for_selector("#in-body table", timeout=30000)
     page.select_option("#in-mode", "Market Purchase")
     notes = page.evaluate("() => [...document.querySelectorAll('#in-body .in-dlv')].map(e => e.textContent)")
-    assert len(notes) > 100 and all(n.endswith("of the day's delivery") for n in notes), notes[:3]
+    assert len(notes) > 100 and all(n.endswith("of the day's delivery") or (n.startswith("Day's delivery ") and n.endswith("% of volume")) for n in notes), notes[:3]
+    assert sum(n.startswith("Day's delivery") for n in notes) > 100
     page.select_option("#in-mode", "Gift")
     assert page.locator("#in-body tbody tr").count() and not page.locator("#in-body .in-dlv").count()
     page.click("#in-clear")
@@ -374,6 +375,9 @@ def test_insider_share_of_delivery(site, browser):
     cells = "() => [...document.querySelectorAll('.in-prom-row .in-prom-dlv')].map(td => td.textContent)"
     got = page.evaluate(cells)
     assert sum(c != "—" for c in got) > len(got) * 0.8, got[:10]
+    pcts = page.evaluate("() => [...document.querySelectorAll('.in-prom-day-pct')].map(td => td.textContent)")
+    assert len(pcts) == len(got) and sum(p != "—" for p in pcts) > len(pcts) * 0.8      # the day's delivery percent
+    assert all(0 < int(p.rstrip("%")) <= 100 for p in pcts if p != "—"), pcts[:10]
     page.click("#in-th-dlv")
     assert page.input_value("#in-sort") == "dlv" and page.locator(".in-prom-day").count() > 1
     page.click("#in-th-when"); page.click("#in-th-when")              # no date grouping: one ranking for the whole list
