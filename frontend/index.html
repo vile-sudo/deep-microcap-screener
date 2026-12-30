@@ -28,8 +28,8 @@
 @media (prefers-reduced-motion:reduce){ #ds-splash *{animation:none !important} .sp-bar i{left:30%} }
 </style>
 <link rel="preload" href="/static/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/static/style.css?v=139">
-<link rel="stylesheet" href="/static/dark.css?v=83">
+<link rel="stylesheet" href="/static/style.css?v=140">
+<link rel="stylesheet" href="/static/dark.css?v=84">
 </head>
 <body>
 <div id="ds-splash" role="status" aria-live="polite" aria-label="Loading Deep Sweep">
@@ -299,6 +299,7 @@
         <option value="date">Most recent</option>
         <option value="value">Biggest value</option>
       </select>
+      <span class="in-val" id="in-val" role="group" aria-label="Smallest value to show">Value<button class="btn on" type="button" data-in-val="0" aria-pressed="true">Any</button><button class="btn" type="button" data-in-val="1" aria-pressed="false">₹1 cr+</button><button class="btn" type="button" data-in-val="5" aria-pressed="false">₹5 cr+</button><button class="btn" type="button" data-in-val="10" aria-pressed="false">₹10 cr+</button><button class="btn" type="button" data-in-val="25" aria-pressed="false">₹25 cr+</button></span>
       <button class="btn" id="in-board" type="button" aria-pressed="false">Board companies only</button>
       <button class="btn" id="in-prom" type="button" aria-pressed="false" title="Companies whose promoters bought their own shares in the open market on 3 or more separate days, with no promoter selling">Promoters buying repeatedly<span id="in-prom-new" title="New insider trades on the companies you starred" hidden></span></button>
       <button class="theme-back" id="in-clear" type="button">Clear</button>
@@ -627,6 +628,6 @@
 <script src="/static/clock.js?v=1" defer></script>
 <script src="/static/asme-certified.js?v=5" defer></script>
 <script src="/static/navhist.js?v=1" defer></script>
-<script src="/static/app.js?v=172" defer></script>
+<script src="/static/app.js?v=173" defer></script>
 </body>
 </html>

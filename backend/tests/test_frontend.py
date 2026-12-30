@@ -235,6 +235,38 @@ def test_insider_promoters_buying_repeatedly(site, browser):
     page.close()
 
 
+def test_insider_value_filter(site, browser):
+    """The value buttons keep only trades, or promoter-buying companies, at or above the chosen ₹ cr."""
+    page, errors = _open(browser, site + "/#v=deals")
+    page.wait_for_selector("#ds-splash", state="detached", timeout=60000)
+    page.evaluate("document.querySelector(\"[data-dltab='ins']\").click()")
+    page.wait_for_selector("#in-body table", timeout=30000)
+    num = "sel => [...document.querySelectorAll(sel)].map(td => parseFloat(td.textContent.replace(/,/g, '')))"
+    everything = page.locator("#in-body tbody tr").count()
+    page.click("[data-in-val='5']")
+    trades = page.evaluate(num, "#in-body tbody td:nth-child(7)")
+    assert trades and min(trades) >= 5 and len(trades) < everything, (len(trades), everything)
+    assert page.locator("[data-in-val].on").get_attribute("data-in-val") == "5"
+    page.click("#in-prom")
+    page.wait_for_selector(".in-prom-row", timeout=30000)
+    kept = page.evaluate(num, ".in-prom-row td:nth-child(7)")
+    assert kept and min(kept) >= 5
+    page.click("[data-in-val='0']")
+    assert page.locator(".in-prom-row").count() > len(kept)
+    page.click("#in-th-val")                                          # the Value heading sorts by value, and back
+    got = page.evaluate(num, ".in-prom-row td:nth-child(7)")
+    assert got == sorted(got, reverse=True) and page.input_value("#in-sort") == "value"
+    page.click("#in-th-val")
+    assert page.input_value("#in-sort") == "date" and page.locator(".in-prom-day").count() > 1
+    page.click("[data-in-val='25']")
+    page.click("#in-clear")
+    assert page.locator("[data-in-val].on").get_attribute("data-in-val") == "0" and not page.locator(".in-prom-row").count()
+    page.select_option("#in-period", "3m")                            # the history has no value filter
+    assert not page.locator("#in-val").is_visible()
+    assert not errors, f"JavaScript errors: {errors}"
+    page.close()
+
+
 def test_insider_starred_companies_are_followed(site, browser):
     """A star keeps a company in a panel of its own, and trades filed since the last visit are flagged as new."""
     page, errors = _open(browser, site + "/#v=deals")
