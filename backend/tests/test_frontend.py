@@ -312,6 +312,7 @@ def test_insider_bought_on_filter(site, browser):
     assert all(d >= max(all_days) - 40 * 86400000 for d in week) and len(week) <= len(all_days)
     page.click("#in-clear")
     assert page.input_value("#in-when") == "0" and not page.locator("#in-when").is_visible()
+    assert not page.locator("#in-dpct").is_visible()
     assert not errors, f"JavaScript errors: {errors}"
     page.close()
 
@@ -367,6 +368,8 @@ def test_insider_share_of_delivery(site, browser):
     notes = page.evaluate("() => [...document.querySelectorAll('#in-body .in-dlv')].map(e => e.textContent)")
     assert len(notes) > 100 and all(n.endswith("of the day's delivery") or (n.startswith("Day's delivery ") and n.endswith("% of volume")) for n in notes), notes[:3]
     assert sum(n.startswith("Day's delivery") for n in notes) > 100
+    import re
+    assert all(re.fullmatch(r"Day's delivery [\d,]+ sh · \d+% of volume", n) for n in notes if n.startswith("Day's")), notes[:4]
     page.select_option("#in-mode", "Gift")
     assert page.locator("#in-body tbody tr").count() and not page.locator("#in-body .in-dlv").count()
     page.click("#in-clear")
@@ -378,6 +381,19 @@ def test_insider_share_of_delivery(site, browser):
     pcts = page.evaluate("() => [...document.querySelectorAll('.in-prom-day-pct')].map(td => td.textContent)")
     assert len(pcts) == len(got) and sum(p != "—" for p in pcts) > len(pcts) * 0.8      # the day's delivery percent
     assert all(0 < int(p.rstrip("%")) <= 100 for p in pcts if p != "—"), pcts[:10]
+    page.select_option("#in-dpct", "50")                              # the delivery % filter
+    kept = page.evaluate("() => [...document.querySelectorAll('.in-prom-day-pct')].map(td => parseInt(td.textContent))")
+    assert 0 < len(kept) < len(pcts) and min(kept) >= 50, kept
+    page.click("#in-th-day")                                          # its heading ranks inside each date
+    assert page.input_value("#in-sort") == "daypct"
+    by_day = page.evaluate("""() => { const out = []; document.querySelectorAll('#in-body tbody tr').forEach(tr => {
+        if (tr.classList.contains('in-prom-day')) out.push([]);
+        else out[out.length - 1].push(parseInt(tr.querySelector('.in-prom-day-pct').textContent)); }); return out; }""")
+    assert len(by_day) > 1 and all(g == sorted(g, reverse=True) for g in by_day), by_day[:4]
+    page.click("#in-th-day")
+    assert page.input_value("#in-sort") == "date"
+    page.select_option("#in-dpct", "0")
+    assert page.locator(".in-prom-row").count() == len(pcts)
     page.click("#in-th-dlv")
     assert page.input_value("#in-sort") == "dlv" and page.locator(".in-prom-day").count() > 1
     page.click("#in-th-when"); page.click("#in-th-when")              # no date grouping: one ranking for the whole list
