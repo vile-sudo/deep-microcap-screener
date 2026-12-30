@@ -384,7 +384,12 @@ jobs:
           if [ ! -s reports-today.txt ]; then echo "No new reports today"; exit 0; fi
           cd backend
           python -m app.seed > /dev/null
-          python -m uvicorn app.main:app --host 127.0.0.1 --port 8799 > ../uvicorn.log 2>&1 &
+          # BACKGROUND_JOBS=false: this copy of the site only has to serve the report pages. With its
+          # background jobs on it refreshes the news and rewrites backend/data/news_channel, files git
+          # tracks; step 10's "git pull --rebase" then refuses to run on the changed tree and the whole
+          # night's work is not saved (every run from 22 to 30 Dec 2026, once reports worked again).
+          BACKGROUND_JOBS=false python -m uvicorn app.main:app --host 127.0.0.1 --port 8799 > ../uvicorn.log 2>&1 &
+          trap "kill $! 2>/dev/null || true" EXIT
           for i in $(seq 1 60); do curl -fs http://127.0.0.1:8799/healthz > /dev/null && break; sleep 1; done
           cd ../automation
           node render-report-pdfs.mjs --base http://127.0.0.1:8799 --list ../reports-today.txt --out ../reports-pdf
@@ -442,14 +447,15 @@ jobs:
           # version (-X theirs, the commit being replayed) instead of losing the whole commit
           pushed=
           for i in 1 2 3; do
-            if git pull --rebase -X theirs origin ${{ github.ref_name }}; then
+            # --autostash: a file some step changed but this step does not save must never block the pull
+            if git pull --rebase --autostash -X theirs origin ${{ github.ref_name }}; then
               git push origin HEAD:${{ github.ref_name }} && pushed=1 && break
             else
               git rebase --abort || true
             fi
             sleep 5
           done
-          if [ -z "$pushed" ]; then echo "::error::could not push the data commit"; exit 1; fi
+          if [ -z "$pushed" ]; then git status --short | head -40; echo "::error::could not push the data commit"; exit 1; fi
           echo "changed=true" >> "$GITHUB_OUTPUT"
 
       - name: Summary
