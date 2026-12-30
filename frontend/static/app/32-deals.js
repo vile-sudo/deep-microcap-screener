@@ -160,8 +160,8 @@ const DH_TABS={
     params:()=>({cat:dhVal('an-kind'), sort:dhVal('an-sort')==='weight'?'weight':'date', material:AN.material?'1':''}), noun:'announcements',
     hid:'routine filings hidden'},
   ins:{render:()=>inRenderTable(), p:'in', kind:'ins', st:()=>IN, row:t=>inRowHtml(t),
-    head:'<th>Date</th><th>Company</th><th>Person</th><th>Category</th><th>Type</th><th class="n">Quantity</th><th class="n">Value ₹cr</th><th class="n">Holding</th>',
-    params:()=>({type:dhVal('in-type'), cat:dhVal('in-cat'), sort:dhVal('in-sort')||'date'}), noun:'insider trades'},
+    head:'<th>Date</th><th>Company</th><th>Person</th><th>Category</th><th>Type</th><th>How</th><th class="n">Quantity</th><th class="n">Value ₹cr</th><th class="n">Holding</th>',
+    params:()=>({type:dhVal('in-type'), cat:dhVal('in-cat'), mode:dhVal('in-mode'), sort:dhVal('in-sort')||'date'}), noun:'insider trades'},
 };
 const DH={};   /* per tab: {rows, total, offset, seq, loading} */
 const dhVal=id=>((document.getElementById(id)||{}).value||'').trim();
@@ -205,8 +205,8 @@ const dhActive=tab=>!!dhVal(DH_TABS[tab].p+'-period');
 /* insider types and categories differ in the older NSE report: offer the history's own while a period is on */
 function dhSetOpts(tab, j){
   if(tab!=='ins' || !j.types) return;
-  [['in-type',j.types,'Every type'],['in-cat',j.categories,'Every category']].forEach(([id,list,all])=>{
-    const el=document.getElementById(id); if(!el || el.dataset.dh) return;
+  [['in-type',j.types,'Every type'],['in-cat',j.categories,'Every category'],['in-mode',j.modes,'Any method']].forEach(([id,list,all])=>{
+    const el=document.getElementById(id); if(!el || el.dataset.dh || !list) return;
     el.dataset.recent=el.innerHTML; el.dataset.dh='1'; const cur=el.value;
     el.innerHTML=`<option value="">${all}</option>`+list.map(x=>`<option value="${esc(x)}">${esc(x)}</option>`).join('');
     el.value=list.includes(cur)?cur:'';
@@ -214,7 +214,7 @@ function dhSetOpts(tab, j){
 }
 function dhRestoreOpts(tab){
   if(tab!=='ins') return;
-  ['in-type','in-cat'].forEach(id=>{ const el=document.getElementById(id); if(el && el.dataset.dh){ el.innerHTML=el.dataset.recent; delete el.dataset.dh; el.value=''; } });
+  ['in-type','in-cat','in-mode'].forEach(id=>{ const el=document.getElementById(id); if(el && el.dataset.dh){ el.innerHTML=el.dataset.recent; delete el.dataset.dh; el.value=''; } });
 }
 async function dhRender(tab, reset){
   const c=DH_TABS[tab], P=c.p, body=document.getElementById(P+'-body'), cnt=document.getElementById(P+'-count');
@@ -496,9 +496,14 @@ function inBuildControls(){
   const cats=[...new Set(IN.data.trades.map(t=>t.category).filter(Boolean))].sort();
   document.getElementById('in-cat').innerHTML='<option value="">Every category</option>'+
     cats.map(c=>`<option value="${esc(c)}">${esc(c)}</option>`).join('');
+  /* how the shares changed hands, the commonest first: a market purchase is the promoter's own money at the
+     market price; a preferential offer, a warrant conversion, an ESOP or a gift is not */
+  const modeN={}; IN.data.trades.forEach(t=>{ if(t.mode) modeN[t.mode]=(modeN[t.mode]||0)+1; });
+  document.getElementById('in-mode').innerHTML='<option value="">Any method</option>'+
+    Object.keys(modeN).sort((a,b)=>modeN[b]-modeN[a]).map(m=>`<option value="${esc(m)}">${esc(m)}</option>`).join('');
   let t=0;
   document.getElementById('in-q').oninput=()=>{ clearTimeout(t); t=setTimeout(inRenderTable,120); };
-  ['in-type','in-cat','in-sort'].forEach(id=>document.getElementById(id).onchange=inRenderTable);
+  ['in-type','in-cat','in-mode','in-sort'].forEach(id=>document.getElementById(id).onchange=inRenderTable);
   const boardBtn=document.getElementById('in-board');
   boardBtn.onclick=()=>{ IN.boardOnly=!IN.boardOnly; boardBtn.classList.toggle('on',IN.boardOnly);
     boardBtn.setAttribute('aria-pressed',String(IN.boardOnly)); inRenderTable(); };
@@ -510,7 +515,7 @@ function inBuildControls(){
   document.getElementById('in-clear').onclick=()=>{
     const per=document.getElementById('in-period'); if(per && per.value){ per.value=''; per.onchange(); }
     document.getElementById('in-q').value=''; document.getElementById('in-date').value='';
-    document.getElementById('in-type').value=''; document.getElementById('in-cat').value='';
+    document.getElementById('in-type').value=''; document.getElementById('in-cat').value=''; document.getElementById('in-mode').value='';
     document.getElementById('in-sort').value='date';
     IN.boardOnly=false; boardBtn.classList.remove('on'); boardBtn.setAttribute('aria-pressed','false');
     inSetProm(false); inSetMinVal(0); inSetWhen(0); IN.oldestFirst=false;
@@ -536,11 +541,13 @@ function inRows(){
   const dateF=(document.getElementById('in-date')||{}).value||'';
   const type=(document.getElementById('in-type')||{}).value||'';
   const cat=(document.getElementById('in-cat')||{}).value||'';
+  const mode=(document.getElementById('in-mode')||{}).value||'';
   const sort=(document.getElementById('in-sort')||{}).value||'date';
   let rows=IN.data.trades.filter(t=>{
     if(dateF && t.date!==dateF) return false;
     if(type && t.transaction_type!==type) return false;
     if(cat && t.category!==cat) return false;
+    if(mode && t.mode!==mode) return false;
     if(IN.boardOnly && !t.board_code) return false;
     if(IN.minVal && !(t.value_cr>=IN.minVal)) return false;
     if(q && !(t.symbol.toLowerCase()+' '+(t.name||'').toLowerCase()+' '+(t.person||'').toLowerCase()).includes(q)) return false;
@@ -558,7 +565,7 @@ function inRenderTable(){
   const rows=inRows();
   document.getElementById('in-count').textContent=`${fmtI(rows.length)} of ${fmtI(IN.data.trades.length)}`;
   body.innerHTML = rows.length ? `<div class="mv-tablewrap"><table class="mv-table"><thead><tr>
-      <th>Date</th><th>Company</th><th>Person</th><th>Category</th><th>Type</th><th class="n">Quantity</th><th class="n">Value ₹cr</th><th class="n">Holding</th>
+      <th>Date</th><th>Company</th><th>Person</th><th>Category</th><th>Type</th><th>How</th><th class="n">Quantity</th><th class="n">Value ₹cr</th><th class="n">Holding</th>
     </tr></thead><tbody>${rows.map(inRowHtml).join('')}</tbody></table></div>`
     : `<p class="view-hint">No insider trading match — clear the search or pick another filter.</p>`;
 }
@@ -653,7 +660,7 @@ function inwPanelHtml(){
       <div class="in-w-head">${inwStar(c.sym)}<b class="mv-tick">${esc(c.sym)}</b><span class="in-w-name">${esc(c.name)}</span>${c.fresh?`<span class="upd-new">${c.fresh} new</span>`:''}
         <button type="button" class="btn" data-in-prom="${ea(c.sym)}">See trades</button></div>
       ${c.tr.length?`<ul>${c.tr.slice(0,Math.max(4,Math.min(c.fresh,10))).map(t=>`<li><span>${esc(inShortDay(t.date))}</span><b class="${t.side==='BUY'?'up':'dn'}">${t.side==='BUY'?'Buy':'Sell'}</b>
-        <i>${esc(t.person||'—')} · ${esc(t.category||'—')}${t.mode && !/^Market /.test(t.mode)?` · ${esc(t.mode)}`:''} · ${fmtI(t.quantity)} sh · ₹${fmt(t.value_cr,2)} cr</i>${since && inStamp(t)>since?'<span class="upd-new">New</span>':''}</li>`).join('')}</ul>
+        <i>${esc(t.person||'—')} · ${esc(t.category||'—')}${t.mode?` · <u>${esc(t.mode)}</u>`:''} · ${fmtI(t.quantity)} sh · ₹${fmt(t.value_cr,2)} cr</i>${since && inStamp(t)>since?'<span class="upd-new">New</span>':''}</li>`).join('')}</ul>
         ${c.tr.length>4?`<small>${fmtI(c.tr.length)} trades on record in this period</small>`:''}`
         :'<small>No insider buying or selling on record in the last four months.</small>'}
     </div>`).join('')}</div></section>`;
@@ -665,7 +672,7 @@ function inSetProm(on){
   b.classList.toggle('on',IN.prom); b.setAttribute('aria-pressed',String(IN.prom));
   if(IN.prom){ const per=document.getElementById('in-period'); if(per && per.value){ per.value=''; per.onchange(); } }
   /* the day, type, category and period boxes do not apply to the summary */
-  ['in-date','in-type','in-cat'].forEach(id=>{ const el=document.getElementById(id); if(el) el.style.display=IN.prom?'none':''; });
+  ['in-date','in-type','in-cat','in-mode'].forEach(id=>{ const el=document.getElementById(id); if(el) el.style.display=IN.prom?'none':''; });
   const per=document.querySelector('#dltab-ins .dh-period'); if(per) per.style.display=IN.prom?'none':'';
   const wh=document.getElementById('in-when'); if(wh) wh.style.display=IN.prom?'':'none';
   const so=document.getElementById('in-sort');
@@ -733,7 +740,7 @@ function inRenderProm(){
       <td><button type="button" class="btn" data-in-prom="${ea(r.symbol)}">See trades</button></td>
     </tr>`; }).join('');
   body.innerHTML=inwPanelHtml()
-    + `<p class="view-hint in-prom-note">Promoters bought in the open market on ${IN_PROM_DAYS} or more separate days and did not sell in the market in the same period. Gifts, ESOPs, pledges and transfers between promoters are not counted. Click the star beside a company to follow it: any new insider buy or sell on it is flagged here every day.</p>`
+    + `<p class="view-hint in-prom-note">Promoters bought in the open market on ${IN_PROM_DAYS} or more separate days and did not sell in the market in the same period. Only purchases NSE records as “Market Purchase” count: preferential allotments, warrant conversions, ESOPs, gifts, pledges and transfers between promoters do not. Click the star beside a company to follow it: any new insider buy or sell on it is flagged here every day.</p>`
     + (rows.length ? `<div class="mv-tablewrap"><table class="mv-table"><thead><tr>
       <th></th><th>Company</th><th>Promoters buying</th><th class="n">Buying days</th><th><button type="button" class="in-th-sort${sort==='date'?' on':''}" id="in-th-when" title="${sort!=='date'?'Sort by the last buying date':IN.oldestFirst?'Latest buying first':'Oldest buying first'}">Bought on ${sort!=='date'?'&#8597;':IN.oldestFirst?'&#9650;':'&#9660;'}</button></th><th class="n">Quantity</th><th class="n"><button type="button" class="in-th-sort${sort==='value'?' on':''}" id="in-th-val" title="${sort==='value'?'Back to latest buying first':'Sort by biggest value'}">Value ₹cr ${sort==='value'?'&#9660;':'&#8597;'}</button></th><th></th>
     </tr></thead><tbody>${trs}</tbody></table></div>`
@@ -754,6 +761,7 @@ function inRowHtml(t){
     <td>${esc(t.person||'—')}</td>
     <td><span class="an-cat">${esc(t.category||'—')}</span></td>
     <td><span class="${cls}">${esc(t.transaction_type||'—')}</span></td>
+    <td class="in-how">${esc(t.mode||'—')}</td>
     <td class="n">${fmtI(t.quantity)}</td>
     <td class="n">${fmt(t.value_cr,2)}</td>
     <td class="n">${holding}</td>

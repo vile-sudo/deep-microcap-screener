@@ -144,7 +144,7 @@ def announcement_categories():
 
 @router.get("/api/disclosures/{kind}")
 def disclosures_history(kind: str, frm: str = Query(..., alias="from"), to: str = Query(...), q: str = "",
-                        type: str = "", side: str = "", cat: str = "", board: int = 0, sort: str = "date",
+                        type: str = "", side: str = "", cat: str = "", mode: str = "", board: int = 0, sort: str = "date",
                         offset: int = 0, limit: int = 200, clean: int = 0, material: int = 0):
     """The Deals page's history (~3 years, app/disclosures_archive.py): one page of deals ("deals"),
     announcements ("ann") or insider trades ("ins") between two dates, with the page's own filters.
@@ -156,7 +156,7 @@ def disclosures_history(kind: str, frm: str = Query(..., alias="from"), to: str 
         raise HTTPException(status_code=404, detail="unknown kind")
     if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", frm) or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", to):
         raise HTTPException(status_code=400, detail="dates as YYYY-MM-DD")
-    filters = {"deals": {"kind": type, "side": side}, "ann": {"kind": cat}, "ins": {"transaction_type": type, "category": cat}}[kind]
+    filters = {"deals": {"kind": type, "side": side}, "ann": {"kind": cat}, "ins": {"transaction_type": type, "category": cat, "mode": mode}}[kind]
     bmap = board_map()
     res = A.query(kind, frm, to, q=q.strip()[:80], filters=filters, board=sorted(bmap) if board else None,
                   sort=sort, offset=max(0, offset), limit=max(1, min(limit, 500)),

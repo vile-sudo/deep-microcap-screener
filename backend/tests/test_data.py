@@ -78,6 +78,11 @@ def test_insider_trades():
     doc = load("data/insider_trades/latest.json")
     check_rows(doc["trades"], "insider trades", ["symbol", "name", "person", "side"], 100,
                numbers=["quantity", "value_cr"])
+    # one row per trade: a disclosure the company filed twice is kept once
+    keys = [(r["date"], r["symbol"], " ".join(r["person"].split()).lower(), r.get("transaction_type"), int(r["quantity"] or 0), r.get("pre_qty"), r.get("post_qty")) for r in doc["trades"]]
+    repeats = sorted({k for k in keys if keys.count(k) > 1})
+    assert not repeats, f"insider trades listed more than once: {repeats[:5]}"
+    assert doc["count"] == len(doc["trades"])
 
 
 def test_news():

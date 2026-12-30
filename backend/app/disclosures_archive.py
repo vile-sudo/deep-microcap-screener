@@ -300,6 +300,7 @@ def query(kind: str, frm: str, to: str, *, q: str = "", filters: dict | None = N
         if kind == "ins":
             extra["types"] = [r[0] for r in con.execute("SELECT transaction_type, COUNT(*) n FROM ins GROUP BY 1 ORDER BY n DESC LIMIT 12") if r[0] and r[0].strip("- ")]
             extra["categories"] = [r[0] for r in con.execute("SELECT category, COUNT(*) n FROM ins GROUP BY 1 ORDER BY n DESC LIMIT 16") if r[0] and r[0].strip("- ")]
+            extra["modes"] = [r[0] for r in con.execute("SELECT mode, COUNT(*) n FROM ins GROUP BY 1 ORDER BY n DESC LIMIT 16") if r[0] and r[0].strip("- ")]
     finally:
         con.close()
     return {"available": True, "total": total, "hidden": hidden, "rows": rows, "first": span[0], "last": span[1], **extra}

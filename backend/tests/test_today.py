@@ -131,3 +131,23 @@ def test_route_on_the_real_data(client):
     assert sum(1 for c in doc["companies"] if c["code"] in codes) > 0.9 * doc["count"]
     assert client.get("/api/today", params={"days": 0}).status_code == 422
     assert client.get("/api/today", params={"days": 99}).status_code == 422
+
+
+def test_insider_repeat_filings_are_dropped():
+    """scripts/run_insider_trades.py keeps one row per trade when a company files the same disclosure twice."""
+    import sys
+    from conftest import BACKEND
+    sys.path.insert(0, str(BACKEND / "scripts"))
+    import run_insider_trades as R
+    base = {"date": "2026-12-28", "symbol": "TRUALT", "person": "Nirani Holdings Private Limited", "transaction_type": "Buy",
+            "quantity": 35000.0, "value_cr": 1.17}
+    rows = [{**base, "app_id": "5725", "broadcast_at": "29-Dec-2026 22:50:27"},
+            {**base, "app_id": "5726", "broadcast_at": "29-Dec-2026 22:59:27", "person": "Nirani  Holdings Private Limited"},
+            {**base, "app_id": "5700", "broadcast_at": "28-Dec-2026 10:00:00", "quantity": 20000.0},     # a different trade
+            {**base, "app_id": "5701", "broadcast_at": "28-Dec-2026 10:00:00", "transaction_type": "Sell"}]
+    kept, dropped = R.dedupe(rows)
+    assert sorted(r["app_id"] for r in kept) == ["5700", "5701", "5726"]          # the later filing of the pair stays
+    assert dropped == {"5725": "2026-12-28"}
+    # the same size twice in a day, each from a different holding, is two trades
+    two = [{**base, "app_id": "1", "pre_qty": 279332.0, "post_qty": 264332.0}, {**base, "app_id": "2", "pre_qty": 264332.0, "post_qty": 249332.0}]
+    assert len(R.dedupe(two)[0]) == 2

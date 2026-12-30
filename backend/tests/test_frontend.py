@@ -244,7 +244,7 @@ def test_insider_value_filter(site, browser):
     num = "sel => [...document.querySelectorAll(sel)].map(td => parseFloat(td.textContent.replace(/,/g, '')))"
     everything = page.locator("#in-body tbody tr").count()
     page.select_option("#in-val", "5")
-    trades = page.evaluate(num, "#in-body tbody td:nth-child(7)")
+    trades = page.evaluate(num, "#in-body tbody td:nth-child(8)")
     assert trades and min(trades) >= 5 and len(trades) < everything, (len(trades), everything)
     assert page.input_value("#in-val") == "5"
     page.click("#in-prom")
@@ -315,6 +315,25 @@ def test_insider_filters_fit_one_line(site, browser):
         assert len(got) >= 6 and max(got) - min(got) <= 4, (view, got)
         assert page.evaluate(inside), view
         assert page.evaluate(fits), f"{view}: the table is wider than the page"
+    assert not errors, f"JavaScript errors: {errors}"
+    page.close()
+
+
+def test_insider_how_the_shares_changed_hands(site, browser):
+    """Each insider trade says how the shares changed hands, and the list can be narrowed to market purchases."""
+    page, errors = _open(browser, site + "/#v=deals")
+    page.wait_for_selector("#ds-splash", state="detached", timeout=60000)
+    page.evaluate("document.querySelector(\"[data-dltab='ins']\").click()")
+    page.wait_for_selector("#in-body table", timeout=30000)
+    how = "() => [...document.querySelectorAll('#in-body tbody td.in-how')].map(td => td.textContent)"
+    everything = page.evaluate(how)
+    assert len(set(everything)) > 3 and "Market Purchase" in everything
+    assert page.locator("#in-mode option").nth(1).get_attribute("value") == "Market Purchase"      # the commonest first
+    page.select_option("#in-mode", "Market Purchase")
+    got = page.evaluate(how)
+    assert got and set(got) == {"Market Purchase"} and len(got) < len(everything)
+    page.click("#in-clear")
+    assert page.input_value("#in-mode") == "" and len(page.evaluate(how)) == len(everything)
     assert not errors, f"JavaScript errors: {errors}"
     page.close()
 

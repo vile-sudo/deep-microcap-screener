@@ -42,20 +42,56 @@ def _broadcast_dt(raw: str):
         return None
 
 
+def trade_key(r: dict) -> str:
+    """What the trade is, not which filing reported it: who, when, which way, how many shares, and the
+    holding before and after. The holding matters -- two sales of 15,000 shares on one day that take a
+    holding from 2,79,332 to 2,64,332 and then to 2,49,332 are two trades, not one filed twice."""
+    def whole(v):
+        try:
+            return str(int(float(v or 0)))
+        except (TypeError, ValueError):
+            return str(v)
+    return "|".join([str(r.get("date") or ""), str(r.get("symbol") or ""), " ".join(str(r.get("person") or "").split()),
+                     str(r.get("transaction_type") or ""), whole(r.get("quantity")), whole(r.get("pre_qty")),
+                     whole(r.get("post_qty"))]).lower()
+
+
+def dedupe(rows: list[dict]) -> tuple[list[dict], dict[str, str]]:
+    """Companies often file one disclosure twice (a corrected upload, or once per exchange format): NSE gives
+    each filing its own appId, so both arrived as separate rows. Keeps the latest filing of each trade.
+    Returns (rows, {dropped appId: its trade date})."""
+    best: dict[str, dict] = {}
+    dropped: dict[str, str] = {}
+    for r in rows:
+        k = trade_key(r)
+        cur = best.get(k)
+        if cur is None:
+            best[k] = r
+            continue
+        newer = (_broadcast_dt(r.get("broadcast_at")) or datetime.min) > (_broadcast_dt(cur.get("broadcast_at")) or datetime.min)
+        keep, drop = (r, cur) if newer else (cur, r)
+        best[k] = keep
+        dropped[str(drop["app_id"])] = drop["date"]
+    return list(best.values()), dropped
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
+    ap.add_argument("--no-fetch", action="store_true", help="tidy the file already on disk without calling NSE")
     ap.add_argument("--days", type=int, default=14, help="how far back into NSE's summary feed to look for new disclosures")
     args = ap.parse_args()
 
     try:
-        existing = json.loads(OUT_FILE.read_text(encoding="utf-8")).get("trades") or []
+        doc = json.loads(OUT_FILE.read_text(encoding="utf-8"))
     except (OSError, ValueError):
-        existing = []
-    known_ids = {str(r["app_id"]) for r in existing if r.get("app_id")}
+        doc = {}
+    existing = doc.get("trades") or []
+    dup_ids: dict[str, str] = dict(doc.get("dup_ids") or {})   # repeat filings already dropped: never fetched again
+    known_ids = {str(r["app_id"]) for r in existing if r.get("app_id")} | set(dup_ids)
 
     try:
-        session = open_session()
-        summary = list_recent(session)
+        session = None if args.no_fetch else open_session()
+        summary = [] if args.no_fetch else list_recent(session)
     except Exception as e:  # noqa: BLE001 - NSE unreachable must not crash the workflow
         print(f"run_insider_trades: could not fetch the summary list ({e}); keeping the existing history")
         return 0
@@ -88,17 +124,20 @@ def main() -> int:
     merged = {r["app_id"]: r for r in existing}
     merged.update({r["app_id"]: r for r in fresh})
     cutoff = (datetime.now(timezone.utc).date() - timedelta(days=RETENTION_DAYS)).isoformat()
-    rows = sorted((r for r in merged.values() if r["date"] >= cutoff), key=lambda r: r["date"], reverse=True)
+    kept, dropped = dedupe([r for r in merged.values() if r["date"] >= cutoff])
+    dup_ids = {i: d for i, d in {**dup_ids, **dropped}.items() if d >= cutoff}
+    rows = sorted(kept, key=lambda r: r["date"], reverse=True)
 
     payload = {
         "fetched_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "count": len(rows), "board_count": sum(1 for r in rows if r.get("board_code")),
+        "dup_ids": dup_ids,
         "trades": rows,
     }
     OUT_FILE.parent.mkdir(parents=True, exist_ok=True)
     OUT_FILE.write_text(json.dumps(payload, separators=(",", ":")), encoding="utf-8")
     print(f"run_insider_trades: {len(candidates)} candidate(s) in the last {args.days}d, "
-          f"{len(fresh)} new ({failed} could not be parsed), {len(rows)} kept after a {RETENTION_DAYS}-day window "
+          f"{len(fresh)} new ({failed} could not be parsed), {len(rows)} kept after a {RETENTION_DAYS}-day window, {len(dropped)} repeat filing(s) dropped "
           f"({payload['board_count']} on the board)")
     return 0
 
