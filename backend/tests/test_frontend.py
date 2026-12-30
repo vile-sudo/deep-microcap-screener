@@ -325,7 +325,7 @@ def test_insider_how_the_shares_changed_hands(site, browser):
     page.wait_for_selector("#ds-splash", state="detached", timeout=60000)
     page.evaluate("document.querySelector(\"[data-dltab='ins']\").click()")
     page.wait_for_selector("#in-body table", timeout=30000)
-    how = "() => [...document.querySelectorAll('#in-body tbody td.in-how')].map(td => td.textContent)"
+    how = "() => [...document.querySelectorAll('#in-body tbody td.in-how')].map(td => td.firstChild.textContent)"
     everything = page.evaluate(how)
     assert len(set(everything)) > 3 and "Market Purchase" in everything
     assert page.locator("#in-mode option").nth(1).get_attribute("value") == "Market Purchase"      # the commonest first
@@ -334,6 +334,37 @@ def test_insider_how_the_shares_changed_hands(site, browser):
     assert got and set(got) == {"Market Purchase"} and len(got) < len(everything)
     page.click("#in-clear")
     assert page.input_value("#in-mode") == "" and len(page.evaluate(how)) == len(everything)
+    assert not errors, f"JavaScript errors: {errors}"
+    page.close()
+
+
+def test_insider_share_of_delivery(site, browser):
+    """Market trades say what share of the day's NSE delivery they were; the promoter list totals and sorts it."""
+    page, errors = _open(browser, site + "/#v=deals")
+    page.wait_for_selector("#ds-splash", state="detached", timeout=60000)
+    page.evaluate("document.querySelector(\"[data-dltab='ins']\").click()")
+    page.wait_for_selector("#in-body table", timeout=30000)
+    page.select_option("#in-mode", "Market Purchase")
+    notes = page.evaluate("() => [...document.querySelectorAll('#in-body .in-dlv')].map(e => e.textContent)")
+    assert len(notes) > 100 and all(n.endswith("of the day's delivery") for n in notes), notes[:3]
+    page.select_option("#in-mode", "Gift")
+    assert page.locator("#in-body tbody tr").count() and not page.locator("#in-body .in-dlv").count()
+    page.click("#in-clear")
+    page.click("#in-prom")
+    page.wait_for_selector(".in-prom-row", timeout=30000)
+    cells = "() => [...document.querySelectorAll('.in-prom-row .in-prom-dlv')].map(td => td.textContent)"
+    got = page.evaluate(cells)
+    assert sum(c != "—" for c in got) > len(got) * 0.8, got[:10]
+    page.click("#in-th-dlv")
+    assert page.input_value("#in-sort") == "dlv" and not page.locator(".in-prom-day").count()
+    def num(c):
+        return 101.0 if c.startswith("over") else 0.05 if c.startswith("under") else -1.0 if c == "—" else float(c.rstrip("%"))
+    ordered = [num(c) for c in page.evaluate(cells)]
+    assert ordered == sorted(ordered, reverse=True), ordered[:12]
+    page.click("#in-th-dlv")
+    assert page.input_value("#in-sort") == "date"
+    page.click("#in-prom")                                             # leaving the summary drops its sort choices
+    assert page.locator("#in-sort option").count() == 2
     assert not errors, f"JavaScript errors: {errors}"
     page.close()
 

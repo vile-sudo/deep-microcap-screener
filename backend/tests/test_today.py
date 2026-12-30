@@ -151,3 +151,39 @@ def test_insider_repeat_filings_are_dropped():
     # the same size twice in a day, each from a different holding, is two trades
     two = [{**base, "app_id": "1", "pre_qty": 279332.0, "post_qty": 264332.0}, {**base, "app_id": "2", "pre_qty": 264332.0, "post_qty": 249332.0}]
     assert len(R.dedupe(two)[0]) == 2
+
+
+def test_insider_trades_get_the_days_delivery():
+    """Market trades are set against NSE's traded and delivered quantity for the day; nothing else is."""
+    import sys
+    from conftest import BACKEND
+    sys.path.insert(0, str(BACKEND / "scripts"))
+    import run_insider_trades as R
+    rows = [{"date": "2026-12-28", "symbol": "TIERAMET", "mode": "Market Purchase", "quantity": 30000.0},
+            {"date": "2026-12-28", "symbol": "NOTONNSE", "mode": "Market Sale", "quantity": 10.0},
+            {"date": "2026-12-28", "symbol": "TIERAMET", "mode": "Preferential Offer", "quantity": 5.0},
+            {"date": "2026-12-20", "symbol": "TIERAMET", "mode": "Market Purchase", "quantity": 7.0},      # a Sunday: no file
+            {"date": "2026-12-29", "symbol": "TIERAMET", "mode": "Market Purchase", "quantity": 9.0},      # file not out yet
+            {"date": "2026-12-24", "symbol": "TIERAMET", "mode": "Market Purchase", "quantity": 1.0, "dlv": [5, 4]}]
+    asked, no_file = [], []
+    books = {"2026-12-28": {"TIERAMET": [445333.0, 220340.0]}}
+    filled = R.add_delivery(rows, no_file, "2026-12-30", lambda day: asked.append(day) or books.get(day))
+    assert asked == ["2026-12-29", "2026-12-28", "2026-12-20"] and filled == 2
+    assert rows[0]["dlv"] == [445333, 220340] and rows[1]["dlv"] is None
+    assert "dlv" not in rows[2] and "dlv" not in rows[3] and "dlv" not in rows[4] and rows[5]["dlv"] == [5, 4]
+    assert no_file == ["2026-12-20"]                      # old enough to give up on; the 29th is tried again tomorrow
+    asked.clear()
+    R.add_delivery(rows, no_file, "2026-12-30", lambda day: asked.append(day) or None)
+    assert asked == ["2026-12-29"]
+
+    class Reply:
+        status_code = 200
+        text = ("SYMBOL, SERIES, DATE1, TTL_TRD_QNTY, DELIV_QTY, DELIV_PER\n"
+                "TIERAMET, EQ, 28-Dec-2026, 445333, 220340, 49.48\n"
+                "NEWLIST, BE, 28-Dec-2026, 4423, -, -\n"          # trade-for-trade: every trade is a delivery
+                "SOMEBOND, N1, 28-Dec-2026, 10, 10, 100\n")
+    class Session:
+        def get(self, url, **kw):
+            assert url.endswith("sec_bhavdata_full_28122026.csv")
+            return Reply()
+    assert R.delivery_book(Session(), "2026-12-28") == {"TIERAMET": [445333.0, 220340.0], "NEWLIST": [4423.0, 4423.0]}

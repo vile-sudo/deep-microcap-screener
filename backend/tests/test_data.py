@@ -83,6 +83,11 @@ def test_insider_trades():
     repeats = sorted({k for k in keys if keys.count(k) > 1})
     assert not repeats, f"insider trades listed more than once: {repeats[:5]}"
     assert doc["count"] == len(doc["trades"])
+    # the day's NSE traded and delivered quantity, on market trades only
+    with_dlv = [r for r in doc["trades"] if r.get("dlv")]
+    assert len(with_dlv) > 500, f"only {len(with_dlv)} insider trades carry the day's delivery"
+    for r in with_dlv:
+        assert r["mode"] in ("Market Purchase", "Market Sale") and len(r["dlv"]) == 2 and 0 < r["dlv"][1] <= r["dlv"][0], r
 
 
 def test_news():
