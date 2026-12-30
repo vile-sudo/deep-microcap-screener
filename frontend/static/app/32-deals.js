@@ -452,7 +452,7 @@ function anRowHtml(a){
    transactions (scripts/run_insider_trades.py), a different SEBI regulation than bulk/block deals but
    the same "who's doing what, disclosed" shape, so it lives as a third tab here rather than its own
    section. */
-const IN={data:null, built:false, boardOnly:false, prom:false, minVal:0, when:0, minDay:0, byDate:true, oldestFirst:false, pendingQuery:null};
+const IN={data:null, built:false, boardOnly:false, prom:false, minVal:0, when:0, minDay:0, minDlv:0, byDate:true, oldestFirst:false, pendingQuery:null};
 
 /* jump straight to the Insider Trading tab pre-filtered to one symbol -- used by the Alerts bell's
    insider-cluster rows ("Insider trades" button), same pattern as openDealsFor() above. */
@@ -513,6 +513,7 @@ function inBuildControls(){
   document.getElementById('in-val').onchange=e=>{ inSetMinVal(+e.target.value); inRenderTable(); };
   document.getElementById('in-when').onchange=e=>{ inSetWhen(+e.target.value); inRenderTable(); };
   document.getElementById('in-dpct').onchange=e=>{ inSetDay(+e.target.value); inRenderTable(); };
+  document.getElementById('in-odlv').onchange=e=>{ inSetDlv(+e.target.value); inRenderTable(); };
   /* the three-year history is filtered on the server, which has no value filter: hide the buttons there */
   const perSel=document.getElementById('in-period'); if(perSel) perSel.addEventListener('change', inValShow);
   document.getElementById('in-clear').onclick=()=>{
@@ -521,7 +522,7 @@ function inBuildControls(){
     document.getElementById('in-type').value=''; document.getElementById('in-cat').value=''; document.getElementById('in-mode').value='';
     document.getElementById('in-sort').value='date';
     IN.boardOnly=false; boardBtn.classList.remove('on'); boardBtn.setAttribute('aria-pressed','false');
-    inSetProm(false); inSetMinVal(0); inSetWhen(0); inSetDay(0); IN.byDate=true; IN.oldestFirst=false;
+    inSetProm(false); inSetMinVal(0); inSetWhen(0); inSetDay(0); inSetDlv(0); IN.byDate=true; IN.oldestFirst=false;
     inRenderTable();
   };
 }
@@ -540,6 +541,11 @@ function inSetWhen(v){
 function inSetDay(v){
   IN.minDay=v||0;
   const el=document.getElementById('in-dpct'); if(el) el.value=String(IN.minDay);
+}
+/* promoter summary only: the smallest share of the delivered shares that the promoters bought */
+function inSetDlv(v){
+  IN.minDlv=v||0;
+  const el=document.getElementById('in-odlv'); if(el) el.value=String(IN.minDlv);
 }
 function inValShow(){ const el=document.getElementById('in-val'); if(el) el.style.display=(!IN.prom && dhActive('ins'))?'none':''; }
 
@@ -692,7 +698,7 @@ function inSetProm(on){
   /* the day, type, category and period boxes do not apply to the summary */
   ['in-date','in-type','in-cat','in-mode'].forEach(id=>{ const el=document.getElementById(id); if(el) el.style.display=IN.prom?'none':''; });
   const per=document.querySelector('#dltab-ins .dh-period'); if(per) per.style.display=IN.prom?'none':'';
-  ['in-when','in-dpct'].forEach(id=>{ const el=document.getElementById(id); if(el) el.style.display=IN.prom?'':'none'; });
+  ['in-when','in-dpct','in-odlv'].forEach(id=>{ const el=document.getElementById(id); if(el) el.style.display=IN.prom?'':'none'; });
   const so=document.getElementById('in-sort');
   if(so){
     so.options[0].textContent=IN.prom?'Latest buying first':'Most recent';
@@ -730,6 +736,7 @@ function inPromRows(){
     const dq={}, dd={}, dt={}; list.forEach(t=>{ if(t.dlv && t.dlv[1]>0){ dq[t.date]=(dq[t.date]||0)+(t.quantity||0); dd[t.date]=t.dlv[1]; dt[t.date]=t.dlv[0]; } });
     const dlvQty=Object.values(dq).reduce((s,v)=>s+v,0), dlvDel=Object.values(dd).reduce((s,v)=>s+v,0), dlvTr=Object.values(dt).reduce((s,v)=>s+v,0);
     if(IN.minVal && value<IN.minVal) return;
+    if(IN.minDlv && !(dlvDel>0 && dlvQty/dlvDel*100>=IN.minDlv)) return;
     if(IN.minDay && !(dlvTr>0 && Math.min(100,dlvDel/dlvTr*100)>=IN.minDay)) return;
     out.push({symbol:sym, name:first.name, board_code:first.board_code, days:days.length, dates:days, last:days[0],
       people:names, qty:list.reduce((s,t)=>s+(t.quantity||0),0), value, dlvQty, dlvDel, dlvDays:Object.keys(dd).length,
@@ -776,7 +783,7 @@ function inRenderProm(){
     + (rows.length ? `<div class="mv-tablewrap"><table class="mv-table"><thead><tr>
       <th></th><th>Company</th><th>Promoters buying</th><th class="n">Buying days</th><th><button type="button" class="in-th-sort${IN.byDate?' on':''}" id="in-th-when" title="${!IN.byDate?'Group by the last buying date, latest first':IN.oldestFirst?'Stop grouping by date':'Oldest buying first'}">Bought on ${!IN.byDate?'&#8597;':IN.oldestFirst?'&#9650;':'&#9660;'}</button></th><th class="n">Quantity</th><th class="n"><button type="button" class="in-th-sort${sort==='value'?' on':''}" id="in-th-val" title="${sort==='value'?'Stop sorting by value':IN.byDate?'Biggest value first, inside each date':'Biggest value first'}">Value ₹cr ${sort==='value'?'&#9660;':'&#8597;'}</button></th><th class="n"><button type="button" class="in-th-sort${sort==='dlv'?' on':''}" id="in-th-dlv" title="The promoters' buying as a share of all shares delivered on NSE on their buying days. Click to sort${IN.byDate?' inside each date':''}.">Of delivery ${sort==='dlv'?'&#9660;':'&#8597;'}</button></th><th class="n"><button type="button" class="in-th-sort${sort==='daypct'?' on':''}" id="in-th-day" title="Shares delivered as a percent of shares traded on NSE, over the promoters' buying days. Click to sort${IN.byDate?' inside each date':''}.">Delivery % ${sort==='daypct'?'&#9660;':'&#8597;'}</button></th><th></th>
     </tr></thead><tbody>${trs}</tbody></table></div>`
-    : `<p class="view-hint">No company matches — clear the search, pick a smaller value, a lower delivery % or a longer time, or turn off "Board only".</p>`);
+    : `<p class="view-hint">No company matches — clear the search, pick a smaller value, a lower delivery figure or a longer time, or turn off "Board only".</p>`);
   body.querySelectorAll('[data-in-prom]').forEach(b=>b.onclick=()=>{ inSetProm(false); document.getElementById('in-q').value=b.dataset.inProm; inRenderTable(); });
   body.querySelectorAll('[data-in-star]').forEach(b=>b.onclick=()=>{ inwToggle(b.dataset.inStar); inRenderProm(); });
   const thw=document.getElementById('in-th-when'); if(thw) thw.onclick=()=>{ /* latest first, then oldest first, then no date grouping; the ranking is left alone */

@@ -394,6 +394,14 @@ def test_insider_share_of_delivery(site, browser):
     assert page.input_value("#in-sort") == "date"
     page.select_option("#in-dpct", "0")
     assert page.locator(".in-prom-row").count() == len(pcts)
+    page.select_option("#in-odlv", "25")                              # the share-of-delivery filter
+    share = [c for c in page.evaluate(cells)]
+    assert 0 < len(share) < len(pcts) and all(c.startswith("over") or float(c.rstrip("%")) >= 25 for c in share), share
+    page.click("#in-clear")
+    assert page.input_value("#in-odlv") == "0" and not page.locator("#in-odlv").is_visible()
+    page.click("#in-prom")
+    page.wait_for_selector(".in-prom-row", timeout=30000)
+    assert page.locator(".in-prom-row").count() == len(pcts)
     page.click("#in-th-dlv")
     assert page.input_value("#in-sort") == "dlv" and page.locator(".in-prom-day").count() > 1
     page.click("#in-th-when"); page.click("#in-th-when")              # no date grouping: one ranking for the whole list
