@@ -243,24 +243,24 @@ def test_insider_value_filter(site, browser):
     page.wait_for_selector("#in-body table", timeout=30000)
     num = "sel => [...document.querySelectorAll(sel)].map(td => parseFloat(td.textContent.replace(/,/g, '')))"
     everything = page.locator("#in-body tbody tr").count()
-    page.click("[data-in-val='5']")
+    page.select_option("#in-val", "5")
     trades = page.evaluate(num, "#in-body tbody td:nth-child(7)")
     assert trades and min(trades) >= 5 and len(trades) < everything, (len(trades), everything)
-    assert page.locator("[data-in-val].on").get_attribute("data-in-val") == "5"
+    assert page.input_value("#in-val") == "5"
     page.click("#in-prom")
     page.wait_for_selector(".in-prom-row", timeout=30000)
     kept = page.evaluate(num, ".in-prom-row td:nth-child(7)")
     assert kept and min(kept) >= 5
-    page.click("[data-in-val='0']")
+    page.select_option("#in-val", "0")
     assert page.locator(".in-prom-row").count() > len(kept)
     page.click("#in-th-val")                                          # the Value heading sorts by value, and back
     got = page.evaluate(num, ".in-prom-row td:nth-child(7)")
     assert got == sorted(got, reverse=True) and page.input_value("#in-sort") == "value"
     page.click("#in-th-val")
     assert page.input_value("#in-sort") == "date" and page.locator(".in-prom-day").count() > 1
-    page.click("[data-in-val='25']")
+    page.select_option("#in-val", "25")
     page.click("#in-clear")
-    assert page.locator("[data-in-val].on").get_attribute("data-in-val") == "0" and not page.locator(".in-prom-row").count()
+    assert page.input_value("#in-val") == "0" and not page.locator(".in-prom-row").count()
     page.select_option("#in-period", "3m")                            # the history has no value filter
     assert not page.locator("#in-val").is_visible()
     assert not errors, f"JavaScript errors: {errors}"
@@ -278,9 +278,9 @@ def test_insider_bought_on_filter(site, browser):
     page.wait_for_selector(".in-prom-row", timeout=30000)
     heads = "() => [...document.querySelectorAll('.in-prom-day td')].map(td => Date.parse(td.firstChild.textContent.replace('Last bought on ', '')))"
     everything, all_days = page.locator(".in-prom-row").count(), page.evaluate(heads)
-    page.click("[data-in-when='1']")
+    page.select_option("#in-when", "1")
     assert page.evaluate(heads) == [max(all_days)] and 0 < page.locator(".in-prom-row").count() < everything
-    page.click("[data-in-when='0']")
+    page.select_option("#in-when", "0")
     page.click("#in-th-when")                                         # oldest buying first
     assert page.evaluate(heads) == sorted(all_days)
     page.click("#in-th-when")
@@ -288,11 +288,33 @@ def test_insider_bought_on_filter(site, browser):
     page.select_option("#in-sort", "value")
     page.click("#in-th-when")                                         # from another sort, back to latest first
     assert page.input_value("#in-sort") == "date" and page.evaluate(heads) == sorted(all_days, reverse=True)
-    page.click("[data-in-when='7']")
+    page.select_option("#in-when", "7")
     week = page.evaluate(heads)
     assert all(d >= max(all_days) - 40 * 86400000 for d in week) and len(week) <= len(all_days)
     page.click("#in-clear")
-    assert page.locator("[data-in-when].on").get_attribute("data-in-when") == "0" and not page.locator("#in-when").is_visible()
+    assert page.input_value("#in-when") == "0" and not page.locator("#in-when").is_visible()
+    assert not errors, f"JavaScript errors: {errors}"
+    page.close()
+
+
+def test_insider_filters_fit_one_line(site, browser):
+    """Insider Trading: the filter bar is a single line and the table needs no sideways scrolling."""
+    page, errors = _open(browser, site + "/#v=deals")
+    page.wait_for_selector("#ds-splash", state="detached", timeout=60000)
+    page.evaluate("document.querySelector(\"[data-dltab='ins']\").click()")
+    page.wait_for_selector("#in-body table", timeout=30000)
+    tops = """() => [...document.querySelector('#dltab-ins .mv-toolbar').children].filter(e => e.offsetParent)
+                 .map(e => { const r = e.getBoundingClientRect(); return Math.round(r.top + r.height / 2); })"""
+    fits = "() => { const w = document.querySelector('#in-body .mv-tablewrap'); return w.scrollWidth <= w.clientWidth + 1; }"
+    inside = "() => { const b = document.querySelector('#dltab-ins .mv-toolbar').getBoundingClientRect(); return b.right <= document.documentElement.clientWidth; }"
+    for view in ("trades", "promoters"):
+        if view == "promoters":
+            page.click("#in-prom")
+            page.wait_for_selector(".in-prom-row", timeout=30000)
+        got = page.evaluate(tops)
+        assert len(got) >= 6 and max(got) - min(got) <= 4, (view, got)
+        assert page.evaluate(inside), view
+        assert page.evaluate(fits), f"{view}: the table is wider than the page"
     assert not errors, f"JavaScript errors: {errors}"
     page.close()
 

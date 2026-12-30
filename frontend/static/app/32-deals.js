@@ -205,7 +205,7 @@ const dhActive=tab=>!!dhVal(DH_TABS[tab].p+'-period');
 /* insider types and categories differ in the older NSE report: offer the history's own while a period is on */
 function dhSetOpts(tab, j){
   if(tab!=='ins' || !j.types) return;
-  [['in-type',j.types,'Every transaction type'],['in-cat',j.categories,'Every category']].forEach(([id,list,all])=>{
+  [['in-type',j.types,'Every type'],['in-cat',j.categories,'Every category']].forEach(([id,list,all])=>{
     const el=document.getElementById(id); if(!el || el.dataset.dh) return;
     el.dataset.recent=el.innerHTML; el.dataset.dh='1'; const cur=el.value;
     el.innerHTML=`<option value="">${all}</option>`+list.map(x=>`<option value="${esc(x)}">${esc(x)}</option>`).join('');
@@ -484,13 +484,14 @@ async function openInsiderTrades(){
 
 function inBuildControls(){
   IN.built=true; dhInject('ins');
+  { const per=document.getElementById('in-period'); if(per){ per.options[0].textContent='Recent'; per.title='Recent: the nightly feed, about four months. Or pick a period in the last 3 years, a calendar year, or your own dates'; } }
   const dates=[...new Set(IN.data.trades.map(t=>t.date))].sort().reverse();
   const dateSel=document.getElementById('in-date');
-  dateSel.innerHTML='<option value="">Every day on record</option>'+
+  dateSel.innerHTML='<option value="">Every day</option>'+
     dates.map(d=>`<option value="${d}">${esc(mvDay(d))}${d===dates[0]?' (latest)':''}</option>`).join('');
   dateSel.onchange=inRenderTable;
   const types=[...new Set(IN.data.trades.map(t=>t.transaction_type).filter(Boolean))].sort();
-  document.getElementById('in-type').innerHTML='<option value="">Every transaction type</option>'+
+  document.getElementById('in-type').innerHTML='<option value="">Every type</option>'+
     types.map(t=>`<option value="${esc(t)}">${esc(t)}</option>`).join('');
   const cats=[...new Set(IN.data.trades.map(t=>t.category).filter(Boolean))].sort();
   document.getElementById('in-cat').innerHTML='<option value="">Every category</option>'+
@@ -502,8 +503,8 @@ function inBuildControls(){
   boardBtn.onclick=()=>{ IN.boardOnly=!IN.boardOnly; boardBtn.classList.toggle('on',IN.boardOnly);
     boardBtn.setAttribute('aria-pressed',String(IN.boardOnly)); inRenderTable(); };
   document.getElementById('in-prom').onclick=()=>{ inSetProm(!IN.prom); inRenderTable(); };
-  document.querySelectorAll('[data-in-val]').forEach(b=>b.onclick=()=>{ inSetMinVal(+b.dataset.inVal); inRenderTable(); });
-  document.querySelectorAll('[data-in-when]').forEach(b=>b.onclick=()=>{ inSetWhen(+b.dataset.inWhen); inRenderTable(); });
+  document.getElementById('in-val').onchange=e=>{ inSetMinVal(+e.target.value); inRenderTable(); };
+  document.getElementById('in-when').onchange=e=>{ inSetWhen(+e.target.value); inRenderTable(); };
   /* the three-year history is filtered on the server, which has no value filter: hide the buttons there */
   const perSel=document.getElementById('in-period'); if(perSel) perSel.addEventListener('change', inValShow);
   document.getElementById('in-clear').onclick=()=>{
@@ -519,13 +520,13 @@ function inBuildControls(){
 /* smallest value to show, in ₹ cr: per trade in the list of trades, per company in the promoter summary */
 function inSetMinVal(v){
   IN.minVal=v||0;
-  document.querySelectorAll('[data-in-val]').forEach(b=>{ const on=+b.dataset.inVal===IN.minVal; b.classList.toggle('on',on); b.setAttribute('aria-pressed',String(on)); });
+  const el=document.getElementById('in-val'); if(el) el.value=String(IN.minVal);
 }
 /* promoter summary only: how recently the promoters last bought. 1 = on the newest day in the filings,
    otherwise within that many days of today */
 function inSetWhen(v){
   IN.when=v||0;
-  document.querySelectorAll('[data-in-when]').forEach(b=>{ const on=+b.dataset.inWhen===IN.when; b.classList.toggle('on',on); b.setAttribute('aria-pressed',String(on)); });
+  const el=document.getElementById('in-when'); if(el) el.value=String(IN.when);
 }
 function inValShow(){ const el=document.getElementById('in-val'); if(el) el.style.display=(!IN.prom && dhActive('ins'))?'none':''; }
 
@@ -736,7 +737,7 @@ function inRenderProm(){
     + (rows.length ? `<div class="mv-tablewrap"><table class="mv-table"><thead><tr>
       <th></th><th>Company</th><th>Promoters buying</th><th class="n">Buying days</th><th><button type="button" class="in-th-sort${sort==='date'?' on':''}" id="in-th-when" title="${sort!=='date'?'Sort by the last buying date':IN.oldestFirst?'Latest buying first':'Oldest buying first'}">Bought on ${sort!=='date'?'&#8597;':IN.oldestFirst?'&#9650;':'&#9660;'}</button></th><th class="n">Quantity</th><th class="n"><button type="button" class="in-th-sort${sort==='value'?' on':''}" id="in-th-val" title="${sort==='value'?'Back to latest buying first':'Sort by biggest value'}">Value ₹cr ${sort==='value'?'&#9660;':'&#8597;'}</button></th><th></th>
     </tr></thead><tbody>${trs}</tbody></table></div>`
-    : `<p class="view-hint">No company matches — clear the search, pick a smaller value or a longer time, or turn off "Board companies only".</p>`);
+    : `<p class="view-hint">No company matches — clear the search, pick a smaller value or a longer time, or turn off "Board only".</p>`);
   body.querySelectorAll('[data-in-prom]').forEach(b=>b.onclick=()=>{ inSetProm(false); document.getElementById('in-q').value=b.dataset.inProm; inRenderTable(); });
   body.querySelectorAll('[data-in-star]').forEach(b=>b.onclick=()=>{ inwToggle(b.dataset.inStar); inRenderProm(); });
   const thw=document.getElementById('in-th-when'); if(thw) thw.onclick=()=>{ if(sort==='date') IN.oldestFirst=!IN.oldestFirst; else { document.getElementById('in-sort').value='date'; IN.oldestFirst=false; } inRenderProm(); };

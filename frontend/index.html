@@ -28,8 +28,8 @@
 @media (prefers-reduced-motion:reduce){ #ds-splash *{animation:none !important} .sp-bar i{left:30%} }
 </style>
 <link rel="preload" href="/static/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/static/style.css?v=140">
-<link rel="stylesheet" href="/static/dark.css?v=84">
+<link rel="stylesheet" href="/static/style.css?v=141">
+<link rel="stylesheet" href="/static/dark.css?v=85">
 </head>
 <body>
 <div id="ds-splash" role="status" aria-live="polite" aria-label="Loading Deep Sweep">
@@ -299,9 +299,9 @@
         <option value="date">Most recent</option>
         <option value="value">Biggest value</option>
       </select>
-      <span class="in-val" id="in-val" role="group" aria-label="Smallest value to show">Value<button class="btn on" type="button" data-in-val="0" aria-pressed="true">Any</button><button class="btn" type="button" data-in-val="1" aria-pressed="false">₹1 cr+</button><button class="btn" type="button" data-in-val="5" aria-pressed="false">₹5 cr+</button><button class="btn" type="button" data-in-val="10" aria-pressed="false">₹10 cr+</button><button class="btn" type="button" data-in-val="25" aria-pressed="false">₹25 cr+</button></span>
-      <span class="in-val" id="in-when" role="group" aria-label="How recently the promoters last bought" style="display:none">Bought<button class="btn on" type="button" data-in-when="0" aria-pressed="true">Any time</button><button class="btn" type="button" data-in-when="1" aria-pressed="false" title="Bought on the newest day in the filings">Latest day</button><button class="btn" type="button" data-in-when="7" aria-pressed="false">Last 7 days</button><button class="btn" type="button" data-in-when="30" aria-pressed="false">Last 30 days</button></span>
-      <button class="btn" id="in-board" type="button" aria-pressed="false">Board companies only</button>
+      <select class="gal-select" id="in-val" aria-label="Smallest value to show" title="Smallest value to show, in ₹ crore"><option value="0">Any value</option><option value="1">₹1 cr+</option><option value="5">₹5 cr+</option><option value="10">₹10 cr+</option><option value="25">₹25 cr+</option></select>
+      <select class="gal-select" id="in-when" aria-label="How recently the promoters last bought" title="How recently the promoters last bought" style="display:none"><option value="0">Bought any time</option><option value="1">Bought on latest day</option><option value="7">Bought in last 7 days</option><option value="30">Bought in last 30 days</option></select>
+      <button class="btn" id="in-board" type="button" aria-pressed="false" title="Only companies that are on the board">Board only</button>
       <button class="btn" id="in-prom" type="button" aria-pressed="false" title="Companies whose promoters bought their own shares in the open market on 3 or more separate days, with no promoter selling">Promoters buying repeatedly<span id="in-prom-new" title="New insider trades on the companies you starred" hidden></span></button>
       <button class="theme-back" id="in-clear" type="button">Clear</button>
     </div>
@@ -629,6 +629,6 @@
 <script src="/static/clock.js?v=1" defer></script>
 <script src="/static/asme-certified.js?v=5" defer></script>
 <script src="/static/navhist.js?v=1" defer></script>
-<script src="/static/app.js?v=174" defer></script>
+<script src="/static/app.js?v=175" defer></script>
 </body>
 </html>

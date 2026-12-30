@@ -118,8 +118,25 @@
 .in-w-card li>b{flex:none;width:28px}
 .in-w-card li>i{flex:1;min-width:0;font-style:normal;color:var(--ink2)}
 .in-w-card small{display:block;margin-top:5px;font-size:11.5px;color:var(--muted)}
-.in-val{display:inline-flex;align-items:center;gap:4px;font-size:12px;font-weight:600;color:var(--muted);white-space:nowrap}
-.in-val .btn{padding:7px 10px;font-size:12px}
-.in-val .btn:first-of-type{margin-left:4px}
 .in-th-sort{padding:0;border:0;background:none;font:inherit;color:inherit;letter-spacing:inherit;text-transform:inherit;cursor:pointer}
 .in-th-sort:hover,.in-th-sort.on{color:var(--ink)}
+/* Insider Trading: every filter on one line (it wraps again on a narrow screen, or with custom dates open) */
+#dltab-ins .mv-toolbar{flex-wrap:nowrap;gap:8px}
+#dltab-ins .mv-toolbar:has(.dh-custom:not([hidden])){flex-wrap:wrap}
+#dltab-ins .mv-toolbar .gal-select{flex:0 1 auto;min-width:0;max-width:176px;padding:0 6px 0 10px;text-overflow:ellipsis}
+#dltab-ins .mv-toolbar .gal-search{flex:1 1 110px;min-width:110px}
+#dltab-ins .mv-toolbar .dh-period{flex:0 1 auto;min-width:0;flex-wrap:nowrap}
+#dltab-ins .mv-toolbar .btn,#dltab-ins .mv-toolbar .theme-back{flex:none;white-space:nowrap}
+@media(max-width:1240px){#dltab-ins .mv-toolbar{flex-wrap:wrap}}
+/* ...and the whole table inside the page: long names wrap instead of pushing the last columns off the side */
+#in-body .mv-table td:nth-child(3){white-space:normal;overflow-wrap:anywhere;min-width:150px}
+#in-body .mv-table td:nth-child(2){white-space:normal}
+#in-body .mv-table td:last-child,#in-body .mv-table th:last-child{min-width:0;white-space:nowrap}
+#in-body .an-cat{white-space:normal;display:inline-block}
+#dltab-ins .mv-toolbar{gap:7px}
+#dltab-ins .mv-toolbar #in-sort,#dltab-ins .mv-toolbar #in-val,#dltab-ins .mv-toolbar #in-when{flex:none;max-width:none}
+#dltab-ins .mv-toolbar #in-period,#dltab-ins .mv-toolbar #in-type{max-width:122px}
+#dltab-ins .mv-toolbar #in-date{max-width:128px}
+#dltab-ins .mv-toolbar #in-cat{max-width:148px}
+#dltab-ins .mv-toolbar .gal-search{flex:1 1 130px;min-width:130px}
+#dltab-ins .mv-toolbar .btn{padding-left:11px;padding-right:11px}
