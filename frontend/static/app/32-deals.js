@@ -548,9 +548,98 @@ function inRenderTable(){
    One row per company whose promoters (promoter, promoter group, promoter and director, their relatives)
    bought in the open market on IN_PROM_DAYS or more separate days in the nightly feed, and did not sell
    in the open market in the same weeks. Gifts, ESOPs, transfers between promoters and pledges are not
-   counted: only money put in at the market price. */
+   counted: only money put in at the market price. Listed date-wise, the latest buying first.
+   A star follows a company: every insider buy or sell on it filed since the last visit is flagged, on
+   the Deals menu entry, on this button and in the panel above the list (and as a browser notification
+   when "In this tab" alerts are on). The feed is refreshed every evening and again overnight. */
 const IN_PROM_DAYS=3;
 const inIsProm=t=>/promoter/i.test(t.category||'');
+const IN_MON={Jan:'01',Feb:'02',Mar:'03',Apr:'04',May:'05',Jun:'06',Jul:'07',Aug:'08',Sep:'09',Oct:'10',Nov:'11',Dec:'12'};
+/* when NSE published the disclosure, as a string that sorts by time */
+function inStamp(t){
+  const m=/^(\d{2})-(\w{3})-(\d{4}) (\d{2}:\d{2}:\d{2})/.exec(t.broadcast_at||'');
+  return m && IN_MON[m[2]] ? `${m[3]}-${IN_MON[m[2]]}-${m[1]}T${m[4]}` : `${t.date||''}T00:00:00`;
+}
+const inShortDay=d=>mvDay(d).replace(/\s\d{4}$/,'');
+
+/* starred companies, by NSE symbol (most are not on the board, so the board watchlist cannot hold them).
+   seen: the newest disclosure already shown; from: what `seen` was when this visit began, so "New" stays put */
+const INW={syms:null, seen:null, from:undefined};
+function inwLoad(){
+  if(INW.syms) return;
+  let p=null;
+  if(ME && ACCT.prefs && ACCT.prefs.insider_watch) p=ACCT.prefs.insider_watch;
+  else { try{ p=JSON.parse(localStorage.getItem('dms.inwatch')||'null'); }catch(e){} }
+  INW.syms=new Set((p && p.syms)||[]); INW.seen=(p && p.seen)||null;
+}
+function inwSave(){
+  const p={syms:[...INW.syms].sort(), seen:INW.seen};
+  if(ME){ ACCT.prefs.insider_watch=p; api('/api/me/settings','PATCH',{prefs:{insider_watch:p}}).catch(()=>{}); }
+  else { try{ localStorage.setItem('dms.inwatch', JSON.stringify(p)); }catch(e){} }
+}
+const inwLatest=()=>IN.data.trades.reduce((m,t)=>{ const s=inStamp(t); return s>m?s:m; },'');
+const inwIsTrade=t=>t.side==='BUY' || t.side==='SELL';
+function inwTrades(sym){ return IN.data.trades.filter(t=>t.symbol===sym && inwIsTrade(t)).sort((a,b)=>inStamp(b).localeCompare(inStamp(a))); }
+function inwNew(since){
+  if(!IN.data || !INW.syms || !INW.syms.size || !since) return [];
+  return IN.data.trades.filter(t=>INW.syms.has(t.symbol) && inwIsTrade(t) && inStamp(t)>since);
+}
+function inwBadge(){
+  const n=inwNew(INW.seen).length;
+  ['deals-badge','in-prom-new'].forEach(id=>{ const el=document.getElementById(id); if(el){ el.textContent=n?(id==='in-prom-new'?`${n} new`:String(n)):''; el.hidden=!n; } });
+}
+function inwToggle(sym){
+  inwLoad();
+  if(INW.syms.has(sym)) INW.syms.delete(sym);
+  else { INW.syms.add(sym); if(!INW.seen) INW.seen=inwLatest(); }
+  inwSave();
+}
+function inwMarkSeen(){
+  if(INW.from===undefined) INW.from=INW.seen;
+  const l=inwLatest();
+  if(INW.syms.size && l && l!==INW.seen){ INW.seen=l; inwSave(); }
+  inwBadge();
+}
+/* on every page load: anything new on the starred companies since the last visit? */
+async function inwInit(){
+  try{ await (ACCT.loaded||Promise.resolve()); }catch(e){}
+  inwLoad();
+  if(!INW.syms.size) return;
+  if(!IN.data){
+    let j; try{ j=await fetchJSON('/api/insider-trades'); }catch(e){ return; }
+    if(!j || !j.trades || !j.trades.length) return;
+    if(!IN.data) IN.data=j;
+  }
+  inwBadge();
+  const fresh=inwNew(INW.seen);
+  if(fresh.length && alPrefs().notify && 'Notification' in window && Notification.permission==='granted'){
+    const buys=fresh.filter(t=>t.side==='BUY').length, syms=[...new Set(fresh.map(t=>t.symbol))];
+    try{ new Notification('Deep Sweep: starred companies', {body:`${buys} new insider buy${buys===1?'':'s'}, ${fresh.length-buys} sell${fresh.length-buys===1?'':'s'}: ${syms.slice(0,5).join(', ')}${syms.length>5?'…':''}`, tag:'ds-inw-'+inwLatest()}); }catch(e){}
+  }
+}
+function inwStar(sym){
+  const on=INW.syms.has(sym);
+  return `<button type="button" class="al-star${on?' on':''}" data-in-star="${ea(sym)}" aria-pressed="${on}" title="${on?'Stop following this company':'Follow: flag every new insider buy or sell on this company'}">${on?'&#9733;':'&#9734;'}</button>`;
+}
+function inwPanelHtml(){
+  if(!INW.syms.size) return '';
+  const since=INW.from;
+  const cards=[...INW.syms].map(sym=>{
+    const tr=inwTrades(sym), fresh=since?tr.filter(t=>inStamp(t)>since).length:0;
+    return {sym, tr, fresh, name:(tr[0]||{}).name||sym};
+  }).sort((a,b)=>b.fresh-a.fresh || a.sym.localeCompare(b.sym));
+  return `<section class="in-starred" id="in-starred"><h4>&#9733; Starred companies</h4>
+    <p>Every insider buy or sell on these, checked each time the data refreshes (every evening and overnight). <b>New</b> marks what was filed since your last visit.</p>
+    <div class="in-w-grid">${cards.map(c=>`<div class="in-w-card${c.fresh?' fresh':''}" data-in-card="${ea(c.sym)}">
+      <div class="in-w-head">${inwStar(c.sym)}<b class="mv-tick">${esc(c.sym)}</b><span class="in-w-name">${esc(c.name)}</span>${c.fresh?`<span class="upd-new">${c.fresh} new</span>`:''}
+        <button type="button" class="btn" data-in-prom="${ea(c.sym)}">See trades</button></div>
+      ${c.tr.length?`<ul>${c.tr.slice(0,Math.max(4,Math.min(c.fresh,10))).map(t=>`<li><span>${esc(inShortDay(t.date))}</span><b class="${t.side==='BUY'?'up':'dn'}">${t.side==='BUY'?'Buy':'Sell'}</b>
+        <i>${esc(t.person||'—')} · ${esc(t.category||'—')}${t.mode && !/^Market /.test(t.mode)?` · ${esc(t.mode)}`:''} · ${fmtI(t.quantity)} sh · ₹${fmt(t.value_cr,2)} cr</i>${since && inStamp(t)>since?'<span class="upd-new">New</span>':''}</li>`).join('')}</ul>
+        ${c.tr.length>4?`<small>${fmtI(c.tr.length)} trades on record in this period</small>`:''}`
+        :'<small>No insider buying or selling on record in the last four months.</small>'}
+    </div>`).join('')}</div></section>`;
+}
+
 function inSetProm(on){
   IN.prom=!!on;
   const b=document.getElementById('in-prom'); if(!b) return;
@@ -560,7 +649,12 @@ function inSetProm(on){
   ['in-date','in-type','in-cat'].forEach(id=>{ const el=document.getElementById(id); if(el) el.style.display=IN.prom?'none':''; });
   const per=document.querySelector('#dltab-ins .dh-period'); if(per) per.style.display=IN.prom?'none':'';
   const so=document.getElementById('in-sort');
-  if(so){ so.options[0].textContent=IN.prom?'Most buying days':'Most recent'; }
+  if(so){
+    so.options[0].textContent=IN.prom?'Latest buying first':'Most recent';
+    let d=so.querySelector('option[value="days"]');
+    if(IN.prom && !d){ d=document.createElement('option'); d.value='days'; d.textContent='Most buying days'; so.appendChild(d); }
+    if(!IN.prom && d){ if(so.value==='days') so.value='date'; d.remove(); }
+  }
 }
 function inPromRows(){
   const by={}, sold=new Set();
@@ -574,37 +668,51 @@ function inPromRows(){
   const out=[];
   Object.entries(by).forEach(([sym,list])=>{
     if(sold.has(sym)) return;
-    const days=[...new Set(list.map(t=>t.date))].sort();
+    const days=[...new Set(list.map(t=>t.date))].sort().reverse();
     if(days.length<IN_PROM_DAYS) return;
     const people={}; list.forEach(t=>{ const k=t.person||'—'; people[k]=(people[k]||0)+(t.value_cr||0); });
     const names=Object.keys(people).sort((a,b)=>people[b]-people[a]);
     const first=list[0];
     if(IN.boardOnly && !first.board_code) return;
     if(q && !(sym.toLowerCase()+' '+(first.name||'').toLowerCase()+' '+names.join(' ').toLowerCase()).includes(q)) return;
-    out.push({symbol:sym, name:first.name, board_code:first.board_code, days:days.length, first:days[0], last:days[days.length-1],
+    out.push({symbol:sym, name:first.name, board_code:first.board_code, days:days.length, dates:days, last:days[0],
       people:names, qty:list.reduce((s,t)=>s+(t.quantity||0),0), value:list.reduce((s,t)=>s+(t.value_cr||0),0)});
   });
   const sort=(document.getElementById('in-sort')||{}).value||'date';
-  out.sort(sort==='value' ? (a,b)=>b.value-a.value : (a,b)=>b.days-a.days||b.last.localeCompare(a.last)||b.value-a.value);
+  out.sort(sort==='value' ? (a,b)=>b.value-a.value
+    : sort==='days' ? (a,b)=>b.days-a.days||b.last.localeCompare(a.last)||b.value-a.value
+    : (a,b)=>b.last.localeCompare(a.last)||b.days-a.days||b.value-a.value);
   return out;
 }
 function inRenderProm(){
+  inwLoad(); inwMarkSeen();
   const body=document.getElementById('in-body'), rows=inPromRows();
-  const all=IN.data.trades.map(t=>t.date).sort(), span=all.length?`${mvDay(all[0])} – ${mvDay(all[all.length-1])}`:'';
-  document.getElementById('in-count').textContent=`${fmtI(rows.length)} compan${rows.length===1?'y':'ies'} · ${span}`;
-  body.innerHTML=`<p class="view-hint in-prom-note">Promoters bought in the open market on ${IN_PROM_DAYS} or more separate days and did not sell in the market in the same period. Gifts, ESOPs, pledges and transfers between promoters are not counted.</p>`
-    + (rows.length ? `<div class="mv-tablewrap"><table class="mv-table"><thead><tr>
-      <th>Company</th><th>Promoters buying</th><th class="n">Buying days</th><th>First buy</th><th>Last buy</th><th class="n">Quantity</th><th class="n">Value ₹cr</th><th></th>
-    </tr></thead><tbody>${rows.map(r=>`<tr class="in-prom-row">
+  const sort=(document.getElementById('in-sort')||{}).value||'date';
+  const newest=IN.data.trades.reduce((m,t)=>t.date>m?t.date:m,'');
+  document.getElementById('in-count').textContent=`${fmtI(rows.length)} compan${rows.length===1?'y':'ies'} · filings up to ${mvDay(newest)} · updated daily`;
+  const perDay={}; rows.forEach(r=>{ perDay[r.last]=(perDay[r.last]||0)+1; });
+  let day=null;
+  const trs=rows.map(r=>{
+    let head='';
+    if(sort==='date' && r.last!==day){ day=r.last;
+      head=`<tr class="in-prom-day"><td colspan="8">Last bought on ${esc(mvDay(day))}<span> · ${perDay[day]} compan${perDay[day]===1?'y':'ies'}</span></td></tr>`; }
+    return head+`<tr class="in-prom-row">
+      <td class="in-prom-star">${inwStar(r.symbol)}</td>
       <td><b class="mv-tick">${esc(r.symbol)}</b><span class="mv-name">${esc(r.name||r.symbol)}</span>${r.board_code?`<a href="#" class="mv-onboard" data-co="${ea(r.board_code)}" title="Open this company's page">On the board ›</a>`:''}</td>
       <td>${esc(r.people.slice(0,2).join(', '))}${r.people.length>2?` +${r.people.length-2} more`:''}</td>
       <td class="n"><b class="up">${r.days}</b></td>
-      <td>${esc(mvDay(r.first))}</td><td>${esc(mvDay(r.last))}</td>
+      <td class="in-prom-dates" title="${ea(r.dates.map(d=>mvDay(d)).join(', '))}">${esc(r.dates.slice(0,4).map(inShortDay).join(', '))}${r.dates.length>4?` <span>+${r.dates.length-4} earlier</span>`:''}</td>
       <td class="n">${fmtI(r.qty)}</td><td class="n">${fmt(r.value,2)}</td>
       <td><button type="button" class="btn" data-in-prom="${ea(r.symbol)}">See trades</button></td>
-    </tr>`).join('')}</tbody></table></div>`
+    </tr>`; }).join('');
+  body.innerHTML=inwPanelHtml()
+    + `<p class="view-hint in-prom-note">Promoters bought in the open market on ${IN_PROM_DAYS} or more separate days and did not sell in the market in the same period. Gifts, ESOPs, pledges and transfers between promoters are not counted. Click the star beside a company to follow it: any new insider buy or sell on it is flagged here every day.</p>`
+    + (rows.length ? `<div class="mv-tablewrap"><table class="mv-table"><thead><tr>
+      <th></th><th>Company</th><th>Promoters buying</th><th class="n">Buying days</th><th>Bought on</th><th class="n">Quantity</th><th class="n">Value ₹cr</th><th></th>
+    </tr></thead><tbody>${trs}</tbody></table></div>`
     : `<p class="view-hint">No company matches — clear the search or turn off "Board companies only".</p>`);
   body.querySelectorAll('[data-in-prom]').forEach(b=>b.onclick=()=>{ inSetProm(false); document.getElementById('in-q').value=b.dataset.inProm; inRenderTable(); });
+  body.querySelectorAll('[data-in-star]').forEach(b=>b.onclick=()=>{ inwToggle(b.dataset.inStar); inRenderProm(); });
 }
 
 function inRowHtml(t){

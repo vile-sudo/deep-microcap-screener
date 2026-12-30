@@ -207,23 +207,70 @@ def test_small_and_mid_cap_tier_filter(site, browser):
 
 
 def test_insider_promoters_buying_repeatedly(site, browser):
-    """Deals -> Insider Trading can list the companies whose promoters keep buying, and open one's trades."""
+    """Deals -> Insider Trading lists the companies whose promoters keep buying, date-wise, and opens one's trades."""
     page, errors = _open(browser, site + "/#v=deals")
     page.wait_for_selector("#ds-splash", state="detached", timeout=60000)
     page.evaluate("document.querySelector(\"[data-dltab='ins']\").click()")
     page.wait_for_selector("#in-body table", timeout=30000)
     page.click("#in-prom")
     page.wait_for_selector(".in-prom-row", timeout=30000)
-    days = page.evaluate("() => [...document.querySelectorAll('.in-prom-row td:nth-child(3)')].map(td => +td.textContent)")
-    assert days and min(days) >= 3 and days == sorted(days, reverse=True), days
+    days = "() => [...document.querySelectorAll('.in-prom-row td:nth-child(4)')].map(td => +td.textContent)"
+    assert min(page.evaluate(days)) >= 3
+    # latest buying first, under one heading per date
+    heads = page.evaluate("() => [...document.querySelectorAll('.in-prom-day td')].map(td => Date.parse(td.firstChild.textContent.replace('Last bought on ', '')))")
+    assert len(heads) > 1 and heads == sorted(heads, reverse=True) and len(set(heads)) == len(heads), heads
+    assert page.locator(".in-prom-row").count() == sum(page.evaluate("() => [...document.querySelectorAll('.in-prom-day span')].map(s => parseInt(s.textContent.replace(/\\D+/, '')))"))
+    page.select_option("#in-sort", "days")
+    got = page.evaluate(days)
+    assert got == sorted(got, reverse=True) and not page.locator(".in-prom-day").count(), got
     assert not page.locator("#in-date").is_visible() and not page.locator("#in-cat").is_visible()
     symbol = page.locator(".in-prom-row .mv-tick").first.inner_text()
-    page.locator("[data-in-prom]").first.click()
+    page.locator(".in-prom-row [data-in-prom]").first.click()
     page.wait_for_selector("#in-body table", timeout=30000)
     assert page.input_value("#in-q") == symbol and not page.locator(".in-prom-row").count()
-    assert page.locator("#in-date").is_visible()
+    assert page.locator("#in-date").is_visible() and page.input_value("#in-sort") == "date"
     shown = page.evaluate("() => [...document.querySelectorAll('#in-body tbody .mv-tick')].map(b => b.textContent)")
     assert shown and symbol in shown, shown
+    assert not errors, f"JavaScript errors: {errors}"
+    page.close()
+
+
+def test_insider_starred_companies_are_followed(site, browser):
+    """A star keeps a company in a panel of its own, and trades filed since the last visit are flagged as new."""
+    page, errors = _open(browser, site + "/#v=deals")
+    page.wait_for_selector("#ds-splash", state="detached", timeout=60000)
+    page.evaluate("document.querySelector(\"[data-dltab='ins']\").click()")
+    page.wait_for_selector("#in-body table", timeout=30000)
+    page.click("#in-prom")
+    page.wait_for_selector(".in-prom-row", timeout=30000)
+    assert not page.locator("#in-starred").count()
+    symbol = page.locator(".in-prom-row .mv-tick").first.inner_text()
+    page.locator(".in-prom-row [data-in-star]").first.click()
+    page.wait_for_selector("#in-starred [data-in-card]", timeout=30000)
+    assert page.locator("#in-starred [data-in-card]").get_attribute("data-in-card") == symbol
+    assert page.locator(".in-prom-row .al-star.on").count() == 1 and page.locator("#in-starred li").count() >= 1
+    assert not page.locator("#in-starred .upd-new").count()           # nothing is new the moment it is starred
+    saved = page.evaluate("() => JSON.parse(localStorage.getItem('dms.inwatch'))")
+    assert saved["syms"] == [symbol] and saved["seen"], saved
+    # a later visit, with filings that arrived in between
+    page.evaluate("s => localStorage.setItem('dms.inwatch', JSON.stringify({syms: [s], seen: '2026-01-01T00:00:00'}))", symbol)
+    page.goto(site + "/", wait_until="load")
+    page.reload(wait_until="load")
+    page.wait_for_selector("#ds-splash", state="detached", timeout=60000)
+    page.wait_for_selector("#deals-badge:not([hidden])", state="attached", timeout=30000)
+    fresh = int(page.locator("#deals-badge").text_content())
+    assert fresh >= 1
+    page.evaluate("document.getElementById('deals-link').click()")
+    page.evaluate("document.querySelector(\"[data-dltab='ins']\").click()")
+    page.wait_for_selector("#in-body table", timeout=30000)
+    assert page.locator("#in-prom-new").text_content() == f"{fresh} new"
+    page.click("#in-prom")
+    page.wait_for_selector("#in-starred .upd-new", timeout=30000)
+    assert page.locator("#in-starred .in-w-head .upd-new").inner_text() == f"{fresh} new"
+    assert page.locator("#deals-badge").is_hidden()                    # seen now
+    page.locator("#in-starred [data-in-star]").click()                 # un-star: the panel goes
+    page.wait_for_selector("#in-starred", state="detached", timeout=30000)
+    assert page.evaluate("() => JSON.parse(localStorage.getItem('dms.inwatch')).syms") == []
     assert not errors, f"JavaScript errors: {errors}"
     page.close()
 
@@ -243,7 +290,7 @@ def test_overview_my_watchlist_today(site, browser):
     assert page.locator("#ov-mine .mw-row .td-ev").count() >= 1
     assert page.locator("#ov-mine .td-name").get_attribute("data-co") == code
     page.locator(".tile").first.click()            # a tile's company list replaces the panels
-    assert not page.locator("#ov-mine").is_visible()
+    page.wait_for_selector("#ov-mine", state="hidden", timeout=15000)
     assert not errors, errors
     page.close()
 

@@ -47,6 +47,7 @@ a,aid=mk("meena"); r,rid=mk("tarun")
 # settings
 check("default prefs empty", a.get(B+"/api/me/settings").json()=={"prefs":{}})
 check("dark saved", a.patch(B+"/api/me/settings",json={"prefs":{"dark":True,"evil":"x"}}).json()=={"prefs":{"dark":True}})
+check("starred insider companies saved", a.patch(B+"/api/me/settings",json={"prefs":{"insider_watch":{"syms":["abc","ABC",5],"seen":"2026-12-29T18:18:30","x":1}}}).json()["prefs"]["insider_watch"]=={"syms":["ABC"],"seen":"2026-12-29T18:18:30"})
 check("dark per user", r.get(B+"/api/me/settings").json()=={"prefs":{}} and a.get(B+"/api/me/settings").json()["prefs"]["dark"] is True)
 # profile
 j=a.patch(B+"/api/me/profile",json={"name":"  Asha   Rao "}).json()

@@ -89,6 +89,10 @@ def patch_settings(body: SettingsIn, request: Request, db: Session = Depends(get
             prefs[k] = sorted({str(x).strip()[:120] for x in v if isinstance(x, str) and x.strip()})[:200]
         elif k == "rc_notify" and isinstance(v, list):    # NSE symbols whose results filing is pushed (filing_alerts.py)
             prefs[k] = sorted({str(x).strip().upper()[:30] for x in v if isinstance(x, str) and x.strip()})[:500]
+        elif k == "insider_watch" and isinstance(v, dict):   # companies starred on Deals -> Insider Trading
+            seen = v.get("seen")
+            prefs[k] = {"syms": sorted({str(x).strip().upper()[:30] for x in (v.get("syms") or []) if isinstance(x, str) and x.strip()})[:300],
+                        "seen": seen if isinstance(seen, str) and re.match(r"^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}$", seen) else None}
         elif k == "alerts" and isinstance(v, dict):
             windows = ["1D", "1W", "1M", "6M", "1Y"]
             prefs[k] = {"highs": [w for w in windows if w in (v.get("highs") or [])],

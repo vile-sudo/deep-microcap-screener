@@ -97,3 +97,24 @@
 .pc-src{color:#7c3aed!important}
 .pc-kv .pc-in+.pc-in{margin-left:4px}
 
+/* Insider Trading -> Promoters buying repeatedly: date headings, stars and the starred panel */
+.in-prom-day td{padding:8px 14px;font-size:12px;font-weight:700;color:var(--ink2);background:var(--grid)}
+.in-prom-day td span{font-weight:500;color:var(--muted)}
+.in-prom-star{width:34px;padding-right:0!important;text-align:center}
+.in-prom-dates{white-space:nowrap}.in-prom-dates span{color:var(--muted)}
+#in-prom-new{margin-left:7px;padding:1px 7px;border-radius:99px;background:#e0a100;color:#fff;font-size:10.5px;font-weight:700}
+.in-starred{margin:0 0 12px;padding:14px 16px;border:1px solid var(--grid);border-radius:10px;background:var(--surface)}
+.in-starred h4{margin:0 0 3px;font-size:14px}
+.in-starred>p{margin:0 0 12px;font-size:12.5px;color:var(--muted)}
+.in-w-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(380px,1fr));gap:10px}
+.in-w-card{min-width:0;padding:10px 12px;border:1px solid var(--grid);border-radius:8px}
+.in-w-card.fresh{border-color:#e0a100}
+.in-w-head{display:flex;align-items:center;gap:8px;margin-bottom:6px}
+.in-w-name{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:12px;color:var(--muted)}
+.in-w-head .btn{padding:4px 10px;font-size:12px}
+.in-w-card ul{margin:0;padding:0;list-style:none;font-size:12.5px}
+.in-w-card li{display:flex;align-items:baseline;gap:8px;padding:4px 0;border-top:1px solid var(--grid)}
+.in-w-card li>span:first-child{flex:none;width:50px;color:var(--muted)}
+.in-w-card li>b{flex:none;width:28px}
+.in-w-card li>i{flex:1;min-width:0;font-style:normal;color:var(--ink2)}
+.in-w-card small{display:block;margin-top:5px;font-size:11.5px;color:var(--muted)}
