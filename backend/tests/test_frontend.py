@@ -206,6 +206,28 @@ def test_small_and_mid_cap_tier_filter(site, browser):
     page.close()
 
 
+def test_insider_promoters_buying_repeatedly(site, browser):
+    """Deals -> Insider Trading can list the companies whose promoters keep buying, and open one's trades."""
+    page, errors = _open(browser, site + "/#v=deals")
+    page.wait_for_selector("#ds-splash", state="detached", timeout=60000)
+    page.evaluate("document.querySelector(\"[data-dltab='ins']\").click()")
+    page.wait_for_selector("#in-body table", timeout=30000)
+    page.click("#in-prom")
+    page.wait_for_selector(".in-prom-row", timeout=30000)
+    days = page.evaluate("() => [...document.querySelectorAll('.in-prom-row td:nth-child(3)')].map(td => +td.textContent)")
+    assert days and min(days) >= 3 and days == sorted(days, reverse=True), days
+    assert not page.locator("#in-date").is_visible() and not page.locator("#in-cat").is_visible()
+    symbol = page.locator(".in-prom-row .mv-tick").first.inner_text()
+    page.locator("[data-in-prom]").first.click()
+    page.wait_for_selector("#in-body table", timeout=30000)
+    assert page.input_value("#in-q") == symbol and not page.locator(".in-prom-row").count()
+    assert page.locator("#in-date").is_visible()
+    shown = page.evaluate("() => [...document.querySelectorAll('#in-body tbody .mv-tick')].map(b => b.textContent)")
+    assert shown and symbol in shown, shown
+    assert not errors, f"JavaScript errors: {errors}"
+    page.close()
+
+
 def test_overview_my_watchlist_today(site, browser):
     """Above the tiles: a hint while nothing is starred, then the starred companies with what happened to them."""
     page, errors = _open(browser, site + "/")

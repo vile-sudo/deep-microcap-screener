@@ -452,7 +452,7 @@ function anRowHtml(a){
    transactions (scripts/run_insider_trades.py), a different SEBI regulation than bulk/block deals but
    the same "who's doing what, disclosed" shape, so it lives as a third tab here rather than its own
    section. */
-const IN={data:null, built:false, boardOnly:false, pendingQuery:null};
+const IN={data:null, built:false, boardOnly:false, prom:false, pendingQuery:null};
 
 /* jump straight to the Insider Trading tab pre-filtered to one symbol -- used by the Alerts bell's
    insider-cluster rows ("Insider trades" button), same pattern as openDealsFor() above. */
@@ -473,6 +473,7 @@ async function openInsiderTrades(){
   }
   if(!IN.built) inBuildControls();
   if(IN.pendingQuery!=null){
+    inSetProm(false);
     document.getElementById('in-q').value=IN.pendingQuery;
     IN.pendingQuery=null;
   }
@@ -500,12 +501,14 @@ function inBuildControls(){
   const boardBtn=document.getElementById('in-board');
   boardBtn.onclick=()=>{ IN.boardOnly=!IN.boardOnly; boardBtn.classList.toggle('on',IN.boardOnly);
     boardBtn.setAttribute('aria-pressed',String(IN.boardOnly)); inRenderTable(); };
+  document.getElementById('in-prom').onclick=()=>{ inSetProm(!IN.prom); inRenderTable(); };
   document.getElementById('in-clear').onclick=()=>{
     const per=document.getElementById('in-period'); if(per && per.value){ per.value=''; per.onchange(); }
     document.getElementById('in-q').value=''; document.getElementById('in-date').value='';
     document.getElementById('in-type').value=''; document.getElementById('in-cat').value='';
     document.getElementById('in-sort').value='date';
     IN.boardOnly=false; boardBtn.classList.remove('on'); boardBtn.setAttribute('aria-pressed','false');
+    inSetProm(false);
     inRenderTable();
   };
 }
@@ -531,6 +534,7 @@ function inRows(){
 
 function inRenderTable(){
   const body=document.getElementById('in-body'); if(!body) return;
+  if(IN.prom) return inRenderProm();
   if(dhActive('ins')) return dhRender('ins',true);
   const rows=inRows();
   document.getElementById('in-count').textContent=`${fmtI(rows.length)} of ${fmtI(IN.data.trades.length)}`;
@@ -538,6 +542,69 @@ function inRenderTable(){
       <th>Date</th><th>Company</th><th>Person</th><th>Category</th><th>Type</th><th class="n">Quantity</th><th class="n">Value ₹cr</th><th class="n">Holding</th>
     </tr></thead><tbody>${rows.map(inRowHtml).join('')}</tbody></table></div>`
     : `<p class="view-hint">No insider trading match — clear the search or pick another filter.</p>`;
+}
+
+/* ---------- Promoters buying repeatedly ----------
+   One row per company whose promoters (promoter, promoter group, promoter and director, their relatives)
+   bought in the open market on IN_PROM_DAYS or more separate days in the nightly feed, and did not sell
+   in the open market in the same weeks. Gifts, ESOPs, transfers between promoters and pledges are not
+   counted: only money put in at the market price. */
+const IN_PROM_DAYS=3;
+const inIsProm=t=>/promoter/i.test(t.category||'');
+function inSetProm(on){
+  IN.prom=!!on;
+  const b=document.getElementById('in-prom'); if(!b) return;
+  b.classList.toggle('on',IN.prom); b.setAttribute('aria-pressed',String(IN.prom));
+  if(IN.prom){ const per=document.getElementById('in-period'); if(per && per.value){ per.value=''; per.onchange(); } }
+  /* the day, type, category and period boxes do not apply to the summary */
+  ['in-date','in-type','in-cat'].forEach(id=>{ const el=document.getElementById(id); if(el) el.style.display=IN.prom?'none':''; });
+  const per=document.querySelector('#dltab-ins .dh-period'); if(per) per.style.display=IN.prom?'none':'';
+  const so=document.getElementById('in-sort');
+  if(so){ so.options[0].textContent=IN.prom?'Most buying days':'Most recent'; }
+}
+function inPromRows(){
+  const by={}, sold=new Set();
+  IN.data.trades.forEach(t=>{
+    if(!inIsProm(t)) return;
+    if(t.side==='SELL' && t.mode==='Market Sale'){ sold.add(t.symbol); return; }
+    if(t.side!=='BUY' || t.mode!=='Market Purchase') return;
+    (by[t.symbol]=by[t.symbol]||[]).push(t);
+  });
+  const q=(document.getElementById('in-q')||{}).value?.trim().toLowerCase()||'';
+  const out=[];
+  Object.entries(by).forEach(([sym,list])=>{
+    if(sold.has(sym)) return;
+    const days=[...new Set(list.map(t=>t.date))].sort();
+    if(days.length<IN_PROM_DAYS) return;
+    const people={}; list.forEach(t=>{ const k=t.person||'—'; people[k]=(people[k]||0)+(t.value_cr||0); });
+    const names=Object.keys(people).sort((a,b)=>people[b]-people[a]);
+    const first=list[0];
+    if(IN.boardOnly && !first.board_code) return;
+    if(q && !(sym.toLowerCase()+' '+(first.name||'').toLowerCase()+' '+names.join(' ').toLowerCase()).includes(q)) return;
+    out.push({symbol:sym, name:first.name, board_code:first.board_code, days:days.length, first:days[0], last:days[days.length-1],
+      people:names, qty:list.reduce((s,t)=>s+(t.quantity||0),0), value:list.reduce((s,t)=>s+(t.value_cr||0),0)});
+  });
+  const sort=(document.getElementById('in-sort')||{}).value||'date';
+  out.sort(sort==='value' ? (a,b)=>b.value-a.value : (a,b)=>b.days-a.days||b.last.localeCompare(a.last)||b.value-a.value);
+  return out;
+}
+function inRenderProm(){
+  const body=document.getElementById('in-body'), rows=inPromRows();
+  const all=IN.data.trades.map(t=>t.date).sort(), span=all.length?`${mvDay(all[0])} – ${mvDay(all[all.length-1])}`:'';
+  document.getElementById('in-count').textContent=`${fmtI(rows.length)} compan${rows.length===1?'y':'ies'} · ${span}`;
+  body.innerHTML=`<p class="view-hint in-prom-note">Promoters bought in the open market on ${IN_PROM_DAYS} or more separate days and did not sell in the market in the same period. Gifts, ESOPs, pledges and transfers between promoters are not counted.</p>`
+    + (rows.length ? `<div class="mv-tablewrap"><table class="mv-table"><thead><tr>
+      <th>Company</th><th>Promoters buying</th><th class="n">Buying days</th><th>First buy</th><th>Last buy</th><th class="n">Quantity</th><th class="n">Value ₹cr</th><th></th>
+    </tr></thead><tbody>${rows.map(r=>`<tr class="in-prom-row">
+      <td><b class="mv-tick">${esc(r.symbol)}</b><span class="mv-name">${esc(r.name||r.symbol)}</span>${r.board_code?`<a href="#" class="mv-onboard" data-co="${ea(r.board_code)}" title="Open this company's page">On the board ›</a>`:''}</td>
+      <td>${esc(r.people.slice(0,2).join(', '))}${r.people.length>2?` +${r.people.length-2} more`:''}</td>
+      <td class="n"><b class="up">${r.days}</b></td>
+      <td>${esc(mvDay(r.first))}</td><td>${esc(mvDay(r.last))}</td>
+      <td class="n">${fmtI(r.qty)}</td><td class="n">${fmt(r.value,2)}</td>
+      <td><button type="button" class="btn" data-in-prom="${ea(r.symbol)}">See trades</button></td>
+    </tr>`).join('')}</tbody></table></div>`
+    : `<p class="view-hint">No company matches — clear the search or turn off "Board companies only".</p>`);
+  body.querySelectorAll('[data-in-prom]').forEach(b=>b.onclick=()=>{ inSetProm(false); document.getElementById('in-q').value=b.dataset.inProm; inRenderTable(); });
 }
 
 function inRowHtml(t){
