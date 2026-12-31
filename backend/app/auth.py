@@ -43,7 +43,8 @@ from .models import AuthSession, User
 log = logging.getLogger("deepsweep.auth")
 
 COOKIE = "ds_session"
-PUBLIC_PREFIXES = ("/static/", "/api/auth/", "/api/webpush/")
+# /mcp/{key} carries its own key (app/routers/mcp.py); a browser session has nothing to do with it
+PUBLIC_PREFIXES = ("/static/", "/api/auth/", "/api/webpush/", "/mcp/")
 PUBLIC_PATHS = {"/login", "/healthz", "/favicon.ico", "/api/meta/logic-gates", "/api/cron/news-channel", "/privacy"}
 # /api/meta/logic-gates (GET) is public because it's already documented on the
 # board's own "How this board is built" page, and the daily auto-screen reads
@@ -234,7 +235,9 @@ class AccountGateMiddleware(BaseHTTPMiddleware):
         path = request.url.path
         if not accounts_enabled() or path in PUBLIC_PATHS or path.startswith(PUBLIC_PREFIXES):
             return await call_next(request)
-        user = user_for_token(request.cookies.get(COOKIE))
+        # the MCP server reads the site's own routes in-process as the key's user (app/mcp_server.site_get);
+        # the scope is built there, so no request from outside can carry this
+        user = request.scope.get("mcp_user") or user_for_token(request.cookies.get(COOKIE))
         if user is None:
             if path.startswith("/api/") or path in ("/docs", "/redoc", "/openapi.json"):
                 return JSONResponse({"detail": "Login required"}, status_code=401)

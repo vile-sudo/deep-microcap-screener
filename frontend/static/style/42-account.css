@@ -28,6 +28,9 @@
 .acct-form>.btn{align-self:flex-start;margin-top:6px}
 .acct-inline{display:flex;gap:8px}
 .acct-inline input{flex:1;min-width:0}
+/* Connect to Claude: the steps under the private link */
+.pf-mcp-steps{margin:10px 0 0;padding-left:18px;font-size:13px;color:var(--muted);line-height:1.6}
+#pf-mcp{margin-top:18px}
 .acct-inline .btn{flex:none;display:inline-flex;align-items:center;gap:6px}
 .acct-inline .mi{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:2}
 .acct-check{display:flex !important;align-items:center;gap:8px;font-weight:500 !important}

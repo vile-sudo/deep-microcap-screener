@@ -165,7 +165,14 @@ function openProfile(){
       <label for="pf-new2">Repeat new password</label><input id="pf-new2" type="password" autocomplete="new-password" minlength="8" required>
       <button class="btn on" type="submit">Change password</button>
       <div class="acct-msg" id="pf-pass-msg" role="status"></div>
-    </form>`);
+    </form>
+    <div class="acct-form" id="pf-mcp">
+      <h4>Connect to Claude</h4>
+      <p class="mp">Lets Claude read Deep Sweep for you: companies, deals, insider trades, announcements, news and the rest of the site. It can only read; it cannot change anything.</p>
+      <div id="pf-mcp-body"><p class="view-hint">Loading…</p></div>
+      <div class="acct-msg" id="pf-mcp-msg" role="status"></div>
+    </div>`);
+  pfMcpDraw();
   const msg=(id,t,ok)=>{ const el=document.getElementById(id); el.textContent=t; el.className='acct-msg '+(ok?'ok':'err'); };
   document.getElementById('pf-name').onsubmit=async e=>{
     e.preventDefault();
@@ -180,6 +187,30 @@ function openProfile(){
     try{ const j=await api('/api/me/password','POST',{current:cur,new:nw}); e.target.reset(); msg('pf-pass-msg',j.message,true); }
     catch(err){ msg('pf-pass-msg',err.message,false); }
   };
+}
+
+/* "Connect to Claude": the account's private MCP link (app/routers/mcp.py). The link is the login, is shown
+   once when made, and a new one replaces the old. */
+async function pfMcpDraw(url){
+  const box=document.getElementById('pf-mcp-body'); if(!box) return;
+  let st; try{ st=await api('/api/me/mcp'); }catch(e){ box.innerHTML='<p class="view-hint">Could not load.</p>'; return; }
+  if(!document.getElementById('pf-mcp-body')) return;
+  const steps=`<ol class="pf-mcp-steps"><li>Copy the link.</li><li>In Claude, open <b>Settings → Connectors → Add custom connector</b>.</li><li>Name it Deep Sweep, paste the link as the URL, and add it.</li></ol>`;
+  box.innerHTML = url
+    ? `<p class="mp"><b>Your link</b> — it is shown only this once. Keep it private: anyone with it can read the site as you.</p>
+       <div class="acct-inline"><input id="pf-mcp-url" readonly value="${esc(url)}"><button class="btn on" type="button" id="pf-mcp-copy">Copy</button></div>${steps}`
+    : st.connected
+      ? `<p class="mp">A link was made on ${whenIN(st.created_at)}${st.last_used?` and last used on ${whenIN(st.last_used)}`:' and has not been used yet'}.</p>
+         <div class="acct-inline"><button class="btn" type="button" id="pf-mcp-new">Make a new link</button><button class="btn" type="button" id="pf-mcp-off">Switch off</button></div>
+         <p class="mp">A new link stops the old one working.</p>`
+      : `<div class="acct-inline"><button class="btn on" type="button" id="pf-mcp-new">Make my link</button></div>`;
+  const say=(t,ok)=>{ const el=document.getElementById('pf-mcp-msg'); if(el){ el.textContent=t; el.className='acct-msg '+(ok?'ok':'err'); } };
+  const mk=document.getElementById('pf-mcp-new'); if(mk) mk.onclick=async()=>{ mk.disabled=true;
+    try{ const j=await api('/api/me/mcp','POST'); say('',true); pfMcpDraw(j.url); }catch(e){ mk.disabled=false; say(e.message,false); } };
+  const off=document.getElementById('pf-mcp-off'); if(off) off.onclick=async()=>{ off.disabled=true;
+    try{ await api('/api/me/mcp','DELETE'); say('Switched off. The old link no longer works.',true); pfMcpDraw(); }catch(e){ off.disabled=false; say(e.message,false); } };
+  const cp=document.getElementById('pf-mcp-copy'); if(cp) cp.onclick=async()=>{ const inp=document.getElementById('pf-mcp-url'); inp.select();
+    try{ await navigator.clipboard.writeText(inp.value); say('Copied.',true); }catch(e){ say('Select the link and copy it.',false); } };
 }
 
 /* ---------- updates ---------- */

@@ -10,7 +10,7 @@ import pytest
 # Routes that legitimately refuse an anonymous, unconfigured test client.
 EXPECTED_STATUS = {
     "/api/admin/users": 403, "/api/admin/feedback": 403, "/api/companies/hidden": 403,
-    "/api/me/settings": 401, "/api/me/filters": 401, "/api/me/updates": 401,
+    "/api/me/settings": 401, "/api/me/filters": 401, "/api/me/updates": 401, "/api/me/mcp": 401,
     "/api/kite/login": 503,       # Zerodha keys are blank in tests
     "/api/kite/callback": 400,    # no request token
 }

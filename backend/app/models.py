@@ -121,6 +121,18 @@ class AuthSession(Base):
     expires_at: Mapped[datetime] = mapped_column(DateTime, index=True)
 
 
+class McpKey(Base):
+    """An account's key for the MCP endpoint (app/routers/mcp.py): the link Claude connects with. One per
+    user; only the SHA-256 of the key is stored."""
+
+    __tablename__ = "mcp_keys"
+
+    token_hash: Mapped[str] = mapped_column(String(64), primary_key=True)
+    user_id: Mapped[int] = mapped_column(Integer, ForeignKey("users.id", ondelete="CASCADE"), index=True)
+    created_at: Mapped[datetime] = mapped_column(DateTime)
+    last_used: Mapped[datetime | None] = mapped_column(DateTime, nullable=True)
+
+
 class WatchItem(Base):
     """One starred company in one user's watchlist. Private to that user and
     the same on every device they log in from."""

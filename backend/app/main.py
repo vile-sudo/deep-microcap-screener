@@ -19,7 +19,7 @@ from . import news_channel as news_feed
 from . import push, us_alerts, webpush
 from .routers import (account, alerts, asme, auth as auth_routes, charts, companies, deals, ipo_reports,
                        logic_gates, marginpulse, market, meta, movers, news_channel, push as push_routes,
-                       push_web as push_web_routes, reports, sectors, today as today_routes, watchlist)
+                       push_web as push_web_routes, reports, sectors, today as today_routes, watchlist, mcp as mcp_routes)
 
 settings = get_settings()
 
@@ -288,6 +288,7 @@ app.include_router(marginpulse.router)
 app.include_router(news_channel.router)
 app.include_router(push_routes.router)
 app.include_router(push_web_routes.router)
+app.include_router(mcp_routes.router)
 
 
 @app.get("/healthz", tags=["ops"])
