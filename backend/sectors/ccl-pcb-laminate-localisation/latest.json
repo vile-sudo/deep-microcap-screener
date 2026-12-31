@@ -1,18 +1,183 @@
 {
- "updated": "2026-12-21T04:56+05:30",
+ "updated": "2026-12-31T07:25+05:30",
  "figures": [
   {
-   "label": "Syrma SGS share price",
-   "value": "Rs 1,659",
-   "as_of": "2026-12-09",
-   "note": "-0.64% intraday at 10:33 a.m.; market cap Rs 31,993 crore (page shows no year)",
+   "label": "Kingboard FR-4 laminate price rise",
+   "value": "+10%",
+   "as_of": "2026-12-28",
+   "note": "Thin-cloth prepreg +20%",
    "source": {
-    "publisher": "Screener.in",
-    "url": "https://www.screener.in/company/SYRMA/consolidated/"
+    "publisher": "Sohu",
+    "url": "https://www.sohu.com/a/1121498183_121059119"
+   }
+  },
+  {
+   "label": "LME copper, cash settlement",
+   "value": "$11,985/t",
+   "as_of": "2026-12-30",
+   "note": "3-month $12,016.50/t",
+   "source": {
+    "publisher": "Westmetall",
+    "url": "https://www.westmetall.com/en/markdaten.php"
+   }
+  },
+  {
+   "label": "Ratnaveer share price (NSE)",
+   "value": "Rs 228.20",
+   "as_of": "2026-12-30",
+   "note": "-5.00% on the day",
+   "source": {
+    "publisher": "Dhan",
+    "url": "https://dhan.co/stocks/ratnaveer-precision-engineering-ltd-share-price/"
+   }
+  },
+  {
+   "label": "Kaynes share price (NSE)",
+   "value": "Rs 2,328",
+   "as_of": "2026-12-30",
+   "note": "-9.94% on the day",
+   "source": {
+    "publisher": "Repute Today",
+    "url": "https://www.reputetoday.com/business/kaynes-technology-shares-plunge-10-to-52-week-low-as-two-day-sell-off-wipes-out-nearly-14/14697/"
    }
   }
  ],
  "items": [
+  {
+   "date": "2026-12-30",
+   "title": "Ratnaveer falls to Rs 228, about 56% down in six sessions, below its Rs 264 rights price",
+   "text": "The stock was at Rs 228.20 on 30 December against Rs 514.55 before the slide began on 22 December (our calculation: about 56% lower). The company had denied social media rumours of an ED raid on 22 December, and exchanges halved its daily price band from 24 December; the reports we opened confirm no trigger for the fall. The price is now under the Rs 264 rights-issue price, relevant for a company whose CCL plant (about Rs 338 crore capex) is due to start its first line from February 2027.",
+   "tone": "bad",
+   "companies": [
+    "RATNAVEER"
+   ],
+   "sources": [
+    {
+     "publisher": "Dhan",
+     "title": "Ratnaveer Precision Engineering share price",
+     "url": "https://dhan.co/stocks/ratnaveer-precision-engineering-ltd-share-price/",
+     "date": "2026-12-30"
+    },
+    {
+     "publisher": "Screener",
+     "title": "Ratnaveer Precision Engineering Ltd: price and announcements",
+     "url": "https://www.screener.in/company/RATNAVEER/consolidated/",
+     "date": "2026-12-30"
+    },
+    {
+     "publisher": "Kalkine",
+     "title": "Lower circuit for a third day: Ratnaveer, Hubtown, AGI Infra and two more sink",
+     "url": "https://www.kalkine.co.in/market-update/daily-wrap/lower-circuit-for-a-third-day-ratnaveer-hubtown-agi-infra-and-two-more-sink",
+     "date": "2026-12-25"
+    },
+    {
+     "publisher": "Multibagg AI",
+     "title": "Ratnaveer Precision Engineering falls 20% without clear trigger (starting price and rights issue)",
+     "url": "https://www.multibagg.ai/market-pulse/articles/ratnaveer-shares-fall-20-percent",
+     "date": "2026-12-22"
+    }
+   ],
+   "added": "2026-12-31"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Kaynes drops 9.94% to Rs 2,328, extending its slide to new lows",
+   "text": "Kaynes closed at Rs 2,328 on the NSE on 30 December after an intraday low of Rs 2,301, having fallen 5.1% the previous day. Reports link the weakness to Q2 FY27 profit down 65.6%, cash and working-capital strain and, in one account, bearish positioning after the F&O ban lifted. The pressure comes as the company's PCB plant approaches commercial start.",
+   "tone": "bad",
+   "companies": [
+    "KAYNES"
+   ],
+   "sources": [
+    {
+     "publisher": "Repute Today",
+     "title": "Kaynes Technology shares plunge 10% to 52-week low as two-day sell-off wipes out nearly 14%",
+     "url": "https://www.reputetoday.com/business/kaynes-technology-shares-plunge-10-to-52-week-low-as-two-day-sell-off-wipes-out-nearly-14/14697/",
+     "date": "2026-12-30"
+    },
+    {
+     "publisher": "EquityPandit",
+     "title": "Kaynes shares hit 52-week low as profit worries linger",
+     "url": "https://www.equitypandit.com/kaynes-shares-hit-52-week-low-as-profit-worries-linger/",
+     "date": "2026-12-30"
+    }
+   ],
+   "added": "2026-12-31"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Kingboard raises FR-4 laminate 10% and thin-cloth prepreg 20%",
+   "text": "Kingboard Laminates told customers on 28 December that FR-4 copper clad laminate rises 10%, prepreg using 7628 and thicker cloth 10%, and prepreg using thinner cloth 20%, citing tight glass cloth and copper foil. Media describe it as the seventh increase of 2026; it was reported from the customer notice, with no Hong Kong exchange filing. With India importing most of its laminate, this points to higher input costs for PCB makers and firmer pricing for prospective domestic laminate producers.",
+   "tone": "watch",
+   "companies": [
+    "AMBER",
+    "KAYNES",
+    "SYRMA",
+    "RATNAVEER"
+   ],
+   "sources": [
+    {
+     "publisher": "Sohu",
+     "title": "【百强透视】又涨价！建滔积层板（01888.HK）强势反弹近5%",
+     "url": "https://www.sohu.com/a/1121498183_121059119",
+     "date": "2026-12-29"
+    },
+    {
+     "publisher": "Guandian",
+     "title": "建滔積層板早盤漲4.87%報21.1港元 此前下發漲價通知",
+     "url": "https://www.guandian.hk/article/20261229/10109070.html",
+     "date": "2026-12-29"
+    }
+   ],
+   "added": "2026-12-31"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Syrma SGS slides up to about 8% intraday with no company update",
+   "text": "Syrma fell from a previous close of Rs 1,683 to as low as Rs 1,541 on 28 December, and the company had filed no new update to explain it. Small caps were weak that morning and EMS peer Cyient DLM had cut its guidance, but the pages we opened do not establish a cause for Syrma's fall. It followed a 22 December sale of 44.03 lakh shares by promoters and founders at Rs 1,614.",
+   "tone": "bad",
+   "companies": [
+    "SYRMA"
+   ],
+   "sources": [
+    {
+     "publisher": "EquityPandit",
+     "title": "Syrma SGS shares slide over 8% after strong 2026 run",
+     "url": "https://www.equitypandit.com/syrma-sgs-shares-slide-over-8-after-strong-2026-run/",
+     "date": "2026-12-28"
+    },
+    {
+     "publisher": "DSIJ",
+     "title": "Nifty 50 slips below 25,300; Cyient and Syrma SGS fall over 7 per cent",
+     "url": "https://insights.dsij.in/dsijarticledetail/nifty-50-slips-below-25300-sensex-gains-46-points-cyient-and-syrma-sgs-fall-over-7-per-cent-61235",
+     "date": "2026-12-28"
+    }
+   ],
+   "added": "2026-12-31"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Kaynes says its new PCB plant is ready for production; commercial rollout in Q4 FY27",
+   "text": "Kaynes Circuits India, a wholly owned subsidiary, is ready to begin PCB production, with commercial rollout scheduled for Q4 FY27. Planned capabilities include multilayer boards of up to 40 layers and HDI. It adds domestic PCB capacity, a use for laminate, though the report of the announcement we read does not mention laminate manufacture.",
+   "tone": "good",
+   "companies": [
+    "KAYNES"
+   ],
+   "sources": [
+    {
+     "publisher": "Business Upturn",
+     "title": "Kaynes Technology India announces readiness to commence PCB manufacturing operations",
+     "url": "https://businessupturn.com/business/kaynes-technology-india-announces-readiness-to-commence-pcb-manufacturing-operations/",
+     "date": "2026-12-24"
+    },
+    {
+     "publisher": "6ix (NSE filing summary)",
+     "title": "Kaynes press release dated 24 December 2026 on PCB facility readiness",
+     "url": "https://6ix.com/news/kaynes-technology-india-limited-has-informed-the-exchange-regarding-a-press-release-dated-december-24-2026-titled-kaynes-technology-india-limited-has-announced-the-readiness-for-production-of-its-new-printed-circuit-board-pcb-manufacturing-facility-operated-through-its-wholly-owned-subsidiary-kaynes-circuits-india-private-limited",
+     "date": "2026-12-24"
+    }
+   ],
+   "added": "2026-12-31"
+  },
   {
    "date": "2026-12-17",
    "title": "Syrma SGS up 5% on India-US trade deal; Emkay keeps Buy, target Rs 2,050",
@@ -85,28 +250,6 @@
     }
    ],
    "added": "2026-11-17"
-  },
-  {
-   "date": "2026-11-09",
-   "title": "MeitY clears 12 more ECMS applications worth over Rs 7,500 crore; total 118 projects",
-   "text": "MeitY Secretary S. Krishnan announced a new tranche of 12 ECMS applications on 6 November, worth over Rs 7,500 crore (US$ 791.89 million), covering materials and capital goods. A page dated 11 November puts cumulative approvals at 118 projects across 16 states and lists multi-layer PCBs and copper foil among the product categories. Neither page names companies or mentions CCL, so it is not known whether any listed laminate maker is in this round. The announcement itself was on 6 November, just before the 8 November cut-off, and these pages are dated 9 and 11 November. It matters because the previous edition found no new tranche to 6 November.",
-   "tone": "info",
-   "companies": [],
-   "sources": [
-    {
-     "publisher": "IBEF",
-     "title": "Government clears 12 electronics component manufacturing proposals worth over US$ 791.89 million under ECMS",
-     "url": "https://www.ibef.org/news/government-clears-12-electronics-component-manufacturing-proposals-worth-over-us-791-89-million-under-ecms",
-     "date": "2026-11-09"
-    },
-    {
-     "publisher": "Drishti IAS",
-     "title": "Semicon 2.0 Web Application Portal & ECMS Approvals",
-     "url": "https://www.drishtiias.com/daily-updates/daily-news-analysis/semicon-2-0-web-application-portal-ecms-approvals/print_manually",
-     "date": "2026-11-11"
-    }
-   ],
-   "added": "2026-11-15"
   }
  ]
 }

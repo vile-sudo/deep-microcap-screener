@@ -1,28 +1,100 @@
 {
- "updated": "2026-12-21T05:05+05:30",
+ "updated": "2026-12-31T08:08+05:30",
  "figures": [
   {
-   "label": "Gallium 99.99% (China)",
-   "value": "$262.28/kg",
-   "as_of": "2026-12-16",
-   "note": "Dec 15 close $262.66; +11.3% year to date (price tracker)",
+   "label": "Gallium, China industrial grade",
+   "value": "1,765 yuan/kg",
+   "as_of": "2026-12-28",
+   "note": "vs 1,780 yuan/kg on 14 Dec",
    "source": {
-    "publisher": "MeltValue",
-    "url": "https://meltvalue.com/gallium-price"
+    "publisher": "Shanghai Metals Market (SMM)",
+    "url": "https://news.metal.com/newscontent/POXBH4CPPQPOYUYII3JOQRTLA2KTIJIDKSHU5II-gallium-market-lacks-trading-enthusiasm-at-the-end-of-the-year-with-suppliers-stepping-up-selling-efforts-causing-a-divergent-pattern-smm-gallium-spot-weekly-review"
    }
   },
   {
-   "label": "Germanium 99.999% (China)",
-   "value": "$4,233.41/kg (32,000 yuan/kg)",
-   "as_of": "2026-12-16",
-   "note": "ex-VAT; unchanged on the day",
+   "label": "Gallium, China 6N/7N high purity",
+   "value": "2,650 yuan/kg",
+   "as_of": "2026-12-28",
+   "note": "unchanged over 21-28 Dec",
    "source": {
-    "publisher": "Shanghai Metals Market (metal.com)",
-    "url": "https://www-old.metal.com/Indium-Germanium-Gallium/201102250090"
+    "publisher": "Shanghai Metals Market (SMM)",
+    "url": "https://news.metal.com/newscontent/POXBH4CPPQPOYUYII3JOQRTLA2KTIJIDKSHU5II-gallium-market-lacks-trading-enthusiasm-at-the-end-of-the-year-with-suppliers-stepping-up-selling-efforts-causing-a-divergent-pattern-smm-gallium-spot-weekly-review"
+   }
+  },
+  {
+   "label": "Gallium, FOB China",
+   "value": "$440/kg",
+   "as_of": "2026-12-28",
+   "note": "unchanged; an export FOB quote, not a Western delivered price",
+   "source": {
+    "publisher": "Shanghai Metals Market (SMM)",
+    "url": "https://news.metal.com/newscontent/POXBH4CPPQPOYUYII3JOQRTLA2KTIJIDKSHU5II-gallium-market-lacks-trading-enthusiasm-at-the-end-of-the-year-with-suppliers-stepping-up-selling-efforts-causing-a-divergent-pattern-smm-gallium-spot-weekly-review"
    }
   }
  ],
  "items": [
+  {
+   "date": "2026-12-29",
+   "title": "China industrial-grade gallium slips to 1,765 yuan/kg in year-end lull",
+   "text": "SMM's review for 21-28 December shows industrial-grade gallium falling to 1,765 yuan/kg, from 1,780 yuan/kg on 14 December, while 6N and 7N high-purity metal held at 2,650 yuan/kg and the FOB price at $440/kg. SMM describes December as an off-season and says high-end orders still need time to come through. The price matters for the economics of NALCO's planned gallium recovery.",
+   "tone": "watch",
+   "companies": [
+    "NATIONALUM"
+   ],
+   "sources": [
+    {
+     "publisher": "Shanghai Metals Market (SMM)",
+     "title": "Gallium market lacks trading enthusiasm at the end of the year, with suppliers stepping up selling efforts causing a divergent pattern [SMM Gallium Spot Weekly Review]",
+     "url": "https://news.metal.com/newscontent/POXBH4CPPQPOYUYII3JOQRTLA2KTIJIDKSHU5II-gallium-market-lacks-trading-enthusiasm-at-the-end-of-the-year-with-suppliers-stepping-up-selling-efforts-causing-a-divergent-pattern-smm-gallium-spot-weekly-review",
+     "date": "2026-12-29"
+    }
+   ],
+   "added": "2026-12-31"
+  },
+  {
+   "date": "2026-12-26",
+   "title": "Korea Zinc by-product plans: germanium dioxide from 2027, gallium trial run in 2028",
+   "text": "Seoul Economic Daily reports that Korea Zinc is investing about 55.7 billion won to recover gallium from zinc and lead smelting by-products, with planned capacity of 15.5 tonnes a year and a trial run in the first half of 2028. It also plans 14.5 tonnes a year of germanium dioxide from the first half of 2027. This is a useful overseas benchmark for by-product recovery plans at Indian zinc and alumina producers.",
+   "tone": "info",
+   "companies": [],
+   "sources": [
+    {
+     "publisher": "Seoul Economic Daily",
+     "title": "Smelting Byproducts Reborn as Chip Materials, Emerging as New Revenue Source",
+     "url": "https://en.sedaily.com/business/2026/12/26/smelting-byproducts-reborn-as-chip-materials-emerging-as",
+     "date": "2026-12-26"
+    }
+   ],
+   "added": "2026-12-31"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "China confirms US trade truce extension to 10 July 2027; gallium-germanium date still to watch",
+   "text": "China's commerce ministry confirmed on 24 December that the trade truce will be extended by six months to 10 July 2027, with implementing notices to follow. The original Busan deal covered curbs on gallium and germanium, but the pages reviewed show no new notice moving the 27 January 2027 expiry of China's suspension of its US-specific export ban. For India, which imports these metals, China's licensing rules remain the thing to watch.",
+   "tone": "watch",
+   "companies": [],
+   "sources": [
+    {
+     "publisher": "WAPT",
+     "title": "China's Commerce Ministry confirms China-US trade truce will extend for 6 months until July",
+     "url": "https://www.wapt.com/article/us-china-tariff-truce-extended-until-2027/74785538",
+     "date": "2026-12-23"
+    },
+    {
+     "publisher": "La Voce di New York",
+     "title": "U.S. and China Extend Trade Truce by Six Months",
+     "url": "https://lavocedinewyork.com/en/news/2026/12/24/u-s-and-china-extend-trade-truce-by-six-months/",
+     "date": "2026-12-24"
+    },
+    {
+     "publisher": "Benchmark Mineral Intelligence",
+     "title": "China's gallium, germanium reprieve gives US time, not certainty",
+     "url": "https://source.benchmarkminerals.com/article/china-s-two-month-gallium-and-germanium-reprieve-gives-us-buyers-time-not-certainty",
+     "date": "2026-11-26"
+    }
+   ],
+   "added": "2026-12-31"
+  },
   {
    "date": "2026-12-14",
    "title": "Vedanta's Anil Agarwal says group aims to be India's largest critical materials maker",

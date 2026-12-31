@@ -1,18 +1,122 @@
 {
- "updated": "2026-12-21T05:04+05:30",
+ "updated": "2026-12-31T08:02+05:30",
  "figures": [
   {
-   "label": "Unimech share price (intraday, NSE)",
-   "value": "Rs 1,922.60",
-   "as_of": "2026-12-17",
-   "note": "+7.25% at 11:31 IST; day high Rs 1,961; market cap Rs 9,775.73 cr",
+   "label": "Sansera Engineering share price",
+   "value": "Rs 5,512",
+   "as_of": "2026-12-30",
+   "note": "+4.66% on the day; P/E 84.2",
    "source": {
-    "publisher": "Upstox",
-    "url": "https://upstox.com/news/market-news/stocks/unimech-aerospace-shares-zoom-over-9-as-it-begins-work-on-320-crore-semiconductor-manufacturing-facility-in-bengaluru/article-205202/"
+    "publisher": "Screener.in",
+    "url": "https://www.screener.in/company/SANSERA/consolidated/"
+   }
+  },
+  {
+   "label": "Unimech Aerospace share price",
+   "value": "Rs 1,954",
+   "as_of": "2026-12-30",
+   "note": "+2.14% on the day; P/E 113",
+   "source": {
+    "publisher": "Screener.in",
+    "url": "https://www.screener.in/company/UNIMECH/consolidated/"
+   }
+  },
+  {
+   "label": "Applied Materials share price",
+   "value": "$298.04",
+   "as_of": "2026-12-29",
+   "note": "-1.96% on the day",
+   "source": {
+    "publisher": "24/7 Wall St.",
+    "url": "https://247wallst.com/investing/2026/12/30/tsmc-could-spend-85-billion-in-2027-and-chip-equipment-stocks-are-crashing-anyway/"
+   }
+  },
+  {
+   "label": "Lam Research share price",
+   "value": "$181.22",
+   "as_of": "2026-12-29",
+   "note": "-2.53% on the day",
+   "source": {
+    "publisher": "24/7 Wall St.",
+    "url": "https://247wallst.com/investing/2026/12/30/tsmc-could-spend-85-billion-in-2027-and-chip-equipment-stocks-are-crashing-anyway/"
    }
   }
  ],
  "items": [
+  {
+   "date": "2026-12-30",
+   "title": "Unimech commissions Rs 20 crore special process cell in Bengaluru, targets NADCAP",
+   "text": "Unimech commissioned a cell of about 30,000 sq ft at its existing Bengaluru plant, costing about Rs 20 crore, that brings seven anodising, plating and surface-treatment processes in-house. It is targeting NADCAP accreditation, a programme for aerospace, defence and space suppliers, by next quarter. The coverage opened does not tie the cell to semiconductor work, though it adds to the company's in-house manufacturing capability.",
+   "tone": "info",
+   "companies": [
+    "UNIMECH"
+   ],
+   "sources": [
+    {
+     "publisher": "Logistics Insider",
+     "title": "Unimech Commissions Special Process Cell in Bengaluru, Targets NADCAP Accreditation",
+     "url": "https://www.logisticsinsider.in/unimech-special-process-cell-bengaluru/",
+     "date": "2026-12-30"
+    },
+    {
+     "publisher": "Business News Week",
+     "title": "Unimech Strengthens Integrated Manufacturing Capabilities with Commissioning of Special Process Cell & Progresses Towards NADCAP Certification",
+     "url": "https://businessnewsweek.in/business/unimech-strengthens-integrated-manufacturing-capabilities-with-commissioning-of-special-process-cell-progresses-towards-nadcap-certification/",
+     "date": "2026-12-30"
+    }
+   ],
+   "added": "2026-12-31"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "Chip-tool stocks under pressure: Lam down 44.8% and Applied 41.7% since September 30",
+   "text": "On December 29 Lam Research fell 2.53% to $181.22 and Applied Materials fell 1.96% to $298.04, leaving them down 44.8% and 41.7% since September 30. This came despite a Taiwanese press report that investors expect TSMC to guide to $80-85 billion of 2027 capex, which TSMC has not confirmed. Both toolmakers have announced India supply-chain plans, so the de-rating is a sentiment risk for Indian semiconductor-equipment suppliers.",
+   "tone": "watch",
+   "companies": [],
+   "sources": [
+    {
+     "publisher": "24/7 Wall St.",
+     "title": "TSMC Could Spend $85 Billion in 2027, and Chip Equipment Stocks Are Crashing Anyway",
+     "url": "https://247wallst.com/investing/2026/12/30/tsmc-could-spend-85-billion-in-2027-and-chip-equipment-stocks-are-crashing-anyway/",
+     "date": "2026-12-30"
+    },
+    {
+     "publisher": "Trefis",
+     "title": "Lam Stock Is Down $16 Since The China Chip Vote. New Tariffs Could Hurt It More",
+     "url": "https://www.trefis.com/stock/lrcx/articles/637849/lam-stock-and-the-china-chip-bill-new-tariffs-could-hurt-it-more/2026-12-30",
+     "date": "2026-12-30"
+    }
+   ],
+   "added": "2026-12-31"
+  },
+  {
+   "date": "2026-12-27",
+   "title": "US chip-tool export curbs set to become law after Trump says he will not sign the bill",
+   "text": "President Trump said on December 27 that he would not sign the Export Controls Modernization Act but would let it move forward, so it is set to become law around January 1, 2027. It requires key chokepoint chipmaking equipment to be identified within 90 days and controls on those tools and their servicing within 150 days. For Indian precision-part suppliers to global toolmakers, this is a demand risk to watch: China was 25% of Applied Materials' fiscal Q4 revenue.",
+   "tone": "watch",
+   "companies": [],
+   "sources": [
+    {
+     "publisher": "CBS News",
+     "title": "A new law will bar advanced AI chip sales to China starting Jan. 1. Here's what to know.",
+     "url": "https://cbsnews.com/news/export-controls-modernization-act-ai-chips-china",
+     "date": "2026-12-30"
+    },
+    {
+     "publisher": "Troutman Pepper Locke",
+     "title": "The Export Controls Modernization Act Is Not Just a Chip Law: Quadrupled Penalties, a 10-Year Look-Back, and New Remote Access Authority",
+     "url": "https://www.troutman.com/insights/the-export-controls-modernization-act-is-not-just-a-chip-law-quadrupled-penalties-a-10-year-look-back-and-new-remote-access-authority/",
+     "date": "2026-12-30"
+    },
+    {
+     "publisher": "24/7 Wall St.",
+     "title": "Applied Materials Is Having Its Worst Quarter Since 2001",
+     "url": "https://247wallst.com/investing/2026/12/29/applied-materials-is-having-its-worst-quarter-since-2001/",
+     "date": "2026-12-29"
+    }
+   ],
+   "added": "2026-12-31"
+  },
   {
    "date": "2026-12-17",
    "title": "Unimech jumps as much as 9.4% after breaking ground on Rs 320 cr semiconductor centre",

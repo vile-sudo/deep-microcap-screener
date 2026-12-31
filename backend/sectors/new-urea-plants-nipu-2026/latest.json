@@ -1,18 +1,92 @@
 {
- "updated": "2026-12-21T05:01+05:30",
+ "updated": "2026-12-31T07:49+05:30",
  "figures": [
   {
-   "label": "Brent crude",
-   "value": "$84/bbl",
-   "as_of": "2026-12-11",
-   "note": "down 7% on the day, lowest since August (intraday, 10:00 CT); single secondary s",
+   "label": "Brent crude (futures close)",
+   "value": "$87.03/bbl",
+   "as_of": "2026-12-30",
+   "note": "The National had $87.12, -2.52%, in late trade that day",
    "source": {
-    "publisher": "UA.NEWS (citing OilPrice)",
-    "url": "https://ua.news/en/dovkolo-svitu/nafta-brent-podeshevshala-na-7-do-84-oilprice"
+    "publisher": "Investing.com",
+    "url": "https://www.investing.com/commodities/brent-oil-historical-data"
+   }
+  },
+  {
+   "label": "Asian LNG (JKM)",
+   "value": "$20.30/MMBtu",
+   "as_of": "2026-12-30",
+   "note": "-0.76% on the day; -25.50% over a month",
+   "source": {
+    "publisher": "Trading Economics",
+    "url": "https://tradingeconomics.com/commodity/liquefied-natural-gas-japan-korea"
+   }
+  },
+  {
+   "label": "Urea (international)",
+   "value": "$382.50/t",
+   "as_of": "2026-12-29",
+   "note": "Flat on the day; -7.94% over a month",
+   "source": {
+    "publisher": "Trading Economics",
+    "url": "https://tradingeconomics.com/commodity/urea"
+   }
+  },
+  {
+   "label": "Hormuz oil flows (7-day average)",
+   "value": "11.7 mb/d",
+   "as_of": "2026-12-27",
+   "note": "About 69% of prewar 17.1 mb/d (Kpler data)",
+   "source": {
+    "publisher": "The National",
+    "url": "https://www.thenationalnews.com/business/energy/2026/12/30/oil-prices-drop-more-than-1-as-us-inventories-increase/"
    }
   }
  ],
  "items": [
+  {
+   "date": "2026-12-30",
+   "title": "Houthis claim strikes on Saudi energy sites; Hormuz oil flows still below prewar level",
+   "text": "Yemen's Houthis claimed attacks on Saudi energy sites, which Saudi authorities had not immediately confirmed, and a tanker was hit by an unknown projectile at the Jazan refinery. The National also reported Iranian attacks on ships in the Strait of Hormuz, where Kpler data put oil flows at 11.7 million barrels a day in the week to 27 December, about 69% of the prewar level. Continued Gulf disruption is a risk to the imported gas supply that India's gas-based urea plants depend on.",
+   "tone": "watch",
+   "companies": [
+    "GAIL",
+    "PETRONET"
+   ],
+   "sources": [
+    {
+     "publisher": "The National",
+     "title": "Oil prices drop more than 1% as US inventories increase",
+     "url": "https://www.thenationalnews.com/business/energy/2026/12/30/oil-prices-drop-more-than-1-as-us-inventories-increase/",
+     "date": "2026-12-30"
+    },
+    {
+     "publisher": "Al Jazeera",
+     "title": "Yemen's Houthis claim attacks on Saudi energy sites, warn Red Sea ports",
+     "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports",
+     "date": "2026-12-30"
+    }
+   ],
+   "added": "2026-12-31"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Asian LNG at $20.30/MMBtu, down 25.5% in a month but more than double a year ago",
+   "text": "The Japan-Korea LNG marker was $20.30/MMBtu on 30 December, down 0.76% on the day and 25.50% over the past month, according to Trading Economics. It remained 111.35% higher than a year earlier. The monthly fall points to some relief on imported gas costs, but the high level still matters for the economics of gas-based urea and the subsidy bill.",
+   "tone": "watch",
+   "companies": [
+    "GAIL",
+    "PETRONET"
+   ],
+   "sources": [
+    {
+     "publisher": "Trading Economics",
+     "title": "Liquefied Natural Gas Japan Korea - Price",
+     "url": "https://tradingeconomics.com/commodity/liquefied-natural-gas-japan-korea",
+     "date": "2026-12-30"
+    }
+   ],
+   "added": "2026-12-31"
+  },
   {
    "date": "2026-12-17",
    "title": "NFL board approves Rs 10,382 cr gas-based urea plant at Nangal, Punjab",

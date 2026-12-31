@@ -1,28 +1,139 @@
 {
- "updated": "2026-12-21T04:55+05:30",
+ "updated": "2026-12-31T07:20+05:30",
  "figures": [
   {
-   "label": "LME copper (official cash)",
-   "value": "$11,510.50/t",
-   "as_of": "2026-12-15",
-   "note": "-1.6% from 14 Dec ($11,696.00), per MeltValue",
+   "label": "LME aluminium, 3-month",
+   "value": "$2,532/t",
+   "as_of": "2026-12-30",
+   "note": "-1.1% vs 29 Dec; -4.1% vs 24 Dec",
    "source": {
-    "publisher": "MeltValue (LME official prices)",
-    "url": "https://meltvalue.com/lme-prices.md"
+    "publisher": "Westmetall",
+    "url": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Al_cash"
    }
   },
   {
-   "label": "LME aluminium (official cash)",
-   "value": "$2,770.00/t",
-   "as_of": "2026-12-15",
-   "note": "-9.8% from 14 Dec ($3,071.00) as shown by the aggregator; unusually large move, ",
+   "label": "LME copper, 3-month",
+   "value": "$12,016.50/t",
+   "as_of": "2026-12-30",
+   "note": "+0.2% vs 29 Dec; +0.1% vs 24 Dec",
    "source": {
-    "publisher": "MeltValue (LME official prices)",
-    "url": "https://meltvalue.com/lme-prices.md"
+    "publisher": "Westmetall",
+    "url": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Cu_cash"
+   }
+  },
+  {
+   "label": "LME aluminium stocks",
+   "value": "221,975 t",
+   "as_of": "2026-12-30",
+   "note": "down from 223,325 t on 29 Dec",
+   "source": {
+    "publisher": "Westmetall",
+    "url": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Al_cash"
    }
   }
  ],
  "items": [
+  {
+   "date": "2026-12-30",
+   "title": "LME aluminium slides as squeeze unwinds; three-month price down about 4% since 24 December",
+   "text": "LME three-month aluminium was $2,532/t on 30 December against $2,639 on 24 December, and on 29 December traded as low as $2,523, its weakest since June 2025. Reporting on the 29 December session cited long liquidation after tighter LME rules and an expected surplus as Middle East producers recover. Lower prices weigh on Hindalco's primary aluminium realisations, while reducing metal input costs for foil makers.",
+   "tone": "bad",
+   "companies": [
+    "HINDALCO"
+   ],
+   "sources": [
+    {
+     "publisher": "Westmetall",
+     "title": "LME Aluminium cash-settlement, 3-month and stock data",
+     "url": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Al_cash",
+     "date": "2026-12-30"
+    },
+    {
+     "publisher": "Mining.com.au",
+     "title": "Aluminium price hits 18-month low as squeeze eases",
+     "url": "https://mining.com.au/aluminium-price-hits-18-month-low-as-squeeze-eases/",
+     "date": "2026-12-30"
+    }
+   ],
+   "added": "2026-12-31"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "Battery-cell PLI: only 1.4 GWh of 40 GWh awarded is commissioned, no incentives paid",
+   "text": "The Heavy Industries Ministry told the Lok Sabha that the ACC PLI scheme had drawn Rs 5,491 crore of investment as of 31 October, with only Ola's 1.4 GWh commissioned out of 40 GWh awarded and no incentives disbursed. It also cited about 178 GWh of capacity announced by at least 10 other manufacturers, with roughly 8 GWh installed or commissioned. The slow cell build-out limits near-term domestic demand for battery foil.",
+   "tone": "watch",
+   "companies": [
+    "OLAELEC",
+    "RELIANCE"
+   ],
+   "sources": [
+    {
+     "publisher": "The Tribune (ANI)",
+     "title": "Battery manufacturing under PLI scheme attracts investment of Rs 5,491 crore: Govt",
+     "url": "https://www.tribuneindia.com/news/business/battery-manufacturing-under-pli-scheme-attracts-investment-of-rs-5491-crore-govt",
+     "date": "2026-12-29"
+    },
+    {
+     "publisher": "DD India",
+     "title": "Battery manufacturing under PLI scheme attracts investment of Rs 5,491 crore: Govt",
+     "url": "https://ddindia.co.in/2026/12/battery-manufacturing-under-pli-scheme-attracts-investment-of-rs-5491-crore-govt/",
+     "date": "2026-12-29"
+    }
+   ],
+   "added": "2026-12-31"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Hindalco signs Gujarat agreement covering new copper smelter and copper foil project",
+   "text": "Hindalco signed with the Gujarat government on 24 December for projects including a copper smelter and refinery, copper rod and foil manufacturing and recycling, with commissioning targeted between 2029 and 2032. BigMint notes that Hindalco's 2025 Investor Day plan had an 11,500 tpa copper battery foil project costing $240 million; that figure predates this agreement. It matters as a possible route to domestic copper-foil supply for cells, but these remain project targets.",
+   "tone": "good",
+   "companies": [
+    "HINDALCO"
+   ],
+   "sources": [
+    {
+     "publisher": "BigMint",
+     "title": "India: Hindalco expands Gujarat copper plans with new smelter, foil and recycling projects",
+     "url": "https://www.bigmint.co/insights/detail/india-hindalco-expands-gujarat-copper-plans-with-new-smelter-foil-and-recycling-projects-821501",
+     "date": "2026-12-24"
+    },
+    {
+     "publisher": "DeshGujarat",
+     "title": "Hindalco to Set Up New Copper Smelter and Refinery Plant in Gujarat",
+     "url": "https://deshgujarat.com/2026/12/24/hindalco-to-set-up-new-copper-smelter-and-refinery-plant-in-gujarat/",
+     "date": "2026-12-24"
+    }
+   ],
+   "added": "2026-12-31"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Gujarat MoU round lists a copper foil plant at Jafrabad, Amreli",
+   "text": "Gujarat's round of 59 MoUs on 24 December included a copper foil plant at Jafrabad, Amreli, projected to create 750 jobs, and copper foil and rod manufacturing in Vadodara. The reports opened do not name the Amreli developer or say whether the foil is for batteries. Kiri Industries' subsidiary Indo Asia Copper already has an ECMS approval for a copper foil plant in Amreli, so watch for confirmation of any link.",
+   "tone": "watch",
+   "companies": [],
+   "sources": [
+    {
+     "publisher": "NationPress",
+     "title": "Gujarat's 59 MoUs promise 52,000 jobs",
+     "url": "https://www.nationpress.com/business/gujarats-59-mous-promise-52000-jobs",
+     "date": "2026-12-24"
+    },
+    {
+     "publisher": "The Hans India",
+     "title": "Gujarat govt signs 59 MoUs, expects 52,000 jobs from proposed investments",
+     "url": "https://www.thehansindia.com/business/gujarat-govt-signs-59-mous-expects-52000-jobs-from-proposed-investments-1155294",
+     "date": "2026-12-24"
+    },
+    {
+     "publisher": "NewsOnProjects",
+     "title": "Indo Asia Copper to Set Up ₹3,546 Crore Copper Foil Manufacturing Facility in Gujarat",
+     "url": "https://newsonprojects.com/news/indo-asia-copper-to-set-up-rs3546-crore-copper-foil-manufacturing-facility-in-gujarat",
+     "date": "2026-11-07"
+    }
+   ],
+   "added": "2026-12-31"
+  },
   {
    "date": "2026-12-11",
    "title": "India extends anti-dumping duty on aluminium foil from China, Thailand, Malaysia, Indonesia for 5 years",
@@ -42,30 +153,6 @@
     }
    ],
    "added": "2026-12-14"
-  },
-  {
-   "date": "2026-11-06",
-   "title": "Hindalco Q2 FY27 profit up 59% to Rs 7,533 cr; battery-foil plant ramping up",
-   "text": "Hindalco reported Q2 FY27 consolidated revenue of Rs 91,708 cr (+39%), EBITDA of Rs 13,757 cr (+42%) and net profit of Rs 7,533 cr (+59% from Rs 4,741 cr). The company said its aluminium battery foil and Aditya flat-rolled products facilities are progressing towards optimal production levels, and management linked their ramp-up to growth in businesses less tied to LME prices. No battery-foil volume or revenue figure was given, so materiality stays small against group results.",
-   "tone": "good",
-   "companies": [
-    "HINDALCO"
-   ],
-   "sources": [
-    {
-     "publisher": "The Machine Maker",
-     "title": "Hindalco Industries reports record Q2 FY27 revenue and net profit",
-     "url": "https://themachinemaker.com/news/hindalco-industries-reports-record-q2-fy27-revenue-and-net-profit/",
-     "date": "2026-11-06"
-    },
-    {
-     "publisher": "Lapaas Voice",
-     "title": "Hindalco Q2 FY27 Results: Net Profit Jumps 59% to Rs 7,533 Crore, Revenue Rises 39%",
-     "url": "https://lapaasvoice.com/hindalco-q2-fy27-results-net-profit-jumps-59-to-%E2%82%B97533-crore-revenue-rises-39",
-     "date": "2026-11-06"
-    }
-   ],
-   "added": "2026-11-07"
   }
  ]
 }

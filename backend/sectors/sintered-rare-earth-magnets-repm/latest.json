@@ -1,7 +1,151 @@
 {
- "updated": "2026-12-21T05:04+05:30",
- "figures": [],
+ "updated": "2026-12-31T08:05+05:30",
+ "figures": [
+  {
+   "label": "Pr-Nd oxide (China, SMM average)",
+   "value": "731,000 yuan/t",
+   "as_of": "2026-12-30",
+   "note": "Range 730,000-732,000; down 2,000 yuan on the day",
+   "source": {
+    "publisher": "Shanghai Metals Market",
+    "url": "https://www.metal.com/rare-earth-oxides/201102250162"
+   }
+  },
+  {
+   "label": "REPM capacity under LoIs",
+   "value": "5,400 tpa",
+   "as_of": "2026-12-29",
+   "note": "Five LoIs against a 6,000 tpa target",
+   "source": {
+    "publisher": "NationPress",
+    "url": "https://www.nationpress.com/national/5-firms-cleared-to-make-rare-earth-magnets"
+   }
+  },
+  {
+   "label": "China curb suspension expires",
+   "value": "10 Jan 2027",
+   "as_of": "2026-12-24",
+   "note": "October 2025 package; extension under discussion",
+   "source": {
+    "publisher": "Taipei Times (Reuters)",
+    "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/24/2003869994"
+   }
+  }
+ ],
  "items": [
+  {
+   "date": "2026-12-30",
+   "title": "China Pr-Nd oxide prices slip further in thin year-end trade",
+   "text": "SMM reported Pr-Nd oxide down 2,000 yuan a tonne on 30 December, with its assessed range at 730,000-732,000 yuan, while dysprosium and terbium oxides were flat. Sluggish year-end dealing pulled quotes lower. This is a key magnet feedstock cost, though a Chinese domestic quote does not show what Indian buyers can obtain under export controls.",
+   "tone": "info",
+   "companies": [],
+   "sources": [
+    {
+     "publisher": "Shanghai Metals Market",
+     "title": "Rare earth prices continue to weaken, Pr-Nd quotes drop again while medium-heavy rare earths stabilize (SMM Rare Earth Daily Review)",
+     "url": "https://news.metal.com/newscontent/NSK72XPALDZ55IT4EMURF5P2EL2CGCJJ4H3GWPQ-rare-earth-prices-continue-to-weaken-pr-nd-quotes-drop-again-while-medium-heavy-rare-earths-stabilize-smm-rare-earth-daily-review",
+     "date": "2026-12-30"
+    },
+    {
+     "publisher": "Shanghai Metals Market",
+     "title": "Pr-Nd Oxide price page",
+     "url": "https://www.metal.com/rare-earth-oxides/201102250162",
+     "date": "2026-12-30"
+    }
+   ],
+   "added": "2026-12-31"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "Lok Sabha told five REPM LoIs cover 5,400 tpa of the 6,000 tpa target",
+   "text": "In a written Lok Sabha reply, the Minister of State for Heavy Industries said Letters of Intent have gone to five companies for 5,400 tonnes a year of combined magnet capacity. The coverage names Coal India, Midwest Energy, ReNew and Prozeal Green Energy but not the fifth. That leaves 600 tpa of the scheme target not covered by these letters, and the two-year build period means import dependence will not ease quickly.",
+   "tone": "info",
+   "companies": [
+    "COALINDIA"
+   ],
+   "sources": [
+    {
+     "publisher": "NationPress",
+     "title": "Rare earth magnets: 5 firms get LoIs for 5,400-tonne capacity",
+     "url": "https://www.nationpress.com/national/5-firms-cleared-to-make-rare-earth-magnets",
+     "date": "2026-12-29"
+    },
+    {
+     "publisher": "The Fin Basis",
+     "title": "Rs 7,280 Cr Rare Earth Permanent Magnets: 5 Firms Get LoIs",
+     "url": "https://thefinbasis.com/news/business/india-7280-crore-rare-earth-permanent-magnets-repm-5400-mt-dec-2026-1000443",
+     "date": "2026-12-29"
+    }
+   ],
+   "added": "2026-12-31"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Sona Comstar approves Rs 148.94 crore to expand reducer gear capacity",
+   "text": "The board cleared Rs 148.94 crore to add 397,000 reducer gears a year to an existing 3,000-unit capacity by FY28, funded by internal accruals, debt or both. The same day it signed ancillary agreements for moving its two- and three-wheeler EV business to subsidiary Sona eDrive, including a 1% royalty on licensed technology. Neither is a magnet project, but both concern the EV business of a listed company on this page.",
+   "tone": "info",
+   "companies": [
+    "SONACOMS"
+   ],
+   "sources": [
+    {
+     "publisher": "Autocar Professional",
+     "title": "Sona Comstar Approves Rs 149 Crore Capex for Reducer Gears",
+     "url": "https://www.autocarpro.in/news/sona-comstar-approves-rs-148940-crore-capex-for-reducer-gears-136832",
+     "date": "2026-12-28"
+    },
+    {
+     "publisher": "Autocar Professional",
+     "title": "Sona Comstar Signs Ancillary Agreements For EV Business Transfer",
+     "url": "https://www.autocarpro.in/news/sona-comstar-signs-ancillary-agreements-for-ev-business-transfer-136841",
+     "date": "2026-12-28"
+    }
+   ],
+   "added": "2026-12-31"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "China weighs broader rare earth export curbs, possibly a ban, in US chip-law dispute",
+   "text": "Reuters reported, citing two people, that Beijing is considering new rare earth export restrictions, including a possible outright ban, in response to US chip legislation; it could not confirm any decision. Licences already apply to seven rare earths, and the suspension of China's broader October 2025 package expires on 10 January 2027, with an extension under discussion. Tighter curbs would hit India's import-dependent magnet users while strengthening the case for domestic capacity.",
+   "tone": "bad",
+   "companies": [
+    "SONACOMS",
+    "BAJAJ-AUTO"
+   ],
+   "sources": [
+    {
+     "publisher": "Taipei Times (Reuters)",
+     "title": "China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
+     "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/24/2003869994",
+     "date": "2026-12-24"
+    },
+    {
+     "publisher": "Seoul Economic Daily",
+     "title": "China Weighs Total Rare Earth Export Ban in Chip Bill Retaliation",
+     "url": "https://en.sedaily.com/world/2026/12/24/china-weighs-total-rare-earth-export-ban-in-chip-bill",
+     "date": "2026-12-24"
+    }
+   ],
+   "added": "2026-12-31"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "GMDC jumps as much as 13% intraday on China rare earth curb reports",
+   "text": "GMDC shares rose as much as 13% to about Rs 488 after reports that China may tighten rare earth exports, and traded at Rs 470.90 (+9.56%) at 13:44. The move was driven by sentiment: GMDC's Ambadungar rare earth project is still under development and not yet a source of earnings.",
+   "tone": "watch",
+   "companies": [
+    "GMDC"
+   ],
+   "sources": [
+    {
+     "publisher": "EquityPandit",
+     "title": "GMDC Shares Jump 13% as China Rare Earth Curb Talk Grows",
+     "url": "https://www.equitypandit.com/gmdc-shares-jump-13-as-china-rare-earth-curb-talk-grows/",
+     "date": "2026-12-24"
+    }
+   ],
+   "added": "2026-12-31"
+  },
   {
    "date": "2026-12-15",
    "title": "Midwest Energy's Hyderabad NdFeB plant inaugurated; 500 tpa, output due next year",
@@ -103,25 +247,6 @@
     }
    ],
    "added": "2026-11-21"
-  },
-  {
-   "date": "2026-11-09",
-   "title": "China extends pause on rare earth export curbs to 10 January, ahead of expiry on 10 November",
-   "text": "China suspended export controls on some critical minerals for a further two months, extending its trade truce with the US to 10 January, before an expected Trump-Xi meeting at the APEC summit. Controls on seven heavy rare earth elements (imposed in April and expanded in October) were described as imposed earlier, and the article does not say which minerals the pause covers. For India's REPM scheme, the extension eases the near-term deadline flagged in the edition, but the pause is short and the licensing risk behind India's ~90% China dependence on NdFeB magnets remains. The article does not mention India.",
-   "tone": "watch",
-   "companies": [
-    "SONACOMS",
-    "BAJAJ-AUTO"
-   ],
-   "sources": [
-    {
-     "publisher": "The National",
-     "title": "China extends pause on rare earth export curbs for two months",
-     "url": "https://www.thenationalnews.com/news/us/2026/11/09/china-extends-pause-on-rare-earth-export-curbs-for-two-months/",
-     "date": "2026-11-09"
-    }
-   ],
-   "added": "2026-11-16"
   }
  ]
 }

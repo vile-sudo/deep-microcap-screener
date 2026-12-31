@@ -1,28 +1,129 @@
 {
- "updated": "2026-12-21T05:02+05:30",
+ "updated": "2026-12-31T07:52+05:30",
  "figures": [
   {
-   "label": "Brent crude",
-   "value": "$90.02/bbl",
-   "as_of": "2026-12-18",
-   "note": "+0.4% on the day, +6.2% on the week",
+   "label": "Brent crude (settle)",
+   "value": "$87.03/bbl",
+   "as_of": "2026-12-30",
+   "note": "-2.6% on the day",
    "source": {
-    "publisher": "ANC Stock Investments",
-    "url": "https://ancstockinvestments.com/blog/2026/12/20/oil-price-biggest-weekly-gain-hormuz-tanker-attacks/"
+    "publisher": "StockAnalysis (citing Reuters)",
+    "url": "https://stockanalysis.com/news/oil-falls-us-crude-inventories-build-december-2026/"
    }
   },
   {
-   "label": "WTI crude",
-   "value": "$81.25/bbl",
-   "as_of": "2026-12-18",
-   "note": "-26 cents on the day, +5.25% on the week",
+   "label": "WTI crude (settle)",
+   "value": "$76.36/bbl",
+   "as_of": "2026-12-30",
+   "note": "-3.3% on the day",
    "source": {
-    "publisher": "The Circuitry",
-    "url": "https://thecircuitry.to/article/brent-settles-at-9002-and-wti-at-8125-on-a-6-weekly-gain-mxtia3p6"
+    "publisher": "StockAnalysis",
+    "url": "https://stockanalysis.com/news/oil-falls-us-crude-inventories-build-december-2026/"
+   }
+  },
+  {
+   "label": "US commercial crude stocks",
+   "value": "428.3 million bbl",
+   "as_of": "2026-12-25",
+   "note": "+5 million bbl on the week (EIA, released 30 Dec)",
+   "source": {
+    "publisher": "BOE Report (Reuters)",
+    "url": "https://boereport.com/2026/12/30/us-crude-stocks-and-distillate-inventories-rise-gasoline-inventories-fall-eia-says/"
+   }
+  },
+  {
+   "label": "India domestic natural gas price",
+   "value": "$9.90/MMBtu",
+   "as_of": "2026-12-31",
+   "note": "Notified for 1-31 December 2026, gross GCV basis",
+   "source": {
+    "publisher": "PPAC",
+    "url": "https://ppac.gov.in/"
    }
   }
  ],
  "items": [
+  {
+   "date": "2026-12-30",
+   "title": "Brent settles at $87.03, down 2.6%, after a surprise 5-million-barrel US crude stock build",
+   "text": "Brent settled at $87.03 a barrel on 30 December and WTI at $76.36, down 3.3%. EIA data showed US commercial crude stocks up 5 million barrels to 428.3 million in the week to 25 December, against an expected 2.1-million-barrel draw. For India, lower crude trims upstream realisations and eases input costs for refiners and fuel retailers.",
+   "tone": "watch",
+   "companies": [
+    "ONGC",
+    "OIL",
+    "VOGL",
+    "IOC",
+    "BPCL",
+    "HINDPETRO"
+   ],
+   "sources": [
+    {
+     "publisher": "StockAnalysis",
+     "title": "US crude falls 3.3% to $76.36 after surprise 5M-barrel rise in stockpiles",
+     "url": "https://stockanalysis.com/news/oil-falls-us-crude-inventories-build-december-2026/",
+     "date": "2026-12-30"
+    },
+    {
+     "publisher": "BOE Report (Reuters)",
+     "title": "US crude stocks and distillate inventories rise, gasoline inventories fall, EIA says",
+     "url": "https://boereport.com/2026/12/30/us-crude-stocks-and-distillate-inventories-rise-gasoline-inventories-fall-eia-says/",
+     "date": "2026-12-30"
+    }
+   ],
+   "added": "2026-12-31"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "Houthis claim strikes on Saudi energy sites and warn Red Sea ports to evacuate",
+   "text": "Yemen's Houthis claimed four attacks on 29 December, including on energy storage facilities in Najran and Jazan and an Aramco pumping station east of Yanbu; Saudi authorities had not immediately confirmed them. UKMTO separately reported a tanker struck by an unknown projectile at the Jazan refinery, with the crew safe. The Houthi warning covers seven Saudi Red Sea ports including Yanbu, a potential supply risk for crude importers such as India.",
+   "tone": "watch",
+   "companies": [
+    "IOC",
+    "BPCL",
+    "HINDPETRO",
+    "RELIANCE"
+   ],
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Yemen's Houthis claim attacks on Saudi energy sites, warn Red Sea ports",
+     "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports",
+     "date": "2026-12-30"
+    },
+    {
+     "publisher": "The Defense Post",
+     "title": "Houthis Claim Strikes on Saudi Energy Sites, Call for Red Sea Port Evacuations",
+     "url": "https://thedefensepost.com/2026/12/30/houthis-saudi-energy-sites-ports/",
+     "date": "2026-12-30"
+    }
+   ],
+   "added": "2026-12-31"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Qatari LNG carrier Bu Samra damaged in Hormuz as attacks on shipping continue",
+   "text": "Nakilat said its LNG carrier Bu Samra was damaged by several unidentified objects while transiting the Strait of Hormuz on 28 December, with no crew injured. UKMTO reported five projectile strikes on vessels in the strait from 26 to 28 December, and JMIC recorded about 35 US-facilitated transits a day on 24-26 December against a historical baseline of about 138. This is a risk to India's Qatari LNG supply; QatarEnergy had already cut Petronet's 2027 delivery schedule by about a third.",
+   "tone": "bad",
+   "companies": [
+    "PETRONET",
+    "GAIL"
+   ],
+   "sources": [
+    {
+     "publisher": "gCaptain",
+     "title": "Qatar's LNG Fleet Comes Under Mounting Attack as Hormuz Shipping Crisis Deepens",
+     "url": "https://gcaptain.com/qatars-lng-fleet-comes-under-mounting-attack-as-hormuz-shipping-crisis-deepens/",
+     "date": "2026-12-29"
+    },
+    {
+     "publisher": "OilPrice.com",
+     "title": "Another Qatari LNG Carrier Hit in the Strait of Hormuz",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Another-Qatari-LNG-Carrier-Hit-in-the-Strait-of-Hormuz.html",
+     "date": "2026-12-29"
+    }
+   ],
+   "added": "2026-12-31"
+  },
   {
    "date": "2026-12-20",
    "title": "Brent ends week at $90.02; Iran tanker attacks reach ship-to-ship hubs, IEA cites 2.3 mb/d November supply drop",
@@ -820,149 +921,6 @@
     }
    ],
    "added": "2026-11-17"
-  },
-  {
-   "date": "2026-11-15",
-   "title": "Iran claims three tankers hit mines in Hormuz; US disputes, says main routes are clear",
-   "text": "Iran's navy and Revolutionary Guards said three tankers hit naval mines and caught fire in the Strait of Hormuz on 13-14 November. No ship has been named, Reuters could not verify the claims, and the US military says it has cleared the main routes. Brent settled at $95.84 on 13 November, its second weekly loss, and futures reopened Sunday evening. Confirmation would be an upside risk for crude and for India's import bill. A rebuttal that holds would favour the downstream refiners over upstream producers such as ONGC and Oil India.",
-   "tone": "watch",
-   "companies": [
-    "ONGC",
-    "OIL",
-    "IOC",
-    "BPCL",
-    "HINDPETRO"
-   ],
-   "sources": [
-    {
-     "publisher": "FinanceFeeds",
-     "title": "Brent Crude Oil Price: $95.84 Sunday Before the Futures Open, Iran Mine Claims",
-     "url": "https://financefeeds.com/brent-crude-oil-price-95-84-sunday-futures-open-week-ahead-iran-mine-claims-bull-98-bear-91/",
-     "date": "2026-11-15"
-    },
-    {
-     "publisher": "Admiral Markets",
-     "title": "Strait of Hormuz Mine Claims: How Oil May Open This Week",
-     "url": "https://admiralmarkets.com/analytics/traders-blog/strait-of-hormuz-tanker-mines-oil-price",
-     "date": "2026-11-15"
-    }
-   ],
-   "added": "2026-11-16"
-  },
-  {
-   "date": "2026-11-13",
-   "title": "Brent settles at $95.84, second weekly fall; IEA sees Q4 surplus for first time since war began",
-   "text": "Brent's January contract settled at $95.84/bbl on 13 November and WTI at $88.56, each down about 2.5% on the week after a roughly 13% drop the week before. The IEA's monthly report said the market returns to surplus this quarter for the first time since the Iran war began, with crude inventories up 1.7 million b/d in October, though supply stays tight and Hormuz tanker attacks continue. Lower crude trims upstream realisations for ONGC and Oil India but eases the import bill and refiner input costs.",
-   "tone": "watch",
-   "companies": [
-    "ONGC",
-    "OIL",
-    "IOC",
-    "BPCL",
-    "HINDPETRO"
-   ],
-   "sources": [
-    {
-     "publisher": "The National",
-     "title": "Oil on track to post second weekly decline as Trump eases fears of renewed war with Iran",
-     "url": "https://www.thenationalnews.com/business/energy/2026/11/13/oil-on-track-to-post-second-weekly-decline-as-trump-eases-fears-of-renewed-war-with-iran/",
-     "date": "2026-11-13"
-    },
-    {
-     "publisher": "Rigzone",
-     "title": "Crude Fluctuates as Iran Tensions Persist",
-     "url": "https://www.rigzone.com/news/wire/crude_fluctuates_as_iran_tensions_persist-13-nov-2026-185085-article/",
-     "date": "2026-11-13"
-    }
-   ],
-   "added": "2026-11-15"
-  },
-  {
-   "date": "2026-11-12",
-   "title": "Oil India Q2 consolidated profit up 53% to Rs 2,521 crore; Rs 7 interim dividend",
-   "text": "Oil India's board on 12 November reported Q2 FY27 standalone PAT of Rs 2,259 crore (+116%) and consolidated PAT of Rs 2,521 crore (+53%). Crude output rose 20% to 1.021 MMT and the realised crude price was US$92.24/bbl, up 35% from US$68.19. An interim dividend of Rs 7 per share was recommended. Consolidated profit was down 37% from Rs 4,026.83 crore in the June quarter.",
-   "tone": "good",
-   "companies": [
-    "OIL"
-   ],
-   "sources": [
-    {
-     "publisher": "Multibagg",
-     "title": "Oil India Limited Q2 profit rises 116% on output, prices",
-     "url": "https://www.multibagg.ai/market-pulse/articles/oil-india-limited-q2-profit-announcement-cmwdeq8dc002e2dqpwq9bzu7p",
-     "date": "2026-11-12"
-    },
-    {
-     "publisher": "Multibagg",
-     "title": "Oil India Q2 profit rises 53% to Rs 2,520 crore",
-     "url": "https://www.multibagg.ai/market-pulse/articles/oil-india-q2-profit-rises-announcement-cmwdeh7m000172dqpuboj8xte",
-     "date": "2026-11-12"
-    }
-   ],
-   "added": "2026-11-15"
-  },
-  {
-   "date": "2026-11-11",
-   "title": "EIA November STEO: Brent near $100 to year-end, $97 in 2026, $86 in 2027",
-   "text": "EIA's November outlook expects Brent near $100/bbl through end-2026, averaging $97 in 2026 and $86 in 2027, falling to $77 by Q4 2027. Brent averaged $124 in October and fell below $100 on 4 November. Middle East shut-ins averaged an estimated 2.5 million b/d in October, down from a 10.9 million b/d peak in May, and stock builds of 3.5 million b/d are projected for H1 2027. The 2027 price path is supportive for upstream earnings but implies lower realisations next year.",
-   "tone": "info",
-   "companies": [
-    "ONGC",
-    "OIL",
-    "VOGL"
-   ],
-   "sources": [
-    {
-     "publisher": "Oil & Gas Journal",
-     "title": "EIA sees Brent near $100/bbl through yearend 2026 as Middle East supply constraints persist",
-     "url": "https://www.ogj.com/general-interest/economics-markets/news/55418180/eia-sees-brent-near-100-bbl-through-yearend-2026-as-middle-east-supply-constraints-persist",
-     "date": "2026-11-11"
-    }
-   ],
-   "added": "2026-11-15"
-  },
-  {
-   "date": "2026-11-09",
-   "title": "DGH extends OALP-X/XI deepwater bid deadline to 10 December, seventh extension for OALP-X",
-   "text": "The deadline for deepwater and ultra-deepwater blocks in OALP-X and OALP-XI moved from 15 November to 10 December 2026; DGH gave no reason. Industry sources link it to the Rs 84,084 crore Samundra Manthan offshore scheme (guidelines 22 October), which covers up to 50% of deepwater drilling costs, capped at Rs 675 crore per well. This is the seventh extension for OALP-X, so the 15 November closing date in the weekly edition is superseded.",
-   "tone": "watch",
-   "companies": [
-    "ONGC",
-    "OIL",
-    "RELIANCE",
-    "VOGL"
-   ],
-   "sources": [
-    {
-     "publisher": "The Week (PTI)",
-     "title": "Govt extends OALP-X, XI bidding deadlines again to Dec 10",
-     "url": "https://www.theweek.in/wire-updates/business/2026/11/09/govt-extends-oalp-x-xi-bidding-deadlines-again-to-dec-10.html",
-     "date": "2026-11-09"
-    }
-   ],
-   "added": "2026-11-15"
-  },
-  {
-   "date": "2026-11-06",
-   "title": "Brent heads for about 12% weekly fall on US-Iran deal hopes; no agreement signed yet",
-   "text": "Brent opened Wednesday near $104 and settled at $93.52, down 9.73%, recovered to about $94 on Thursday and rose 1.67% to $99.90 on Friday morning, per the cited report. It says neither side has signed a deal, Iran reported three more tanker attacks in Hormuz on Thursday, and Rapidan Energy Group puts the chance of renewed fighting at 80%. Lower crude trims realisations for ONGC and Oil India but eases the import bill and marketing losses for refiners.",
-   "tone": "watch",
-   "companies": [
-    "ONGC",
-    "OIL",
-    "IOC",
-    "BPCL",
-    "HINDPETRO"
-   ],
-   "sources": [
-    {
-     "publisher": "Trading and Investment News",
-     "title": "Oil Prices Iran Peace Bet: Brent Eyes 12% Weekly Slump",
-     "url": "https://www.tradingandinvestmentnews.co.uk/oil-prices-iran-peace/",
-     "date": "2026-11-06"
-    }
-   ],
-   "added": "2026-11-07"
   }
  ]
 }

@@ -1,51 +1,156 @@
 {
- "updated": "2026-12-21T04:58+05:30",
+ "updated": "2026-12-31T07:35+05:30",
  "figures": [
   {
-   "label": "Lithium carbonate (battery grade, China)",
-   "value": "$13,505.06/t",
-   "as_of": "2026-12-17",
-   "note": "+2.42% (+$318.77) on the day",
+   "label": "Lithium carbonate (China)",
+   "value": "CNY 87,450/t",
+   "as_of": "2026-12-30",
+   "note": "+0.23% on the day; -26.20% year on year",
    "source": {
-    "publisher": "MeltValue",
-    "url": "https://meltvalue.com/battery-material-prices-on/2026-12-17"
+    "publisher": "Trading Economics",
+    "url": "https://tradingeconomics.com/commodity/lithium"
    }
   },
   {
-   "label": "Cobalt sulfate (battery grade, 20.5% Co)",
-   "value": "$10,727.46/t",
-   "as_of": "2026-12-17",
-   "note": "-0.16% (-$17.29) on the day",
+   "label": "Cobalt",
+   "value": "$49,585/t",
+   "as_of": "2026-12-30",
+   "note": "flat on the day; +6.46% over a month",
    "source": {
-    "publisher": "MeltValue",
-    "url": "https://meltvalue.com/battery-material-prices-on/2026-12-17"
+    "publisher": "Trading Economics",
+    "url": "https://tradingeconomics.com/commodity/cobalt"
+   }
+  },
+  {
+   "label": "Nickel",
+   "value": "$14,705/t",
+   "as_of": "2026-12-29",
+   "note": "from $14,810/t previously",
+   "source": {
+    "publisher": "SP Angel (via Share Talk)",
+    "url": "https://www.share-talk.com/sp-angel-todays-market-view-tuesday-29th-december-2026/"
+   }
+  },
+  {
+   "label": "Gravita India share price",
+   "value": "Rs 1,349",
+   "as_of": "2026-12-30",
+   "note": "closing price; market cap Rs 9,956 cr",
+   "source": {
+    "publisher": "Screener",
+    "url": "https://www.screener.in/company/GRAVITA/consolidated/"
    }
   }
  ],
  "items": [
   {
-   "date": "2026-11-11",
-   "title": "DGFT bans export of Li-ion battery black mass with immediate effect",
-   "text": "DGFT moved the export policy for ITC (HS) 85491400 (unsorted battery waste and scrap without lead, cadmium or mercury, identified as Li-ion black mass) from 'Free' to 'Prohibited' until further orders, under a notification issued on 10 Nov. Transitional arrangements under Para 1.05 of the Foreign Trade Policy 2023 apply to eligible export commitments, and it is not a blanket ban on all battery exports. The move keeps black mass in India for domestic refining, which should help domestic hydromet recyclers' feedstock access, but may hurt shredders that relied on higher overseas payables.",
+   "date": "2026-12-29",
+   "title": "Nickel eases as Chinese producers in Indonesia shelve output cuts; cobalt flat",
+   "text": "SP Angel put nickel at $14,705/t against $14,810/t previously and reported that Chinese producers in Indonesia had shelved planned output cuts as margins improved. LME three-month cobalt was unchanged at $49,585/t. Both prices matter for the value of metals that Indian recyclers can recover from black mass.",
+   "tone": "watch",
+   "companies": [],
+   "sources": [
+    {
+     "publisher": "SP Angel (via Share Talk)",
+     "title": "SP Angel Today's Market View, Tuesday 29th December 2026",
+     "url": "https://www.share-talk.com/sp-angel-todays-market-view-tuesday-29th-december-2026/",
+     "date": "2026-12-29"
+    }
+   ],
+   "added": "2026-12-31"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Ground report: black mass supply is a fraction of India's refining capacity",
+   "text": "ThePrint reports black mass generation of under 15,000 tonnes a year against more than 60,000 tonnes of refining capacity and over 100,000 tonnes of shredding capacity. It also cites a CSE estimate that about 70% of what recyclers shred is manufacturing scrap. Feedstock access, more than plant capacity, looks like the near-term limit on recyclers' utilisation.",
    "tone": "watch",
    "companies": [
-    "GRAVITA"
+    "GRAVITA",
+    "NAMOEWASTE"
    ],
    "sources": [
     {
-     "publisher": "ThePrint (ANI)",
-     "title": "Govt bans export of specified lithium-ion battery black mass with immediate effect",
-     "url": "https://theprint.in/india/govt-bans-export-of-specified-lithium-ion-battery-black-mass-with-immediate-effect/3095848/",
-     "date": "2026-11-11"
-    },
-    {
-     "publisher": "Free Press Journal",
-     "title": "Govt Bans Lithium-Ion Battery Black Mass Exports To Boost Domestic Critical Mineral Recycling",
-     "url": "https://www.freepressjournal.in/business/govt-bans-lithium-ion-battery-black-mass-exports-to-boost-domestic-critical-mineral-recycling",
-     "date": "2026-11-11"
+     "publisher": "ThePrint",
+     "title": "Bulandshahr is India's new EV battery recycling hub. There's just one hitch",
+     "url": "https://theprint.in/ground-reports/bulandshahr-india-new-ev-battery-recycling-hub/3137988/",
+     "date": "2026-12-28"
     }
    ],
-   "added": "2026-11-15"
+   "added": "2026-12-31"
+  },
+  {
+   "date": "2026-12-27",
+   "title": "Mines Ministry year-end review: recycling pledges at 858 KTPA and Rs 5,261 crore",
+   "text": "The ministry's year-end review, as reported, puts the 58 eligible recyclers at about 858 KTPA of proposed capacity and Rs 5,261 crore of proposed investment under the Rs 1,500 crore scheme. Coverage of the review also restates the Rs 2,814 crore lithium and nickel processing subsidy and four proposed critical mineral processing parks. The recycling figures are proposals, not commissioned capacity.",
+   "tone": "info",
+   "companies": [],
+   "sources": [
+    {
+     "publisher": "Shanghai Metals Market",
+     "title": "India Approves 58 Projects for Critical Mineral Recycling, Aiming 858,000 TPA Capacity",
+     "url": "https://news.metal.com/newscontent/LDZBCNKWPVND2EV3QMVSX3J6N7OK73AX3I44EPY-india-approves-58-projects-for-critical-mineral-recycling-aiming-858000-tpa-capacity",
+     "date": "2026-12-28"
+    },
+    {
+     "publisher": "NationPress",
+     "title": "Mining sector 2026: 204 blocks auctioned, critical minerals push",
+     "url": "https://www.nationpress.com/national/204-mineral-blocks-auctioned-in-2026-mining-push",
+     "date": "2026-12-27"
+    },
+    {
+     "publisher": "Asianet Newsable (ANI)",
+     "title": "India Ramps Up Critical Mineral Exploration Projects to 300 in FY27",
+     "url": "https://newsable.asianetnews.com/business/india-ramps-up-critical-mineral-exploration-projects-to-300-in-fy27-articleshow-ug413l9",
+     "date": "2026-12-28"
+    }
+   ],
+   "added": "2026-12-31"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Hindalco signs Gujarat MoU covering phase II of e-waste and copper recycling",
+   "text": "Hindalco signed an MoU with the Gujarat government on 24 December that includes a new copper smelter and refinery, phase II of its e-waste and secondary copper recycling, and rod and foil projects. BigMint reports commissioning is targeted between 2029 and 2032 and that these are project targets, not confirmed dates. It adds a large-company commitment to e-waste urban mining, though the payoff is years away.",
+   "tone": "good",
+   "companies": [
+    "HINDALCO"
+   ],
+   "sources": [
+    {
+     "publisher": "BigMint",
+     "title": "India: Hindalco expands Gujarat copper plans with new smelter, foil and recycling projects",
+     "url": "https://www.bigmint.co/insights/detail/india-hindalco-expands-gujarat-copper-plans-with-new-smelter-foil-and-recycling-projects-821501",
+     "date": "2026-12-24"
+    },
+    {
+     "publisher": "DeshGujarat",
+     "title": "Hindalco to Set Up New Copper Smelter and Refinery Plant in Gujarat",
+     "url": "https://deshgujarat.com/2026/12/24/hindalco-to-set-up-new-copper-smelter-and-refinery-plant-in-gujarat/",
+     "date": "2026-12-24"
+    }
+   ],
+   "added": "2026-12-31"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Eco Recycling seeks shareholder nod for Rs 21.70 crore promoter-group acquisition",
+   "text": "Eco Recycling is asking shareholders to approve buying 100% of Eco Remarketing from promoter-group entities for up to Rs 21.70 crore; the board approved the deal earlier, on 21 December. Multibagg reports it is a material related-party transaction valued at about 45% of consolidated turnover, with the postal ballot result due by 25 January 2027. The report does not describe the target's business, so minority holders should check that and the valuation.",
+   "tone": "watch",
+   "companies": [],
+   "sources": [
+    {
+     "publisher": "Multibagg",
+     "title": "Eco Recycling Ltd Seeks Nod for Rs 21.70 Crore Eco Remarketing Buy",
+     "url": "https://www.multibagg.ai/market-pulse/articles/eco-recycling-postal-ballot-acquisition",
+     "date": "2026-12-24"
+    },
+    {
+     "publisher": "Screener",
+     "title": "Eco Recycling Ltd: announcements",
+     "url": "https://www.screener.in/company/ECORECO/consolidated/",
+     "date": "2026-12-30"
+    }
+   ],
+   "added": "2026-12-31"
   }
  ]
 }

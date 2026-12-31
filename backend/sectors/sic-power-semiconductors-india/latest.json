@@ -1,28 +1,111 @@
 {
- "updated": "2026-12-21T05:04+05:30",
+ "updated": "2026-12-31T08:03+05:30",
  "figures": [
   {
-   "label": "CUMI share price (NSE, intraday)",
-   "value": "Rs 1,170.70",
-   "as_of": "2026-12-11",
-   "note": "+13.09% at 10:06 AM IST after Infineon SiC wafer deal",
+   "label": "RIR Power Electronics (NSE)",
+   "value": "Rs 128.46",
+   "as_of": "2026-12-30",
+   "note": "-5.43% on the day",
    "source": {
-    "publisher": "Angel One",
-    "url": "https://www.angelone.in/news/stocks/carborundum-universal-share-price-gains-over-13-signs-silicon-carbide-wafer-deal-with-infineon"
+    "publisher": "Bajaj Broking",
+    "url": "https://www.bajajbroking.in/stock/rir-power-electronics-limited-share-price"
    }
   },
   {
-   "label": "CUMI-Infineon SiC wafer plant capex",
-   "value": "~$141 mn over five years",
-   "as_of": "2026-12-11",
-   "note": "200 mm substrates; ISM 2.0 funding applied 10 Dec 2026, not yet approved",
+   "label": "Kaynes Technology",
+   "value": "Rs 2,350",
+   "as_of": "2026-12-30",
+   "note": "Intraday price, not the close; -9.58% when reported",
    "source": {
-    "publisher": "Circuit Digest",
-    "url": "https://circuitdigest.com/news/cumi-and-infineon-plan-indias-largest-sic-wafer-plant-a-141-million-bet-on-power-chips"
+    "publisher": "Business Today",
+    "url": "https://www.businesstoday.in/markets/stocks/story/kaynes-tech-shares-hit-52-week-low-stock-crashes-40-ytd-whats-weighing-on-this-ems-play-576348-2026-12-30"
+   }
+  },
+  {
+   "label": "Carborundum Universal",
+   "value": "Rs 1,028.60",
+   "as_of": "2026-12-29",
+   "note": "Close; 52-week range Rs 735.20-1,368.90",
+   "source": {
+    "publisher": "Univest",
+    "url": "https://univest.in/blogs/carborundum-universal-share-price-analysis-silicon-carbide"
    }
   }
  ],
  "items": [
+  {
+   "date": "2026-12-30",
+   "title": "Kaynes shares fall nearly 10% intraday to a 52-week low",
+   "text": "Kaynes fell as much as 9.97% to a 52-week low of Rs 2,340, with its year-to-date decline at 40.33%, according to Business Today. The report recaps weak Q2 FY27 results (revenue up 4% year on year, adjusted PAT down 61% to Rs 45.6 crore) and broker views: Nuvama and JM Financial rate it Reduce, while Motilal Oswal rates it Buy with a Rs 3,500 target. The report does not link the fall to SiC, but it matters here because Kaynes is one of the few listed names tied to SiC packaging, so far only as a future phase.",
+   "tone": "bad",
+   "companies": [
+    "KAYNES"
+   ],
+   "sources": [
+    {
+     "publisher": "Business Today",
+     "title": "Kaynes Tech shares hit 52 week low; stock crashes 40% YTD — what's weighing on this EMS play?",
+     "url": "https://www.businesstoday.in/markets/stocks/story/kaynes-tech-shares-hit-52-week-low-stock-crashes-40-ytd-whats-weighing-on-this-ems-play-576348-2026-12-30",
+     "date": "2026-12-30"
+    }
+   ],
+   "added": "2026-12-31"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "Assam cabinet approves Silwerk's Rs 1,618 crore SiC bare wafer and epitaxy plant",
+   "text": "Assam's cabinet cleared a Rs 1,618 crore silicon carbide bare wafer and epitaxy facility proposed by Silwerk Private Limited, which DIGITIMES describes as a Gujarat-based company incorporated in January 2026. It adds another proposed domestic source in the wafer and epi layers, where CUMI (substrates, with Infineon) and RIR (epi) have their own plans. The reports opened give no plant location, timeline or central (ISM) funding approval, and Silwerk is not in this page's listed universe.",
+   "tone": "watch",
+   "companies": [
+    "CARBORUNIV",
+    "RIR"
+   ],
+   "sources": [
+    {
+     "publisher": "The Assam Tribune",
+     "title": "Assam Cabinet approves second defence manufacturing project at Durrung, clears Rs 1,618-cr semiconductor facility",
+     "url": "https://assamtribune.com/assam/assam-cabinet-approves-second-defence-manufacturing-project-at-durrung-clears-rs-1618-cr-semiconductor-facility-1624458",
+     "date": "2026-12-29"
+    },
+    {
+     "publisher": "The Sentinel (Assam)",
+     "title": "Assam Cabinet Approves Rs 1,832 Crore Investment Proposals, Including Semiconductor and Defence Projects",
+     "url": "https://www.sentinelassam.com/topheadlines/assam-cabinet-approves-rs-1832-crore-investment-proposals-including-semiconductor-and-defence-projects",
+     "date": "2026-12-30"
+    },
+    {
+     "publisher": "DIGITIMES",
+     "title": "India's northeastern state approves INR16.18 billion SiC wafer plant by newly formed Silwerk",
+     "url": "https://www.digitimes.com/news/a20261230VL201/sic-plant-wafer-2026-production.html",
+     "date": "2026-12-30"
+    }
+   ],
+   "added": "2026-12-31"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Sona Comstar approves Rs 148.94 crore gear capex and signs EV unit transfer agreements",
+   "text": "Sona Comstar's board approved Rs 148.94 crore to add 397,000 reducer gear units a year by FY28, funded by internal accruals, debt or both. The same day it signed service and licence agreements with its eDrive subsidiary for the proposed transfer of the two- and three-wheeler EV business, after which Sona would hold 51% and DENSO 49%, subject to shareholder approval and closing. This is EV-business news for a company on the page; the announcement coverage does not mention silicon carbide.",
+   "tone": "info",
+   "companies": [
+    "SONACOMS"
+   ],
+   "sources": [
+    {
+     "publisher": "Autocar Professional",
+     "title": "Sona Comstar approves capex for reducer gears",
+     "url": "https://www.autocarpro.in/news/sona-comstar-approves-rs-148940-crore-capex-for-reducer-gears-136832",
+     "date": "2026-12-28"
+    },
+    {
+     "publisher": "Autocar Professional",
+     "title": "Sona Comstar signs ancillary agreements for EV business transfer",
+     "url": "https://www.autocarpro.in/news/sona-comstar-signs-ancillary-agreements-for-ev-business-transfer-136841",
+     "date": "2026-12-28"
+    }
+   ],
+   "added": "2026-12-31"
+  },
   {
    "date": "2026-12-11",
    "title": "CUMI and Infineon plan $141 mn 200 mm SiC substrate wafer plant in India, seek ISM 2.0 funding",

@@ -1,7 +1,151 @@
 {
- "updated": "2026-12-21T04:59+05:30",
- "figures": [],
+ "updated": "2026-12-31T07:42+05:30",
+ "figures": [
+  {
+   "label": "Battery-grade lithium carbonate (China, SMM)",
+   "value": "US$13,130.63/t",
+   "as_of": "2026-12-30",
+   "note": "+0.39% on the day",
+   "source": {
+    "publisher": "Shanghai Metals Market",
+    "url": "https://www.metal.com/lithium"
+   }
+  },
+  {
+   "label": "Pace Digitek share price",
+   "value": "Rs 160",
+   "as_of": "2026-12-30",
+   "note": "Close, -2.87% on the day; market cap Rs 3,458 crore",
+   "source": {
+    "publisher": "Screener",
+    "url": "https://www.screener.in/company/PACEDIGITK/consolidated/"
+   }
+  },
+  {
+   "label": "India commissioned grid-scale BESS",
+   "value": "21 GWh",
+   "as_of": "2026-12-28",
+   "note": "IESA; 0.8 GWh a year earlier",
+   "source": {
+    "publisher": "Energy-Storage.news (ESS News)",
+    "url": "https://www.ess-news.com/2026/12/28/india-commissions-20-2-gwh-of-bess-capacity-in-2026/"
+   }
+  },
+  {
+   "label": "BESS tenders open going into 2027",
+   "value": "131 GWh",
+   "as_of": "2026-12-28",
+   "note": "IESA annual report",
+   "source": {
+    "publisher": "Energy-Storage.news (ESS News)",
+    "url": "https://www.ess-news.com/2026/12/28/india-commissions-20-2-gwh-of-bess-capacity-in-2026/"
+   }
+  }
+ ],
  "items": [
+  {
+   "date": "2026-12-29",
+   "title": "Only 1,060 MWh of 12,230 MWh awarded under budget-funded BESS VGF is commissioned",
+   "text": "A Rajya Sabha reply reported on 29 December shows 1,060 MWh commissioned out of 12,230 MWh awarded under the budget-supported viability gap funding scheme, about 8.7%, with Rs 288.73 crore disbursed. A separate PSDF-funded scheme has awarded 23,107.5 MWh. The gap between awards and commissioning points to execution risk for how quickly BESS order books turn into revenue.",
+   "tone": "watch",
+   "companies": [],
+   "sources": [
+    {
+     "publisher": "Autocar Professional",
+     "title": "India's Battery Storage Push Faces Execution Hurdle; Just 1.06 GWh Commissioned Under Viability Gap Funding Scheme",
+     "url": "https://www.autocarpro.in/news/indias-battery-storage-push-faces-execution-hurdle-just-106-gwh-commissioned-under-viability-gap-funding-scheme-136881",
+     "date": "2026-12-29"
+    },
+    {
+     "publisher": "Shanghai Metals Market",
+     "title": "India commissions 1,060 MWh of VGF-backed BESS, 8.7% of awarded capacity",
+     "url": "https://news.metal.com/newscontent/A4LGG73PX4T6QJZIBMZJIOW75LNECXM25EA36SI-india-commissions-1060-mwh-of-vgf-backed-bess-87-of-awarded-capacity",
+     "date": "2026-12-30"
+    }
+   ],
+   "added": "2026-12-31"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "SPML Infra wins Rs 532 crore Power Grid substation order (not a BESS contract)",
+   "text": "SPML Infra disclosed a Rs 532 crore (including taxes) EPC order from POWERGRID for a 400/220 kV gas-insulated substation near Kalyanpur, Gujarat, to be completed in 33 months. It is transmission work for renewable evacuation rather than storage, but it adds to the order book of one of the sector's listed BESS EPC players.",
+   "tone": "good",
+   "companies": [
+    "SPMLINFRA"
+   ],
+   "sources": [
+    {
+     "publisher": "Angel One",
+     "title": "SPML Infra Share Price Surges Over 3% After Securing Rs 532 Crore Power Grid Order",
+     "url": "https://angelone.in/news/stocks/spml-infra-share-price-surges-over-3-after-securing-532-crore-power-grid-order",
+     "date": "2026-12-29"
+    }
+   ],
+   "added": "2026-12-31"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "China's battery export VAT rebate ends 1 January; fixed-price integrators are exposed",
+   "text": "China's remaining 6% export VAT rebate on listed battery products is removed for exports from 1 January 2027. SMM notes that if a cell supplier can reopen its price while the system contract is fixed, the integrator's margin shrinks. SMM estimated in November that full pass-through would add about US$4/kWh to a US$69/kWh FOB quote to India, a risk for import-dependent Indian assemblers and EPC firms.",
+   "tone": "bad",
+   "companies": [],
+   "sources": [
+    {
+     "publisher": "Shanghai Metals Market",
+     "title": "China Is Ending Its Battery Export VAT Rebate. Who Pays?",
+     "url": "https://news.metal.com/newscontent/YQLJSSVFIFQLTU32R2ENVDA4OA4SMT5AKCOH7IY-smm-analysis-china-is-ending-its-battery-export-vat-rebate-who-pays",
+     "date": "2026-12-28"
+    },
+    {
+     "publisher": "Shanghai Metals Market",
+     "title": "India Moves to Mandate Storage: Demand Visibility Improves, but Cell Localization Lags",
+     "url": "https://news.metal.com/newscontent/24KB2VNLUGWRSIKRHMYUHUKXB5MSD337O6657TA-india-moves-to-mandate-storage-demand-visibility-improves-but-cell-localization-lags-smm-analysis",
+     "date": "2026-11-11"
+    }
+   ],
+   "added": "2026-12-31"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "IESA: India's commissioned BESS hits 21 GWh; 2026 BESS tenders up 2.5x to 155.1 GWh",
+   "text": "IESA's annual report puts commissioned grid-scale BESS at 21 GWh against 0.8 GWh a year earlier, with 17.7 GWh of 2026 additions merchant-led. BESS tenders reached 155.1 GWh and about 131 GWh remain open, but of the 73.6 GWh tendered in 2024 only 4% is operational and 23% was cancelled. Assembly capacity of about 50 GWh far exceeds 11.3 GWh of cell capacity, so demand visibility is strong while cell dependence remains a concern.",
+   "tone": "info",
+   "companies": [],
+   "sources": [
+    {
+     "publisher": "Energy-Storage.news (ESS News)",
+     "title": "India commissions 20.2 GWh of BESS capacity in 2026",
+     "url": "https://www.ess-news.com/2026/12/28/india-commissions-20-2-gwh-of-bess-capacity-in-2026/",
+     "date": "2026-12-28"
+    },
+    {
+     "publisher": "SolarQuarter",
+     "title": "India's Energy Storage Tendering Reaches 197 GWh In 2026 As BESS Tariffs Stabilise Under VGF",
+     "url": "https://solarquarter.com/2026/12/25/indias-energy-storage-tendering-reaches-197-gwh-in-2026-as-bess-tariffs-stabilise-under-vgf/",
+     "date": "2026-12-25"
+    }
+   ],
+   "added": "2026-12-31"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Pace Digitek wins Rs 367.33 crore BESS order from G R Infraprojects for NTPC Mouda",
+   "text": "Pace Digitek's subsidiary Lineage Power received a Rs 367.33 crore (excluding GST) letter of award from G R Infraprojects for a 400 MWh battery system for the NTPC Mouda project. The scope covers supply, installation supervision, commissioning support, maintenance and extended warranty, with completion due by July 2027. It adds to Pace's BESS order flow and shows an EPC contractor sourcing its system from a listed integrator.",
+   "tone": "good",
+   "companies": [
+    "PACEDIGITK",
+    "GRINFRA"
+   ],
+   "sources": [
+    {
+     "publisher": "Angel One",
+     "title": "Pace Digitek Share Price Surges Over 2.5% After Receiving Rs 367 Crore BESS Order from G R Infraprojects",
+     "url": "https://www.angelone.in/news/stocks/pace-digitek-share-price-surges-over-2-5-after-receiving-367-crore-bess-order-from-g-r-infraprojects",
+     "date": "2026-12-24"
+    }
+   ],
+   "added": "2026-12-31"
+  },
   {
    "date": "2026-12-18",
    "title": "KP Group starts work on $540m, 20 GWh battery and BESS park in Gujarat's Bharuch",

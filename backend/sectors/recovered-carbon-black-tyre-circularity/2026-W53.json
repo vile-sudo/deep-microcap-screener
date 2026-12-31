@@ -1,0 +1,984 @@
+{
+ "slug": "recovered-carbon-black-tyre-circularity",
+ "name": "Recovered Carbon Black: Turning Scrap Tyres into Tyre Raw Material",
+ "icon": "chip",
+ "edition": "2026-W53",
+ "updated": "2026-12-31",
+ "scope": "Carbon black recovered from end-of-life tyres in India: the technology, the policy regime, what each listed company has built or promised, and what would prove or break the theme.",
+ "summary": {
+  "one_line": "India's listed recyclers are building recovered carbon black (rCB) capacity faster than they are showing tyre-maker approvals; today's profits come mainly from pyrolysis oil, other recycled rubber and EPR credits.",
+  "key_points": [
+   "Mordor Intelligence (updated 11 Sep 2026) forecasts global rCB volume rising from 138 kilotonnes in 2026 to 364 kilotonnes in 2031, a 21.35% CAGR (S20).",
+   "Only Hi-Green among the listed recyclers already sells rCB at scale: about 13,400 tonnes in FY26 per a concall summary (S5), though Screener shows 10,325 tonnes (S7). Tinna expects first sales in Q4 FY27 (S1), and GRP said on 30 Oct 2026 it had only a pilot plant (S4).",
+   "We found no named tyre-maker approval or offtake for any of these listed companies. Asked directly which tyre companies had approved its rCB, Tinna gave no name (S1); Hi-Green's tyre use is still in testing (S5).",
+   "Price claims differ widely. Tinna says rCB is at least 30-35% cheaper than virgin black (S1). Hi-Green's average of about Rs 30/kg (S5) is roughly 70% below PCBL's FY26 blended price of Rs 105/kg (S15), by our arithmetic and across different grades.",
+   "Pyrolysis units may not use imported tyres (S17), but the environment ministry's committee backed 50,000 tonnes a year of imports for Birla Carbon's partner Finster Black through FY29 (S16). A wider opening for plants that make rCB is being planned (S19).",
+   "EPR credits matter more than rCB today: they equal about 18% of Tinna's H1 FY27 EBITDA (S1) and about 32% of GRP's (S4), by our calculation.",
+   "Oil is a tailwind that may fade. The US EIA forecasts Brent at $85 in 2027 against $96 in 2026 (S22), and GRP told investors not to treat current pyrolysis earnings as a run rate (S4)."
+  ],
+  "for_investors": [
+   {
+    "title": "Who benefits",
+    "tone": "good",
+    "points": [
+     "Recyclers with continuous plants and domestic tyre collection: CPCB gives rCB a 1.25 weight for EPR credits, against 0.8 for continuous and 0.5 for batch pyrolysis oil and char (S17).",
+     "GRP, if Solapur is delivered: management targets close to 2x asset turns and mid-teen EBITDA margins on about Rs 140 crore (S4).",
+     "Tyre makers, which gain a cheaper recycled input. JK Tyre already lists rCB among the materials in its UX Royale Green tyre (S23)."
+    ]
+   },
+   {
+    "title": "Who is hurt / risks",
+    "tone": "bad",
+    "points": [
+     "Recyclers that cannot pass tyre-maker tests: Hi-Green's management says its rCB cannot match virgin quality and targets non-critical tyre parts and non-tyre uses (S5).",
+     "Companies buying scrap tyres at home: GRP says tighter imports have pushed up domestic prices (S4).",
+     "Leveraged or thinly covered names: GRP's debt-to-equity is 1.13x (S4). CARE reaffirmed Hi-Green at 'CARE D; Issuer Not Cooperating' in March 2026 before withdrawing the rating (S6)."
+    ]
+   },
+   {
+    "title": "What to watch",
+    "tone": "watch",
+    "points": [
+     "Tinna's first commercial rCB sales, guided for Q4 FY27 (S1).",
+     "Confirmation that GRP's 15,000-tonne rCB line was commissioned by end-December 2026, as guided (S4). We found no announcement.",
+     "Any formal change to the import rule for pyrolysis plants that make rCB (S19)."
+    ]
+   }
+  ]
+ },
+ "kpis": [
+  {
+   "label": "Global rCB volume growth",
+   "value": "21.35% CAGR",
+   "sub": "2026-31, Mordor forecast (S20)"
+  },
+  {
+   "label": "Global rCB volume",
+   "value": "138 kt",
+   "sub": "2026 estimate (S20)"
+  },
+  {
+   "label": "rCB discount claimed by Tinna",
+   "value": "30-35%+",
+   "sub": "vs virgin black, 26 Oct 2026 (S1)"
+  },
+  {
+   "label": "Hi-Green average rCB price",
+   "value": "~Rs 30/kg",
+   "sub": "FY26 concall summary (S5)"
+  },
+  {
+   "label": "GRP Solapur investment",
+   "value": "~Rs 140 cr",
+   "sub": "Rs 114 cr spent by Sep 2026 (S4)"
+  },
+  {
+   "label": "Tyres recycled in India",
+   "value": "~3 mn t",
+   "sub": "2024-25; 1.6 mn t domestic (S19)"
+  },
+  {
+   "label": "Brent forecast",
+   "value": "$85/bbl",
+   "sub": "2027 average; $96 in 2026, EIA (S22)"
+  }
+ ],
+ "sections": [
+  {
+   "id": "theme_explainer",
+   "title": "What rCB is and why it matters now",
+   "subsections": [
+    {
+     "title": "How it is made and what it can replace",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Pyrolysis heats scrap tyres without oxygen and splits them into oil, gas, steel and a solid char. Milling and treating the char gives rCB. India's rules count rCB separately from raw char, and CPCB assumes 3.676 tonnes of waste tyre for each tonne of rCB (S17)."
+      },
+      {
+       "type": "p",
+       "text": "The limit is quality. A tyre contains many carbon black grades plus silica and zinc, and these end up in the char as ash."
+      },
+      {
+       "type": "table",
+       "caption": "What rCB can and cannot do",
+       "columns": [
+        "Question",
+        "Evidence"
+       ],
+       "rows": [
+        [
+         "Ash content",
+         "Roughly 10-20% by weight. Acid-base treatment cut it to 4.9% in one study (S21)"
+        ],
+        [
+         "Which virgin grades",
+         "About 20% of N550/N660, the semi-reinforcing grades, in SBR rubber with little loss of strength (S21)"
+        ],
+        [
+         "Tyre use",
+         "Partial replacement only. Tinna says the purest rCB goes to tyres (S1); Hi-Green targets non-critical tyre parts (S5)"
+        ],
+        [
+         "Non-tyre use",
+         "Rubber mats, conveyor belts and masterbatch (S1); flooring and compounding (S5)"
+        ],
+        [
+         "Reward for purity",
+         "rCB below 5% ash earns a 15-25% premium in automotive coatings and inks, per Mordor (S20)"
+        ]
+       ]
+      },
+      {
+       "type": "callout",
+       "tone": "info",
+       "text": "We found no company-disclosed ash or moisture figures for Tinna, GRP or Hi-Green, so their product quality cannot be compared yet."
+      }
+     ]
+    },
+    {
+     "title": "Demand drivers, and what survives cheaper oil",
+     "blocks": [
+      {
+       "type": "chart",
+       "title": "Global recovered carbon black volume",
+       "unit": "kilotonnes",
+       "series": [
+        {
+         "name": "Volume (2031 is a forecast)",
+         "points": [
+          [
+           "2025",
+           113.89
+          ],
+          [
+           "2026",
+           138.21
+          ],
+          [
+           "2031F",
+           363.7
+          ]
+         ]
+        }
+       ],
+       "source": "Source: Mordor Intelligence (S20)"
+      },
+      {
+       "type": "bullets",
+       "items": [
+        "Tyre-maker targets: Mordor treats goals of at least 40% sustainable material by 2030 as the largest driver, adding 6.8 points to growth (S20). This does not depend on oil.",
+        "Regulation: Indian tyre producers must buy recycling certificates equal to 100% of the tyres they made or imported two years earlier (S17). This does not depend on oil either.",
+        "Cost: Tinna's management says virgin black follows crude while rCB pricing is steadier (S1). If so, cheaper oil narrows the discount.",
+        "Pyrolysis oil: GRP says its price tracks crude and furnace oil, and that crude rose from the mid-$60s to about $100 between January and September 2026 (S4)."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "The oil link is looser than it looks. Hi-Green's oil price slipped to about Rs 41-45/kg even with crude above $90, because road-building demand was disrupted (S5). At those prices a kilogram of oil still earns more than a kilogram of rCB at about Rs 30 (S5). We therefore expect a fall in oil prices to hurt pyrolysis earnings first, while policy-led rCB demand holds up better."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "policy_and_capex",
+   "title": "Policy, feedstock and capacity",
+   "subsections": [
+    {
+     "title": "Rules that shape the economics",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "EPR credits by product (CPCB)",
+       "columns": [
+        "Product",
+        "Weight",
+        "Conversion factor",
+        "Credits per tonne sold*"
+       ],
+       "rows": [
+        [
+         "Recovered carbon black",
+         "1.25",
+         "3.676",
+         "4.60 (S17)"
+        ],
+        [
+         "Reclaimed rubber",
+         "1.3",
+         "1.298",
+         "1.69 (S17)"
+        ],
+        [
+         "Crumb rubber",
+         "1.0",
+         "1.333",
+         "1.33 (S17)"
+        ],
+        [
+         "Pyrolysis oil and char, continuous",
+         "0.8",
+         "1.49",
+         "1.19 (S17)"
+        ],
+        [
+         "Pyrolysis oil and char, batch",
+         "0.5",
+         "1.49",
+         "0.75 (S17)"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "*Our calculation: weight times conversion factor. Imported tyres get a weight of 1 for every product (S17). The credit value is disputed: Tinna sold about 100,000 units at a floor price near Rs 2,500 each (S2), while Hi-Green described rates of about Rs 1 against Rs 8 once expected and suggested claiming may not be worthwhile (S5)."
+      },
+      {
+       "type": "bullets",
+       "items": [
+        "Import bar: importing waste tyres to make pyrolysis oil or char is prohibited (S17). Tinna and GRP both confirmed in October 2026 that they use domestic tyres for pyrolysis (S1)(S4).",
+        "The exception: in January 2025 a ministry committee recommended extending Finster Black's 50,000-tonne import permission to FY27-FY29, with a review after two years and a 10-year cap (S16). Actual imports still needed separate clearance (S16).",
+        "Possible opening: Down To Earth reported in May 2026 that the government plans to allow imports for pyrolysis only where the plant can make rCB (S19). We found no notification.",
+        "Plant rules: CPCB sent a revised operating procedure to state boards in January 2024. The National Green Tribunal had ordered non-compliant units closed until they comply (S18).",
+        "Oil sales limits: CPCB told the tribunal in March 2024 that pyrolysis oil was not permitted as a fuel in Maharashtra or Andhra Pradesh, among others, though experts favoured allowing it (S18). Tinna's Varale and GRP's Solapur plants are in Maharashtra and Tinna's new site is in Andhra Pradesh, so the current state position needs checking."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Is there enough scrap tyre?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "India recycled about 3 million tonnes of tyres in 2024-25: 1.6 million domestic and 1.4 million imported. Pyrolysis took 2.68 million tonnes (S19). That is over 1 million tonnes more than the whole domestic supply, which suggests imported tyres reach pyrolysis units despite the bar. This is our inference and assumes the figures share one basis."
+      },
+      {
+       "type": "p",
+       "text": "GRP's managing director made a similar point, saying some end-of-life tyres do end up in unorganised pyrolysis (S4). Strict enforcement would remove weak competitors but could also leave compliant plants competing for less material. Birla Carbon told the ministry it could not find stable domestic supply of the volume and uniformity it needed (S16)."
+      }
+     ]
+    },
+    {
+     "title": "Capacity being built",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "Announced Indian pyrolysis and rCB capacity",
+       "columns": [
+        "Company",
+        "Capacity",
+        "Status"
+       ],
+       "rows": [
+        [
+         "Tinna (Varale)",
+         "100 tonnes a day of pyrolysis and downstream (S1)",
+         "Oil on sale since Q2 FY27; rCB output guided for Q3, sales for Q4 (S1)"
+        ],
+        [
+         "GRP (Solapur)",
+         "15,000 to 45,000 t/yr pyrolysis; 15,000 t/yr rCB (S4)",
+         "rCB guided for end-December 2026; new lines late March to early April 2027 (S4)"
+        ],
+        [
+         "Hi-Green",
+         "300 tonnes a day at three plants (S5)",
+         "Operating; about 70% utilised (S5)"
+        ],
+        [
+         "Talbros-Lohum JV",
+         "Not disclosed (S12)",
+         "Start planned from July 2027 (S12)"
+        ],
+        [
+         "Capital Carbon (Rathi, unlisted)",
+         "20,000 t/yr rCB (S24)",
+         "Commissioned, reported October 2025 (S24)"
+        ],
+        [
+         "Epsilon Carbon (unlisted)",
+         "9,500 t/yr rCB planned (S25)",
+         "Was due in FY26 (S25); start not confirmed by us"
+        ]
+       ]
+      },
+      {
+       "type": "callout",
+       "tone": "warn",
+       "text": "GRP, Capital Carbon and Epsilon alone add up to about 44,500 tonnes a year (S4)(S24)(S25), or roughly a third of Mordor's entire 2026 global volume (S20). Supply could outrun approved demand."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "listed_company_impact",
+   "title": "Listed companies: what is real today",
+   "subsections": [
+    {
+     "title": "Exposure today and by FY28-29",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "How much of each company is rCB and pyrolysis",
+       "columns": [
+        "Company",
+        "Today",
+        "FY28-29 view",
+        "Margin and asset turn"
+       ],
+       "rows": [
+        [
+         "Tinna",
+         "Oil sales began in Q2 FY27, amount not given on the call (S1). Management estimated 7-10% of FY27 revenue for oil plus rCB (S2)",
+         "No split given. FY29 goal is Rs 1,000 cr of group revenue, helped by Andhra (S1)",
+         "About 18% EBITDA; sales of 2.5-3x capex, both company guidance (S1)"
+        ],
+        [
+         "GRP",
+         "Pyrova revenue not disclosed. Rs 114 cr invested (S4), about 28% of equity plus debt on our maths (S3)",
+         "About Rs 280 cr of sales if Solapur reaches 2x turns on Rs 140 cr (our maths, S4), against Rs 608 cr trailing group sales (S9)",
+         "Mid-teen EBITDA target; close to 2x turns (S4)"
+        ],
+        [
+         "Hi-Green",
+         "Nearly the whole business. rCB roughly 22-29% of FY26 sales, our estimate from volume and price (S5)(S7)",
+         "30-40% growth guided for FY27, with similar growth targeted in FY28 (S5)",
+         "20-25% EBITDA target (S5); a new 100 t/day line costs about Rs 50 cr (S5)"
+        ],
+        [
+         "Talbros",
+         "None; Rs 9.95 cr committed (S12)",
+         "Starts from July 2027 at the earliest; no revenue forecast (S12)",
+         "Not disclosed (S12)"
+        ],
+        [
+         "PCBL",
+         "ECOZEN6000R launched December 2025 (S14); we found no sales disclosure",
+         "Not disclosed",
+         "Not disclosed"
+        ]
+       ]
+      },
+      {
+       "type": "bullets",
+       "items": [
+        "Tinna: H1 FY27 revenue was Rs 313 crore, EBITDA Rs 63 crore and PAT Rs 38 crore (S1). It bought 40 acres in Andhra Pradesh for a Rs 250 crore, three-year complex, but that also covers plastics and crumb rubber, and rCB capacity is undecided (S1).",
+        "GRP: Pyrova made its first positive contribution in Q2 FY27, which management called 'not sufficient profits' (S4). A Gujarat plant is planned through December 2027 (S3).",
+        "Hi-Green: management is slowing new sites. Two possible locations are being evaluated and neither is final (S5), so the proposed extra 100 tonne-a-day line is not yet a commitment.",
+        "Talbros: the commitment is separate from its Rs 103 crore FY27 capex plan and equals about a tenth of it (S12)."
+       ]
+      },
+      {
+       "type": "callout",
+       "tone": "info",
+       "text": "EPR income was about Rs 11.3 crore at Tinna in H1 FY27, against EBITDA of Rs 63 crore (S1), and Rs 11.5 crore at GRP, against Rs 35.6 crore (S4). A change in credit prices would hurt sooner than an rCB delay."
+      }
+     ]
+    },
+    {
+     "title": "Have tyre makers signed up?",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "Evidence of tyre-maker acceptance",
+       "columns": [
+        "Supplier",
+        "Tyre maker",
+        "Status"
+       ],
+       "rows": [
+        [
+         "Tinna",
+         "None named",
+         "Asked on the call, management gave no name and offered to follow up by email (S1)"
+        ],
+        [
+         "GRP",
+         "None named",
+         "Approvals 'in a few key markets' are a second-half priority (S4)"
+        ],
+        [
+         "Hi-Green",
+         "Industry body ATMA",
+         "Still in testing (S5)"
+        ],
+        [
+         "Finster Black / Birla Carbon",
+         "CEAT and Apollo",
+         "Samples in November 2024 with positive feedback; first truckload for trials hoped for by August 2025 (S16)"
+        ],
+        [
+         "Pyrum (Germany)",
+         "Continental",
+         "Unlimited delivery approval, May 2026 (S20)"
+        ],
+        [
+         "Not named",
+         "JK Tyre",
+         "rCB used in UX Royale Green; supplier and quantity not given (S23)"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Approval is slow. Hi-Green says a new rCB line takes 1 to 1.5 years to ramp up because of certification, testing and trials (S5). Birla Carbon expected about nine months just to move from samples to plant trials (S16). On that pace, a line starting in early 2027 may not see meaningful tyre volumes until FY28 or later, in our view."
+      }
+     ]
+    },
+    {
+     "title": "Is it already in the price?",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "Share price moves to late December 2026",
+       "columns": [
+        "Stock",
+        "Price (Rs)",
+        "6 months",
+        "12 months"
+       ],
+       "rows": [
+        [
+         "Tinna",
+         "946 (S8)",
+         "+1.6% (S8)",
+         "+20.7% (S8)"
+        ],
+        [
+         "GRP",
+         "1,778 (S9)",
+         "Not cited",
+         "-1% (S9)"
+        ],
+        [
+         "Hi-Green",
+         "112 (S7)",
+         "Not cited",
+         "-35% (S7)"
+        ],
+        [
+         "Talbros",
+         "440 (S10)",
+         "+5.8% (S10)",
+         "+60% (S10)"
+        ],
+        [
+         "PCBL",
+         "238, 28 Dec (S11)",
+         "-25% (S11)",
+         "-22% (S11)"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "There is no broad rCB rally. Tinna trades about 79% above its 52-week low of Rs 527 (S8), but it has been flat for six months and its H1 profit grew 60% (S1), so earnings growth could account for the 12-month rise without any rCB premium. Talbros's gain cannot rest on a Rs 9.95 crore stake (S12). Hi-Green, the purest rCB stock, has fallen the most."
+      },
+      {
+       "type": "p",
+       "text": "GRP looks the most dependent on delivery: it trades on 84 times trailing earnings with a ROCE of 6.94% (S9). Hi-Green trades on 37 times with a ROCE of 10.2% (S7)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "research_house_views",
+   "title": "Research views and the carbon black cycle",
+   "subsections": [
+    {
+     "title": "What outside researchers say",
+     "blocks": [
+      {
+       "type": "bullets",
+       "items": [
+        "Mordor Intelligence sees tyres taking 71% of rCB volume in 2025. It names immature pyrolysis technology and uneven feedstock as the main brakes, and notes that Black Bear Carbon went bankrupt in 2025 after failing to finance a plant (S20).",
+        "ICICI Direct (3 May 2026) blamed PCBL's weak Q4 FY26 margins on domestic overcapacity and a hard export market. The pages we read, which set out its investment case and forecasts, do not mention rCB (S15).",
+        "Down To Earth, covering NITI Aayog's work, puts revenue lost to missing pyrolysis oil and rCB standards at about Rs 7,500 crore a year (S19).",
+        "Gravita, a listed recycler, offers a sceptical signal: in October 2026 it put its Indian tyre plant 'on a back burner', citing the import curbs and a GST problem on local scrap (S13)."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "We did not find broker research that values any listed company on its rCB business. Coverage is mostly company calls and media summaries."
+      }
+     ]
+    },
+    {
+     "title": "Could a virgin carbon black slump squeeze rCB?",
+     "blocks": [
+      {
+       "type": "chart",
+       "title": "PCBL carbon black EBITDA per tonne",
+       "unit": "Rs per tonne",
+       "series": [
+        {
+         "name": "EBITDA per tonne",
+         "points": [
+          [
+           "FY23",
+           16543
+          ],
+          [
+           "FY24",
+           19322
+          ],
+          [
+           "FY25",
+           19135
+          ],
+          [
+           "FY26",
+           14222
+          ],
+          [
+           "FY27E",
+           16000
+          ],
+          [
+           "FY28E",
+           17500
+          ]
+         ]
+        }
+       ],
+       "source": "Source: ICICI Direct; FY27-28 are its estimates (S15)"
+      },
+      {
+       "type": "p",
+       "text": "Yes. PCBL's profit per tonne fell about 26% in FY26 (S15), and it still plans to lift capacity from 8.8 lakh tonnes to more than 1 million tonnes by FY28 (S15). ICICI Direct also assumes PCBL's average price drops from Rs 125/kg in FY27 to Rs 110/kg in FY28 (S15). rCB sells at a discount to virgin black, so a lower virgin price caps what recyclers can charge."
+      },
+      {
+       "type": "p",
+       "text": "Competition from unlisted players is ahead on scale. Capital Carbon has 20,000 tonnes a year (S24), and Finster has Birla Carbon's backing, import permission and samples with tyre makers (S16)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "risks_and_catalysts",
+   "title": "Risks and dated milestones",
+   "subsections": [
+    {
+     "title": "Key risks",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "What could go wrong",
+       "columns": [
+        "Risk",
+        "Why it matters",
+        "Most exposed"
+       ],
+       "rows": [
+        [
+         "Customer rejection",
+         "Hi-Green says its rCB cannot match virgin quality and mentions rejections (S5)",
+         "Hi-Green, Tinna, GRP"
+        ],
+        [
+         "Delay",
+         "GRP's first pyrolysis line took four to five months to stabilise (S4)",
+         "GRP, Tinna"
+        ],
+        [
+         "Scrap tyre inflation",
+         "GRP's gross margin fell to 46% from 51% a year earlier, mainly on raw material costs (S4)",
+         "GRP, Hi-Green"
+        ],
+        [
+         "Oil price fall",
+         "GRP warns that oil realisations will soften if energy markets normalise (S4)",
+         "Hi-Green, GRP"
+        ],
+        [
+         "EPR misuse or price cuts",
+         "GRP concedes some credits reach informal recyclers, while audits are tightening (S4)",
+         "GRP, Tinna"
+        ],
+        [
+         "Leverage and credit",
+         "GRP's gross debt is Rs 219 crore (S4). Hi-Green's last CARE rating was D, non-cooperating, before withdrawal (S6)",
+         "GRP, Hi-Green"
+        ],
+        [
+         "Liquidity",
+         "Hi-Green is an SME-board stock with a market value near Rs 280 crore (S7)",
+         "Hi-Green"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "title": "What to track over 6-18 months",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "Milestones",
+       "columns": [
+        "When",
+        "Event",
+        "What would be a good sign"
+       ],
+       "rows": [
+        [
+         "End-December 2026",
+         "GRP's rCB line due (S4)",
+         "Exchange filing confirming commissioning"
+        ],
+        [
+         "12 January 2027",
+         "Next EIA oil outlook (S22)",
+         "Brent forecast holding near $85"
+        ],
+        [
+         "January-February 2027",
+         "Q3 FY27 results and calls",
+         "Tinna confirms rCB output; oil and rCB revenue disclosed"
+        ],
+        [
+         "Early 2027",
+         "Two-year review of Finster's import permission falls due (S16)",
+         "A clear rule that applies to all rCB makers"
+        ],
+        [
+         "January-March 2027",
+         "Tinna's first commercial rCB sales (S1)",
+         "A named tyre customer"
+        ],
+        [
+         "Late March to April 2027",
+         "GRP's two new pyrolysis lines (S4)",
+         "Stable running within 60 days"
+        ],
+        [
+         "July 2027 onward",
+         "Talbros-Lohum JV start (S12)",
+         "Capacity and site disclosed"
+        ],
+        [
+         "July-September 2027",
+         "Full Solapur effect at GRP (S4)",
+         "Group EBITDA margin moving from 11% to the mid-teens"
+        ],
+        [
+         "Through December 2027",
+         "GRP's Gujarat complex (S3)",
+         "Started only after Solapur proves itself"
+        ]
+       ]
+      },
+      {
+       "type": "bullets",
+       "items": [
+        "No date yet: national quality standards for rCB and pyrolysis oil, mandatory emission monitoring and a GST cut from 18% to 5% have all been proposed (S19).",
+        "PCBL's ISCC PLUS certificate for the unit that makes ECOZEN6000R was valid to 28 December 2026 (S14). We have not confirmed its renewal.",
+        "We found no Indian rule requiring recycled content in tyres. Such a rule would strengthen the theme more than any single plant."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "companies": [
+  {
+   "name": "Tinna Rubber & Infrastructure",
+   "nse": "TINNARUBR",
+   "bse": "530475",
+   "bucket": "tyre_recyclers_rcb",
+   "role": "Tyre recycler making crumb, micronised and reclaimed rubber, with a 100 tonne-a-day pyrolysis plant at Varale (S1).",
+   "impact": "rCB sales are guided to start in Q4 FY27 at about an 18% EBITDA margin (S1). Oil and rCB were estimated at 7-10% of FY27 revenue (S2), so the core business still drives results."
+  },
+  {
+   "name": "GRP",
+   "nse": "GRPLTD",
+   "bse": "509152",
+   "bucket": "tyre_recyclers_rcb",
+   "role": "Reclaimed rubber maker whose Pyrova arm runs pyrolysis at Solapur; a 15,000-tonne rCB line is being commissioned (S4).",
+   "impact": "Potentially the largest change to group earnings, but with debt-to-equity of 1.13x (S4) and shares at 84 times trailing earnings (S9), delays would be costly."
+  },
+  {
+   "name": "Hi-Green Carbon",
+   "nse": "HIGREEN",
+   "bse": null,
+   "bucket": "tyre_recyclers_rcb",
+   "role": "SME-listed pyrolysis operator with 300 tonnes a day across three plants, selling rCB, oil and steel (S5).",
+   "impact": "The most direct exposure. H1 FY27 sales were Rs 98 crore (S7), but tyre use of its rCB is still in testing (S5) and its credit history needs care (S6)."
+  },
+  {
+   "name": "Talbros Automotive Components",
+   "nse": "TALBROAUTO",
+   "bse": "505160",
+   "bucket": "rcb_jv_entrants",
+   "role": "Auto-parts maker with 49% of a venture with Lohum to make rCB and devulcanised rubber (S12).",
+   "impact": "Immaterial for now: Rs 9.95 crore committed, start planned from July 2027, and no capacity or buyers disclosed (S12)."
+  },
+  {
+   "name": "PCBL Chemical",
+   "nse": "PCBL",
+   "bse": "506590",
+   "bucket": "carbon_black_blenders",
+   "role": "Large virgin carbon black maker; its Tamil Nadu unit launched ECOZEN6000R, a blend of virgin and recovered black (S14).",
+   "impact": "rCB is a hedge and a customer offering. Earnings depend on virgin margins, which fell in FY26 on overcapacity and weak exports (S15)."
+  },
+  {
+   "name": "Gravita India",
+   "nse": "GRAVITA",
+   "bse": "533282",
+   "bucket": "other",
+   "role": "Metals recycler that uses tyre pyrolysis oil inside its African plants (S13).",
+   "impact": "It has deferred its Indian tyre plant, saying only that it may come within three years, and cites import limits and GST on local scrap (S13). No near-term rCB earnings."
+  },
+  {
+   "name": "JK Tyre & Industries",
+   "nse": "JKTYRE",
+   "bse": "530007",
+   "bucket": "other",
+   "role": "Tyre maker and rCB user: its UX Royale Green tyre has 80% sustainable materials, including rCB (S23).",
+   "impact": "Shows that Indian tyre makers can use rCB in a commercial product, but the quantity is not disclosed (S23)."
+  },
+  {
+   "name": "Apollo Tyres",
+   "nse": "APOLLOTYRE",
+   "bse": "500877",
+   "bucket": "other",
+   "role": "Potential rCB buyer; it received samples from Finster Black in November 2024 (S16).",
+   "impact": "Birla Carbon says buyers like Apollo will commit only if plants meet top environmental standards and supply is secured for years (S16). That favours large, certified suppliers."
+  },
+  {
+   "name": "CEAT",
+   "nse": "CEATLTD",
+   "bse": "500878",
+   "bucket": "other",
+   "role": "Potential rCB buyer; it was sampled by Finster Black in November 2024, with feedback described as positive (S16).",
+   "impact": "A supply contract would be a strong signal for the sector. We found no disclosed offtake; the same supply and environmental conditions apply (S16)."
+  }
+ ],
+ "sources": [
+  {
+   "id": "S1",
+   "publisher": "Tinna Rubber & Infrastructure",
+   "title": "Q2 and H1 FY27 earnings conference call transcript",
+   "url": "https://tinna.in/wp-content/uploads/2026/10/Earning-Call-Transcript-Oct-2026.pdf",
+   "date": "2026-10-26",
+   "kind": "company"
+  },
+  {
+   "id": "S2",
+   "publisher": "gloom.sh",
+   "title": "Tinna Rubber Q1 FY27 earnings call transcript and summary",
+   "url": "https://gloom.sh/stocks/tinnarubr:nse/transcripts/q1-2027",
+   "date": "2026-07-22",
+   "kind": "other"
+  },
+  {
+   "id": "S3",
+   "publisher": "GRP Limited",
+   "title": "Investor presentation Q2 and H1 FY27",
+   "url": "https://www.grpweb.com/upload/investorreport/Investors%20Presentation_Q2FY27_Signed_1793209464.pdf",
+   "date": "2026-10-28",
+   "kind": "company"
+  },
+  {
+   "id": "S4",
+   "publisher": "GRP Limited",
+   "title": "Q2 and H1 FY27 earnings call transcript (call of 30 October 2026)",
+   "url": "https://grpweb.com/upload/investorreport/CoveringLetter_1793900672.pdf",
+   "date": "2026-11-05",
+   "kind": "company"
+  },
+  {
+   "id": "S5",
+   "publisher": "Sovrenn",
+   "title": "Hi-Green Carbon concall summary: key highlights and FY26 results",
+   "url": "https://www.sovrenn.com/knowledge/hi-green-carbon-concall-summary-key-highlights-and-fy-26-results",
+   "date": "2026-06-30",
+   "kind": "research"
+  },
+  {
+   "id": "S6",
+   "publisher": "CARE Ratings",
+   "title": "Press release: Hi-Green Carbon Limited (seen in search results)",
+   "url": "https://www.careratings.com/upload/CompanyFiles/PR/202603120346_Hi-Green_Carbon_Limited.pdf",
+   "date": "2026-03-09",
+   "kind": "primary"
+  },
+  {
+   "id": "S7",
+   "publisher": "Screener.in",
+   "title": "Hi-Green Carbon Ltd consolidated",
+   "url": "https://www.screener.in/company/HIGREEN/consolidated/",
+   "date": "2026-12-30",
+   "kind": "other"
+  },
+  {
+   "id": "S8",
+   "publisher": "ICICI Direct",
+   "title": "Tinna Rubber & Infrastructure share price page",
+   "url": "https://www.icicidirect.com/stocks/tinna-rubber-and-infrastructure-ltd-share-price",
+   "date": "2026-12-30",
+   "kind": "other"
+  },
+  {
+   "id": "S9",
+   "publisher": "Screener.in",
+   "title": "GRP Ltd consolidated",
+   "url": "https://www.screener.in/company/GRPLTD/consolidated/",
+   "date": "2026-12-30",
+   "kind": "other"
+  },
+  {
+   "id": "S10",
+   "publisher": "ICICI Direct",
+   "title": "Talbros Automotive Components share price page",
+   "url": "https://www.icicidirect.com/stocks/talbros-automotive-components-ltd-share-price",
+   "date": "2026-12-30",
+   "kind": "other"
+  },
+  {
+   "id": "S11",
+   "publisher": "Kotak Neo",
+   "title": "PCBL Chemical share price page (seen in search results)",
+   "url": "https://www.kotakneo.com/stocks/pcbl-chemical-share-price/",
+   "date": "2026-12-28",
+   "kind": "other"
+  },
+  {
+   "id": "S12",
+   "publisher": "Multibagg AI",
+   "title": "Talbros commits Rs 9.95 crore to Lohum venture from July 2027",
+   "url": "https://www.multibagg.ai/market-pulse/articles/talbros-lohum-recycled-materials-venture-ppt-cmwbvuh46001y2rpb5t8quyi1",
+   "date": "2026-11-11",
+   "kind": "news"
+  },
+  {
+   "id": "S13",
+   "publisher": "StockAnalysis",
+   "title": "Gravita India Q2 FY27 earnings call transcript",
+   "url": "https://stockanalysis.com/quote/nse/GRAVITA/transcripts/716456-q2-26-27/",
+   "date": "2026-10-28",
+   "kind": "other"
+  },
+  {
+   "id": "S14",
+   "publisher": "PCBL Chemical",
+   "title": "Exchange filing: PCBL (TN) ISCC PLUS certification and ECOZEN6000R launch",
+   "url": "https://bsmedia.business-standard.com/_media/bs/data/announcements/bse/30122025/8d54075b-1b21-40b2-ba46-0e56faac2f07.pdf",
+   "date": "2025-12-30",
+   "kind": "company"
+  },
+  {
+   "id": "S15",
+   "publisher": "ICICI Direct Research",
+   "title": "PCBL Chemical Q4 FY26 result update",
+   "url": "https://www.icicidirect.com/mailcontent/idirect_pcbl_q4fy26.pdf",
+   "date": "2026-05-03",
+   "kind": "research"
+  },
+  {
+   "id": "S16",
+   "publisher": "Ministry of Environment, Forest and Climate Change",
+   "title": "Decision on recommendations of the 91st Technical Review Committee meeting (28 January 2025)",
+   "url": "https://moef.gov.in/uploads/pdf-uploads/pdf_67bc078f1776e7.68070678.pdf",
+   "date": "2025-01-28",
+   "kind": "primary"
+  },
+  {
+   "id": "S17",
+   "publisher": "Central Pollution Control Board",
+   "title": "Waste tyre EPR portal: frequently asked questions",
+   "url": "https://eprtyres.cpcb.gov.in/rules/pdf/FAQ.pdf",
+   "date": "2024-08-28",
+   "kind": "primary"
+  },
+  {
+   "id": "S18",
+   "publisher": "Central Pollution Control Board / National Green Tribunal",
+   "title": "CPCB response in Execution Application 39/2023 in OA 400/2019",
+   "url": "https://www.greentribunal.gov.in/sites/default/files/news_updates/Response%20by%20CPCB%20in%20Execution%20Application%20No.%2039%20of%202023%20In%20Original%20Application%20No.%20400%20of%202019%20(Social%20Action%20for%20Forest%20&%20Environment%20(SAFE)%20Vs.%20Union%20of%20India).pdf",
+   "date": "2024-03-20",
+   "kind": "primary"
+  },
+  {
+   "id": "S19",
+   "publisher": "Down To Earth",
+   "title": "Waste tyre management overhaul: NITI Aayog proposes new standards for tyre pyrolysis oil and recovered carbon black",
+   "url": "https://www.downtoearth.org.in/waste/waste-tyre-management-overhaul-niti-aayog-proposes-new-standards-for-tyre-pyrolysis-oil-and-recovered-carbon-black",
+   "date": "2026-05-06",
+   "kind": "news"
+  },
+  {
+   "id": "S20",
+   "publisher": "Mordor Intelligence",
+   "title": "Recovered Carbon Black Market Size and Share",
+   "url": "https://www.mordorintelligence.com/industry-reports/recovered-carbon-black-market",
+   "date": "2026-09-11",
+   "kind": "research"
+  },
+  {
+   "id": "S21",
+   "publisher": "Weibold Academy",
+   "title": "Upgrading recovered carbon black from end-of-life tires",
+   "url": "https://weibold.com/upgrading-recovered-carbon-black-from-endoflife-tires",
+   "date": "2021-09-30",
+   "kind": "research"
+  },
+  {
+   "id": "S22",
+   "publisher": "US Energy Information Administration",
+   "title": "Short-Term Energy Outlook, December 2026",
+   "url": "https://www.eia.gov/outlooks/steo/",
+   "date": "2026-12-08",
+   "kind": "primary"
+  },
+  {
+   "id": "S23",
+   "publisher": "Tyre Trends",
+   "title": "Sustainability and manufacturing excellence paving the way for JK Tyre",
+   "url": "https://www.tyre-trends.com/news/sustainability-and-manufacturing-excellence-paving-the-way-for-jk-tyre",
+   "date": "2025-12-11",
+   "kind": "news"
+  },
+  {
+   "id": "S24",
+   "publisher": "Tyre Trends",
+   "title": "Capital Carbon successfully commissions new greenfield rCB facility",
+   "url": "https://tyre-trends.com/materials/capital-carbon-successfully-commissions-new-greenfield-rcb-facility",
+   "date": "2025-10-21",
+   "kind": "news"
+  },
+  {
+   "id": "S25",
+   "publisher": "Weibold",
+   "title": "Epsilon Carbon to build tyre recycling plant in Karnataka and launch sustainable carbon black line",
+   "url": "https://weibold.com/epsilon-carbon-to-build-tyre-recycling-plant-in-karnataka-and-launch-sustainable-carbon-black-line",
+   "date": "2025-01-29",
+   "kind": "news"
+  }
+ ],
+ "method": "First edition, researched on the web on 31 December 2026. The Tinna and GRP October 2026 call transcripts, the GRP presentation, the PCBL filing, the CPCB and environment ministry papers and the first three pages of the ICICI Direct note were read directly. Other pages were read through an automated page-reading tool that returns extracts, and S6 and S11 were seen only as search results. Hi-Green's H1 FY27 exchange filings did not load, so its operating detail comes from a third-party summary of the FY26 call and from Screener; the two disagree on rCB tonnage and both figures are shown. S2 and S13 are third-party transcripts and S12 is a media summary of a company presentation. The numbers.json file mentioned in the brief was not in the folder, so prices and ratios come from the pages cited. Items marked as our calculation, estimate or inference are ours. Six-month returns are left out for GRP, where sources conflicted, and for Hi-Green, where no late-December figure was found. Market-cap coverage runs from micro cap to large cap, but the larger names are users or adjacent businesses: the pure rCB exposure is confined to small and micro caps.",
+ "bucket_labels": {
+  "tyre_recyclers_rcb": [
+   "Tyre recyclers making or commissioning rCB",
+   "Pyrolysis operators that process end-of-life tyres into oil, steel and recovered carbon black"
+  ],
+  "rcb_jv_entrants": [
+   "New entrants via JV",
+   "Auto-component companies entering rCB through a partnership"
+  ],
+  "carbon_black_blenders": [
+   "Virgin carbon black makers adding circular grades",
+   "Established producers blending rCB into sustainable grades; a very small part of their business"
+  ],
+  "other": [
+   "Other",
+   ""
+  ]
+ },
+ "kind": "theme"
+}

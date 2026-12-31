@@ -1,28 +1,51 @@
 {
- "updated": "2026-12-21T04:59+05:30",
+ "updated": "2026-12-31T07:38+05:30",
  "figures": [
   {
-   "label": "Diamond Power share price",
-   "value": "Rs 349.10",
-   "as_of": "2026-12-02",
-   "note": "+1.2% intraday at 2:22 pm",
+   "label": "LME copper (cash settlement)",
+   "value": "$11,985/t",
+   "as_of": "2026-12-30",
+   "note": "+0.5% vs 29 Dec; -4.7% vs 2 Jan 2026 (our calculation)",
    "source": {
-    "publisher": "DSIJ",
-    "url": "https://insights.dsij.in/dsijarticledetail/diamond-power-signs-rs-2314-crore-mou-with-adani-energy-order-book-surges-to-rs-7564-crore"
+    "publisher": "Westmetall",
+    "url": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Cu_cash"
    }
   },
   {
-   "label": "Diamond Power outstanding orders",
-   "value": "Rs 7,564.38 cr",
-   "as_of": "2026-12-02",
-   "note": "up from Rs 5,250 cr after Adani MoU",
+   "label": "LME aluminium (cash settlement)",
+   "value": "$2,538/t",
+   "as_of": "2026-12-30",
+   "note": "-0.9% vs 29 Dec; -15.0% vs 2 Jan 2026 (our calculation)",
    "source": {
-    "publisher": "DSIJ",
-    "url": "https://insights.dsij.in/dsijarticledetail/diamond-power-signs-rs-2314-crore-mou-with-adani-energy-order-book-surges-to-rs-7564-crore"
+    "publisher": "Westmetall",
+    "url": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Al_cash"
    }
   }
  ],
  "items": [
+  {
+   "date": "2026-12-29",
+   "title": "LME aluminium touches weakest since June 2025; copper trades near $12,000",
+   "text": "LME three-month aluminium fell about 1% to $2,578 a tonne by 1115 GMT on 29 December, after touching $2,523, its weakest since June 2025. LME copper fell 0.5% to $12,003 a tonne, while China's Yangshan import premium rose to a record $550. These are the conductor metals for Indian cable and conductor makers, so the moves bear on selling prices and inventory values, not on the super-clean compound plan itself.",
+   "tone": "watch",
+   "companies": [
+    "APARINDS",
+    "KEI",
+    "POLYCAB",
+    "DIACABS",
+    "UNIVCABLES",
+    "FINCABLES"
+   ],
+   "sources": [
+    {
+     "publisher": "MarketTechGuru",
+     "title": "$400 to $7.50 in weeks, $550 the other way: aluminium's squeeze died while copper's hit a record",
+     "url": "https://markettechguru.com/400-to-7-50-in-weeks-550-the-other-way-aluminiums-squeeze-died-while-coppers-hit-a-record/",
+     "date": "2026-12-29"
+    }
+   ],
+   "added": "2026-12-31"
+  },
   {
    "date": "2026-12-08",
    "title": "Cable stocks rally as dealers resume bulk buying after November price cuts",

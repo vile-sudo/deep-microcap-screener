@@ -28970,6 +28970,15 @@
     "INDIANCARD": "error: report incomplete after 3 sessions; last reply: 'Invalid API key · Fix external API key' (subtype success, error True); missing: business, operations, governance, verdict, summary",
     "ANDHRAPET": "error: report incomplete after 3 sessions; last reply: 'Invalid API key · Fix external API key' (subtype success, error True); missing: business, operations, governance, verdict, summary"
    }
+  },
+  {
+   "on": "2026-12-31",
+   "written": [
+    "ACCENTMIC:FY27-Q2",
+    "MODISONLTD:FY27-Q2"
+   ],
+   "spent_usd": null,
+   "skipped": {}
   }
  ],
  "seen_new_results": {
@@ -28988,14 +28997,6 @@
   "KENNAMET": {
    "quarter": "Sep 2026",
    "on": "2026-11-14"
-  },
-  "ACCENTMIC": {
-   "quarter": "Sep 2026",
-   "on": "2026-10-23"
-  },
-  "MODISONLTD": {
-   "quarter": "Sep 2026",
-   "on": "2026-10-23"
   },
   "544310": {
    "quarter": "Sep 2026",
@@ -29346,13 +29347,13 @@
    "minutes": 35.4
   },
   "ACCENTMIC": {
-   "period": "FY26-Q4",
-   "on": "2026-09-19",
+   "period": "FY27-Q2",
+   "on": "2026-12-31",
    "engine": "claude-code",
-   "tokens_out": 171196,
+   "tokens_out": 78688,
    "cost_usd": null,
-   "api_equivalent_usd": 13.456,
-   "minutes": 34.5
+   "api_equivalent_usd": 5.045,
+   "minutes": 11.6
   },
   "TRITURBINE": {
    "period": "FY27-Q1",
@@ -29418,13 +29419,13 @@
    "minutes": 50.0
   },
   "MODISONLTD": {
-   "period": "FY27-Q1",
-   "on": "2026-09-23",
+   "period": "FY27-Q2",
+   "on": "2026-12-31",
    "engine": "claude-code",
-   "tokens_out": 144559,
+   "tokens_out": 70364,
    "cost_usd": null,
-   "api_equivalent_usd": 7.717,
-   "minutes": 19.3
+   "api_equivalent_usd": 5.302,
+   "minutes": 9.2
   },
   "FLUIDOM": {
    "period": "FY23-Q4",

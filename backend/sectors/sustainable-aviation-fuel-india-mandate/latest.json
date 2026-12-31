@@ -1,18 +1,124 @@
 {
- "updated": "2026-12-21T05:07+05:30",
+ "updated": "2026-12-31T08:19+05:30",
  "figures": [
   {
-   "label": "Brent crude",
-   "value": "$90.75/bbl",
-   "as_of": "2026-12-08",
-   "note": "+1% on the day after a Houthi drone strike on a Saudi gas facility; WTI $82.29",
+   "label": "Brent crude (Feb contract settlement)",
+   "value": "$87.03/bbl",
+   "as_of": "2026-12-30",
+   "note": "-2.62% on the day; early Dec 31 trade was quoted at $86.33, +2.4% (contract mont",
    "source": {
-    "publisher": "Nation Thailand",
-    "url": "https://www.nationthailand.com/news/world/40074425"
+    "publisher": "The Nation Thailand",
+    "url": "https://www.nationthailand.com/news/world/40075254"
+   }
+  },
+  {
+   "label": "WTI crude (settlement)",
+   "value": "$76.36/bbl",
+   "as_of": "2026-12-30",
+   "note": "-3.26% on the day",
+   "source": {
+    "publisher": "The Nation Thailand",
+    "url": "https://www.nationthailand.com/news/world/40075254"
+   }
+  },
+  {
+   "label": "Domestic ATF, Delhi",
+   "value": "Rs 1,15,008.77/kl",
+   "as_of": "2026-12-01",
+   "note": "Down about 17% at the December monthly revision; conventional jet fuel, not SAF",
+   "source": {
+    "publisher": "OfficeNewz",
+    "url": "https://officenewz.com/2026/12/01/atf-prices-fall-nearly-17-in-december-for-domestic-airlines-15-for-international-spicejet-indigo-gain-up-to-5/"
    }
   }
  ],
  "items": [
+  {
+   "date": "2026-12-31",
+   "title": "Oil rebounds in early trade after new Houthi strikes, following a 3% fall",
+   "text": "Brent rose 2.4% to $86.33 a barrel at 01:15 GMT on December 31 after new Houthi strikes triggered a danger alert in Riyadh. A day earlier the February contract settled 2.62% lower at $87.03 as US crude stocks rose unexpectedly, despite a tanker being hit at Saudi Arabia's Jazan refinery. Attacks on Saudi energy sites keep crude supply risk, and so input costs for Indian refiners and fuel retailers, in focus.",
+   "tone": "watch",
+   "companies": [
+    "IOC",
+    "BPCL",
+    "HINDPETRO",
+    "MRPL"
+   ],
+   "sources": [
+    {
+     "publisher": "Global Banking & Finance Review",
+     "title": "Oil Prices Rise 2% After Houthi Strikes Trigger Riyadh Alert",
+     "url": "https://www.globalbankingandfinance.com/oil-prices-rise-2-fresh-houthi-strikes-riyadh/",
+     "date": "2026-12-31"
+    },
+    {
+     "publisher": "The Nation Thailand",
+     "title": "Oil falls 3% on Dec 30 as US crude stocks rise unexpectedly",
+     "url": "https://www.nationthailand.com/news/world/40075254",
+     "date": "2026-12-30"
+    },
+    {
+     "publisher": "3News",
+     "title": "Tanker hit at Saudi refinery hours after Houthis tell seven ports to evacuate",
+     "url": "https://3news.com/news/world/houthis-saudi-red-sea-ports-evacuate-jazan-tanker",
+     "date": "2026-12-30"
+    }
+   ],
+   "added": "2026-12-31"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Draft SAF framework opens for comment: 1% blend in 2027, 5% in 2030, indicative 20% in 2040",
+   "text": "The Civil Aviation Ministry's draft proposes mandatory SAF blending for international flights of 1% in 2027, 2% in 2028, 3% in 2029 and 5% in 2030, using India-made SAF, with comments invited until January 12, 2027. Scheduled international airlines would have to uplift at least 90% of annual sector fuel from Indian international airports. The draft sees SAF costing two to three times conventional jet fuel at first and nearly 10 million tonnes of annual output by 2040 on $70-85 billion of investment, so who bears the premium is a key point to watch for refiners.",
+   "tone": "watch",
+   "companies": [
+    "IOC",
+    "BPCL",
+    "HINDPETRO",
+    "MRPL",
+    "PRAJIND"
+   ],
+   "sources": [
+    {
+     "publisher": "The News Mill",
+     "title": "Centre proposes phased SAF blending from 2027 for intl flights",
+     "url": "https://thenewsmill.com/2026/12/centre-proposes-phased-saf-blending-from-2027-for-intl-flights/",
+     "date": "2026-12-30"
+    },
+    {
+     "publisher": "Particle",
+     "title": "India Circulates Draft Mandating SAF Blends for International Flights Beginning in 2027",
+     "url": "https://particle.news/story/india-circulates-draft-mandating-saf-blends-for-international-flights-beginning-in-2027",
+     "date": "2026-12-30"
+    },
+    {
+     "publisher": "ChiniMandi",
+     "title": "India proposes 1% sustainable aviation fuel blending by 2027, rising to 20% by 2040",
+     "url": "https://www.chinimandi.com/india-proposes-1-sustainable-aviation-fuel-blending-by-2027-rising-to-20-by-2040/",
+     "date": "2026-12-30"
+    }
+   ],
+   "added": "2026-12-31"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "IOC and BPCL move all crude-import dollar buying back to the open market",
+   "text": "Indian Oil and Bharat Petroleum have stopped using a special Reserve Bank of India dollar window for crude imports after the central bank informally asked them to return to the foreign exchange market, Bloomberg reported. It was unclear whether HPCL had done the same. The window was introduced in October to ease pressure on the rupee, so the change concerns how the refiners source currency rather than their SAF plans.",
+   "tone": "info",
+   "companies": [
+    "IOC",
+    "BPCL"
+   ],
+   "sources": [
+    {
+     "publisher": "Investing.com (Bloomberg report)",
+     "title": "India's top state refiners shift all dollar buying to open market - Bloomberg",
+     "url": "https://investing.com/news/stock-market-news/indias-top-state-refiners-shift-all-dollar-buying-to-open-market--bloomberg-5107113",
+     "date": "2026-12-30"
+    }
+   ],
+   "added": "2026-12-31"
+  },
   {
    "date": "2026-12-18",
    "title": "SAF commercial launch: airfares to rise ~0.8%; draft policy to be finalised by 15 Feb 2027",
@@ -72,25 +178,6 @@
     }
    ],
    "added": "2026-11-19"
-  },
-  {
-   "date": "2026-11-10",
-   "title": "Draft SAF policy still unapproved; minister denies ethanol-in-ATF plan, ATJ route stays in focus",
-   "text": "The Week reported on 10 Nov 2026 that the draft National Policy on SAF has not received final approval. It sets international-flight blending at 1% (2027), 2% (2028), 3% (2029) and 5% (2030), with 2040 targets reported as 20% or 40%, and SAF costing two to three times conventional jet fuel. Civil Aviation Minister K. Ram Mohan Naidu called a claim that raw ethanol would be mixed into ATF 'completely false', and the April ATF Control Order amendment set no mandatory blend. Ethanol reaches jet fuel only via alcohol-to-jet processing, with cane molasses, syrup and surplus sugar named as feedstocks, which is relevant to Praj and sugar/distillery names; final pricing and support terms remain the open catalyst.",
-   "tone": "watch",
-   "companies": [
-    "PRAJIND",
-    "BALRAMCHIN"
-   ],
-   "sources": [
-    {
-     "publisher": "The Week",
-     "title": "SAFe or not? What Gadkari's ethanol push means for your next flight",
-     "url": "https://www.theweek.in/news/biz-tech/2026/11/10/safe-or-not-what-gadkaris-ethanol-push-means-for-your-next-flight.html",
-     "date": "2026-11-10"
-    }
-   ],
-   "added": "2026-11-17"
   }
  ]
 }

@@ -1,18 +1,103 @@
 {
- "updated": "2026-12-21T05:00+05:30",
+ "updated": "2026-12-31T07:46+05:30",
  "figures": [
   {
-   "label": "BESS container price (SMM)",
-   "value": "$69.4/kWh",
-   "as_of": "2026-09-30",
-   "note": "up about 21.8% from about $57/kWh in Q4 2025",
+   "label": "Lithium carbonate, battery grade (China spot)",
+   "value": "93,250 yuan/mt",
+   "as_of": "2026-12-24",
+   "note": "+1.5% week on week (SMM average)",
    "source": {
-    "publisher": "Shanghai Metals Market (SMM)",
-    "url": "https://news.metal.com/newscontent/104140179-smm-analysis-indias-bess-manufacturing-push-accelerates-but-cell-dependence-remains-a-key-bottleneck"
+    "publisher": "Shanghai Metals Market",
+    "url": "https://news.metal.com/newscontent/XFUYJ4DNDNILS7MJS3SS6KBY5OPKDHIBV7ZOSUQ-smm-analysis-spot-lithium-carbonate-average-price-rose-15-wow-production-continued-to-decline-destocking-narrowed"
+   }
+  },
+  {
+   "label": "Lithium carbonate futures (most-traded)",
+   "value": "87,840 yuan/mt",
+   "as_of": "2026-12-24",
+   "note": "-3.5% week on week",
+   "source": {
+    "publisher": "Shanghai Metals Market",
+    "url": "https://news.metal.com/newscontent/XFUYJ4DNDNILS7MJS3SS6KBY5OPKDHIBV7ZOSUQ-smm-analysis-spot-lithium-carbonate-average-price-rose-15-wow-production-continued-to-decline-destocking-narrowed"
    }
   }
  ],
  "items": [
+  {
+   "date": "2026-12-29",
+   "title": "Ministry: only 1.4 GWh of 40 GWh awarded under battery PLI is commissioned; no incentive paid",
+   "text": "The Heavy Industries Ministry told the Lok Sabha that, as of 31 October 2026, the ACC PLI scheme had drawn Rs 5,491 crore of investment, with Ola's 1.4 GWh the only awarded capacity commissioned, the three ACC Energy Storage and Reliance allocations (20 GWh) not yet commissioned and no incentive disbursed. Outside the scheme, at least 10 manufacturers have announced about 178 GWh, of which around 8 GWh is installed or commissioned. For separator, anode and electrolyte suppliers, operating domestic cell capacity remains far smaller than announced capacity.",
+   "tone": "watch",
+   "companies": [
+    "OLAELEC",
+    "RELIANCE"
+   ],
+   "sources": [
+    {
+     "publisher": "DD India",
+     "title": "Battery manufacturing under PLI scheme attracts investment of Rs 5,491 crore: Govt",
+     "url": "https://ddindia.co.in/2026/12/battery-manufacturing-under-pli-scheme-attracts-investment-of-rs-5491-crore-govt/",
+     "date": "2026-12-29"
+    },
+    {
+     "publisher": "The Free Press Journal",
+     "title": "Battery PLI Scheme Secures ₹5,491 Crore Investment, India Charges Ahead In Energy Storage",
+     "url": "https://www.freepressjournal.in/business/battery-pli-scheme-secures-5491-crore-investment-india-charges-ahead-in-energy-storage",
+     "date": "2026-12-29"
+    },
+    {
+     "publisher": "The Hans India",
+     "title": "India-made battery ecosystem poised to take off with 4 firms setting up 40GWh capacity",
+     "url": "https://www.thehansindia.com/business/india-made-battery-ecosystem-poised-to-take-off-with-4-firms-setting-up-40gwh-capacity-1157303",
+     "date": "2026-12-29"
+    }
+   ],
+   "added": "2026-12-31"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "China lithium carbonate spot up 1.5% on the week, but futures fall 3.5%",
+   "text": "SMM put average battery-grade lithium carbonate at 93,250 yuan/mt on 24 December, up 1.5% week on week, while the most-traded futures contract closed at 87,840 yuan/mt, down 3.5%. SMM expects spot at 83,000-93,000 yuan/mt in the following week and, in a separate note, reports LiPF6 producers keeping prices steady in the near term. These inputs matter for the economics of Indian LFP cathode, electrolyte-salt and cell projects.",
+   "tone": "watch",
+   "companies": [
+    "HSCL",
+    "FLUOROCHEM",
+    "NEOGEN"
+   ],
+   "sources": [
+    {
+     "publisher": "Shanghai Metals Market",
+     "title": "[SMM Analysis] Spot lithium carbonate average price rose 1.5% WoW, production continued to decline, destocking narrowed",
+     "url": "https://news.metal.com/newscontent/XFUYJ4DNDNILS7MJS3SS6KBY5OPKDHIBV7ZOSUQ-smm-analysis-spot-lithium-carbonate-average-price-rose-15-wow-production-continued-to-decline-destocking-narrowed",
+     "date": "2026-12-29"
+    },
+    {
+     "publisher": "Shanghai Metals Market",
+     "title": "[SMM Cobalt-Lithium Morning Meeting Summary] Lithium prices pull back, cobalt market stagnant, nickel salts weak, downstream demand continues to diverge",
+     "url": "https://news.metal.com/newscontent/BBWOQK5C6SFUCO4L2Z2XJPFISXUHQ3GVDVMJPRA-smm-cobalt-lithium-morning-meeting-summary-lithium-prices-pull-back-cobalt-market-stagnant-nickel-salts-weak-downstream-demand-continues-to-diverge",
+     "date": "2026-12-29"
+    }
+   ],
+   "added": "2026-12-31"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "ICICI Direct reiterates Buy on HEG, target Rs 765, on graphite electrode recovery",
+   "text": "ICICI Direct Research reiterated a Buy on HEG with a Rs 765 target (33% above the Rs 575 price in the note), citing recovering graphite electrode prices and a 100KT to 115KT expansion. The note's investment rationale rests on electrodes for steelmaking, not battery anode materials, so it is not a view on cell-material localisation.",
+   "tone": "info",
+   "companies": [
+    "HEG"
+   ],
+   "sources": [
+    {
+     "publisher": "ICICI Direct Research",
+     "title": "Shubh Nivesh: HEG Limited - Global cycle on the mend, healthy earnings growth on the anvil",
+     "url": "https://mailcontent.icicidirect.com/mailcontent/idirect_heg_shubhnivesh_dec26.pdf",
+     "date": "2026-12-28"
+    }
+   ],
+   "added": "2026-12-31"
+  },
   {
    "date": "2026-12-15",
    "title": "KP Group lays foundation for Rs 5,000 cr LFP cell and BESS park in Gujarat",

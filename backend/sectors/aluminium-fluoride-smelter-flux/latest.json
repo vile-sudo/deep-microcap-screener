@@ -1,63 +1,130 @@
 {
- "updated": "2026-12-21T04:55+05:30",
+ "updated": "2026-12-31T07:18+05:30",
  "figures": [
   {
-   "label": "Alufluoride share price (NSE)",
-   "value": "Rs 626",
-   "as_of": "2026-11-13",
-   "note": "+2.64% on the day; market cap about Rs 490 cr; 52-week range Rs 378-701",
+   "label": "LME aluminium (3-month)",
+   "value": "$2,532/t",
+   "as_of": "2026-12-30",
+   "note": "-1.1% vs 29 Dec",
    "source": {
-    "publisher": "Screener.in",
-    "url": "https://www.screener.in/company/ALUFLUOR/"
+    "publisher": "Westmetall",
+    "url": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Al_cash"
    }
   },
   {
-   "label": "Alufluoride Q2 FY27 standalone sales",
-   "value": "Rs 64 cr",
-   "as_of": "2026-09-30",
-   "note": "+16% YoY; net profit Rs 15 cr vs Rs 8 cr; Q1 sales were Rs 27 cr",
+   "label": "China aluminium fluoride",
+   "value": "13,400-13,800 yuan/t",
+   "as_of": "2026-12-24",
+   "note": "steady in SMM weekly review",
    "source": {
-    "publisher": "Screener.in",
+    "publisher": "Shanghai Metals Market (SMM)",
+    "url": "https://news.metal.com/newscontent/QS4JAVAGC3ZT4TBJK2LNSXHJZPSGCDXFGTXBZIQ-raw-material-market-continues-to-weaken-while-tight-spot-cargo-supply-supports-stable-prices-smm-fluoride-salt-weekly-review"
+   }
+  },
+  {
+   "label": "China cryolite",
+   "value": "8,600-9,400 yuan/t",
+   "as_of": "2026-12-24",
+   "note": "stable",
+   "source": {
+    "publisher": "Shanghai Metals Market (SMM)",
+    "url": "https://news.metal.com/newscontent/QS4JAVAGC3ZT4TBJK2LNSXHJZPSGCDXFGTXBZIQ-raw-material-market-continues-to-weaken-while-tight-spot-cargo-supply-supports-stable-prices-smm-fluoride-salt-weekly-review"
+   }
+  },
+  {
+   "label": "Alufluoride share price",
+   "value": "Rs 652",
+   "as_of": "2026-12-30",
+   "note": "-1.42% on the day; market cap Rs 510 cr",
+   "source": {
+    "publisher": "Screener",
     "url": "https://www.screener.in/company/ALUFLUOR/"
    }
   }
  ],
  "items": [
   {
-   "date": "2026-11-14",
-   "title": "Alufluoride Q2 FY27 sales Rs 64 cr (+16%), net profit Rs 15 cr; Rs 2.50 interim dividend",
-   "text": "Alufluoride's board approved Q2 FY27 results on 14 Nov. Per Screener, standalone sales were Rs 64 cr (up 16% YoY) with operating profit of Rs 23 cr (36% margin) and net profit of Rs 15 cr versus Rs 8 cr a year earlier; the company's press release is quoted there as saying PAT rose 91% to Rs 15.2 cr. This is a sharp recovery from Q1's Rs 27 cr sales, which were hit by the FSA shortage, and suggests the 24,000 tpa expansion is feeding through as feedstock supply improved. The board also declared an interim dividend of Rs 2.50 per share. The stock closed at Rs 626 on 13 Nov. We read the figures from Screener's summary, not the exchange filing.",
-   "tone": "good",
+   "date": "2026-12-30",
+   "title": "LME aluminium three-month falls to $2,532/t, down about 4% since 24 December",
+   "text": "LME three-month aluminium was $2,532/t on 30 December against $2,639/t on 24 December, and cash fell from $2,657/t to $2,538/t (Westmetall). Trading Economics reported on 29 December that futures had hit their lowest since August 2025 amid expectations of ample global supply. Weaker metal prices squeeze realisations for Indian smelter operators NALCO, Hindalco and Vedanta Aluminium, which are on the demand side of the AlF3 chain.",
+   "tone": "bad",
    "companies": [
-    "ALUFLUOR"
+    "NATIONALUM",
+    "HINDALCO",
+    "VAML"
    ],
    "sources": [
     {
-     "publisher": "Screener.in",
-     "title": "Alufluoride Ltd - company page (Q2 FY27 results and announcements)",
-     "url": "https://www.screener.in/company/ALUFLUOR/",
-     "date": "2026-11-14"
+     "publisher": "Westmetall",
+     "title": "LME Aluminium cash-settlement, 3-month and stock table",
+     "url": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Al_cash",
+     "date": "2026-12-30"
+    },
+    {
+     "publisher": "Trading Economics",
+     "title": "Aluminum - Price, Chart, Historical Data, News",
+     "url": "https://tradingeconomics.com/commodity/aluminum",
+     "date": "2026-12-30"
     }
    ],
-   "added": "2026-11-15"
+   "added": "2026-12-31"
   },
   {
-   "date": "2026-11-06",
-   "title": "Hindalco Q2 FY27 profit up 59% to Rs 7,533 cr on aluminium upstream strength",
-   "text": "Hindalco reported consolidated Q2 FY27 net profit of Rs 7,533 crore (+59% YoY), revenue of Rs 91,708 crore (+39%) and EBITDA of Rs 13,757 crore (+42%), with the aluminium upstream EBITDA margin at 52%. Quarterly capex was Rs 20,719 crore (+83%), much of it on the US Bay Minette project, and net debt/EBITDA rose to 1.80x from 1.23x. Strong upstream cash flow supports funding for Indian smelter growth such as the Aditya expansion, which underpins future AlF3 demand; the article did not mention AlF3.",
+   "date": "2026-12-29",
+   "title": "AB Capital starts NALCO at Buy (Rs 335) and Vedanta Aluminium at Add (Rs 390)",
+   "text": "In a note dated 26 December, reported on 29 December, AB Capital set a Rs 335 target for NALCO and Rs 390 for Vedanta Aluminium. It forecasts aluminium averaging $2,800-2,900/t over the next two years and cites BALCO's capacity ramp-up for Vedanta Aluminium. The call is about aluminium rather than AlF3, but covers two large smelter-side names in the chain.",
    "tone": "good",
    "companies": [
-    "HINDALCO"
+    "NATIONALUM",
+    "VAML"
    ],
    "sources": [
     {
-     "publisher": "Whalesbook",
-     "title": "Hindalco Q2 Profit Surges 59% to Rs 7,533 Crore on Record Performance",
-     "url": "https://www.whalesbook.com/corporate-news/English/industrial-goodsservices/Hindalco-Q2-Profit-Surges-59percent-to-Rs-7533-Crore-on-Record-Performance/6aed8f28c6c6dccbb9168f97",
-     "date": "2026-11-06"
+     "publisher": "URALLNEWS",
+     "title": "Aluminium prices nearing bottom? AB Capital turns bullish on NALCO, VAML",
+     "url": "https://urallnews.com/telecom-news-aluminium-prices-nearing-bottom-ab-capital-turns-bullish-on-nalco-vaml-markets-news-industry-insights/",
+     "date": "2026-12-29"
     }
    ],
-   "added": "2026-11-07"
+   "added": "2026-12-31"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Vedanta Aluminium CFO Anup Agarwal resigns; Rahul Arora named interim CFO",
+   "text": "Anup Agarwal resigned as CFO and key managerial personnel effective close of business on 28 December. Deputy CFO Rahul Arora is interim CFO from 29 December. It is a finance leadership change to monitor at one of India's large aluminium smelter operators; the report gives no link to AlF3 sourcing.",
+   "tone": "watch",
+   "companies": [
+    "VAML"
+   ],
+   "sources": [
+    {
+     "publisher": "Sahi Markets",
+     "title": "Vedanta Aluminium CFO Anup Agarwal resigns; Rahul Arora appointed interim CFO",
+     "url": "https://www.sahi.com/news/vedanta-aluminium-cfo-anup-agarwal-resigns-rahul-arora-appointed-interim-cfo",
+     "date": "2026-12-28"
+    }
+   ],
+   "added": "2026-12-31"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "China AlF3 holds at 13,400-13,800 yuan/t as tight spot supply offsets softer input costs",
+   "text": "SMM's weekly review put aluminium fluoride at 13,400-13,800 yuan/t and cryolite at 8,600-9,400 yuan/t, both steady, even as fluorite stayed under pressure and lower sulphuric acid prices eased production costs. Producers are prioritising long-term contracts after prolonged losses and smelter demand is firm; SMM expects stable prices into month-end. China's price is a useful reference for the import competition Indian AlF3 makers face.",
+   "tone": "info",
+   "companies": [
+    "ALUFLUOR",
+    "SPIC",
+    "TANFACIND"
+   ],
+   "sources": [
+    {
+     "publisher": "Shanghai Metals Market (SMM)",
+     "title": "Raw material market continues to weaken, while tight spot cargo supply supports stable prices [SMM Fluoride Salt Weekly Review]",
+     "url": "https://news.metal.com/newscontent/QS4JAVAGC3ZT4TBJK2LNSXHJZPSGCDXFGTXBZIQ-raw-material-market-continues-to-weaken-while-tight-spot-cargo-supply-supports-stable-prices-smm-fluoride-salt-weekly-review",
+     "date": "2026-12-24"
+    }
+   ],
+   "added": "2026-12-31"
   }
  ]
 }

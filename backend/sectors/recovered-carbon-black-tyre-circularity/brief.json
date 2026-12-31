@@ -1,0 +1,47 @@
+{
+ "slug": "recovered-carbon-black-tyre-circularity",
+ "name": "Recovered Carbon Black: Turning Scrap Tyres into Tyre Raw Material",
+ "icon": "chip",
+ "scope": "Carbon black recovered from end-of-life tyres as a partial substitute for oil-linked virgin grades (Mordor, updated 11 Sep 2026: global volume ~21% CAGR 2026-31), with Indian listed recyclers commissioning capacity now; early as a named theme, though Tinna is well above its March low, rCB revenue is still small or not started and several names are micro or small caps.",
+ "questions": [
+  "What is recovered carbon black (rCB), how does tyre pyrolysis and post-processing produce it, and which tyre and non-tyre grades can it realistically replace (ash, moisture and reinforcement limits)?",
+  "What is driving demand now: tyre makers' 2030 sustainable-material targets, India's tyre EPR regime, high crude and natural rubber prices in 2026, and the price discount to virgin carbon black (Tinna claimed at least 30-35% on its 26 Oct 2026 call)? How much of this survives if oil prices fall?",
+  "How does India's supply chain work: domestic end-of-life tyre availability, the bar on imported tyre feedstock for pyrolysis, CPCB operating rules, closure of or upgrades to non-compliant batch units, and EPR credit income?",
+  "What exactly has each listed company done: Tinna (Varale pyrolysis oil sales started, rCB output due Q3 and sales Q4 FY27, Rs 250 cr Andhra complex), GRP (Solapur rCB and pyrolysis expansion, ~Rs 140 cr, commercial rCB plant not yet operational), Hi-Green Carbon (operating pyrolysis and rCB, a proposed new 100 TPD line), Talbros (49% of an rCB JV with Lohum, Jul 2026) and PCBL (ecozen circular carbon black blending rCB with virgin black)?",
+  "Which Indian or global tyre makers have actually qualified or signed offtake for any of these companies' rCB, and how long do approvals take?",
+  "What share of each company's revenue, EBITDA and capital employed is tied to rCB and pyrolysis today and in FY28-29, and what are realistic margins and asset turns once tyre pyrolysis oil prices normalise?",
+  "Has the market already priced this in? Check 6 and 12 month stock performance and valuations for TINNARUBR, GRPLTD, HIGREEN, TALBROAUTO and PCBL, how much of any move is attributable to rCB, and broker and media coverage to date.",
+  "How strong is competition from unlisted players (Finster Black with Birla Carbon, Epsilon Carbon, Rathi's Capital Carbon) and from virgin carbon black producers, and could oversupply or a carbon black downcycle compress rCB prices?",
+  "What are the key risks: product quality and customer rejection, commissioning delays, domestic scrap tyre cost inflation, pollution compliance, EPR credit misuse or policy change, SME-board liquidity and GRP's leverage?",
+  "What catalysts and dated milestones should be tracked over the next 6-18 months (first commercial rCB sales, tyre maker approvals, Andhra and Solapur commissioning, any change to the feedstock import rule, recycled-content requirements in India or export markets)?"
+ ],
+ "bucket_labels": {
+  "tyre_recyclers_rcb": [
+   "Tyre recyclers making or commissioning rCB",
+   "Pyrolysis operators that process end-of-life tyres into oil, steel and recovered carbon black"
+  ],
+  "rcb_jv_entrants": [
+   "New entrants via JV",
+   "Auto-component companies entering rCB through a partnership"
+  ],
+  "carbon_black_blenders": [
+   "Virgin carbon black makers adding circular grades",
+   "Established producers blending rCB into sustainable grades; a very small part of their business"
+  ]
+ },
+ "universe": {
+  "tyre_recyclers_rcb": [
+   "TINNARUBR",
+   "GRPLTD",
+   "HIGREEN"
+  ],
+  "rcb_jv_entrants": [
+   "TALBROAUTO"
+  ],
+  "carbon_black_blenders": [
+   "PCBL"
+  ]
+ },
+ "refresh": "weekly",
+ "kind": "theme"
+}

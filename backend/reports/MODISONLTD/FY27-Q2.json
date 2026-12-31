@@ -1,0 +1,5358 @@
+{
+ "code": "MODISONLTD",
+ "name": "Modison Ltd",
+ "period": "FY27-Q2",
+ "period_label": "Q2 FY27",
+ "results_quarter": "Sep 2026",
+ "generated_at": "2026-12-31T08:11+05:30",
+ "basis": "consolidated",
+ "screener_url": "https://www.screener.in/company/MODISONLTD/consolidated/",
+ "sources": [
+  {
+   "id": "NUMBERS",
+   "type": "numbers",
+   "title": "screener.in consolidated statements + computed metrics",
+   "url": "https://www.screener.in/company/MODISONLTD/consolidated/",
+   "date": null
+  },
+  {
+   "id": "SCREENER",
+   "type": "profile",
+   "title": "screener.in company profile",
+   "url": "https://www.screener.in/company/MODISONLTD/consolidated/",
+   "date": null
+  },
+  {
+   "id": "AR2026",
+   "type": "annual_report",
+   "title": "Annual Report 2026",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/fade292d-8862-4653-9490-cff425c88975.pdf",
+   "date": "2026"
+  },
+  {
+   "id": "CALL Oct 2022",
+   "type": "transcript",
+   "title": "Earnings call transcript, Oct 2022",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=07df96dd-fe4f-4da7-ab8a-1de47492a434.pdf",
+   "date": "Oct 2022"
+  },
+  {
+   "id": "PPT Mar 2024",
+   "type": "presentation",
+   "title": "Investor presentation, Mar 2024",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=f71c6b38-2b45-4058-b294-e7ac53216936.pdf",
+   "date": "Mar 2024"
+  },
+  {
+   "id": "RATING",
+   "type": "credit_rating",
+   "title": "Rating update | 30 Dec 2025 from care",
+   "url": "https://www.careratings.com/upload/CompanyFiles/PR/202512131219_Modison_Limited.pdf",
+   "date": null
+  },
+  {
+   "id": "ANNOUNCEMENTS",
+   "type": "announcements",
+   "title": "Latest exchange announcements",
+   "url": "https://www.screener.in/company/MODISONLTD/consolidated/#documents",
+   "date": null
+  },
+  {
+   "id": "BOARD",
+   "type": "board_notes",
+   "title": "This dashboard's earlier research notes (analyst notes, not company disclosure)",
+   "url": null,
+   "date": null
+  },
+  {
+   "id": "PREVIOUS REPORT",
+   "type": "previous_report",
+   "title": "This dashboard's Q1 FY27 report",
+   "url": null,
+   "date": null
+  }
+ ],
+ "quant": {
+  "basis": "consolidated",
+  "units": "Rs crore unless stated",
+  "annual": {
+   "columns": [
+    "Mar 2016",
+    "Mar 2017",
+    "Mar 2018",
+    "Mar 2020",
+    "Mar 2021",
+    "Mar 2022",
+    "Mar 2023",
+    "Mar 2024",
+    "Mar 2025",
+    "Mar 2026"
+   ],
+   "sales": [
+    168.0,
+    191.0,
+    201.0,
+    219.0,
+    292.0,
+    340.0,
+    335.0,
+    405.0,
+    490.0,
+    710.0
+   ],
+   "expenses": [
+    142.0,
+    159.0,
+    174.0,
+    192.0,
+    252.0,
+    309.0,
+    310.0,
+    372.0,
+    445.0,
+    592.0
+   ],
+   "ebitda": [
+    26.0,
+    31.0,
+    27.0,
+    27.0,
+    40.0,
+    30.0,
+    25.0,
+    32.0,
+    45.0,
+    118.0
+   ],
+   "opm": [
+    16.0,
+    16.0,
+    14.0,
+    12.0,
+    14.0,
+    9.0,
+    7.0,
+    8.0,
+    9.0,
+    17.0
+   ],
+   "other_income": [
+    1.0,
+    0.0,
+    4.0,
+    0.0,
+    -2.0,
+    -2.0,
+    -1.0,
+    6.0,
+    2.0,
+    -3.0
+   ],
+   "interest": [
+    4.0,
+    3.0,
+    2.0,
+    2.0,
+    2.0,
+    2.0,
+    2.0,
+    3.0,
+    6.0,
+    9.0
+   ],
+   "depreciation": [
+    6.0,
+    6.0,
+    6.0,
+    6.0,
+    6.0,
+    7.0,
+    6.0,
+    6.0,
+    8.0,
+    10.0
+   ],
+   "pbt": [
+    17.0,
+    22.0,
+    24.0,
+    19.0,
+    30.0,
+    20.0,
+    15.0,
+    29.0,
+    34.0,
+    97.0
+   ],
+   "tax_rate": [
+    37.0,
+    35.0,
+    30.0,
+    20.0,
+    25.0,
+    26.0,
+    27.0,
+    27.0,
+    26.0,
+    25.0
+   ],
+   "pat": [
+    11.0,
+    14.0,
+    16.0,
+    15.0,
+    22.0,
+    15.0,
+    11.0,
+    21.0,
+    25.0,
+    73.0
+   ],
+   "eps": [
+    3.35,
+    4.39,
+    5.05,
+    4.66,
+    6.92,
+    4.51,
+    3.45,
+    6.58,
+    7.61,
+    22.35
+   ],
+   "payout": [
+    30.0,
+    23.0,
+    30.0,
+    21.0,
+    22.0,
+    22.0,
+    29.0,
+    38.0,
+    46.0,
+    25.0
+   ],
+   "equity_capital": [
+    3.0,
+    3.0,
+    3.0,
+    3.0,
+    3.0,
+    3.0,
+    3.0,
+    3.0,
+    3.0,
+    3.0
+   ],
+   "reserves": [
+    101.0,
+    111.0,
+    124.0,
+    144.0,
+    161.0,
+    173.0,
+    184.0,
+    200.0,
+    213.0,
+    271.0
+   ],
+   "borrowings": [
+    21.0,
+    18.0,
+    13.0,
+    26.0,
+    12.0,
+    17.0,
+    5.0,
+    32.0,
+    73.0,
+    174.0
+   ],
+   "other_liabilities": [
+    19.0,
+    19.0,
+    22.0,
+    18.0,
+    26.0,
+    21.0,
+    29.0,
+    36.0,
+    30.0,
+    54.0
+   ],
+   "total_assets": [
+    145.0,
+    152.0,
+    162.0,
+    191.0,
+    203.0,
+    214.0,
+    222.0,
+    271.0,
+    319.0,
+    503.0
+   ],
+   "fixed_assets": [
+    61.0,
+    60.0,
+    60.0,
+    58.0,
+    62.0,
+    70.0,
+    69.0,
+    79.0,
+    92.0,
+    94.0
+   ],
+   "cwip": [
+    1.0,
+    1.0,
+    1.0,
+    3.0,
+    3.0,
+    3.0,
+    10.0,
+    10.0,
+    4.0,
+    3.0
+   ],
+   "investments": [
+    0.0,
+    0.0,
+    0.0,
+    2.0,
+    2.0,
+    2.0,
+    2.0,
+    2.0,
+    0.0,
+    0.0
+   ],
+   "other_assets": [
+    83.0,
+    91.0,
+    102.0,
+    128.0,
+    135.0,
+    140.0,
+    141.0,
+    181.0,
+    224.0,
+    405.0
+   ],
+   "cfo": [
+    26.0,
+    12.0,
+    19.0,
+    19.0,
+    24.0,
+    14.0,
+    22.0,
+    -4.0,
+    -16.0,
+    -64.0
+   ],
+   "cfi": [
+    -11.0,
+    -3.0,
+    -8.0,
+    -15.0,
+    -4.0,
+    -11.0,
+    -13.0,
+    -15.0,
+    -9.0,
+    -15.0
+   ],
+   "cff": [
+    -15.0,
+    -9.0,
+    -10.0,
+    -3.0,
+    -21.0,
+    1.0,
+    -14.0,
+    19.0,
+    24.0,
+    80.0
+   ],
+   "fcf": [
+    17.0,
+    9.0,
+    11.0,
+    5.0,
+    18.0,
+    3.0,
+    10.0,
+    -20.0,
+    -32.0,
+    -79.0
+   ],
+   "debtor_days": [
+    63.0,
+    75.0,
+    76.0,
+    75.0,
+    75.0,
+    62.0,
+    58.0,
+    60.0,
+    64.0,
+    82.0
+   ],
+   "inventory_days": [
+    132.0,
+    120.0,
+    124.0,
+    146.0,
+    104.0,
+    90.0,
+    109.0,
+    109.0,
+    121.0,
+    152.0
+   ],
+   "payable_days": [
+    15.0,
+    11.0,
+    16.0,
+    11.0,
+    10.0,
+    9.0,
+    13.0,
+    11.0,
+    9.0,
+    11.0
+   ],
+   "ccc": [
+    180.0,
+    184.0,
+    184.0,
+    209.0,
+    168.0,
+    143.0,
+    154.0,
+    158.0,
+    176.0,
+    223.0
+   ],
+   "wc_days": [
+    90.0,
+    104.0,
+    119.0,
+    126.0,
+    119.0,
+    105.0,
+    117.0,
+    97.0,
+    92.0,
+    91.0
+   ],
+   "roce": [
+    17.0,
+    20.0,
+    17.0,
+    null,
+    20.0,
+    14.0,
+    10.0,
+    12.0,
+    15.0,
+    31.0
+   ],
+   "equity": [
+    104.0,
+    114.0,
+    127.0,
+    147.0,
+    164.0,
+    176.0,
+    187.0,
+    203.0,
+    216.0,
+    274.0
+   ],
+   "capex": [
+    9.0,
+    3.0,
+    8.0,
+    14.0,
+    6.0,
+    11.0,
+    12.0,
+    16.0,
+    16.0,
+    15.0
+   ],
+   "ttm": {
+    "sales": 981.0,
+    "ebitda": 172.0,
+    "opm": 17.0,
+    "other_income": 4.0,
+    "interest": 14.0,
+    "depreciation": 10.0,
+    "pbt": 152.0,
+    "pat": 113.0,
+    "eps": 34.88
+   }
+  },
+  "quarterly": {
+   "columns": [
+    "Dec 2023",
+    "Mar 2024",
+    "Jun 2024",
+    "Sep 2024",
+    "Dec 2024",
+    "Mar 2025",
+    "Jun 2025",
+    "Sep 2025",
+    "Dec 2025",
+    "Mar 2026",
+    "Jun 2026",
+    "Sep 2026"
+   ],
+   "sales": [
+    108.0,
+    114.0,
+    116.0,
+    122.0,
+    121.0,
+    130.0,
+    134.0,
+    145.0,
+    144.0,
+    287.0,
+    270.0,
+    279.0
+   ],
+   "ebitda": [
+    9.0,
+    9.0,
+    8.0,
+    10.0,
+    11.0,
+    15.0,
+    9.0,
+    18.0,
+    19.0,
+    71.0,
+    50.0,
+    31.0
+   ],
+   "opm": [
+    8.0,
+    8.0,
+    7.0,
+    8.0,
+    9.0,
+    12.0,
+    6.0,
+    13.0,
+    13.0,
+    25.0,
+    19.0,
+    11.0
+   ],
+   "other_income": [
+    -0.0,
+    2.0,
+    -4.0,
+    4.0,
+    0.0,
+    2.0,
+    2.0,
+    1.0,
+    13.0,
+    -18.0,
+    2.0,
+    7.0
+   ],
+   "interest": [
+    1.0,
+    1.0,
+    1.0,
+    2.0,
+    1.0,
+    2.0,
+    2.0,
+    2.0,
+    2.0,
+    3.0,
+    4.0,
+    5.0
+   ],
+   "depreciation": [
+    2.0,
+    2.0,
+    2.0,
+    2.0,
+    2.0,
+    2.0,
+    2.0,
+    2.0,
+    2.0,
+    3.0,
+    2.0,
+    2.0
+   ],
+   "pbt": [
+    6.0,
+    9.0,
+    2.0,
+    11.0,
+    8.0,
+    13.0,
+    6.0,
+    16.0,
+    27.0,
+    48.0,
+    46.0,
+    31.0
+   ],
+   "tax_rate": [
+    27.0,
+    28.0,
+    32.0,
+    25.0,
+    26.0,
+    27.0,
+    25.0,
+    26.0,
+    26.0,
+    25.0,
+    26.0,
+    24.0
+   ],
+   "pat": [
+    4.0,
+    6.0,
+    1.0,
+    8.0,
+    6.0,
+    10.0,
+    5.0,
+    12.0,
+    20.0,
+    36.0,
+    34.0,
+    23.0
+   ],
+   "eps": [
+    1.26,
+    1.9,
+    0.35,
+    2.52,
+    1.79,
+    2.94,
+    1.48,
+    3.59,
+    6.18,
+    11.09,
+    10.43,
+    7.18
+   ],
+   "sales_yoy": [
+    null,
+    null,
+    null,
+    null,
+    12.0,
+    14.0,
+    15.5,
+    18.9,
+    19.0,
+    120.8,
+    101.5,
+    92.4
+   ],
+   "pat_yoy": [
+    null,
+    null,
+    null,
+    null,
+    50.0,
+    66.7,
+    400.0,
+    50.0,
+    233.3,
+    260.0,
+    580.0,
+    91.7
+   ]
+  },
+  "derived": {
+   "roe": [
+    null,
+    12.8,
+    13.3,
+    10.9,
+    14.1,
+    8.8,
+    6.1,
+    10.8,
+    11.9,
+    29.8
+   ],
+   "debt_equity": [
+    0.2,
+    0.16,
+    0.1,
+    0.18,
+    0.07,
+    0.1,
+    0.03,
+    0.16,
+    0.34,
+    0.64
+   ],
+   "interest_cover": [
+    5.2,
+    8.3,
+    13.0,
+    10.5,
+    16.0,
+    11.0,
+    8.5,
+    10.7,
+    6.7,
+    11.8
+   ],
+   "cfo_pat": [
+    2.36,
+    0.86,
+    1.19,
+    1.27,
+    1.09,
+    0.93,
+    2.0,
+    -0.19,
+    -0.64,
+    -0.88
+   ],
+   "capex_sales": [
+    5.4,
+    1.6,
+    4.0,
+    6.4,
+    2.1,
+    3.2,
+    3.6,
+    4.0,
+    3.3,
+    2.1
+   ],
+   "fixed_asset_turnover": [
+    2.75,
+    3.18,
+    3.35,
+    3.78,
+    4.71,
+    4.86,
+    4.86,
+    5.13,
+    5.33,
+    7.55
+   ],
+   "other_income_pct_pbt": [
+    5.9,
+    0.0,
+    16.7,
+    0.0,
+    -6.7,
+    -10.0,
+    -6.7,
+    20.7,
+    5.9,
+    -3.1
+   ],
+   "cumulative": {
+    "cfo_pat_3y": -0.71,
+    "fcf_3y": -131.0,
+    "cfo_pat_5y": -0.33,
+    "fcf_5y": -118.0
+   },
+   "growth": {
+    "sales_3y": 28.5,
+    "sales_5y": 19.4,
+    "sales_9y": 17.4,
+    "ebitda_3y": 67.7,
+    "ebitda_5y": 24.2,
+    "ebitda_9y": 18.3,
+    "pat_3y": 87.9,
+    "pat_5y": 27.1,
+    "pat_9y": 23.4,
+    "sales_ttm_vs_fy": 38.2
+   },
+   "promoter_chg_1y": 0.12
+  },
+  "shareholding": {
+   "columns": [
+    "Dec 2023",
+    "Mar 2024",
+    "Jun 2024",
+    "Sep 2024",
+    "Dec 2024",
+    "Mar 2025",
+    "Jun 2025",
+    "Sep 2025",
+    "Dec 2025",
+    "Mar 2026",
+    "Jun 2026",
+    "Sep 2026"
+   ],
+   "rows": {
+    "Promoters": [
+     52.11,
+     52.11,
+     52.11,
+     52.11,
+     52.11,
+     52.11,
+     52.11,
+     52.11,
+     52.11,
+     52.16,
+     52.23,
+     52.23
+    ],
+    "FIIs": [
+     0.0,
+     0.41,
+     0.48,
+     0.53,
+     0.48,
+     0.55,
+     0.48,
+     0.48,
+     0.48,
+     0.48,
+     0.92,
+     1.27
+    ],
+    "Public": [
+     47.88,
+     47.47,
+     47.4,
+     47.35,
+     47.39,
+     47.33,
+     47.4,
+     47.4,
+     47.42,
+     47.35,
+     46.84,
+     46.5
+    ],
+    "No. of Shareholders": [
+     18205.0,
+     19040.0,
+     18380.0,
+     21670.0,
+     21836.0,
+     21267.0,
+     21115.0,
+     21553.0,
+     21549.0,
+     21079.0,
+     21401.0,
+     23008.0
+    ]
+   }
+  },
+  "valuation": {
+   "price": 258.0,
+   "market_cap": 837.0,
+   "high_52w": 555.0,
+   "low_52w": 114.0,
+   "from_high_pct": -53.5,
+   "book_value": 99.3,
+   "dividend_yield": 2.13,
+   "pe_ttm": 7.4,
+   "ev": 1011.0,
+   "ev_ebitda_ttm": 5.9,
+   "ev_sales_ttm": 1.03,
+   "pb": 2.6,
+   "net_debt_note": "EV = market cap + latest borrowings. Screener's public page does not split cash out of other assets, so cash is not netted off; investments are shown separately.",
+   "debt": 174.0,
+   "investments": 0,
+   "earnings_basis": "trailing twelve months",
+   "dcf": {
+    "available": true,
+    "meaningful": true,
+    "method": "5-year FCFF: EBITDA - tax on EBIT - capex - change in net working capital; growth fades linearly from the starting rate to the year-5 rate; Gordon terminal value; equity = EV - borrowings.",
+    "inputs": {
+     "base_sales_ttm": 981.0,
+     "ebitda_margin_base": 9.0,
+     "starting_growth_base": 28.5,
+     "growth_basis": "median of 3-year, 5-year and TTM sales growth, capped 0-30%",
+     "da_pct_sales": 1.4,
+     "fixed_asset_turnover": 5.33,
+     "capex_rule": "depreciation + new sales / fixed-asset turnover (median of the last three years)",
+     "wc_days": 93.3,
+     "tax_rate": 25.2,
+     "rf": 7.0,
+     "erp": 7.0,
+     "beta": 1.15,
+     "cost_of_equity": 15.0,
+     "cost_of_debt_post_tax": 7.5,
+     "debt_weight": 17.2,
+     "wacc": 13.7,
+     "terminal_growth": 5.5,
+     "shares_cr": 3.244
+    },
+    "scenarios": {
+     "bear": {
+      "assumptions": {
+       "start_growth": 11.4,
+       "growth_by_year5": 5.0,
+       "ebitda_margin": 5.0
+      },
+      "projection": [
+       {
+        "year": 1,
+        "growth": 11.4,
+        "sales": 1092.8,
+        "ebitda": 54.6,
+        "fcff": -20.2,
+        "pv": -17.8
+       },
+       {
+        "year": 2,
+        "growth": 9.8,
+        "sales": 1199.9,
+        "ebitda": 60.0,
+        "fcff": -15.2,
+        "pv": -11.8
+       },
+       {
+        "year": 3,
+        "growth": 8.2,
+        "sales": 1298.3,
+        "ebitda": 64.9,
+        "fcff": -8.7,
+        "pv": -5.9
+       },
+       {
+        "year": 4,
+        "growth": 6.6,
+        "sales": 1384.0,
+        "ebitda": 69.2,
+        "fcff": -0.8,
+        "pv": -0.5
+       },
+       {
+        "year": 5,
+        "growth": 5.0,
+        "sales": 1453.2,
+        "ebitda": 72.7,
+        "fcff": 8.4,
+        "pv": 4.4
+       }
+      ],
+      "pv_explicit": -31.6,
+      "terminal_value": 69.8,
+      "pv_terminal": 36.6,
+      "ev": 5.1,
+      "equity_value": -168.9,
+      "per_share": -52.1
+     },
+     "base": {
+      "assumptions": {
+       "start_growth": 28.5,
+       "growth_by_year5": 10.0,
+       "ebitda_margin": 9.0
+      },
+      "projection": [
+       {
+        "year": 1,
+        "growth": 28.5,
+        "sales": 1260.6,
+        "ebitda": 113.5,
+        "fcff": -52.4,
+        "pv": -46.0
+       },
+       {
+        "year": 2,
+        "growth": 23.9,
+        "sales": 1561.5,
+        "ebitda": 140.5,
+        "fcff": -44.8,
+        "pv": -34.6
+       },
+       {
+        "year": 3,
+        "growth": 19.2,
+        "sales": 1862.1,
+        "ebitda": 167.6,
+        "fcff": -27.5,
+        "pv": -18.7
+       },
+       {
+        "year": 4,
+        "growth": 14.6,
+        "sales": 2134.5,
+        "ebitda": 192.1,
+        "fcff": 0.5,
+        "pv": 0.3
+       },
+       {
+        "year": 5,
+        "growth": 10.0,
+        "sales": 2347.9,
+        "ebitda": 211.3,
+        "fcff": 38.7,
+        "pv": 20.3
+       }
+      ],
+      "pv_explicit": -78.7,
+      "terminal_value": 1011.4,
+      "pv_terminal": 531.1,
+      "ev": 452.4,
+      "equity_value": 278.4,
+      "per_share": 85.8
+     },
+     "bull": {
+      "assumptions": {
+       "start_growth": 41.5,
+       "growth_by_year5": 13.0,
+       "ebitda_margin": 11.0
+      },
+      "projection": [
+       {
+        "year": 1,
+        "growth": 41.5,
+        "sales": 1387.9,
+        "ebitda": 152.7,
+        "fcff": -80.8,
+        "pv": -71.0
+       },
+       {
+        "year": 2,
+        "growth": 34.4,
+        "sales": 1864.7,
+        "ebitda": 205.1,
+        "fcff": -77.6,
+        "pv": -60.0
+       },
+       {
+        "year": 3,
+        "growth": 27.2,
+        "sales": 2372.6,
+        "ebitda": 261.0,
+        "fcff": -54.9,
+        "pv": -37.3
+       },
+       {
+        "year": 4,
+        "growth": 20.1,
+        "sales": 2849.9,
+        "ebitda": 313.5,
+        "fcff": -7.1,
+        "pv": -4.3
+       },
+       {
+        "year": 5,
+        "growth": 13.0,
+        "sales": 3220.4,
+        "ebitda": 354.2,
+        "fcff": 66.8,
+        "pv": 35.1
+       }
+      ],
+      "pv_explicit": -137.5,
+      "terminal_value": 2003.5,
+      "pv_terminal": 1052.2,
+      "ev": 914.6,
+      "equity_value": 740.6,
+      "per_share": 228.3
+     }
+    },
+    "sensitivity": {
+     "wacc": [
+      12.2,
+      13.7,
+      15.2
+     ],
+     "g": [
+      4.5,
+      5.5,
+      6.5
+     ],
+     "values": [
+      [
+       128.4,
+       135.7,
+       145.6
+      ],
+      [
+       84.0,
+       85.8,
+       88.1
+      ],
+      [
+       52.9,
+       52.1,
+       51.2
+      ]
+     ]
+    },
+    "reverse_dcf": {
+     "implied_5y_sales_cagr": 90.7,
+     "base_case_5y_cagr_equivalent": 19.1,
+     "note": "Constant sales growth for five years, at the base margin and the same WACC and terminal growth, that makes the DCF equal today's EV."
+    },
+    "upside_pct": {
+     "bear": -120.2,
+     "base": -66.7,
+     "bull": -11.5
+    }
+   }
+  },
+  "red_flags": [
+   {
+    "level": "red",
+    "title": "Weak cash conversion",
+    "detail": "Operating cash flow was -0.71x reported profit over the last three years.",
+    "label": "[E]"
+   },
+   {
+    "level": "red",
+    "title": "Price needs growth well above trend",
+    "detail": "Today's price implies about 91% a year sales growth for five years, against 19% in the base case.",
+    "label": "[E]"
+   },
+   {
+    "level": "amber",
+    "title": "Debtor days rising",
+    "detail": "Debtor days 82 vs a 61-day average over the prior three years.",
+    "label": "[F]"
+   },
+   {
+    "level": "amber",
+    "title": "Meaningful leverage",
+    "detail": "Borrowings are 0.64x equity.",
+    "label": "[F]"
+   },
+   {
+    "level": "amber",
+    "title": "Borrowings jumped",
+    "detail": "Borrowings rose from Rs 73 cr to Rs 174 cr in a year.",
+    "label": "[F]"
+   },
+   {
+    "level": "amber",
+    "title": "Free cash flow mostly negative",
+    "detail": "Free cash flow was negative in 3 of the last five years.",
+    "label": "[F]"
+   },
+   {
+    "level": "green",
+    "title": "High returns on capital",
+    "detail": "ROCE 31% last year.",
+    "label": "[F]"
+   }
+  ],
+  "latest_quarter": "Sep 2026"
+ },
+ "pack_chars": 0,
+ "model_id": "claude-code:opus",
+ "sections": [
+  {
+   "id": "executive_summary",
+   "title": "Executive investment summary",
+   "subsections": [
+    {
+     "title": "What the company actually does",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Modison refines silver and turns silver, copper and tungsten into electrical contacts, the small parts inside switches and circuit breakers that carry, make and break current [F] (RATING). It sells to switchgear makers, in India and abroad, across low (LV), medium (MV) and high voltage (HV) [F] (RATING). **It makes money on a conversion spread over metal**: management says silver is 80-90% of LV material cost and that most contracts pass the silver price through [MC] (CALL Oct 2022)."
+      },
+      {
+       "type": "table",
+       "caption": "Business snapshot",
+       "columns": [
+        "Item",
+        "Latest disclosure"
+       ],
+       "rows": [
+        [
+         "Product mix",
+         "LV including MV ~80%, HV ~20% of net sales [F] (RATING)"
+        ],
+        [
+         "Geography, FY26",
+         "India Rs 630.84 cr, outside India Rs 85.16 cr, both stated on total income including other income [F] (AR2026 p.179)"
+        ],
+        [
+         "Export share, FY26",
+         "11.9% of that total, against 15.8% in FY25 [E] (AR2026 p.179)"
+        ],
+        [
+         "Customers",
+         "Top five ~45% of operating income [F] (RATING); names cited by management include Schneider, Siemens, ABB, Hitachi, L&T and Havells [MC] (CALL Oct 2022)"
+        ],
+        [
+         "End-market split",
+         "Not disclosed: no percentage split by power, housing, automotive or defence appears in the documents [F] (AR2026 p.78-82)"
+        ],
+        [
+         "Scale",
+         "TTM sales Rs 981 cr, EBITDA Rs 172 cr, PAT Rs 113 cr [F] (NUMBERS)"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "The central fact of this update is the quarter to September 2026: EBITDA fell to Rs 31 cr at an 11% margin, from Rs 50 cr at 19% in June 2026 and Rs 71 cr at 25% in March 2026, on sales that stayed between Rs 270 cr and Rs 287 cr [F] (NUMBERS). Revenue held and the spread did not; our reading is that a large part of the FY26 margin was a silver-inventory effect rather than a new earnings level [AI]."
+      },
+      {
+       "type": "callout",
+       "tone": "warn",
+       "text": "Evidence gap: the company held an analyst and investor meeting on 17 December 2026 and filed the transcript on 24 December 2026 [F] (ANNOUNCEMENTS). That transcript was not available for this report. The only transcript available dates from September 2022, so most management explanations quoted here are over four years old [F] (CALL Oct 2022)."
+      }
+     ]
+    },
+    {
+     "title": "Bull thesis",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "The strongest case for ownership",
+       "columns": [
+        "#",
+        "Thesis",
+        "Evidence",
+        "Financial impact",
+        "Time horizon",
+        "Confidence"
+       ],
+       "rows": [
+        [
+         "1",
+         "Qualified position in HV contacts",
+         "~80% domestic HV share and sole Indian maker, protected by costly short-circuit type tests [MC] (CALL Oct 2022)",
+         "HV earns high double-digit margins against single digit in LV [MC] (CALL Oct 2022)",
+         "3-5 years",
+         "Medium: 2022 claim, not verified"
+        ],
+        [
+         "2",
+         "Full LV-MV-HV range with in-house refining",
+         "Integrated from silver refining to finished contacts [F] (RATING)",
+         "Captures refining and scrap recovery inside the chain [AI]",
+         "Ongoing",
+         "Medium-high"
+        ],
+        [
+         "3",
+         "Blue-chip demand linked to grid spending",
+         "India switchgear market put at USD 11.33 bn in 2025, growing 5.88% a year to 2034 [F] (AR2026 p.75)",
+         "Supports volume; volume itself is not disclosed [AI]",
+         "3-5 years",
+         "Medium"
+        ],
+        [
+         "4",
+         "Low trailing multiples",
+         "7.4x TTM earnings, 5.9x EV/EBITDA, 2.6x book [F] (NUMBERS)",
+         "Leaves room if margins settle well above 9% [AI]",
+         "6-12 months",
+         "Low: the denominator is falling"
+        ],
+        [
+         "5",
+         "Working-capital release if silver steadies",
+         "Inventories Rs 219.80 cr and receivables Rs 159.97 cr at March 2026 [F] (AR2026 p.141)",
+         "Would allow debt reduction; timing not disclosed [AI]",
+         "6-18 months",
+         "Medium-low"
+        ],
+        [
+         "6",
+         "Fixed-asset-light growth",
+         "FY26 capex was 2.1% of sales; fixed-asset turnover 7.55x [F] (NUMBERS)",
+         "Incremental plant spending is small; metal funding is not [AI]",
+         "Ongoing",
+         "Medium-high"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Classification: drivers 1 and 2 are company-specific, driver 3 is structural, drivers 4 and 5 are cyclical, and driver 6 is structural for plant but cyclical once silver funding is included [AI]."
+      }
+     ]
+    },
+    {
+     "title": "Bear thesis: reasons not to own it",
+     "blocks": [
+      {
+       "type": "bullets",
+       "items": [
+        "1. **The margin spike is already unwinding.** EBITDA margin went 25%, 19%, 11% over the last three quarters [F] (NUMBERS).",
+        "2. **Profit has not turned into cash.** CFO was -Rs 4 cr, -Rs 16 cr and -Rs 64 cr in FY24-FY26, or -0.71x of three-year PAT [F] (NUMBERS).",
+        "3. **Debt funded the growth.** Borrowings rose from Rs 5 cr in FY23 to Rs 174 cr in FY26 [F] (NUMBERS), and shareholders were asked to lift the borrowing ceiling from Rs 300 cr to Rs 500 cr [F] (AR2026 p.35).",
+        "4. **Unhedged metal exposure.** The rating agency says there is no defined hedging policy [F] (RATING), while work-in-progress alone was Rs 190.37 cr at March 2026 [F] (AR2026 p.160).",
+        "5. **The better business looks slow.** Applying disclosed mix, HV sales were roughly Rs 92 cr in FY22 and Rs 98 cr in FY25 [E] (CALL Oct 2022; RATING; NUMBERS).",
+        "6. **Growing trade with a promoter company.** Purchases from Modison Copper were Rs 42.29 cr in FY26, with approval sought for Rs 65 cr of purchases and Rs 80 cr in total [F] (AR2026 p.30, p.174).",
+        "7. **One plant, and it had a fire.** A 7 February 2026 fire cost Rs 10.63 cr; Rs 16.24 cr of claims were not yet admitted by the insurer [F] (AR2026 p.188).",
+        "8. **Price sits above every model value.** Rs 258 against bear, base and bull values of -Rs 52.1, Rs 85.8 and Rs 228.3 [E] (NUMBERS).",
+        "9. **Thin disclosure.** No volumes, utilisation, order book or segment margins are published [F] (AR2026 p.71-82), and no analyst presentations were made in FY26 [F] (AR2026 p.102)."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Key debates",
+     "blocks": [
+      {
+       "type": "bullets",
+       "items": [
+        "**Normal margin.** Management called 12-14% the 'safe bracket' [MC] (CALL Oct 2022), but reported margins were 7%, 8% and 9% in FY23-FY25 [F] (NUMBERS). Our model uses 9% in the base case and 11% in the bull case [E] (NUMBERS), so the market may be right that the model is too low, or wrong that 17% is durable [AI].",
+        "**Price or volume.** Sales rose 45% in FY26, yet neither volume nor silver price is disclosed [F] (AR2026 p.38). The rating agency attributed FY25 growth largely to higher realisations from input prices [F] (RATING).",
+        "**Is the inventory an asset or a risk?** Stock is carried at weighted average cost [F] (AR2026 p.148), so rising silver flatters margin and falling silver reverses it [AI].",
+        "**Is a low P/E cheap?** For a metal-inventory business the P/E is lowest when earnings are cyclically highest [AI].",
+        "**Does the Rs 500 cr borrowing headroom mean growth or strain?** The company cites plans to 'scale up capacity in the near future' [MC] (AR2026 p.35), but capital commitments were only Rs 6.30 cr [F] (AR2026 p.165)."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Variant perception",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "The common framing is a near-monopoly import-substitution business at a single-digit P/E [AI] (BOARD). The documents support something narrower: a credible, qualified HV niche of about a fifth of sales attached to a contested, low-margin LV business that carries a large silver position [AI]. The shares have fallen from Rs 468 at our last report to Rs 258 [F] (PREVIOUS REPORT; NUMBERS), which brings price close to the bull value, but the September 2026 quarter also removed the best evidence for a higher margin [AI]. The next two quarters matter more than usual because they show the spread without a strong silver tailwind, if one is indeed absent [AI]."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "company_history",
+   "title": "Corporate history and group structure",
+   "subsections": [
+    {
+     "title": "Corporate timeline",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "Timeline from founding to today",
+       "columns": [
+        "Date",
+        "Event"
+       ],
+       "rows": [
+        [
+         "1965",
+         "Founded by G. L. Modi as a trading business [F] (AR2026 p.78)"
+        ],
+        [
+         "1975",
+         "First silver refinery set up in Mumbai [F] (AR2026 p.78)"
+        ],
+        [
+         "1977 or 1978",
+         "Entry into contacts: 1977 per the annual report [F] (AR2026 p.78), 1978 per the presentation [F] (PPT Mar 2024); not reconciled"
+        ],
+        [
+         "1983",
+         "Registration year embedded in the corporate identity number [F] (AR2026 p.3); one profile says incorporated in 1975 [F] (SCREENER); not reconciled"
+        ],
+        [
+         "1983-91",
+         "Technical collaboration, then HV technology transfer, from Doduco of Germany [MC] (PPT Mar 2024)"
+        ],
+        [
+         "1991-95",
+         "HV contacts type-tested and approved [MC] (PPT Mar 2024)"
+        ],
+        [
+         "1995",
+         "Promoter-owned Modison Copper Private Limited established [F] (RATING)"
+        ],
+        [
+         "1997-99",
+         "Doduco licence agreement ended [MC] (PPT Mar 2024)"
+        ],
+        [
+         "2002-08",
+         "HV capacity expansion and move of the HV plant to a new building [MC] (PPT Mar 2024)"
+        ],
+        [
+         "By October 2022",
+         "Renamed from Modison Metals Limited [F] (CALL Oct 2022); exact date not disclosed"
+        ],
+        [
+         "2022-23",
+         "LV and HV expansion under way on a budget of about Rs 25 cr [MC] (CALL Oct 2022)"
+        ],
+        [
+         "February 2023 to January 2024",
+         "Credit outlook moved to Negative, then back to Stable [F] (RATING)"
+        ],
+        [
+         "9 June 2025",
+         "Modison Solartech (formerly Modison Hitech) sold to two promoter directors for Rs 1 lakh [F] (AR2026 p.41, p.174)"
+        ],
+        [
+         "7 February 2026",
+         "Factory fire; Rs 10.63 cr charged as exceptional [F] (AR2026 p.188)"
+        ],
+        [
+         "21 July 2026",
+         "AGM scheduled to vote on Rs 500 cr borrowing limit and Rs 80 cr related-party cap [F] (AR2026 p.5-8); voting results not available"
+        ],
+        [
+         "17 December 2026",
+         "Analyst and investor meeting held [F] (ANNOUNCEMENTS)"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Subsidiaries and group entities",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "Entities as disclosed",
+       "columns": [
+        "Entity",
+        "Incorporated",
+        "Business",
+        "Latest revenue",
+        "Latest PAT"
+       ],
+       "rows": [
+        [
+         "Modison HV Private Limited (100% at March 2026)",
+         "Not disclosed",
+         "Not described",
+         "Rs 1.50 lakh [F] (AR2026 p.54)",
+         "-Rs 2.57 lakh [F] (AR2026 p.54)"
+        ],
+        [
+         "Modison Solartech Private Limited (exited June 2025)",
+         "Not disclosed",
+         "Not described",
+         "Not disclosed",
+         "-Rs 0.18 lakh to exit [F] (AR2026 p.250)"
+        ],
+        [
+         "Modison Copper Private Limited (promoter group, no company stake)",
+         "1995 [F] (RATING)",
+         "Copper alloy products [F] (AR2026 p.28)",
+         "Rs 164.07 cr, provisional FY26 [F] (AR2026 p.31)",
+         "Rs 10.06 cr, provisional FY26 [F] (AR2026 p.31)"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "The listed company is effectively a single operating entity: consolidated and standalone revenue are both Rs 710.33 cr [F] (AR2026 p.38). The copper operation at Silvassa shown as a group plant in the presentation [MC] (PPT Mar 2024) belongs to the promoters, who hold more than 98% of it [F] (AR2026 p.29)."
+      }
+     ]
+    },
+    {
+     "title": "What the timeline reveals",
+     "blocks": [
+      {
+       "type": "bullets",
+       "items": [
+        "The core business is old, not a recent pivot: contacts have been made for over four decades [F] (AR2026 p.78).",
+        "The current earnings level is recent. Annual PAT was between Rs 11 cr and Rs 25 cr in every reported year to FY25, then Rs 73 cr in FY26 [F] (NUMBERS).",
+        "Descriptions of a live Doduco technical collaboration still circulate [F] (SCREENER), but management said the collaboration lasted until about 1997-98 and that it has been 'on our own' since [MC] (CALL Oct 2022). The sources conflict and are not reconciled [F] (SCREENER; CALL Oct 2022)."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "business_model",
+   "title": "Business model and value chain",
+   "subsections": [
+    {
+     "title": "Production flow",
+     "blocks": [
+      {
+       "type": "bullets",
+       "items": [
+        "Step 1: buy silver, copper and tungsten; silver is ~75-80% of raw-material purchases [F] (RATING).",
+        "Step 2: refine silver in-house and recover scrap [F] (RATING).",
+        "Step 3: make alloys and powders such as silver-nickel, silver-cadmium-oxide, silver-tin-oxide and copper-tungsten [MC] (PPT Mar 2024).",
+        "Step 4: form wires, strips, tips, rivets, tulips and plugs [MC] (PPT Mar 2024).",
+        "Step 5: braze, weld or assemble, a value-added step customers were starting to transfer [MC] (CALL Oct 2022).",
+        "Step 6: test, qualify and supply against purchase orders on average credit of around 75 days [F] (AR2026 p.160).",
+        "**Yield loop:** 1 kg of delivered silver needs 2-3 kg of input, and only the delivered kilogram is price-protected [MC] (CALL Oct 2022)."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Capability and value capture",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "Capability by process stage",
+       "columns": [
+        "Stage",
+        "What exists",
+        "Value captured"
+       ],
+       "rows": [
+        [
+         "Refining",
+         "Silver and copper refining plant [MC] (PPT Mar 2024)",
+         "Low spread, but lowers scrap loss [AI]"
+        ],
+        [
+         "LV materials and contacts",
+         "Capacity of 1,000 MT [MC] (PPT Mar 2024)",
+         "Single-digit margin [MC] (CALL Oct 2022)"
+        ],
+        [
+         "MV contacts",
+         "Clean room, vacuum furnaces and 400T press for copper-chromium [MC] (PPT Mar 2024)",
+         "Not disclosed separately"
+        ],
+        [
+         "HV contacts",
+         "0.4 million arcing contacts capacity [MC] (PPT Mar 2024)",
+         "High double-digit margin [MC] (CALL Oct 2022)"
+        ],
+        [
+         "Assemblies",
+         "Early customer transfers in 2022 [MC] (CALL Oct 2022)",
+         "Not quantified"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Value is captured where qualification is hard and metal is a small part of price, which points to HV; in LV the customer pays mainly for silver [AI]."
+      }
+     ]
+    },
+    {
+     "title": "Outsourcing and capital intensity",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Outsourced processing and labour charges were Rs 6.95 cr in FY26, about 1% of revenue, so most conversion is done in-house [E] (AR2026 p.167). Net fixed assets were Rs 94 cr against sales of Rs 710 cr [F] (NUMBERS). The capital sits in metal: inventories and receivables made up 75.5% of total assets at March 2026 [E] (AR2026 p.141)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "products",
+   "title": "Product portfolio",
+   "subsections": [
+    {
+     "title": "Product families",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "Product map; growth and margin columns are our inference unless labelled otherwise",
+       "columns": [
+        "Product",
+        "Application",
+        "Segment",
+        "Customer",
+        "Competitive intensity",
+        "Growth outlook",
+        "Margin potential"
+       ],
+       "rows": [
+        [
+         "Silver-cadmium-oxide contacts [MC] (PPT Mar 2024)",
+         "Breakers, contactors",
+         "LV",
+         "Domestic switchgear makers",
+         "High [AI]",
+         "Declining share as customers move to compliant alloys [MC] (CALL Oct 2022)",
+         "Low [AI]"
+        ],
+        [
+         "Silver-tin-oxide contacts [MC] (PPT Mar 2024)",
+         "Cadmium-free LV switching",
+         "LV",
+         "Global switchgear groups",
+         "Medium-high [AI]",
+         "Above LV average [AI]",
+         "Higher than older alloys [MC] (CALL Oct 2022)"
+        ],
+        [
+         "Silver-nickel, graphite, tungsten; rivets, bimetals [MC] (PPT Mar 2024)",
+         "Switches, relays, breakers",
+         "LV",
+         "Broad",
+         "High [AI]",
+         "In line with LV market [AI]",
+         "Low [AI]"
+        ],
+        [
+         "Copper-chromium contacts [MC] (PPT Mar 2024)",
+         "Vacuum interrupters",
+         "MV",
+         "Not named",
+         "Not disclosed",
+         "Not disclosed",
+         "Medium [AI]"
+        ],
+        [
+         "Copper-tungsten arcing contacts, 77-800 kV class [MC] (PPT Mar 2024)",
+         "Gas and air-insulated breakers",
+         "HV",
+         "Hitachi, Siemens, GE, Toshiba, Hyosung [MC] (CALL Oct 2022)",
+         "Low in India [MC] (CALL Oct 2022)",
+         "Steady, project-led [AI]",
+         "High [MC] (CALL Oct 2022)"
+        ],
+        [
+         "Silver nitrate, sulphate, oxide [MC] (PPT Mar 2024)",
+         "Pharma, glass, ink",
+         "Compounds",
+         "Clariant placed a first export order in 2022 [MC] (CALL Oct 2022)",
+         "Medium-high [AI]",
+         "Small base; size not disclosed",
+         "Not disclosed"
+        ],
+        [
+         "Bullion, coins, cutlery [MC] (PPT Mar 2024)",
+         "Retail and gifting",
+         "B2C",
+         "Consumers",
+         "High [AI]",
+         "Not disclosed",
+         "Low [AI]"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Commodity-like versus differentiated",
+     "blocks": [
+      {
+       "type": "bullets",
+       "items": [
+        "**Commodity-like:** bullion, wires and standard LV contacts, where several Indian suppliers and imports compete [MC] (CALL Oct 2022).",
+        "**Differentiated:** HV arcing contacts, where every new contact needs short-circuit approval at one of two or three global laboratories [MC] (CALL Oct 2022).",
+        "**Unproven:** aerospace brazing foil recognised by ISRO as an import substitute is a technical credential, with no revenue disclosed [F] (AR2026 p.69).",
+        "R&D spending was Rs 1.59 cr in FY26 against Rs 2.11 cr in FY25 [F] (AR2026 p.70). At about 0.2% of revenue, it does not suggest a technology-led growth plan [AI]."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "segments",
+   "title": "Segment analysis",
+   "subsections": [
+    {
+     "title": "Reported segments",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "The company reports a single primary segment, manufacture of electrical contacts, with geography as the secondary split [F] (AR2026 p.179). **Segment margins are not disclosed**; management declined to give separate figures beyond 'single digit' for LV and 'high double digit' for HV [MC] (CALL Oct 2022)."
+      },
+      {
+       "type": "table",
+       "caption": "Indicative voltage split pieced together from two dated sources [E] (CALL Oct 2022; RATING; NUMBERS)",
+       "columns": [
+        "Rs cr",
+        "FY22",
+        "FY22 mix",
+        "FY25",
+        "FY25 mix",
+        "Three-year CAGR"
+       ],
+       "rows": [
+        [
+         "LV (including MV in FY25)",
+         "~250",
+         "~73%",
+         "~392",
+         "~80%",
+         "~16%"
+        ],
+        [
+         "HV",
+         "~92",
+         "~27%",
+         "~98",
+         "~20%",
+         "~2%"
+        ],
+        [
+         "Total",
+         "~342",
+         "100%",
+         "490",
+         "100%",
+         "~13%"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Method: FY22 uses management's ballpark of Rs 250 cr of LV within Rs 342 cr; FY25 applies the agency's rounded 80/20 mix to reported sales [E] (CALL Oct 2022; RATING). MV treatment may differ between sources, and the same 2022 call also cites Rs 240 cr for LV, so treat this as direction rather than data [AI]. FY23, FY24 and FY26 splits are not disclosed [F] (AR2026 p.179)."
+      }
+     ]
+    },
+    {
+     "title": "Why segments moved",
+     "blocks": [
+      {
+       "type": "bullets",
+       "items": [
+        "LV: management pointed to housing, infrastructure and customer consolidation as drivers, with growth above 15% a year [MC] (CALL Oct 2022). Much of the rupee growth since then may be silver price rather than units [AI].",
+        "HV: management guided to steady rather than fast growth [MC] (CALL Oct 2022). Near-flat estimated HV sales fit that, and sit awkwardly with a grid-boom narrative [AI].",
+        "If the split is right, FY22-FY25 mix moved toward the lower-margin business, so mix does not explain the FY26 margin jump unless it reversed sharply [AI]."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Order-driven versus organic",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "HV demand is project-based and can shift by a quarter or two [MC] (CALL Oct 2022). LV is flow business against rolling purchase orders [AI]. No acquisition contributed to growth in the periods reviewed; FY26 consolidated revenue equals standalone revenue [F] (AR2026 p.38)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "revenue_bridge",
+   "title": "Revenue bridge",
+   "subsections": [
+    {
+     "title": "FY25 to FY26",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "Bridge from Rs 490.24 cr to Rs 710.33 cr of revenue from operations",
+       "columns": [
+        "Driver",
+        "Impact Rs cr",
+        "Basis"
+       ],
+       "rows": [
+        [
+         "Sales outside India",
+         "+7.16",
+         "Rs 78.00 cr to Rs 85.16 cr [F] (AR2026 p.179)"
+        ],
+        [
+         "Sales in India",
+         "+215.34",
+         "Rs 415.50 cr to Rs 630.84 cr; includes other income [F] (AR2026 p.179)"
+        ],
+        [
+         "Less: rise in other income inside those figures",
+         "-2.42",
+         "Rs 3.25 cr to Rs 5.67 cr [F] (AR2026 p.142)"
+        ],
+        [
+         "Rounding residual",
+         "+0.01",
+         "Residual [E] (AR2026 p.142, p.179)"
+        ],
+        [
+         "Total change",
+         "+220.09",
+         "44.89% growth [F] (AR2026 p.38)"
+        ],
+        [
+         "Of which silver price",
+         "Not disclosed",
+         "No price or volume split is given [F] (AR2026 p.38)"
+        ],
+        [
+         "Of which volume",
+         "Not disclosed",
+         "Last disclosed volume was 32 tonnes of silver in FY22 [MC] (CALL Oct 2022)"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "By quarter, March 2026 sales were Rs 157 cr above the year-earlier quarter, about 71% of the year's increase [E] (NUMBERS). A step from Rs 144 cr to Rs 287 cr in one quarter is hard to explain by volume at a plant that had a fire in the same quarter; metal price or bullion-type sales are likelier, and management should say which [AI]."
+      }
+     ]
+    },
+    {
+     "title": "Current year",
+     "blocks": [
+      {
+       "type": "bullets",
+       "items": [
+        "H1 FY27 sales were Rs 549 cr against Rs 279 cr in H1 FY26, up 97% [E] (NUMBERS).",
+        "September 2026 sales were Rs 279 cr, up 92.4% on the year and 3% on the quarter [F] (NUMBERS).",
+        "H1 FY27 EBITDA was Rs 81 cr, but Rs 50 cr of it came in the first quarter [E] (NUMBERS).",
+        "The year-on-year comparison becomes demanding from March 2027, when the base is Rs 287 cr [F] (NUMBERS).",
+        "No deferred orders and no current-year revenue guidance appear in the available documents [F] (AR2026 p.79-82)."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "export_domestic",
+   "title": "Exports and domestic mix",
+   "subsections": [
+    {
+     "title": "Geography",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "Secondary segment data, Rs cr",
+       "columns": [
+        "Region",
+        "FY25",
+        "FY26",
+        "% of FY26",
+        "Growth"
+       ],
+       "rows": [
+        [
+         "India",
+         "415.50 [F] (AR2026 p.179)",
+         "630.84 [F] (AR2026 p.179)",
+         "88.1% [E]",
+         "+51.8% [E]"
+        ],
+        [
+         "Outside India",
+         "78.00 [F] (AR2026 p.179)",
+         "85.16 [F] (AR2026 p.179)",
+         "11.9% [E]",
+         "+9.2% [E]"
+        ],
+        [
+         "By country",
+         "Not disclosed",
+         "Not disclosed",
+         "Not disclosed",
+         "Not disclosed"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "A multi-year CAGR cannot be built because only two years are available [F] (AR2026 p.179). Export share figures differ by source: ~20% of revenue [MC] (PPT Mar 2024), ~15% of net sales [F] (RATING), and 11.9% for FY26 [E] (AR2026 p.179). FOB exports were Rs 82.16 cr, up 5.79% [F] (AR2026 p.39), against Rs 85.16 cr in the segment note. These are not reconciled [F] (AR2026 p.39, p.179)."
+      }
+     ]
+    },
+    {
+     "title": "Strategy or mix",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Management says exports reduce dependence on domestic customers [MC] (AR2026 p.80), yet the share fell in FY26. Domestic LV sales inflate with silver while HV exports do not, so the fall is probably mix rather than strategy [AI]. In euro receivables of Rs 22.80 cr against dollar receivables of Rs 1.98 cr [F] (AR2026 p.170), the evidence points to Europe as the main export market [AI]."
+      }
+     ]
+    },
+    {
+     "title": "Currency, tariffs and site risk",
+     "blocks": [
+      {
+       "type": "bullets",
+       "items": [
+        "A 5% move in currencies would change profit by about Rs 0.85 cr on unhedged balances [F] (AR2026 p.171), which is small.",
+        "Tariff exposure: no US or EU tariff impact is quantified in the documents [F] (AR2026 p.74, p.78). Exports to the USA are listed without a value [MC] (PPT Mar 2024).",
+        "**Single-site risk is real.** All company manufacturing is at Vapi, Gujarat [F] (AR2026 p.104), and the site had a fire on 7 February 2026 [F] (AR2026 p.188)."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "customer_forensics",
+   "title": "Customer forensics",
+   "subsections": [
+    {
+     "title": "Concentration",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "Customer concentration",
+       "columns": [
+        "Measure",
+        "Earlier years",
+        "Latest"
+       ],
+       "rows": [
+        [
+         "Top 1",
+         "Not disclosed",
+         "Not disclosed"
+        ],
+        [
+         "Top 5",
+         "Not disclosed in the documents available",
+         "~45% of operating income [F] (RATING)"
+        ],
+        [
+         "Top 10",
+         "Not disclosed",
+         "Not disclosed"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Direction cannot be shown from one data point. The annual report itself says a significant portion of revenue comes from a limited number of customers and gives no figure [F] (AR2026 p.80)."
+      }
+     ]
+    },
+    {
+     "title": "Named customers",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "Customers named by management; no revenue by customer is disclosed",
+       "columns": [
+        "Customer",
+        "Relationship evidence",
+        "Revenue by year"
+       ],
+       "rows": [
+        [
+         "L&T electricals (acquired by Schneider)",
+         "HV contacts supplied in the 1980s [MC] (PPT Mar 2024); value-added parts partner [MC] (CALL Oct 2022)",
+         "Not disclosed"
+        ],
+        [
+         "Siemens and C&S Electric",
+         "LV and HV customer; C&S acquired by Siemens [MC] (CALL Oct 2022)",
+         "Not disclosed"
+        ],
+        [
+         "Hitachi (formerly ABB high voltage)",
+         "HV customer moving production to India and Vietnam [MC] (CALL Oct 2022)",
+         "Not disclosed"
+        ],
+        [
+         "Havells, HPL, Crompton Greaves",
+         "LV customers [MC] (CALL Oct 2022)",
+         "Not disclosed"
+        ],
+        [
+         "Polycab",
+         "Samples under approval in September 2022 [MC] (CALL Oct 2022); outcome not disclosed",
+         "Not disclosed"
+        ],
+        [
+         "Clariant",
+         "First silver-salt export order in September 2022 [MC] (CALL Oct 2022)",
+         "Not disclosed"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Contract terms and trend",
+     "blocks": [
+      {
+       "type": "bullets",
+       "items": [
+        "The risk section refers to 'long-term supply contracts and price-sharing arrangements with key customers' [MC] (AR2026 p.80); no counterparty, tenor or volume is given. Credit terms are described by reference to purchase orders [F] (AR2026 p.160).",
+        "High-impact customers pay advances against booked silver [MC] (AR2026 p.169). Customer advances rose from Rs 6.76 cr to Rs 14.73 cr in FY26 [F] (AR2026 p.165).",
+        "Management presents customer mergers as positive [MC] (CALL Oct 2022). They also combine formerly separate buyers under Schneider, Siemens and Hitachi, which raises effective concentration and bargaining power [AI].",
+        "Conclusion: neither improving nor worsening concentration can be demonstrated [AI]."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "client_analysis",
+   "title": "Client-by-client analysis",
+   "subsections": [
+    {
+     "title": "Client table",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "Identifiable clients; stickiness, growth and upside are our inference [AI], facts from management [MC] (CALL Oct 2022)",
+       "columns": [
+        "Client",
+        "What they do",
+        "Why they buy from the company",
+        "Product",
+        "Approved supplier?",
+        "Duration",
+        "Sticky?",
+        "Growing?",
+        "Wallet-share upside"
+       ],
+       "rows": [
+        [
+         "Hitachi",
+         "HV switchgear",
+         "Qualified local source",
+         "HV contacts",
+         "Implied by supply",
+         "Not disclosed",
+         "High",
+         "Likely, via India footprint",
+         "Medium: gas-insulated parts"
+        ],
+        [
+         "Siemens / C&S",
+         "LV and HV switchgear",
+         "Range across voltages",
+         "LV and HV",
+         "Implied by supply",
+         "Not disclosed",
+         "HV high, LV medium",
+         "Not disclosed",
+         "Medium"
+        ],
+        [
+         "Schneider / L&T",
+         "LV switchgear",
+         "Scale and local supply",
+         "LV contacts, some assemblies",
+         "Implied by supply",
+         "Since 1980s for L&T",
+         "Medium",
+         "Not disclosed",
+         "Medium: assemblies"
+        ],
+        [
+         "GE, Toshiba, Hyosung",
+         "HV equipment",
+         "Type-tested parts",
+         "HV contacts",
+         "Implied by supply",
+         "Not disclosed",
+         "High",
+         "Not disclosed",
+         "Medium"
+        ],
+        [
+         "Havells, HPL, Crompton Greaves",
+         "LV switchgear",
+         "Price and delivery",
+         "LV contacts",
+         "Implied by supply",
+         "Not disclosed",
+         "Medium-low",
+         "Not disclosed",
+         "Low"
+        ],
+        [
+         "HBL and other battery makers",
+         "Defence and special batteries",
+         "Silver foils",
+         "Silver components",
+         "Not disclosed",
+         "Not disclosed",
+         "Medium",
+         "Said to be growing",
+         "Low: small line"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Overall read",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "The list is strong on names and empty on numbers. HV relationships look sticky because the customer bears the cost of re-testing [AI]; in LV, testing is 'much easier' [MC] (CALL Oct 2022), and Indian rivals plus imports from Taiwan and China give buyers choices [MC] (CALL Oct 2022). Investors should not assume HV-type stickiness for the roughly 80% of sales that is LV and MV [AI]."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "order_book",
+   "title": "Order book forensics",
+   "subsections": [
+    {
+     "title": "What is disclosed",
+     "blocks": [
+      {
+       "type": "callout",
+       "tone": "warn",
+       "text": "No order book, backlog, order inflow or L1 position is disclosed in any document available [F] (AR2026 p.71-82). The nearest statements are 'increasing order inputs' in the December 2023 quarter [MC] (PPT Mar 2024) and an 'order-backed procurement policy' noted by the rating agency [F] (RATING)."
+      },
+      {
+       "type": "table",
+       "caption": "Order metrics",
+       "columns": [
+        "Metric",
+        "Value"
+       ],
+       "rows": [
+        [
+         "Order book",
+         "Not disclosed"
+        ],
+        [
+         "Book-to-bill",
+         "Not computable"
+        ],
+        [
+         "Visibility",
+         "Not disclosed; HV shifts of one or two quarters described [MC] (CALL Oct 2022)"
+        ],
+        [
+         "Customer advances",
+         "Rs 14.73 cr at March 2026 [F] (AR2026 p.165)"
+        ]
+       ]
+      },
+      {
+       "type": "table",
+       "caption": "Order execution timeline",
+       "columns": [
+        "Order",
+        "Value",
+        "Status"
+       ],
+       "rows": [
+        [
+         "Clariant silver-salt export order, September 2022",
+         "Not disclosed [MC] (CALL Oct 2022)",
+         "Execution not disclosed"
+        ],
+        [
+         "Any other quantified order",
+         "None disclosed",
+         "Not applicable"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Separating revenue from aspiration",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "Evidence ladder",
+       "columns": [
+        "Category",
+        "Amount",
+        "Basis"
+       ],
+       "rows": [
+        [
+         "A. Confirmed revenue",
+         "Rs 710 cr in FY26; Rs 981 cr TTM",
+         "Reported [F] (NUMBERS)"
+        ],
+        [
+         "B. Contracted, not recognised",
+         "Not disclosed",
+         "Only advances of Rs 14.73 cr are visible [F] (AR2026 p.165)"
+        ],
+        [
+         "C. Qualified opportunity",
+         "Not quantified",
+         "Gas-insulated contacts and assemblies [MC] (CALL Oct 2022)"
+        ],
+        [
+         "D. Tender pipeline",
+         "Not disclosed",
+         "No tenders mentioned [F] (AR2026 p.71-82)"
+        ],
+        [
+         "E. Management aspiration",
+         "Rs 1,000 cr of revenue by 2030",
+         "Stated in 2022 [MC] (CALL Oct 2022)"
+        ],
+        [
+         "F. Industry TAM",
+         "USD 4.48 bn global contacts, 2026",
+         "Third-party report; not company revenue [F] (AR2026 p.76)"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "business_line_deep_dives",
+   "title": "Business line deep dives",
+   "subsections": [
+    {
+     "title": "High-voltage contacts",
+     "blocks": [
+      {
+       "type": "bullets",
+       "items": [
+        "**Position:** component supplier to global switchgear groups, one step removed from utilities [AI].",
+        "**Exists today:** a dedicated HV plant and about a fifth of sales [F] (RATING).",
+        "**Claimed:** ~80% domestic share, the rest being globally approved second sources [MC] (CALL Oct 2022).",
+        "**Narrative:** the 2022 view was that gas-insulated contacts would localise and lift the Indian HV contact market from USD 15 m to USD 20 m within a year [MC] (CALL Oct 2022). Our estimated HV sales of ~Rs 92 cr in FY22 and ~Rs 98 cr in FY25 do not show that step-up [E] (CALL Oct 2022; RATING).",
+        "**Contestability:** 'more players are trying to start' in HV [MC] (CALL Oct 2022)."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Low-voltage contacts",
+     "blocks": [
+      {
+       "type": "bullets",
+       "items": [
+        "**Position:** largest or joint-largest Indian supplier at a 16-17% share, with ~35% of the market imported [MC] (CALL Oct 2022). Elsewhere in the same call the share is put at 15% [MC] (CALL Oct 2022).",
+        "**Exists today:** about 80% of sales, including MV [F] (RATING).",
+        "**Upside:** cadmium-free alloys and import replacement [MC] (CALL Oct 2022).",
+        "**Constraint:** single-digit margins and silver inventory risk [MC] (CALL Oct 2022). LV growth consumes working capital and lowers the blended margin [AI]."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Defence and aerospace",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Evidence consists of 2022 discussions with DMRL, DRDL and DRDO [MC] (CALL Oct 2022), tungsten heavy-alloy parts in the catalogue [MC] (PPT Mar 2024), and ISRO recognition of brazing foils [F] (AR2026 p.69). **No defence or government revenue is disclosed**, so exposure cannot be quantified and we give it no weight [AI]."
+      }
+     ]
+    },
+    {
+     "title": "Addressable market and implications",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "TAM, SAM and realistic opportunity",
+       "columns": [
+        "Figure",
+        "Basis"
+       ],
+       "rows": [
+        [
+         "TAM: USD 4.48 bn global contacts and materials, 2026",
+         "Third-party report quoted by the company [F] (AR2026 p.76)"
+        ],
+        [
+         "SAM: USD 150 m Indian LV contacts, 2022",
+         "Management estimate [MC] (CALL Oct 2022); the filed document contains two transcript versions, one of which says 'billion', which we read as a transcription error [AI]"
+        ],
+        [
+         "SAM: USD 15 m Indian HV contacts, 2022",
+         "Management estimate [MC] (CALL Oct 2022)"
+        ],
+        [
+         "Realistic near-term opportunity",
+         "Not quantified in the documents; share gain from the ~35% imported LV portion is the most concrete route [AI]"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Strategic implication: the defensible line has a small market and the large line is less defensible. Value creation depends on assemblies, compliant alloys and lower metal intensity, none of which is measured in current disclosure [AI]."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "capacity",
+   "title": "Capacity and utilisation",
+   "subsections": [
+    {
+     "title": "Facility map",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "Facilities",
+       "columns": [
+        "Facility",
+        "Location",
+        "Process",
+        "Installed capacity",
+        "Utilisation",
+        "Notes"
+       ],
+       "rows": [
+        [
+         "LV plant",
+         "Vapi, Gujarat [F] (AR2026 p.104)",
+         "Silver refining, alloys, contacts",
+         "1,000 MT [MC] (PPT Mar 2024)",
+         "Not disclosed",
+         "Brownfield expansion of at least 50% planned in 2022 [MC] (CALL Oct 2022)"
+        ],
+        [
+         "MV line",
+         "Vapi [F] (AR2026 p.104)",
+         "Copper-chromium, vacuum furnaces",
+         "400T press; output not disclosed [MC] (PPT Mar 2024)",
+         "Not disclosed",
+         "None"
+        ],
+        [
+         "HV plant",
+         "Vapi [F] (AR2026 p.104)",
+         "Copper-tungsten, plating",
+         "0.4 million arcing contacts [MC] (PPT Mar 2024)",
+         "Not disclosed",
+         "20-30% expansion planned in 2022 [MC] (CALL Oct 2022)"
+        ],
+        [
+         "Modison Copper",
+         "Silvassa [MC] (PPT Mar 2024)",
+         "Copper alloys",
+         "Not disclosed",
+         "Not disclosed",
+         "Owned by promoters, not by the company [F] (AR2026 p.29)"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "The Vapi site covers 20,998 sq m with 11,783 sq m built up [MC] (PPT Mar 2024). The FY26 annual report gives no capacity or utilisation figure [F] (AR2026 p.71-82)."
+      }
+     ]
+    },
+    {
+     "title": "Utilisation and its drivers",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "No utilisation trend can be built. The only disclosed volumes are about 26 tonnes of silver at the start of the three-year window to FY22, 32 tonnes in FY22 and 9 tonnes in the June 2022 quarter [MC] (CALL Oct 2022); one passage of the transcript prints the first two as 'Kg', which we read as an error [AI]. They cannot be divided by the 1,000 MT capacity because one is silver content and the other is a plant rating [AI]. In 2022 management said capacity was not the constraint and that revenue was 'mostly the function of market' [MC] (CALL Oct 2022)."
+      },
+      {
+       "type": "p",
+       "text": "The 7 February 2026 fire destroyed plant with a written-down value of Rs 1.54 cr and inventory costing Rs 8.67 cr [F] (AR2026 p.188). Lost production, downtime and the lines affected are not disclosed [F] (AR2026 p.188)."
+      }
+     ]
+    },
+    {
+     "title": "Sensitivity and leases",
+     "blocks": [
+      {
+       "type": "bullets",
+       "items": [
+        "Sensitivity, not a base case: each 10% of extra volume at FY26 prices and mix equals about Rs 71 cr of revenue [E] (NUMBERS). Whether spare capacity exists for it is not disclosed.",
+        "Plots 2923 and 2924A&B are leasehold with a 99-year term [F] (AR2026 p.150, p.157). The expiry date is not disclosed.",
+        "Office and staff leases are short, cancellable and immaterial at Rs 4.10 lakh a year [F] (AR2026 p.180)."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "capex_forensics",
+   "title": "Capital expenditure forensics",
+   "subsections": [
+    {
+     "title": "Historical capex",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "Capex intensity; commitments from annual report notes",
+       "columns": [
+        "Rs cr",
+        "FY22",
+        "FY23",
+        "FY24",
+        "FY25",
+        "FY26"
+       ],
+       "rows": [
+        [
+         "Capex [F] (NUMBERS)",
+         "11",
+         "12",
+         "16",
+         "16",
+         "15"
+        ],
+        [
+         "Capex / revenue [F] (NUMBERS)",
+         "3.2%",
+         "3.6%",
+         "4.0%",
+         "3.3%",
+         "2.1%"
+        ],
+        [
+         "Capex / EBITDA [E] (NUMBERS)",
+         "37%",
+         "48%",
+         "50%",
+         "36%",
+         "13%"
+        ],
+        [
+         "Capital commitments [F] (AR2026 p.165)",
+         "Not available",
+         "Not available",
+         "Not available",
+         "2.54",
+         "6.30"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Return on incremental capital",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "From FY23 to FY26 sales rose by Rs 375 cr on cumulative capex of Rs 47 cr [E] (NUMBERS). Over the same period other assets, mostly inventory and receivables, rose by Rs 264 cr while other liabilities rose by Rs 25 cr [E] (NUMBERS). **For every rupee spent on plant, about five were tied up in working capital** [E] (NUMBERS)."
+      },
+      {
+       "type": "p",
+       "text": "The 2022 expansion was budgeted at around Rs 25 cr [MC] (CALL Oct 2022). Capex in FY23-FY25 totalled Rs 44 cr [E] (NUMBERS), but that includes routine spending, so an overrun cannot be concluded [AI]."
+      }
+     ]
+    },
+    {
+     "title": "Planned capex, funding and classification",
+     "blocks": [
+      {
+       "type": "bullets",
+       "items": [
+        "The AGM notice says the company 'is accelerating plans to expand its operations and scale up capacity in the near future' [MC] (AR2026 p.35). No amount, product or date is given [F] (AR2026 p.35).",
+        "Funding headroom sought was Rs 500 cr against Rs 300 cr approved in September 2025 [F] (AR2026 p.35), many times the Rs 6.30 cr of commitments. It looks sized for metal funding more than plant [AI].",
+        "Classification: **light in fixed assets, heavy in working capital** [AI]. Calling the business asset-light without the second half would mislead [AI]."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "raw_materials",
+   "title": "Raw materials and pass-through",
+   "subsections": [
+    {
+     "title": "Inputs and import dependence",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "Input profile",
+       "columns": [
+        "Item",
+        "Disclosure"
+       ],
+       "rows": [
+        [
+         "Silver",
+         "~75-80% of raw-material purchases [F] (RATING)"
+        ],
+        [
+         "Copper and tungsten",
+         "Mainly HV inputs [MC] (CALL Oct 2022)"
+        ],
+        [
+         "Supplier concentration",
+         "Top five ~60-65% of purchases [F] (RATING)"
+        ],
+        [
+         "Imports",
+         "~7% of purchases [F] (RATING)"
+        ],
+        [
+         "Foreign exchange outgo",
+         "Rs 54.51 cr in FY26, Rs 50.18 cr in FY25 [F] (AR2026 p.70); by country not disclosed"
+        ],
+        [
+         "Raw-material purchases",
+         "Rs 629.99 cr in FY26, Rs 416.69 cr in FY25 [F] (AR2026 p.166)"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Silver price context in the documents is limited. Management cited a fall from about Rs 70,000 per kg to Rs 54,000-60,000 during FY22 [MC] (CALL Oct 2022), and the agency noted a significant increase in silver prices by December 2025 [F] (RATING). No 2026 price is given in any document available [F] (AR2026 p.74, p.77)."
+      }
+     ]
+    },
+    {
+     "title": "Pass-through: claim versus evidence",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "The annual report says the company 'is able to pass on price hike to the customer' [MC] (AR2026 p.169). The more precise 2022 account is that only delivered silver is price-linked, while the extra 1-2 kg of input per kilogram delivered stays at the company's risk [MC] (CALL Oct 2022). Results fit the second version: margin fell from 14% in FY21 to 9% in FY22 as silver fell, then rose to 17% in FY26 [F] (NUMBERS). Full pass-through would have shown the opposite pattern, with margin percentage falling when silver rises [AI]."
+      }
+     ]
+    },
+    {
+     "title": "Input-cost shock",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "FY26 EBITDA sensitivity to material cost, base of Rs 529.14 cr net of inventory change [E] (NUMBERS; AR2026 p.142)",
+       "columns": [
+        "Case",
+        "Cost increase Rs cr",
+        "EBITDA Rs cr",
+        "EBITDA margin"
+       ],
+       "rows": [
+        [
+         "Reported FY26",
+         "0",
+         "118",
+         "17%"
+        ],
+        [
+         "+5%, no pass-through",
+         "26.5",
+         "91.5",
+         "12.9%"
+        ],
+        [
+         "+10%, no pass-through",
+         "52.9",
+         "65.1",
+         "9.2%"
+        ],
+        [
+         "+5%, full pass-through",
+         "26.5",
+         "118",
+         "16.0%"
+        ],
+        [
+         "+10%, full pass-through",
+         "52.9",
+         "118",
+         "15.5%"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "The stock effect works the other way and may matter more. A 10% change in the value of March 2026 inventory is Rs 22 cr [E] (AR2026 p.160), against September 2026 quarter EBITDA of Rs 31 cr [F] (NUMBERS). The hedged portion is not disclosed, so this is gross exposure [AI]."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "margin_analysis",
+   "title": "Margin analysis",
+   "subsections": [
+    {
+     "title": "Margin trend",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "Annual margins, Rs cr [F] (NUMBERS); PAT margin and gross margin proxy are [E]",
+       "columns": [
+        "Period",
+        "Revenue",
+        "Gross margin proxy",
+        "EBITDA",
+        "EBITDA %",
+        "PAT",
+        "PAT %"
+       ],
+       "rows": [
+        [
+         "FY21",
+         "292",
+         "Not computed",
+         "40",
+         "14%",
+         "22",
+         "7.5%"
+        ],
+        [
+         "FY22",
+         "340",
+         "Not computed",
+         "30",
+         "9%",
+         "15",
+         "4.4%"
+        ],
+        [
+         "FY23",
+         "335",
+         "Not computed",
+         "25",
+         "7%",
+         "11",
+         "3.3%"
+        ],
+        [
+         "FY24",
+         "405",
+         "Not computed",
+         "32",
+         "8%",
+         "21",
+         "5.2%"
+        ],
+        [
+         "FY25",
+         "490",
+         "21.3%",
+         "45",
+         "9%",
+         "25",
+         "5.1%"
+        ],
+        [
+         "FY26",
+         "710",
+         "25.5%",
+         "118",
+         "17%",
+         "73",
+         "10.3%"
+        ],
+        [
+         "Mar 2026 quarter",
+         "287",
+         "Not disclosed",
+         "71",
+         "25%",
+         "36",
+         "12.5%"
+        ],
+        [
+         "Jun 2026 quarter",
+         "270",
+         "Not disclosed",
+         "50",
+         "19%",
+         "34",
+         "12.6%"
+        ],
+        [
+         "Sep 2026 quarter",
+         "279",
+         "Not disclosed",
+         "31",
+         "11%",
+         "23",
+         "8.2%"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Gross margin proxy is revenue less material consumed, adjusted for the change in finished goods, work-in-progress and scrap [E] (AR2026 p.142)."
+      }
+     ]
+    },
+    {
+     "title": "Structural or temporary",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "Drivers by year",
+       "columns": [
+        "Year",
+        "Move",
+        "Explanation",
+        "Our read"
+       ],
+       "rows": [
+        [
+         "FY21",
+         "12% to 14%",
+         "Rising silver gave a price advantage [MC] (CALL Oct 2022)",
+         "Temporary [AI]"
+        ],
+        [
+         "FY22",
+         "14% to 9%",
+         "Falling silver hit stock values; 'purely' a correction [MC] (CALL Oct 2022)",
+         "Temporary, and the mirror of FY21 [AI]"
+        ],
+        [
+         "FY23",
+         "9% to 7%",
+         "December 2022 quarter EBITDA was -Rs 0.5 cr on the company's basis [F] (PPT Mar 2024); no cause given",
+         "Unclear [AI]"
+        ],
+        [
+         "FY24-FY25",
+         "7% to 9%",
+         "Better absorption of fixed costs [F] (RATING)",
+         "Partly structural [AI]"
+        ],
+        [
+         "FY26",
+         "9% to 17%",
+         "Company attributes it only to higher profit before tax [MC] (AR2026 p.79)",
+         "Mostly temporary [AI]"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "The March 2026 quarter supplied Rs 71 cr of the year's Rs 118 cr of EBITDA, or 60% [E] (NUMBERS). In the first half of FY26 the margin was 9.7%, close to history [E] (NUMBERS)."
+      }
+     ]
+    },
+    {
+     "title": "Bottom line",
+     "blocks": [
+      {
+       "type": "callout",
+       "tone": "warn",
+       "text": "We do not regard the FY26 margin as structural [AI]. Two consecutive falls, to 11% in September 2026 [F] (NUMBERS), fit a fading inventory gain. The unresolved question is whether the floor is nearer 9% or 12%; 11% remains above FY23-FY25 levels, so some improvement may last [AI]."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "unit_economics",
+   "title": "Unit economics",
+   "subsections": [
+    {
+     "title": "What can be built",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Current volume, realisation per kilogram and conversion charge are not disclosed [F] (AR2026 p.71-82). The only workable unit view is LV in FY22, using management's approximate sales and silver tonnage [E] (CALL Oct 2022)."
+      },
+      {
+       "type": "table",
+       "caption": "Illustrative LV unit economics, FY22 [E] (CALL Oct 2022)",
+       "columns": [
+        "Line",
+        "Rs per kg of silver dispatched",
+        "Method"
+       ],
+       "rows": [
+        [
+         "Blended realisation",
+         "~78,000",
+         "Rs 250 cr divided by 32 tonnes"
+        ],
+        [
+         "Silver price range in the year",
+         "54,000-70,000",
+         "Range quoted by management [MC] (CALL Oct 2022)"
+        ],
+        [
+         "Amount left for other metals, conversion and profit",
+         "~8,000-24,000",
+         "Difference; not a margin"
+        ],
+        [
+         "Contribution",
+         "Not computable",
+         "Other variable costs per kg not disclosed"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "The range is wide because all FY22 silver was not bought at one price, and the 32 tonnes may include non-LV use [AI]. The point survives: most of the invoice is metal [AI]."
+      }
+     ]
+    },
+    {
+     "title": "What would have to be true for improvement",
+     "blocks": [
+      {
+       "type": "bullets",
+       "items": [
+        "Conversion charge per kilogram rises through compliant alloys, automation contacts or assemblies [AI].",
+        "Input-to-output silver falls from the 2-3x described in 2022 [MC] (CALL Oct 2022), cutting both exposure and interest.",
+        "HV grows faster than LV, the reverse of our FY22-FY25 estimate [E] (CALL Oct 2022; RATING).",
+        "The company publishes tonnes sold, so that investors can separate price from volume [AI]."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "financial_forensics",
+   "title": "Financial statement forensics",
+   "subsections": [
+    {
+     "title": "Data availability",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Our statements data covers ten annual columns but skips FY19, jumping from March 2018 to March 2020 [F] (NUMBERS). Growth rates labelled nine-year therefore span ten calendar years: sales growth shown as 17.4% a year is about 15.5% over ten years [E] (NUMBERS). A September 2026 balance sheet and cash flow were not available, so debt and working capital are as of March 2026 [F] (NUMBERS)."
+      }
+     ]
+    },
+    {
+     "title": "Income statement",
+     "blocks": [
+      {
+       "type": "bullets",
+       "items": [
+        "FY26 material consumed was Rs 618.99 cr, offset by an Rs 89.86 cr increase in finished and semi-finished stock [F] (AR2026 p.142). That credit equals 85% of the year's Rs 105.25 cr profit before exceptional items and tax [E] (AR2026 p.142). It is not itself profit, but it shows how much cost was carried into the balance sheet [AI].",
+        "Employee cost rose 9% and other expenses 6% while revenue rose 45% [E] (AR2026 p.142). Low cost growth is consistent with a price-led rather than activity-led year [AI].",
+        "Power and fuel fell from Rs 6.28 cr to Rs 6.00 cr [F] (AR2026 p.167). For a furnace-based process this argues against a large rise in physical output, though efficiency or solar power could also explain it [AI].",
+        "Exceptional items were -Rs 8.31 cr: fire loss -Rs 10.63 cr, hedging +Rs 2.61 cr, mark-to-market -Rs 0.29 cr [F] (AR2026 p.168)."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Balance sheet and cash flow",
+     "blocks": [
+      {
+       "type": "bullets",
+       "items": [
+        "Total assets rose from Rs 319 cr to Rs 503 cr in FY26 and borrowings from Rs 73 cr to Rs 174 cr [F] (NUMBERS).",
+        "Operating cash before working capital was Rs 124.84 cr; working capital absorbed Rs 166.94 cr, and tax Rs 22.08 cr [F] (AR2026 p.144).",
+        "Dividends of Rs 14.60 cr were paid in a year of -Rs 64.18 cr operating cash flow [F] (AR2026 p.144), so in effect they were debt-funded [AI].",
+        "The report describes liquidity as supported by 'robust operational cash flows' directly above an operating cash flow of -Rs 64.18 cr [F] (AR2026 p.79). That wording is contradicted by its own table [AI]."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Ratio suite",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "FY26 ROE of 29.8% and ROCE of 31% [F] (NUMBERS) rest on one exceptional quarter. In FY23-FY25 ROCE was 10%, 12% and 15% [F] (NUMBERS). Interest cover of 11.8x [F] (NUMBERS) is comfortable on earnings, but cover on operating cash was negative [AI]. Debt to equity rose from 0.34x to 0.64x [F] (NUMBERS)."
+      }
+     ]
+    },
+    {
+     "title": "Discrepancies, shown side by side",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "Not reconciled unless stated",
+       "columns": [
+        "Item",
+        "Source A",
+        "Source B",
+        "Comment"
+       ],
+       "rows": [
+        [
+         "FY26 EBITDA",
+         "Rs 118 cr [F] (NUMBERS)",
+         "Rs 115.29 cr [F] (AR2026 p.79) and Rs 123.60 cr [F] (AR2026 p.38)",
+         "Definitions: B adds other income, and p.79 also deducts exceptionals [AI]"
+        ],
+        [
+         "FY26 ROCE",
+         "31% [F] (NUMBERS)",
+         "23.31% [F] (AR2026 p.183)",
+         "Different capital and profit definitions likely [AI]"
+        ],
+        [
+         "FY25 operating cycle",
+         "176 days [F] (NUMBERS)",
+         "139 days [F] (RATING)",
+         "Denominators differ [AI]"
+        ],
+        [
+         "H1 FY26 sales",
+         "Rs 279 cr [E] (NUMBERS)",
+         "Rs 282.83 cr [F] (RATING)",
+         "Operating income definition [AI]"
+        ],
+        [
+         "H1 FY26 EBITDA",
+         "Rs 27 cr [E] (NUMBERS)",
+         "Rs 30.55 cr [F] (RATING)",
+         "Not reconciled"
+        ],
+        [
+         "LV sales, FY22",
+         "~Rs 250 cr [MC] (CALL Oct 2022)",
+         "Rs 240 cr [MC] (CALL Oct 2022)",
+         "Same speaker, same call"
+        ],
+        [
+         "Investments made in FY26",
+         "None made, per the auditor's CARO annexure [F] (AR2026 p.130-131)",
+         "Rs 8.75 cr bought and Rs 8.24 cr sold, loss Rs 0.51 cr [F] (AR2026 p.144, p.167)",
+         "Nature of the investment not disclosed"
+        ],
+        [
+         "Headcount",
+         "500 [MC] (PPT Mar 2024)",
+         "288 permanent [F] (AR2026 p.58)",
+         "Contract labour may explain it [AI]"
+        ],
+        [
+         "Kumar Jay Modi, board attendance",
+         "6 of 6 [F] (AR2026 p.36)",
+         "7 meetings, all attended [F] (AR2026 p.85)",
+         "Drafting error likely [AI]"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "working_capital",
+   "title": "Working capital",
+   "subsections": [
+    {
+     "title": "Why the headline misleads",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Working-capital days look stable at 91 in FY26, 92 in FY25 and 97 in FY24 [F] (NUMBERS). **That measure nets off short-term borrowings.** Other assets less other liabilities, before debt, equal about 180 days of FY26 sales; deducting borrowings gives 91 [E] (NUMBERS). The bank paid for the deterioration that the headline hides [AI]."
+      },
+      {
+       "type": "table",
+       "caption": "Component build",
+       "columns": [
+        "Measure",
+        "FY23",
+        "FY24",
+        "FY25",
+        "FY26"
+       ],
+       "rows": [
+        [
+         "Debtor days [F] (NUMBERS)",
+         "58",
+         "60",
+         "64",
+         "82"
+        ],
+        [
+         "Inventory days [F] (NUMBERS)",
+         "109",
+         "109",
+         "121",
+         "152"
+        ],
+        [
+         "Payable days [F] (NUMBERS)",
+         "13",
+         "11",
+         "9",
+         "11"
+        ],
+        [
+         "Cash conversion cycle, days [F] (NUMBERS)",
+         "154",
+         "158",
+         "176",
+         "223"
+        ],
+        [
+         "Inventories, Rs cr",
+         "Not available",
+         "Not available",
+         "127.48 [F] (AR2026 p.141)",
+         "219.80 [F] (AR2026 p.141)"
+        ],
+        [
+         "Trade receivables, Rs cr",
+         "Not available",
+         "Not available",
+         "86.13 [F] (AR2026 p.141)",
+         "159.97 [F] (AR2026 p.141)"
+        ],
+        [
+         "Trade payables, Rs cr",
+         "Not available",
+         "Not available",
+         "9.64 [F] (AR2026 p.164)",
+         "15.58 [F] (AR2026 p.164)"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "title": "What drove the change",
+     "blocks": [
+      {
+       "type": "bullets",
+       "items": [
+        "The rating agency attributed higher debt to rising input prices, mainly silver [F] (RATING). The annual report offers no explanation of the inventory build [F] (AR2026 p.79).",
+        "Work-in-progress rose 76% to Rs 190.37 cr and is 87% of inventory [E] (AR2026 p.160). This is metal inside the process, consistent with the high input-to-output ratio [AI].",
+        "Receivables look worse than they are. Against March 2026 quarter sales they were about 50 days, compared with about 60 days a year earlier [E] (NUMBERS; AR2026 p.141). The rise in debtor days is mainly the late-year sales surge [AI].",
+        "Balances 6-12 months past due rose from Rs 0.06 cr to Rs 1.93 cr [F] (AR2026 p.184), small but worth watching."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Cash and bank-limit consequences",
+     "blocks": [
+      {
+       "type": "bullets",
+       "items": [
+        "Three-year free cash flow was -Rs 131 cr [E] (NUMBERS), broadly matched by the rise in borrowings.",
+        "Average maximum use of fund-based limits was ~85% in the year to October 2025 [F] (RATING).",
+        "Working-capital loans were Rs 171.07 cr at March 2026 [F] (AR2026 p.164), above the Rs 140 cr of fund-based or mixed limits rated in December 2025 [F] (RATING). Charges for HDFC Bank of Rs 55 cr and Citi Bank of Rs 50 cr had not yet been created [F] (AR2026 p.188), which suggests limits were raised after the rating [AI].",
+        "Covenant terms are not disclosed; the capital note refers only to 'requirements of the financial covenants' [F] (AR2026 p.168)."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "balance_sheet_quality",
+   "title": "Balance sheet quality",
+   "subsections": [
+    {
+     "title": "Asset composition",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "Standalone total assets of Rs 502.75 cr at March 2026 (AR2026 p.141); percentages [E]",
+       "columns": [
+        "Class",
+        "Rs cr",
+        "% of total"
+       ],
+       "rows": [
+        [
+         "Hard: plant, property and work in progress",
+         "94.98 [F]",
+         "18.9%"
+        ],
+        [
+         "Investment property",
+         "2.67 [F]",
+         "0.5%"
+        ],
+        [
+         "Working capital: inventories",
+         "219.80 [F]",
+         "43.7%"
+        ],
+        [
+         "Working capital: trade receivables",
+         "159.97 [F]",
+         "31.8%"
+        ],
+        [
+         "Soft: intangibles",
+         "0.29 [F]",
+         "0.1%"
+        ],
+        [
+         "Other, including advances and deposits",
+         "25.04 [E]",
+         "5.0%"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "There is no goodwill and almost no capitalised intangibles [F] (AR2026 p.141). Silver is a liquid metal, so inventory has better recovery value than typical semi-finished goods, though metal in process must be refined before it can be sold [AI]."
+      }
+     ]
+    },
+    {
+     "title": "Liabilities and off-balance-sheet items",
+     "blocks": [
+      {
+       "type": "bullets",
+       "items": [
+        "Borrowings are almost all short-term: Rs 171.07 cr of working-capital loans out of Rs 174.47 cr [F] (AR2026 p.164, p.168). Cash was Rs 0.13 cr [F] (AR2026 p.141).",
+        "Loans carry variable rates averaging 7.59%; a 70 basis point rise costs Rs 1.20 cr after tax [F] (AR2026 p.172).",
+        "Contingent liabilities were Rs 6.31 cr, mainly Rs 4.46 cr of sales-tax disputes [F] (AR2026 p.165).",
+        "A further Rs 11.15 cr excise demand under departmental appeal is described in a footnote but left out of that total [F] (AR2026 p.165). The company won at the first appeal [F] (AR2026 p.165).",
+        "No guarantees were given for others in FY26 [F] (AR2026 p.42). Rent to related parties is Rs 3.70 lakh a year [F] (AR2026 p.174).",
+        "Title deeds for assets with a gross value of about Rs 14.93 cr remain in the company's former name [E] (AR2026 p.129), described as a procedural matter [MC] (AR2026 p.129)."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Assessment",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Quality of assets is reasonable, liquidity is not generous [AI]. The current ratio fell from 2.32 to 1.81 [F] (AR2026 p.182), and the company depends on banks to refinance a metal position. If silver falls sharply, collateral, margin and drawing power would weaken together [AI]."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "accounting_quality",
+   "title": "Accounting quality",
+   "subsections": [
+    {
+     "title": "Audit record",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "Audit matters",
+       "columns": [
+        "Area",
+        "Finding"
+       ],
+       "rows": [
+        [
+         "Auditor",
+         "M L Bhuwania and Co LLP, appointed July 2022 for five years, to the AGM for FY27 [F] (AR2026 p.48)"
+        ],
+        [
+         "Opinion, FY26",
+         "Unmodified, standalone and consolidated [F] (AR2026 p.119, p.189)"
+        ],
+        [
+         "Internal controls",
+         "Unmodified opinion [F] (AR2026 p.138)"
+        ],
+        [
+         "Key audit matter",
+         "Inventory valuation, 43.72% of assets, resting on management norms for allocating overheads to work-in-progress [F] (AR2026 p.120-121)"
+        ],
+        [
+         "Emphasis of matter",
+         "None in the reports [F] (AR2026 p.119-127)"
+        ],
+        [
+         "CARO",
+         "No adverse remark; title deeds and tax disputes listed; stock returns to banks agree with books [F] (AR2026 p.128-136)"
+        ],
+        [
+         "Audit trail",
+         "Operated all year, no tampering found [F] (AR2026 p.126-127)"
+        ],
+        [
+         "Fraud",
+         "None reported [F] (AR2026 p.134)"
+        ],
+        [
+         "Restatements",
+         "None mentioned; management certifies no significant change in accounting policies [F] (AR2026 p.115)"
+        ],
+        [
+         "Opinions before FY26",
+         "Not covered by the documents available"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Judgement areas",
+     "blocks": [
+      {
+       "type": "bullets",
+       "items": [
+        "**Weighted average cost.** Material is charged at average cost while selling prices follow current silver [F] (AR2026 p.148; CALL Oct 2022). Rising silver therefore lifts margin before any underlying change [AI]. The method is legitimate, but the company does not quantify the effect [AI].",
+        "**Hedging sits outside EBITDA.** Results of hedging contracts are shown as exceptional items [F] (AR2026 p.168). EBITDA can include metal gains while the offsetting hedge loss appears below it [AI].",
+        "**Quarterly swings.** Other income in our data, which nets exceptionals, was +Rs 13 cr in December 2025 and -Rs 18 cr in March 2026 [F] (NUMBERS). The March quarter includes the fire; the rest is not broken out in the documents available [AI].",
+        "**Insurance.** Income of Rs 1.70 cr was booked on preliminary confirmation; Rs 16.24 cr was not recognised [F] (AR2026 p.188). That is prudent [AI]. Total claims of Rs 17.94 cr compare with a booked loss of Rs 10.63 cr [E] (AR2026 p.188), which may mean replacement value was well above carrying cost [AI].",
+        "**Credit-loss allowance** fell from 1.5% to 0.4% of gross receivables [E] (AR2026 p.184) while receivables rose 86%. The rupee amount is small [AI].",
+        "**Audit effort.** The statutory audit fee was Rs 5.50 lakh [F] (AR2026 p.167). That is low for a business with Rs 220 cr of precious-metal stock [AI]."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Overall assessment",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "We found no sign of misstatement in the documents [AI]. The concern is explanatory: reported EBITDA mixes conversion margin and metal gains, and the annual report does not help readers separate them [AI]. No common-control transaction or unusual scheme was disclosed in FY26 [F] (AR2026 p.188). We rate accounting quality as adequate with a disclosure weakness [AI]."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "group_structure_rpt",
+   "title": "Group structure and related parties",
+   "subsections": [
+    {
+     "title": "Subsidiaries and group companies",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "Role and status",
+       "columns": [
+        "Entity",
+        "Role",
+        "Status"
+       ],
+       "rows": [
+        [
+         "Modison HV Private Limited",
+         "Dormant in scale: total assets Rs 0.29 cr [F] (AR2026 p.54)",
+         "Wholly owned at March 2026 [F] (AR2026 p.41). Our prior report flagged a sale with an unidentified buyer [F] (PREVIOUS REPORT); no filing on it is in the current documents"
+        ],
+        [
+         "Modison Solartech Private Limited",
+         "Not described",
+         "Sold to G. L. Modi and Kumar Jay Modi at Rs 0.50 lakh each, June 2025 [F] (AR2026 p.174)"
+        ],
+        [
+         "Modison Copper Private Limited",
+         "Supplier of copper alloys and job work [F] (AR2026 p.32)",
+         "Promoters hold over 98%; it holds 1.26% of the company [F] (AR2026 p.29)"
+        ],
+        [
+         "Modicon Private Limited",
+         "Listed as a related party [F] (AR2026 p.173); named as the fourth-largest LV competitor [MC] (CALL Oct 2022)",
+         "Trading negligible at Rs 0.41 lakh in FY26 [F] (AR2026 p.174)"
+        ],
+        [
+         "Modison (partnership firm)",
+         "Receives royalty [F] (AR2026 p.174)",
+         "Active"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Kumar Jay Modi is also a director of Modison Minex, Techweld, Solartech, Chemtech, Copper and Engineering [F] (AR2026 p.37). **No non-compete or common-pursuit arrangement is disclosed** [F] (AR2026 p.111-112). Names such as Chemtech and Solartech overlap with adjacent product areas, so investors should ask who owns new opportunities [AI]."
+      }
+     ]
+    },
+    {
+     "title": "Related-party transactions",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "FY26 against FY25, Rs cr [F] (AR2026 p.174)",
+       "columns": [
+        "Category",
+        "FY26",
+        "FY25"
+       ],
+       "rows": [
+        [
+         "Purchases from Modison Copper",
+         "42.29",
+         "38.57"
+        ],
+        [
+         "Sales to Modison Copper",
+         "7.57",
+         "4.81"
+        ],
+        [
+         "Services from Modison Copper",
+         "0.55",
+         "1.82"
+        ],
+        [
+         "Royalty to Modison partnership",
+         "0.69",
+         "0.47"
+        ],
+        [
+         "Three promoter directors, pay and benefits",
+         "9.11 [E]",
+         "8.63 [E]"
+        ],
+        [
+         "Rent to related parties",
+         "0.04",
+         "0.04"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Economic substance",
+     "blocks": [
+      {
+       "type": "bullets",
+       "items": [
+        "Modison Copper dealings of Rs 50.42 cr [F] (AR2026 p.29) equal about 31% of that company's provisional turnover [E] (AR2026 p.31). The listed company is an anchor customer of a promoter-owned business that earned Rs 10.06 cr of PAT [F] (AR2026 p.31).",
+        "No bidding was used to choose the counterparty and no external valuation was provided [F] (AR2026 p.33-34). Pricing is described as arm's length [MC] (AR2026 p.34).",
+        "The notice names Rajkumar Modi among promoters with an interest in the transaction, then says only G. L. Modi, Kumar Jay Modi and their relatives are interested [F] (AR2026 p.33, p.35). The two statements do not agree [AI].",
+        "Royalty works out at about 0.1% of revenue in both years [E] (AR2026 p.174). If it is linked to sales, promoters earn more when silver rises [AI]. The basis is not disclosed.",
+        "No promoter guarantees for company borrowings are disclosed [F] (AR2026 p.163-164).",
+        "A Rs 6.00 cr loan to an unnamed 'other party' was made and repaid within FY26 [F] (AR2026 p.131). The borrower is not disclosed."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "management",
+   "title": "Management and governance",
+   "subsections": [
+    {
+     "title": "Leadership",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "Leadership; ages are not disclosed except where shown",
+       "columns": [
+        "Role",
+        "Name",
+        "Age",
+        "Since",
+        "Background"
+       ],
+       "rows": [
+        [
+         "Managing Director",
+         "Girdhari Lal Modi",
+         "Not disclosed",
+         "Founder; current appointment dated 9 July 2015 [F] (AR2026 p.113)",
+         "Founded the business in 1965 [F] (AR2026 p.78)"
+        ],
+        [
+         "Joint Managing Director",
+         "Rajkumar Mohanlal Modi",
+         "Not disclosed",
+         "9 June 1998 [F] (AR2026 p.113)",
+         "Sales, technology and strategy [F] (AR2026 p.87)"
+        ],
+        [
+         "Joint Managing Director",
+         "Kumar Jay Modi",
+         "47 [F] (AR2026 p.36)",
+         "1 April 2012 [F] (AR2026 p.113)",
+         "Commerce graduate; international sales [F] (AR2026 p.36)"
+        ],
+        [
+         "Chief Executive Officer",
+         "Murlidhar Narayan Nikam",
+         "Not disclosed",
+         "In post by March 2024 [F] (PPT Mar 2024)",
+         "Not disclosed"
+        ],
+        [
+         "Chief Financial Officer",
+         "Ramesh Mangilal Kothari",
+         "Not disclosed",
+         "Over a decade as of 2022 [MC] (CALL Oct 2022)",
+         "Not disclosed"
+        ],
+        [
+         "Chairman, independent",
+         "Jayant Govindrao Kulkarni",
+         "Not disclosed",
+         "9 November 2022 [F] (AR2026 p.113)",
+         "Strategy, risk and technical [F] (AR2026 p.88)"
+        ],
+        [
+         "Independent directors",
+         "Preeti Arvind Shah; Nandkishore Bafna",
+         "Not disclosed",
+         "13 August 2024; 1 November 2025 [F] (AR2026 p.113)",
+         "Legal and governance; accounting and finance [F] (AR2026 p.88)"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Governance timeline",
+     "blocks": [
+      {
+       "type": "bullets",
+       "items": [
+        "July 2022: M L Bhuwania and Co LLP appointed statutory auditor for five years [F] (AR2026 p.48).",
+        "September 2022: Manish Srivastava, formerly of ABB and Crompton Greaves, presented as Joint MD and CEO [F] (CALL Oct 2022). By March 2024 Murlidhar Nikam was CEO [F] (PPT Mar 2024). The date and reason for the change are not disclosed in the documents.",
+        "July 2023: Vijay Kumar Modi approved as Executive Director for three years [F] (AR2026 p.101). He was not on the board at March 2026 [F] (AR2026 p.84-85); his exit is not explained.",
+        "1 November 2025: Ashok Jatia retired after two terms and Nandkishore Bafna joined [F] (AR2026 p.44).",
+        "**28 December 2026: Manoj C. Patade became Company Secretary and Compliance Officer** [F] (ANNOUNCEMENTS). Reema Solanki served from February 2024 to January 2025 and Pooja Sinha from February 2025 [F] (AR2026 p.173). Three holders in under three years is high turnover for a compliance role [AI].",
+        "The board has three executive and three independent directors with an independent chair [F] (AR2026 p.84)."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Alignment",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "Shareholding, % [F] (NUMBERS)",
+       "columns": [
+        "Holder",
+        "Sep 2024",
+        "Sep 2025",
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+       ],
+       "rows": [
+        [
+         "Promoters",
+         "52.11",
+         "52.11",
+         "52.16",
+         "52.23",
+         "52.23"
+        ],
+        [
+         "Foreign institutions",
+         "0.53",
+         "0.48",
+         "0.48",
+         "0.92",
+         "1.27"
+        ],
+        [
+         "Public",
+         "47.35",
+         "47.40",
+         "47.35",
+         "46.84",
+         "46.50"
+        ]
+       ]
+      },
+      {
+       "type": "bullets",
+       "items": [
+        "Promoters own just over half and added 0.12 percentage points in a year [F] (NUMBERS). Kumar Jay Modi bought 15,674 shares in FY26 [E] (AR2026 p.162).",
+        "Pledges: 'zero promoter share pledge' was claimed in 2024 [MC] (PPT Mar 2024). Current pledge data was not available.",
+        "Prakashchandra Modi holds 14.33% outside the promoter group [F] (AR2026 p.162). Any relationship to the promoters is not disclosed, and a block of this size can affect both voting and float [AI].",
+        "Independent directors own no shares [F] (AR2026 p.86)."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pay and self-dealing indicators",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "The three promoter directors received Rs 9.11 cr in FY26 [E] (AR2026 p.100). That is 12.6% of PAT, but the FY25 figure of Rs 8.63 cr was 35% of a more normal profit [E] (AR2026 p.142, p.174). The MD's pay was 111 times the median employee's [F] (AR2026 p.58). Pay is almost entirely fixed: no commission or stock options were paid [F] (AR2026 p.100), so it does not flex with results [AI]. Promoters also benefit through Modison Copper and a royalty [F] (AR2026 p.174)."
+      }
+     ]
+    },
+    {
+     "title": "Scorecard",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "Management and promoter scorecard; scores are our judgement [AI]",
+       "columns": [
+        "Factor",
+        "Score 1-10",
+        "Rationale"
+       ],
+       "rows": [
+        [
+         "Operating record",
+         "6",
+         "Decades in business and no reported annual loss in our data [F] (NUMBERS)"
+        ],
+        [
+         "Capital allocation",
+         "5",
+         "Modest capex, but dividends paid while debt rose [F] (NUMBERS)"
+        ],
+        [
+         "Alignment",
+         "7",
+         "52.23% holding, slowly rising [F] (NUMBERS)"
+        ],
+        [
+         "Disclosure",
+         "3",
+         "No volume, utilisation or segment margin [F] (AR2026 p.71-82)"
+        ],
+        [
+         "Related-party discipline",
+         "4",
+         "Approvals sought, no bidding [F] (AR2026 p.34)"
+        ],
+        [
+         "Succession and continuity",
+         "4",
+         "Unexplained CEO and director exits [F] (AR2026 p.101; CALL Oct 2022)"
+        ],
+        [
+         "Board independence",
+         "6",
+         "Independent chair and half the board [F] (AR2026 p.84)"
+        ],
+        [
+         "Guidance reliability",
+         "5",
+         "Sales target nearly met, margin guide missed for three years [F] (CALL Oct 2022; NUMBERS)"
+        ],
+        [
+         "Simple average",
+         "5.0",
+         "[E] average of eight scores"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "competitive_landscape",
+   "title": "Competitive landscape",
+   "subsections": [
+    {
+     "title": "Disclosed peers",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "No peer table with margins, return on net worth or P/E is disclosed in any document available [F] (AR2026 p.71-82). The only peer data is management's 2022 estimate of LV sales and shares [MC] (CALL Oct 2022)."
+      },
+      {
+       "type": "table",
+       "caption": "Peer set as described by management in September 2022 [MC] (CALL Oct 2022)",
+       "columns": [
+        "Peer",
+        "Revenue",
+        "Margins",
+        "RoNW",
+        "P/E"
+       ],
+       "rows": [
+        [
+         "Choksi Heraeus",
+         "Rs 206 cr; ~12-13% LV share",
+         "Not disclosed",
+         "Not disclosed",
+         "Not disclosed"
+        ],
+        [
+         "Hindustan Platinum",
+         "Contact sales not separate; ~10-11% LV share",
+         "Not disclosed",
+         "Not disclosed",
+         "Not disclosed"
+        ],
+        [
+         "Modicon",
+         "Rs 100-110 cr",
+         "Not disclosed",
+         "Not disclosed",
+         "Not disclosed, private company"
+        ],
+        [
+         "Modison (for reference)",
+         "Rs 240 cr LV; 15-17% share",
+         "Company EBITDA 9% in FY22 [F] (NUMBERS)",
+         "8.8% in FY22 [F] (NUMBERS)",
+         "7.4x TTM at present [F] (NUMBERS)"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "title": "What the competitors really are",
+     "blocks": [
+      {
+       "type": "bullets",
+       "items": [
+        "Hindustan Platinum is mainly a precious-metals business, with contacts one product among several [MC] (CALL Oct 2022).",
+        "Modicon was a family company before a separation [MC] (CALL Oct 2022) and still appears in the related-party list [F] (AR2026 p.173).",
+        "Imports from Taiwan, China and elsewhere held ~35% of the LV market [MC] (CALL Oct 2022).",
+        "In HV, competition is the customer's approved global second source [MC] (CALL Oct 2022).",
+        "No listed Indian comparable is identified in the documents, and we do not add multiples from outside them [F] (RATING; CALL Oct 2022)."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Assessment",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Our earlier notes call the business a near-monopoly [AI] (BOARD). That holds, at most, for HV on management's own 2022 claim [MC] (CALL Oct 2022). In LV the same source describes at least three domestic rivals and heavy imports [MC] (CALL Oct 2022). Claims of uniqueness also vary: 'only company globally' in one document [MC] (PPT Mar 2024), and 'four, five players' globally in another [MC] (CALL Oct 2022). These are not reconciled."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "moat",
+   "title": "Moat assessment",
+   "subsections": [
+    {
+     "title": "Moat scorecard",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "Scores are our judgement [AI]",
+       "columns": [
+        "Factor",
+        "Score 1-10",
+        "Rationale"
+       ],
+       "rows": [
+        [
+         "Brand",
+         "5",
+         "Known to switchgear makers; little pull beyond them [AI]"
+        ],
+        [
+         "Switching costs",
+         "7",
+         "HV re-testing is expensive for customers; LV is easier [MC] (CALL Oct 2022)"
+        ],
+        [
+         "Regulatory / approval barriers",
+         "7",
+         "Type approval at a few global laboratories [MC] (CALL Oct 2022)"
+        ],
+        [
+         "Technology / IP",
+         "5",
+         "In-house since the licence ended; R&D Rs 1.59 cr in FY26 [F] (AR2026 p.70)"
+        ],
+        [
+         "Scale / cost",
+         "5",
+         "Largest LV share claimed, but only 16-17% [MC] (CALL Oct 2022)"
+        ],
+        [
+         "Relationship durability",
+         "7",
+         "Long-standing global customers [MC] (CALL Oct 2022)"
+        ],
+        [
+         "Network effects",
+         "1",
+         "None [AI]"
+        ],
+        [
+         "Input control",
+         "3",
+         "Refines silver but cannot control its price; no defined hedging policy [F] (RATING)"
+        ],
+        [
+         "Simple average",
+         "5.0",
+         "[E] average of eight scores"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Two questions the scores cannot answer",
+     "blocks": [
+      {
+       "type": "bullets",
+       "items": [
+        "Is the 80% HV share still true in 2026, given that others were trying to enter in 2022 [MC] (CALL Oct 2022)?",
+        "What does the company earn per kilogram of silver converted, once metal gains are removed? This is not disclosed [F] (AR2026 p.71-82)."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Conclusion",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "A **narrow moat in HV and a weak one in LV** [AI]. The financial record supports this: ROCE of 10-15% in FY23-FY25 [F] (NUMBERS) is below our model's 13.7% cost of capital in two of three years [E] (NUMBERS). A wide moat should not have produced that [AI]."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "industry_structure",
+   "title": "Industry structure",
+   "subsections": [
+    {
+     "title": "Headline market figures",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "As stated; context only",
+       "columns": [
+        "Market",
+        "Figure",
+        "Source"
+       ],
+       "rows": [
+        [
+         "India switchgear",
+         "USD 11.33 bn in 2025 to USD 18.95 bn by 2034, 5.88% CAGR",
+         "IMARC, quoted by the company [F] (AR2026 p.75)"
+        ],
+        [
+         "Global contacts and materials",
+         "USD 4.48 bn in 2026 to USD 5.99 bn by 2035, 3.29% CAGR",
+         "Precision Reports, quoted by the company [F] (AR2026 p.76)"
+        ],
+        [
+         "India LV contacts",
+         "USD 150 m in 2022",
+         "[MC] (CALL Oct 2022)"
+        ],
+        [
+         "India HV contacts",
+         "USD 15 m in 2022, USD 20 m expected the next year",
+         "[MC] (CALL Oct 2022)"
+        ],
+        [
+         "Planned Indian solar and wind",
+         "Nearly 470 GW over a decade",
+         "JP Morgan, quoted by the company [F] (AR2026 p.74)"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Why TAM is not revenue",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Switchgear value is mostly enclosures, breakers and electronics; contacts are a small component [AI]. Contact market value also moves with silver, so it can grow without any extra unit being sold [AI]. Illustration only: 1% of the USD 4.48 bn global market is USD 45 m, and 80% of a USD 15 m HV market is USD 12 m [E] (AR2026 p.76; CALL Oct 2022). Neither is a forecast."
+      }
+     ]
+    },
+    {
+     "title": "Bottom-up framing",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "A better frame is tonnes of silver converted, conversion charge per kilogram and number of HV contacts shipped [AI]. The last tonnage disclosed was 32 tonnes for FY22 [MC] (CALL Oct 2022). Third-party growth forecasts of 3-6% a year [F] (AR2026 p.75-76) sit far below the company's 92% sales growth in September 2026 [F] (NUMBERS), which again suggests price rather than market demand [AI]."
+      }
+     ]
+    },
+    {
+     "title": "Concentration and channel",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Buyers are consolidated and global after the Siemens, Schneider and Hitachi acquisitions [MC] (CALL Oct 2022). Suppliers in LV are fragmented, with four named Indian makers plus imports [MC] (CALL Oct 2022). Sales are direct to equipment makers; no distributor network is described [F] (AR2026 p.78-82). Power therefore leans toward buyers except in qualified HV parts [AI]."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "structural_themes",
+   "title": "Structural themes",
+   "subsections": [
+    {
+     "title": "Themes with company evidence",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "Evidence strength is our judgement [AI]",
+       "columns": [
+        "Theme",
+        "Supporting evidence",
+        "Evidence strength"
+       ],
+       "rows": [
+        [
+         "Grid investment",
+         "HV contacts for 77-800 kV equipment [MC] (PPT Mar 2024); agency expects higher HV demand [F] (RATING)",
+         "Medium: no order or volume data"
+        ],
+        [
+         "Localisation of switchgear",
+         "Hitachi moving production from Sweden to India [MC] (CALL Oct 2022)",
+         "Medium: dated 2022"
+        ],
+        [
+         "Cadmium-free alloys",
+         "Silver-tin-oxide development [F] (AR2026 p.69)",
+         "Medium: sales share not disclosed"
+        ],
+        [
+         "Replacing LV imports",
+         "~35% of market imported in 2022 [MC] (CALL Oct 2022)",
+         "Low-medium: no gain shown"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Narrative without support",
+     "blocks": [
+      {
+       "type": "bullets",
+       "items": [
+        "Electric vehicles: discussed as an industry driver, with no company revenue disclosed [F] (AR2026 p.77).",
+        "Data centres and artificial intelligence: industry commentary only [F] (AR2026 p.73).",
+        "Solar silver powder: listed as an offering, no sales disclosed [MC] (PPT Mar 2024).",
+        "Defence: approach stage in 2022 [MC] (CALL Oct 2022), no revenue disclosed since.",
+        "New metal: an unnamed plan promised 'sooner rather than later' in 2022 [MC] (CALL Oct 2022); no follow-up was found in the documents."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Net assessment",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Grid and localisation themes are relevant but unquantified. The factor that visibly moved results in FY26 was metal, which is cyclical [AI]."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "guidance_tracker",
+   "title": "Guidance tracker",
+   "subsections": [
+    {
+     "title": "Guidance on record",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "The December 2026 meeting transcript was not available, so any newer guidance is missing",
+       "columns": [
+        "Item",
+        "Guidance given?",
+        "What management said [MC]",
+        "Status vs actuals"
+       ],
+       "rows": [
+        [
+         "Revenue, 2025",
+         "Yes, 2022",
+         "Rs 500 cr by 2025, 'conservative' (CALL Oct 2022)",
+         "Narrowly missed: FY25 sales Rs 490 cr [F] (NUMBERS)"
+        ],
+        [
+         "Revenue, 2030",
+         "Yes, 2022",
+         "Rs 1,000 cr by 2030 (CALL Oct 2022)",
+         "Almost reached: TTM Rs 981 cr [F] (NUMBERS), apparently helped by silver [AI]"
+        ],
+        [
+         "Growth",
+         "Yes, 2022",
+         "About 15% a year, above the market (CALL Oct 2022)",
+         "~13% a year FY22-FY25 [E] (NUMBERS); short"
+        ],
+        [
+         "EBITDA margin",
+         "Yes, 2022",
+         "12-14% 'safe bracket' (CALL Oct 2022)",
+         "Missed in FY23-FY25 at 7-9%; exceeded in FY26 at 17%; 11% in September 2026 [F] (NUMBERS)"
+        ],
+        [
+         "Order book",
+         "No",
+         "Nothing quantified",
+         "Not testable"
+        ],
+        [
+         "Capex",
+         "Yes, 2022",
+         "~Rs 25 cr for two plants (CALL Oct 2022)",
+         "FY23-FY25 capex Rs 44 cr in total, not separable [E] (NUMBERS)"
+        ],
+        [
+         "Capacity completion",
+         "Yes, 2022",
+         "LV by November 2022, HV by March 2023 (CALL Oct 2022)",
+         "Completion date not disclosed"
+        ],
+        [
+         "Utilisation",
+         "No",
+         "'Capacity was not a major constraint' (CALL Oct 2022)",
+         "Not disclosed"
+        ],
+        [
+         "New products",
+         "Partly",
+         "New metal to be announced 'very soon' (CALL Oct 2022)",
+         "No evidence of launch in the documents"
+        ],
+        [
+         "Fund-raising",
+         "Borrowing only",
+         "Limit to rise to Rs 500 cr for operations and capacity (AR2026 p.35)",
+         "Vote outcome and drawdown not available"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Testing last quarter's items",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "Items carried in our June 2026 quarter report (PREVIOUS REPORT)",
+       "columns": [
+        "Item",
+        "Result",
+        "Evidence"
+       ],
+       "rows": [
+        [
+         "Explicit quarterly guidance",
+         "None given, none to test",
+         "[F] (PREVIOUS REPORT)"
+        ],
+        [
+         "Margin break level: two quarters below 12%",
+         "One of two triggered",
+         "September 2026 quarter at 11% [F] (NUMBERS)"
+        ],
+        [
+         "Related-party ceiling of Rs 80 cr to the 2027 AGM",
+         "Pending",
+         "No H1 FY27 data available"
+        ],
+        [
+         "'Momentum to continue' (2024)",
+         "Met on sales, mixed on margin",
+         "Sales +92%, margin 19% to 11% on the quarter [F] (NUMBERS)"
+        ],
+        [
+         "Final dividend Rs 3.00",
+         "Pending",
+         "Shareholder approval not in the documents"
+        ],
+        [
+         "Half-year cash flow and debt",
+         "Not testable",
+         "September 2026 balance sheet not available"
+        ],
+        [
+         "Insurer decision, Rs 16.24 cr",
+         "Pending",
+         "No update in the filings listed [F] (ANNOUNCEMENTS)"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pattern",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Guidance is rare, long-dated and given in rupee sales, the measure most affected by silver [AI]. Management was candid in 2022 that it would not forecast margin because silver is unknowable [MC] (CALL Oct 2022). It then went silent when results were strongest: no analyst presentation was made in FY26 [F] (AR2026 p.102). The December 2026 meeting is a welcome change [AI]."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "earnings_quality",
+   "title": "Earnings quality",
+   "subsections": [
+    {
+     "title": "Profit against cash",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "Rs cr [F] (NUMBERS); difference [E]",
+       "columns": [
+        "Year",
+        "PAT",
+        "CFO",
+        "CFO - PAT",
+        "CFO/PAT"
+       ],
+       "rows": [
+        [
+         "FY20",
+         "15",
+         "19",
+         "+4",
+         "1.27x"
+        ],
+        [
+         "FY21",
+         "22",
+         "24",
+         "+2",
+         "1.09x"
+        ],
+        [
+         "FY22",
+         "15",
+         "14",
+         "-1",
+         "0.93x"
+        ],
+        [
+         "FY23",
+         "11",
+         "22",
+         "+11",
+         "2.00x"
+        ],
+        [
+         "FY24",
+         "21",
+         "-4",
+         "-25",
+         "-0.19x"
+        ],
+        [
+         "FY25",
+         "25",
+         "-16",
+         "-41",
+         "-0.64x"
+        ],
+        [
+         "FY26",
+         "73",
+         "-64",
+         "-137",
+         "-0.88x"
+        ],
+        [
+         "Three years to FY26",
+         "119",
+         "-84",
+         "-203",
+         "-0.71x"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Before FY24 profit converted to cash. The break coincides with the inventory and receivables build, not with customer defaults: bad debts written off were Rs 0.38 cr in FY26 [F] (AR2026 p.167)."
+      }
+     ]
+    },
+    {
+     "title": "Composition of profit",
+     "blocks": [
+      {
+       "type": "bullets",
+       "items": [
+        "Other income was Rs 5.67 cr, of which Rs 3.22 cr was foreign-exchange gain and Rs 1.70 cr insurance [F] (AR2026 p.166).",
+        "Exceptional items cost Rs 8.31 cr, so FY26 PBT would have been Rs 105.25 cr without them [F] (AR2026 p.142).",
+        "In the September 2026 quarter other income was Rs 7 cr, or 23% of PBT of Rs 31 cr [E] (NUMBERS). Its source is not disclosed in the documents available. Excluding it, the fall in operating profit was steeper than the fall in PBT suggests [AI].",
+        "There is no stock option cost, as there is no scheme [F] (AR2026 p.100).",
+        "The tax rate was 25% in FY26 and 24% in September 2026 [F] (NUMBERS); tax did not flatter profit [AI]."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Conclusion",
+     "blocks": [
+      {
+       "type": "callout",
+       "tone": "bad",
+       "text": "Earnings quality is weak at present [AI]. The accounts appear orderly, but FY26 profit is still sitting in silver and receivables, funded by banks. It becomes real when inventory falls without a matching write-down in margin [AI]."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "forecast",
+   "title": "Forecast model",
+   "subsections": [
+    {
+     "title": "Methodology",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Our DCF model projects five years of free cash flow to the firm: EBITDA less tax on operating profit, capex and the change in working capital, with a Gordon terminal value and borrowings deducted [E] (NUMBERS). It starts from TTM sales of Rs 981 cr to September 2026 [F] (NUMBERS), so model years run October to September and straddle fiscal years."
+      }
+     ]
+    },
+    {
+     "title": "Base-case assumptions",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "Inputs [E] (NUMBERS)",
+       "columns": [
+        "Input",
+        "Value",
+        "Comment"
+       ],
+       "rows": [
+        [
+         "Starting growth",
+         "28.5%",
+         "Median of three-year, five-year and TTM growth"
+        ],
+        [
+         "Growth by year 5",
+         "10.0%",
+         "Linear fade"
+        ],
+        [
+         "EBITDA margin",
+         "9.0%",
+         "Close to FY23-FY25, well below FY26 [AI]"
+        ],
+        [
+         "Working-capital days",
+         "93.3",
+         "On the net-of-borrowings definition, so light against history before debt [AI]"
+        ],
+        [
+         "Tax rate",
+         "25.2%",
+         "Near the reported rate"
+        ],
+        [
+         "WACC",
+         "13.7%",
+         "Cost of equity 15.0%"
+        ],
+        [
+         "Terminal growth",
+         "5.5%",
+         "Applied after year 5"
+        ],
+        [
+         "Shares",
+         "3.244 cr",
+         "Annual report shows 3.245 cr [F] (AR2026 p.40)"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Base-case projection",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "Rs cr [E] (NUMBERS)",
+       "columns": [
+        "Model year",
+        "Fiscal overlap",
+        "Growth",
+        "Sales",
+        "EBITDA",
+        "FCFF"
+       ],
+       "rows": [
+        [
+         "Year 1",
+         "H2 FY27 - H1 FY28",
+         "28.5%",
+         "1,260.6",
+         "113.5",
+         "-52.4"
+        ],
+        [
+         "Year 2",
+         "H2 FY28 - H1 FY29",
+         "23.9%",
+         "1,561.5",
+         "140.5",
+         "-44.8"
+        ],
+        [
+         "Year 3",
+         "H2 FY29 - H1 FY30",
+         "19.2%",
+         "1,862.1",
+         "167.6",
+         "-27.5"
+        ],
+        [
+         "Year 4",
+         "H2 FY30 - H1 FY31",
+         "14.6%",
+         "2,134.5",
+         "192.1",
+         "0.5"
+        ],
+        [
+         "Year 5",
+         "H2 FY31 - H1 FY32",
+         "10.0%",
+         "2,347.9",
+         "211.3",
+         "38.7"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Year 1 EBITDA of Rs 113.5 cr is below the TTM figure of Rs 172 cr [E] (NUMBERS) because margin resets to 9%. Growth absorbs cash for three years, which matches the FY24-FY26 record [AI]."
+      }
+     ]
+    },
+    {
+     "title": "Drivers and exclusions",
+     "blocks": [
+      {
+       "type": "bullets",
+       "items": [
+        "**Sales** = tonnes of silver and HV units x metal price + conversion charge; only the total is disclosed [AI].",
+        "**EBITDA** = conversion margin + metal gain or loss - fixed cost [AI].",
+        "**Cash** = EBITDA - tax - capex - metal funding; the last term dominates [AI].",
+        "Not assumed: a silver forecast, insurance recovery of Rs 16.24 cr, defence or EV revenue, a new metal line, or use of the Rs 500 cr borrowing limit [AI].",
+        "Weakness: starting growth is taken from sales already inflated by silver, so the base may be generous on growth while strict on margin [AI]."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "scenarios",
+   "title": "Bull, base and bear scenarios",
+   "subsections": [
+    {
+     "title": "Scenario table",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "Model scenarios [E] (NUMBERS); narratives [AI]",
+       "columns": [
+        "Scenario",
+        "Narrative",
+        "Starting growth",
+        "Growth by year 5",
+        "EBITDA margin",
+        "Per-share value"
+       ],
+       "rows": [
+        [
+         "Bull",
+         "Silver holds, HV and compliant alloys lift mix",
+         "41.5%",
+         "13.0%",
+         "11.0%",
+         "Rs 228.3"
+        ],
+        [
+         "Base",
+         "Growth fades, margin returns to history",
+         "28.5%",
+         "10.0%",
+         "9.0%",
+         "Rs 85.8"
+        ],
+        [
+         "Bear",
+         "Silver falls, stock losses squeeze spread",
+         "11.4%",
+         "5.0%",
+         "5.0%",
+         "-Rs 52.1"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "A negative bear value means modelled cash flows do not cover today's borrowings. Shareholders cannot lose more than their investment, so read it as little or no equity value, not a price [AI]."
+      }
+     ]
+    },
+    {
+     "title": "Probability weighting",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "We do not assign percentages. The bull margin of 11% equals the latest quarter [F] (NUMBERS), so that assumption is not demanding; the 41.5% growth is [AI]. The bear margin of 5% is below any year in our data, where the low is 7% [F] (NUMBERS), so it represents a severe metal loss. An outcome between base and bull looks more plausible than either extreme [AI]."
+      }
+     ]
+    },
+    {
+     "title": "Sensitivity",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "Base-case value per share, Rs [E] (NUMBERS)",
+       "columns": [
+        "WACC",
+        "Terminal growth 4.5%",
+        "Terminal growth 5.5%",
+        "Terminal growth 6.5%"
+       ],
+       "rows": [
+        [
+         "12.2%",
+         "128.4",
+         "135.7",
+         "145.6"
+        ],
+        [
+         "13.7%",
+         "84.0",
+         "85.8",
+         "88.1"
+        ],
+        [
+         "15.2%",
+         "52.9",
+         "52.1",
+         "51.2"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "No cell in the grid reaches Rs 258. Terminal growth barely matters because growth consumes working capital; at a 15.2% WACC more growth lowers value [E] (NUMBERS). Margin is the variable that matters, and the grid does not flex it [AI]."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "valuation",
+   "title": "Valuation",
+   "subsections": [
+    {
+     "title": "Trading context",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "Market data [F] (NUMBERS)",
+       "columns": [
+        "Measure",
+        "Value"
+       ],
+       "rows": [
+        [
+         "Price",
+         "Rs 258"
+        ],
+        [
+         "Market capitalisation",
+         "Rs 837 cr"
+        ],
+        [
+         "52-week range",
+         "Rs 114 - Rs 555"
+        ],
+        [
+         "From 52-week high",
+         "-53.5%"
+        ],
+        [
+         "P/E, TTM",
+         "7.4x"
+        ],
+        [
+         "EV/EBITDA, TTM",
+         "5.9x"
+        ],
+        [
+         "EV/sales, TTM",
+         "1.03x"
+        ],
+        [
+         "Price to book",
+         "2.6x"
+        ],
+        [
+         "Dividend yield",
+         "2.13%"
+        ],
+        [
+         "Enterprise value",
+         "Rs 1,011 cr"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Enterprise value uses Rs 174 cr of borrowings [F] (NUMBERS), the March 2026 balance. Quarterly interest has since risen from Rs 3 cr to Rs 5 cr [F] (NUMBERS), so current debt may be higher [AI]."
+      }
+     ]
+    },
+    {
+     "title": "Peers",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "No peer multiples are disclosed in the documents, so relative valuation is not possible without introducing outside data [F] (AR2026 p.71-82; CALL Oct 2022). The low multiples are therefore informative only against the company's own earnings cycle [AI]."
+      }
+     ]
+    },
+    {
+     "title": "Reading the DCF",
+     "blocks": [
+      {
+       "type": "bullets",
+       "items": [
+        "Base value is Rs 85.8, or 66.7% below the price; bull value is Rs 228.3, or 11.5% below [E] (NUMBERS).",
+        "The base case relies wholly on the distant future: the present value of the terminal value is Rs 531.1 cr against enterprise value of Rs 452.4 cr [E] (NUMBERS).",
+        "Multiples and the DCF disagree because multiples capitalise a 17% TTM margin and the DCF uses 9% [E] (NUMBERS). At 9%, TTM EBITDA would have been about Rs 88 cr rather than Rs 172 cr [E] (NUMBERS).",
+        "The model margin is below management's 12-14% normal range [MC] (CALL Oct 2022). Anyone who accepts that range should regard our bull case as conservative on margin [AI]."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "priced_in",
+   "title": "What is priced in",
+   "subsections": [
+    {
+     "title": "Reverse DCF",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "Growth required and growth delivered (NUMBERS)",
+       "columns": [
+        "Measure",
+        "Annual sales growth"
+       ],
+       "rows": [
+        [
+         "Implied by today's price, five years at 9% margin",
+         "90.7% [E]"
+        ],
+        [
+         "Base case, five-year equivalent",
+         "19.1% [E]"
+        ],
+        [
+         "Bull case, starting rate",
+         "41.5% [E]"
+        ],
+        [
+         "Three years to FY26",
+         "28.5% [F]"
+        ],
+        [
+         "Five years to FY26",
+         "19.4% [F]"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Forensic conclusion",
+     "blocks": [
+      {
+       "type": "callout",
+       "tone": "info",
+       "text": "No one is pricing 91% growth for five years. The figure shows that **the price embeds a margin well above 9%, not a growth miracle** [AI]. The investment question is therefore what margin remains once silver stops helping [AI]."
+      },
+      {
+       "type": "p",
+       "text": "At our last report the reverse DCF had no solution at Rs 468 [F] (PREVIOUS REPORT). It now solves, at an implausible number, so expectations have come down a great deal without becoming modest on the model's terms [AI]."
+      }
+     ]
+    },
+    {
+     "title": "Strongest counter-argument",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "The model may be anchored on the wrong history. FY23-FY25 included a weak silver-loss year and the start-up of expanded plants, while margins were 12-16% from FY16 to FY21 [F] (NUMBERS). If 12-14% is normal, the 9% base is too low and trailing multiples are less misleading than we suggest [AI]. The September 2026 margin of 11%, after a sharp normalisation, gives this view some support [AI]."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "catalysts",
+   "title": "Catalysts and overhangs",
+   "subsections": [
+    {
+     "title": "Near term, 0-3 months",
+     "blocks": [
+      {
+       "type": "bullets",
+       "items": [
+        "December 2026 quarter results: the trading-window closure notice was filed on 29 December [F] (ANNOUNCEMENTS). The results date is not disclosed.",
+        "Reading the 17 December 2026 meeting transcript, already public [F] (ANNOUNCEMENTS) but not available for this report.",
+        "Annual credit rating review: the last action was dated 30 December 2025 [F] (RATING). No renewal was in the documents."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Medium term, 3-12 months",
+     "blocks": [
+      {
+       "type": "bullets",
+       "items": [
+        "FY27 annual results and the March 2027 balance sheet, which will show whether inventory turned into cash [AI].",
+        "Insurer decision on Rs 16.24 cr of claims [F] (AR2026 p.188).",
+        "2027 AGM: the Modison Copper approval lapses [F] (AR2026 p.32) and the auditor's five-year term ends [F] (AR2026 p.48)."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Longer term, 1-3 years",
+     "blocks": [
+      {
+       "type": "bullets",
+       "items": [
+        "Any defined capacity project behind the higher borrowing limit [MC] (AR2026 p.35).",
+        "Localisation of gas-insulated switchgear contacts [MC] (CALL Oct 2022).",
+        "A shift from contacts to assemblies [MC] (CALL Oct 2022)."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Overhangs",
+     "blocks": [
+      {
+       "type": "bullets",
+       "items": [
+        "Debt rather than dilution: no convertibles are outstanding [F] (AR2026 p.104) and no lock-in applies to this long-listed company [AI].",
+        "Excise appeal of Rs 11.15 cr [F] (AR2026 p.165).",
+        "Pledge status: last claimed as zero in March 2024 [MC] (PPT Mar 2024); not refreshed.",
+        "A 14.33% non-promoter holder [F] (AR2026 p.162); intentions unknown."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "risks_matrix",
+   "title": "Risk matrix",
+   "subsections": [
+    {
+     "title": "Ranked risks",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "Severity and likelihood are our judgement [AI]",
+       "columns": [
+        "Risk",
+        "Category",
+        "Evidence",
+        "Severity 1-5",
+        "Likelihood 1-5"
+       ],
+       "rows": [
+        [
+         "Silver fall creates stock losses",
+         "Commodity",
+         "Inventory Rs 219.80 cr; no defined hedging policy [F] (AR2026 p.160; RATING)",
+         "5",
+         "4"
+        ],
+        [
+         "Margin settles near 9%",
+         "Earnings",
+         "25%, 19%, 11% in three quarters [F] (NUMBERS)",
+         "5",
+         "4"
+        ],
+        [
+         "Cash burn continues",
+         "Liquidity",
+         "Three-year FCF -Rs 131 cr [E] (NUMBERS)",
+         "4",
+         "4"
+        ],
+        [
+         "Bank limits tighten",
+         "Funding",
+         "85% average peak use; Rs 0.13 cr cash [F] (RATING; AR2026 p.141)",
+         "5",
+         "2"
+        ],
+        [
+         "Rating pressure",
+         "Funding",
+         "Gearing 0.64x against a 0.30x marker [F] (NUMBERS; RATING)",
+         "3",
+         "3"
+        ],
+        [
+         "Single-site disruption",
+         "Operations",
+         "February 2026 fire at Vapi [F] (AR2026 p.188)",
+         "5",
+         "2"
+        ],
+        [
+         "Customer consolidation",
+         "Commercial",
+         "Top five ~45% [F] (RATING)",
+         "4",
+         "3"
+        ],
+        [
+         "Related-party leakage",
+         "Governance",
+         "Rs 42.29 cr of purchases without bidding [F] (AR2026 p.34, p.174)",
+         "3",
+         "3"
+        ],
+        [
+         "HV entry by rivals",
+         "Competition",
+         "Others 'trying to start' in 2022 [MC] (CALL Oct 2022)",
+         "4",
+         "2"
+        ],
+        [
+         "Opaque disclosure",
+         "Governance",
+         "No volume, utilisation or segment margin [F] (AR2026 p.71-82)",
+         "3",
+         "4"
+        ],
+        [
+         "Insurance shortfall",
+         "One-off",
+         "Rs 16.24 cr not admitted [F] (AR2026 p.188)",
+         "2",
+         "3"
+        ],
+        [
+         "Management continuity",
+         "Governance",
+         "CEO and secretary changes [F] (CALL Oct 2022; ANNOUNCEMENTS)",
+         "3",
+         "3"
+        ],
+        [
+         "Tax disputes",
+         "Legal",
+         "Rs 6.31 cr contingent plus Rs 11.15 cr excise appeal [F] (AR2026 p.165)",
+         "2",
+         "2"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "thesis_breakers",
+   "title": "Thesis breakers and confirmers",
+   "subsections": [
+    {
+     "title": "Thesis breakers",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "Thresholds set by us [AI] unless cited",
+       "columns": [
+        "Thesis breaker",
+        "Measurable threshold",
+        "What it would confirm"
+       ],
+       "rows": [
+        [
+         "Margin reverts",
+         "EBITDA margin below 12% again in December 2026",
+         "Two consecutive quarters; FY26 was a metal gain"
+        ],
+        [
+         "Cash does not return",
+         "FY27 operating cash flow negative",
+         "Fourth straight year of cash absorption"
+        ],
+        [
+         "Debt rises further",
+         "Borrowings above Rs 250 cr",
+         "Growth depends on banks"
+        ],
+        [
+         "Rating trigger",
+         "Gearing above 0.30x and debt above 1.5x EBITDA, sustained [F] (RATING)",
+         "First leg already breached; second was ~1.5x at March 2026 [E] (NUMBERS)"
+        ],
+        [
+         "Inventory write-down",
+         "Any net realisable value charge above Rs 5 cr",
+         "Silver exposure is unhedged"
+        ],
+        [
+         "Related-party growth",
+         "Modison Copper purchases above the Rs 65 cr approval sought [F] (AR2026 p.30)",
+         "Value moving to a promoter entity"
+        ],
+        [
+         "Customer loss",
+         "Top-five share above 55%, or loss of a named HV customer",
+         "Weaker bargaining position"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Thesis-confirming signals",
+     "blocks": [
+      {
+       "type": "bullets",
+       "items": [
+        "EBITDA margin of 12% or more for four quarters with silver flat or lower [AI].",
+        "Inventory falling below 120 days from 152 [F] (NUMBERS) with debt repaid.",
+        "Disclosure of tonnes sold and conversion charge [AI].",
+        "HV share of sales rising above the ~20% last reported [F] (RATING)."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "monitoring_dashboard",
+   "title": "Monitoring dashboard",
+   "subsections": [
+    {
+     "title": "Quarterly tracker",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "What to check each quarter",
+       "columns": [
+        "Metric",
+        "Source",
+        "Latest value with period",
+        "What to watch"
+       ],
+       "rows": [
+        [
+         "Sales",
+         "Results",
+         "Rs 279 cr, Sep 2026 [F] (NUMBERS)",
+         "Growth against a Rs 287 cr base in March 2027"
+        ],
+        [
+         "EBITDA margin",
+         "Results",
+         "11%, Sep 2026 [F] (NUMBERS)",
+         "Above or below 12%"
+        ],
+        [
+         "PAT",
+         "Results",
+         "Rs 23 cr, Sep 2026 [F] (NUMBERS)",
+         "Share from other income"
+        ],
+        [
+         "Other income",
+         "Results",
+         "Rs 7 cr, Sep 2026 [F] (NUMBERS)",
+         "Hedging and insurance items"
+        ],
+        [
+         "Interest cost",
+         "Results",
+         "Rs 5 cr, Sep 2026 [F] (NUMBERS)",
+         "Early sign of debt level"
+        ],
+        [
+         "Borrowings",
+         "Balance sheet",
+         "Rs 174 cr, Mar 2026 [F] (NUMBERS)",
+         "Any rise from here"
+        ],
+        [
+         "Inventory days",
+         "Balance sheet",
+         "152, FY26 [F] (NUMBERS)",
+         "Return toward 109-121"
+        ],
+        [
+         "Debtor days",
+         "Balance sheet",
+         "82, FY26 [F] (NUMBERS)",
+         "Return toward 60-64"
+        ],
+        [
+         "Operating cash flow",
+         "Cash flow",
+         "-Rs 64 cr, FY26 [F] (NUMBERS)",
+         "Turn to positive"
+        ],
+        [
+         "Export share",
+         "Annual report",
+         "11.9%, FY26 [E] (AR2026 p.179)",
+         "Recovery toward 15%"
+        ],
+        [
+         "Modison Copper purchases",
+         "Related-party filings",
+         "Rs 42.29 cr, FY26 [F] (AR2026 p.174)",
+         "Pace against Rs 65 cr"
+        ],
+        [
+         "Promoter holding",
+         "Shareholding",
+         "52.23%, Sep 2026 [F] (NUMBERS)",
+         "Any sale or pledge"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "red_flag_checklist",
+   "title": "Red flag checklist",
+   "subsections": [
+    {
+     "title": "GREEN",
+     "blocks": [
+      {
+       "type": "bullets",
+       "items": [
+        "ROCE of 31% in FY26 [F] (NUMBERS), though from an unusually strong year [AI].",
+        "Unmodified audit opinions and working audit trail [F] (AR2026 p.119, p.126-127).",
+        "Stock statements to banks agree with the books [F] (AR2026 p.130).",
+        "Promoter holding edging up to 52.23% [F] (NUMBERS).",
+        "No convertibles or options outstanding [F] (AR2026 p.100, p.104).",
+        "Fire loss fully charged; doubtful insurance not booked [F] (AR2026 p.188)."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "AMBER",
+     "blocks": [
+      {
+       "type": "bullets",
+       "items": [
+        "Debtor days of 82 against a 61-day average [F] (NUMBERS), partly a year-end sales effect [AI].",
+        "Borrowings at 0.64x equity, up from Rs 73 cr to Rs 174 cr in a year [F] (NUMBERS).",
+        "Free cash flow negative in three of five years [F] (NUMBERS).",
+        "Rs 42.29 cr of purchases from a promoter company without bidding [F] (AR2026 p.34, p.174).",
+        "Third Company Secretary since February 2024 [F] (AR2026 p.173; ANNOUNCEMENTS).",
+        "Hedging results reported outside EBITDA [F] (AR2026 p.168).",
+        "Auditor's CARO annexure says no investments were made, while the cash flow shows Rs 8.75 cr bought [F] (AR2026 p.130, p.144)."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "RED",
+     "blocks": [
+      {
+       "type": "bullets",
+       "items": [
+        "Operating cash flow of -0.71x PAT over three years [E] (NUMBERS).",
+        "Price implies ~91% annual sales growth at a 9% margin, against 19% in the base case [E] (NUMBERS).",
+        "EBITDA down 56% in two quarters on nearly flat sales [E] (NUMBERS).",
+        "Silver exposure not quantified, with no defined hedging policy [F] (RATING).",
+        "Annual report calls operating cash flows 'robust' in a year they were -Rs 64.18 cr [F] (AR2026 p.79)."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "management_questions",
+   "title": "Questions for management",
+   "subsections": [
+    {
+     "title": "Silver and margin",
+     "blocks": [
+      {
+       "type": "bullets",
+       "items": [
+        "1. How much of FY26 EBITDA came from silver inventory gains?",
+        "2. Why did EBITDA margin fall from 19% to 11% between June and September 2026?",
+        "3. How many tonnes of silver were sold in FY25, FY26 and H1 FY27?",
+        "4. What share of silver inventory was hedged at March and September 2026?",
+        "5. Why is there no board-approved written hedging policy, if that is still the case?",
+        "6. What explains other income of Rs 13 cr, -Rs 18 cr and Rs 7 cr in the December 2025, March 2026 and September 2026 quarters?"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Working capital and funding",
+     "blocks": [
+      {
+       "type": "bullets",
+       "items": [
+        "7. What were borrowings, inventory and operating cash flow at September 2026?",
+        "8. What are total sanctioned bank limits today, and what covenants apply?",
+        "9. What is the current ratio of input silver to output silver, against 2-3x in 2022?",
+        "10. Why pay dividends from borrowings instead of reducing debt?",
+        "11. What will the Rs 500 cr borrowing authority fund, by project and date?"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Customers and business mix",
+     "blocks": [
+      {
+       "type": "bullets",
+       "items": [
+        "12. What were LV, MV and HV sales and margins in FY26?",
+        "13. What share of sales does the largest customer represent, counted at group level?",
+        "14. What caused sales to double from Rs 144 cr to Rs 287 cr in one quarter? Did bullion contribute?",
+        "15. Is the 80% HV share still correct, and has any Indian rival qualified?",
+        "16. What do Polycab, assemblies and silver salts contribute today?"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Plant and capital projects",
+     "blocks": [
+      {
+       "type": "bullets",
+       "items": [
+        "17. What are capacity and utilisation by line after the 2022 expansion?",
+        "18. Which lines did the February 2026 fire stop, and for how long?",
+        "19. On what basis was the Rs 16.24 cr claim calculated, and what has the insurer said?"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Related parties and governance",
+     "blocks": [
+      {
+       "type": "bullets",
+       "items": [
+        "20. How is Modison Copper pricing benchmarked, and will an independent review be published?",
+        "21. Why was Modison Solartech sold to two promoter directors for Rs 1 lakh, and has Modison HV been sold, to whom and at what price?",
+        "22. Is there a non-compete covering promoter companies such as Chemtech, Solartech and Techweld?",
+        "23. What is the basis and term of the royalty to the Modison partnership?"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Accounting and disclosure",
+     "blocks": [
+      {
+       "type": "bullets",
+       "items": [
+        "24. What investments of Rs 8.75 cr were made and sold at a loss, and who borrowed the Rs 6 cr loan?",
+        "25. Will the company publish quarterly volumes and an EBITDA figure excluding metal gains and including hedging?"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "investment_scorecard",
+   "title": "Investment scorecard",
+   "subsections": [
+    {
+     "title": "Fifteen factors",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "Our judgement [AI]; not a rating",
+       "columns": [
+        "#",
+        "Factor",
+        "Score 1-10",
+        "Basis"
+       ],
+       "rows": [
+        [
+         "1",
+         "Revenue visibility",
+         "4",
+         "No order book disclosed [F] (AR2026 p.71-82)"
+        ],
+        [
+         "2",
+         "Customer concentration",
+         "4",
+         "Top five ~45% [F] (RATING)"
+        ],
+        [
+         "3",
+         "Margin quality",
+         "3",
+         "7% to 25% range in recent periods [F] (NUMBERS)"
+        ],
+        [
+         "4",
+         "Earnings quality",
+         "3",
+         "CFO/PAT -0.71x over three years [E] (NUMBERS)"
+        ],
+        [
+         "5",
+         "Balance sheet",
+         "5",
+         "0.64x debt to equity, liquid metal [F] (NUMBERS)"
+        ],
+        [
+         "6",
+         "Working capital",
+         "3",
+         "223-day cash cycle [F] (NUMBERS)"
+        ],
+        [
+         "7",
+         "Accounting quality",
+         "6",
+         "Clean opinions, weak explanation [F] (AR2026 p.119)"
+        ],
+        [
+         "8",
+         "Governance",
+         "5",
+         "Independent chair, executive turnover [F] (AR2026 p.84)"
+        ],
+        [
+         "9",
+         "Related-party discipline",
+         "4",
+         "Rs 42.29 cr purchases, no bidding [F] (AR2026 p.34, p.174)"
+        ],
+        [
+         "10",
+         "Moat durability",
+         "5",
+         "Strong in HV, weak in LV [AI]"
+        ],
+        [
+         "11",
+         "Growth durability",
+         "4",
+         "Price and volume not separable [F] (AR2026 p.38)"
+        ],
+        [
+         "12",
+         "Capacity / optionality",
+         "5",
+         "Some expansion done; use unknown [MC] (CALL Oct 2022)"
+        ],
+        [
+         "13",
+         "Valuation vs base DCF",
+         "2",
+         "Base value 66.7% below price [E] (NUMBERS)"
+        ],
+        [
+         "14",
+         "Valuation vs bull DCF",
+         "5",
+         "Bull value 11.5% below price [E] (NUMBERS)"
+        ],
+        [
+         "15",
+         "Disclosure candour",
+         "3",
+         "Key drivers unpublished [F] (AR2026 p.71-82)"
+        ],
+        [
+         "",
+         "Simple average",
+         "4.1",
+         "[E] sum of 61 over 15"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "final_thesis",
+   "title": "Final thesis",
+   "subsections": [
+    {
+     "title": "The case for owning",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "The company holds qualified positions with global switchgear groups [MC] (CALL Oct 2022), refines its own silver [F] (RATING) and has expanded plant without heavy capex [F] (NUMBERS). The shares trade at 7.4x trailing earnings after falling 53.5% from the high [F] (NUMBERS). If margins hold at 12-14% and inventory converts to cash, today's price would not look demanding [AI]."
+      }
+     ]
+    },
+    {
+     "title": "The case against",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Margin has more than halved in two quarters, three years of profit produced negative cash, and debt has grown to fund silver [F] (NUMBERS). Most sales are in contested LV products [F] (RATING). All three DCF scenarios sit below the price [E] (NUMBERS), and the company does not disclose the figures needed to prove the sceptics wrong [AI]."
+      }
+     ]
+    },
+    {
+     "title": "What the market may be missing",
+     "blocks": [
+      {
+       "type": "bullets",
+       "items": [
+        "On the downside: hedging results sit outside EBITDA, and the headline working-capital days hide bank funding [AI].",
+        "On the downside: HV, the better business, may hardly have grown between FY22 and FY25 [E] (CALL Oct 2022; RATING; NUMBERS).",
+        "On the upside: receivables are healthier than debtor days suggest [AI], and silver inventory is more recoverable than ordinary work-in-progress [AI].",
+        "On the upside: 11% in a normalising quarter is above every year from FY22 to FY25 [F] (NUMBERS)."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Upside and downside",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "Against a price of Rs 258 [E] (NUMBERS)",
+       "columns": [
+        "Scenario",
+        "Fair value per share",
+        "vs current price"
+       ],
+       "rows": [
+        [
+         "Bear",
+         "-Rs 52.1",
+         "-120.2% (equity value effectively nil)"
+        ],
+        [
+         "Base",
+         "Rs 85.8",
+         "-66.7%"
+        ],
+        [
+         "Bull",
+         "Rs 228.3",
+         "-11.5%"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Five-year possibility space",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "By model year 5, sales range from Rs 1,453 cr to Rs 3,220 cr and EBITDA from Rs 72.7 cr to Rs 354.2 cr, with the base at Rs 2,348 cr and Rs 211.3 cr [E] (NUMBERS). FCFF in that year is only Rs 8.4 cr, Rs 38.7 cr and Rs 66.8 cr in bear, base and bull [E] (NUMBERS). Even success leaves modest cash unless metal intensity falls [AI]."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "final_conclusion",
+   "title": "Conclusion",
+   "subsections": [
+    {
+     "title": "Research view",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "At Rs 258 the shares trade above the bear, base and bull values of -Rs 52.1, Rs 85.8 and Rs 228.3 [E] (NUMBERS). The gap to the bull value has narrowed to 11.5% [E] (NUMBERS). **The gap is driven by margin, not growth**: the price needs a level above the model's 9-11% to be sustained [AI]. September 2026 showed 11%, which neither proves nor rules that out [AI]."
+      }
+     ]
+    },
+    {
+     "title": "Horizon and re-review",
+     "blocks": [
+      {
+       "type": "bullets",
+       "items": [
+        "The evidence needed is two to four quarters away; judgements on shorter horizons are mainly views on silver [AI].",
+        "Re-review on the 17 December 2026 meeting transcript once obtained, because it may explain the margin fall [AI].",
+        "Re-review on December 2026 quarter results, using 12% EBITDA margin as the test [AI].",
+        "Full re-underwriting on the March 2027 balance sheet: inventory, borrowings and operating cash flow [AI].",
+        "Disclosure of tonnage, hedged share or segment margin would justify revisiting the 9% base assumption [AI]."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "changes_since_last",
+   "title": "Changes since the last report",
+   "subsections": [
+    {
+     "title": "What changed since the June 2026 quarter report",
+     "blocks": [
+      {
+       "type": "bullets",
+       "items": [
+        "**Margin fell to 11% from 19%**, with EBITDA down to Rs 31 cr from Rs 50 cr and PAT to Rs 23 cr from Rs 34 cr [F] (NUMBERS). The first of the two sub-12% quarters we set as a break level has occurred [F] (PREVIOUS REPORT).",
+        "**Price fell to Rs 258 from Rs 468**, about 45% [E] (NUMBERS; PREVIOUS REPORT). TTM P/E went from 14.9x to 7.4x and EV/EBITDA from 10.6x to 5.9x [F] (PREVIOUS REPORT; NUMBERS).",
+        "**Model values rose**: base Rs 54.1 to Rs 85.8, bull Rs 143.1 to Rs 228.3, while bear slipped from -Rs 45.5 to -Rs 52.1 [E] (PREVIOUS REPORT; NUMBERS). A higher TTM sales base is at least part of the cause, not better evidence on margin [AI].",
+        "The reverse DCF now has a solution, 90.7% a year; previously it had none [E] (NUMBERS; PREVIOUS REPORT).",
+        "TTM figures still rose because weak quarters from 2025 dropped out: sales Rs 847 cr to Rs 981 cr, EBITDA Rs 159 cr to Rs 172 cr, PAT Rs 102 cr to Rs 113 cr [F] (PREVIOUS REPORT; NUMBERS).",
+        "Disclosure improved in form: an analyst meeting was held in December 2026 [F] (ANNOUNCEMENTS). Our access to it did not.",
+        "A new Company Secretary was appointed on 28 December 2026 [F] (ANNOUNCEMENTS).",
+        "Foreign institutional holding rose from 0.92% to 1.27% and shareholder count from 21,401 to 23,008 [F] (NUMBERS).",
+        "Refinement to our last note: the rating agency's negative trigger needs both gearing above 0.30x and debt above 1.5x PBILDT [F] (RATING). Only the gearing leg is clearly breached; both were exceeded at March 2025 and the rating was still reaffirmed [F] (RATING).",
+        "Unchanged and unresolved: the insurance claim, half-year cash flow, and the Modison HV transaction [F] (PREVIOUS REPORT; ANNOUNCEMENTS)."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quality_control",
+   "title": "Quality control",
+   "subsections": [
+    {
+     "title": "Second-pass review",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "Self-review of this report",
+       "columns": [
+        "Check",
+        "Result",
+        "Note"
+       ],
+       "rows": [
+        [
+         "TAM / revenue conflation",
+         "Pass",
+         "Market sizes shown as context; share arithmetic marked illustrative"
+        ],
+        [
+         "Order book / pipeline conflation",
+         "Pass",
+         "None disclosed; stated plainly"
+        ],
+        [
+         "Management claims labelled",
+         "Pass",
+         "Most date from 2022 and are marked as such"
+        ],
+        [
+         "Customer concentration both ways",
+         "Partial",
+         "Only one top-five figure exists; trend cannot be shown"
+        ],
+        [
+         "Cash flow and working capital complete",
+         "Partial",
+         "March 2026 only; September 2026 balance sheet not available"
+        ],
+        [
+         "Current share count and market cap",
+         "Pass",
+         "3.244 cr shares and Rs 837 cr; annual report count is 3.245 cr"
+        ],
+        [
+         "Structural vs temporary",
+         "Pass",
+         "Our judgement; metal gain not quantified by the company"
+        ],
+        [
+         "Measurable thesis breakers",
+         "Pass",
+         "Seven thresholds"
+        ],
+        [
+         "No fabrication",
+         "Pass",
+         "Gaps marked not disclosed"
+        ],
+        [
+         "Labelling discipline",
+         "Pass",
+         "Some table labels sit in captions or source columns"
+        ],
+        [
+         "Discrepancies flagged",
+         "Pass",
+         "Listed side by side, not reconciled"
+        ],
+        [
+         "Valuation transparency",
+         "Pass",
+         "All values from the DCF model; model limits stated"
+        ],
+        [
+         "Bull case vs reverse DCF",
+         "Pass",
+         "41.5% starting growth against 90.7% implied"
+        ],
+        [
+         "Balance",
+         "Pass",
+         "Margin-anchor counter-argument included"
+        ],
+        [
+         "Tone",
+         "Pass",
+         "No rating and no price target"
+        ],
+        [
+         "Latest management commentary",
+         "Fail",
+         "December 2026 transcript was filed but not available; the only transcript is from 2022"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Evidence was thinnest on volumes, silver price, hedging, HV growth and customer revenue. The LV and HV split combines two sources of different dates and should be treated as indicative [AI]."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "summary": {
+  "one_line": "Modison has a credible but narrow high-voltage contact niche inside a silver-heavy low-voltage business; EBITDA margin has fallen from 25% to 11% in two quarters, three years of profit have not become cash, and the Rs 258 price sits above even the bull DCF value of Rs 228.3, so the case rests on margins settling well above 9%.",
+  "bull_points": [
+   "[MC] Sole Indian maker of HV contacts with ~80% domestic share, protected by costly type tests at global laboratories (CALL Oct 2022).",
+   "[F] After a 53.5% fall from the high, the shares trade at 7.4x TTM earnings and 5.9x EV/EBITDA (NUMBERS).",
+   "[F] The September 2026 margin of 11% is still above every year from FY22 to FY25 (NUMBERS); [MC] management's normal range is 12-14% (CALL Oct 2022).",
+   "[F] Integrated from silver refining to finished contacts, with reputed switchgear customers and a CARE A; Stable rating (RATING).",
+   "[AI] Inventories of Rs 219.80 cr and receivables of Rs 159.97 cr (AR2026 p.141) could release cash and cut debt if silver steadies."
+  ],
+  "bear_points": [
+   "[F] EBITDA fell from Rs 71 cr to Rs 50 cr to Rs 31 cr over three quarters on sales of Rs 270-287 cr (NUMBERS).",
+   "[F] Operating cash flow was -Rs 4 cr, -Rs 16 cr and -Rs 64 cr in FY24-FY26, -0.71x of three-year PAT (NUMBERS).",
+   "[F] Borrowings rose from Rs 73 cr to Rs 174 cr in FY26 (NUMBERS), with no defined hedging policy for silver (RATING).",
+   "[E] Price exceeds bear, base and bull DCF values of -Rs 52.1, Rs 85.8 and Rs 228.3; it implies 90.7% annual sales growth for five years at a 9% margin (NUMBERS).",
+   "[F] Purchases of Rs 42.29 cr from a promoter-owned company without bidding, and a single plant that had a fire in February 2026 (AR2026 p.34, p.174, p.188)."
+  ],
+  "watch_points": [
+   "December 2026 quarter EBITDA margin: a second quarter below 12% would meet our break level; September was 11% [F] (NUMBERS).",
+   "The 17 December 2026 analyst meeting transcript, filed on 24 December but not available for this report [F] (ANNOUNCEMENTS).",
+   "Borrowings and inventory against Rs 174 cr and Rs 219.80 cr at March 2026 [F] (NUMBERS; AR2026 p.141); quarterly interest has risen to Rs 5 cr [F] (NUMBERS).",
+   "Credit rating review: gearing was 0.64x against the 0.30x marker, though the trigger also needs debt above 1.5x PBILDT [F] (NUMBERS; RATING).",
+   "Insurer decision on Rs 16.24 cr of unadmitted fire claims [F] (AR2026 p.188)."
+  ],
+  "guidance": [
+   "No explicit guidance for this quarter is in the available evidence. An analyst meeting was held on 17 December 2026 and its transcript filed, but it was not available [F] (ANNOUNCEMENTS); check it first next quarter.",
+   "Carried forward, revenue: 'conservative forecast of Rs. 500 crores by 2025 and Rs. 1,000 crores by 2030' [MC] (CALL Oct 2022). FY25 was Rs 490 cr and TTM is Rs 981 cr [F] (NUMBERS).",
+   "Carried forward, growth: about 15% a year; 'our growth will be always in excess of the market growth' [MC] (CALL Oct 2022).",
+   "Carried forward, margin: 'Our safe bracket should be 12-14%' [MC] (CALL Oct 2022). September 2026 was 11% [F] (NUMBERS).",
+   "Carried forward, capacity: 'accelerating plans to expand its operations and scale up capacity in the near future', with borrowing limit sought to rise from Rs 300 cr to Rs 500 cr [MC] (AR2026 p.35).",
+   "Carried forward, related parties: Modison Copper transactions up to Rs 80 cr until the 2027 AGM, with purchases up to Rs 65 cr [F] (AR2026 p.30-32).",
+   "Carried forward, outlook: the company 'remains confident' that industry drivers 'will support sustainable growth'; no number given [MC] (AR2026 p.82).",
+   "Carried forward, dividend: FY26 final dividend of Rs 3.00 per share recommended [F] (AR2026 p.39); approval not evidenced."
+  ]
+ },
+ "usage": {
+  "engine": "claude-code",
+  "model": "opus",
+  "sessions": 1,
+  "turns": 53,
+  "estimated_api_cost_usd": 5.302,
+  "input_tokens": 28,
+  "output_tokens": 70364,
+  "cache_read_input_tokens": 2119321,
+  "cache_creation_input_tokens": 419054,
+  "cost_usd": null
+ }
+}
