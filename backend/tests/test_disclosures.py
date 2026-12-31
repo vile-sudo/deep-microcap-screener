@@ -155,3 +155,13 @@ def test_the_deals_feed_says_who_each_client_is(client):
     deals = client.get("/api/deals").json()["deals"]
     assert deals and all("who" in d for d in deals)
     assert {"person", "company"} <= {d["who"] for d in deals}
+
+
+def test_announcements_sort_on_any_column(archive):
+    rng = ("ann", "2026-12-01", "2026-12-31")
+    syms = [r["symbol"] for r in archive.query(*rng, sort="company", asc=True)["rows"]]
+    assert syms == sorted(syms) and len(syms) == 5
+    kinds = [r["kind"] for r in archive.query(*rng, sort="category", asc=True)["rows"]]
+    assert kinds == sorted(kinds)
+    filed = [r["filed_at"] for r in archive.query(*rng, sort="date", asc=True)["rows"]]
+    assert filed == sorted(filed) and filed != sorted(filed, reverse=True)

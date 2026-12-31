@@ -265,6 +265,7 @@ SEARCH = {"deals": ("symbol", "name", "client"), "ann": ("symbol", "name", "summ
 # deals sort on any column of the page's table, either way (query(asc=...)); the rest is the tie-break
 DEAL_SORT = {"value": "value_cr", "date": "date", "qty": "quantity", "price": "price", "company": "symbol",
              "client": "client COLLATE NOCASE", "side": "side", "type": "CASE WHEN kind = 'bulk' THEN 'bulk' ELSE 'block' END"}
+ANN_SORT = {"date": "filed_at", "company": "symbol", "category": "kind", "summary": "TRIM(summary) COLLATE NOCASE"}
 SORTS = {"deals": {"value": "value_cr DESC", "date": "date DESC, value_cr DESC"},
          "ann": {"date": "filed_at DESC", "weight": "weight DESC, filed_at DESC"},
          "ins": {"date": "date DESC, value_cr DESC", "value": "value_cr DESC"}}
@@ -316,6 +317,8 @@ def query(kind: str, frm: str, to: str, *, q: str = "", filters: dict | None = N
     order = SORTS[kind].get(sort) or next(iter(SORTS[kind].values()))
     if kind == "deals" and sort in DEAL_SORT:
         order = f"{DEAL_SORT[sort]} {'ASC' if asc else 'DESC'}, date DESC, value_cr DESC"
+    if kind == "ann" and sort in ANN_SORT:
+        order = f"{ANN_SORT[sort]} {'ASC' if asc else 'DESC'}, filed_at DESC"
     cols = [c for c in COLS[kind] if c != "k"]
     con = sqlite3.connect(f"file:{path}?mode=ro", uri=True, timeout=30)
     try:

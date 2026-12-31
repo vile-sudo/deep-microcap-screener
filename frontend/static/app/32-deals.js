@@ -189,8 +189,8 @@ const DH_TABS={
         pmin:b[0]?String(b[0]):'', pmax:b[1]?String(b[1]):'', clean:DL.clean?'1':''}; }, noun:'deals',
     hid:'same-day round trips hidden'},
   ann:{render:()=>anRenderTable(), p:'an', kind:'ann', st:()=>AN, row:a=>anRowHtml(a),
-    head:'<th>Filed</th><th>Company</th><th>Category</th><th>Summary</th>',
-    params:()=>({cat:dhVal('an-kind'), sort:dhVal('an-sort')==='weight'?'weight':'date', material:AN.material?'1':''}), noun:'announcements',
+    head:()=>anHead(),
+    params:()=>({cat:dhVal('an-kind'), sort:dhVal('an-sort')==='order'?'date':dhVal('an-sort')||'date', asc:AN.asc?'1':'', material:AN.material?'1':''}), noun:'announcements',
     hid:'routine filings hidden'},
   ins:{render:()=>inRenderTable(), p:'in', kind:'ins', st:()=>IN, row:t=>inRowHtml(t),
     head:'<th>Date</th><th>Company</th><th>Person</th><th>Category</th><th>Type</th><th>How</th><th class="n">Quantity</th><th class="n">Value ₹cr</th><th class="n">Holding</th>',
@@ -282,7 +282,15 @@ async function dhRender(tab, reset){
    results, orders, M&A, fundraises, ratings, management, capacity, legal). Investor-meeting notices and
    "other disclosure" are two thirds of the feed; they stay one click away under "Material filings only",
    and picking either category by name always shows it. */
-const AN={data:null, built:false, boardOnly:true, material:true};
+const AN={data:null, built:false, boardOnly:true, material:true, asc:false};
+/* the four columns: [sort key, label, first click sorts ascending, what the first click does] */
+const AN_COLS=[['date','Filed',0,'Latest first'],['company','Company',1,'A to Z'],['category','Category',1,'A to Z'],['summary','Summary',1,'A to Z']];
+const AN_KEY={company:a=>a.symbol, category:a=>a.kind||'', summary:a=>anText(a.summary||a.category).trim().toLowerCase()};
+function anHead(){
+  const sort=dhVal('an-sort')||'date';
+  return AN_COLS.map(([k,label,asc,tip])=>{ const on=sort===k;
+    return `<th><button type="button" class="in-th-sort${on?' on':''}" data-ans="${k}" title="${on?'Click to reverse the order':tip}">${label} ${on?(AN.asc?'&#9650;':'&#9660;'):'&#8597;'}</button></th>`; }).join('');
+}
 
 async function openAnnouncements(){
   const body=document.getElementById('an-body');
@@ -307,7 +315,13 @@ function anBuildControls(){
   dateSel.onchange=anRenderTable;
   let t=0;
   document.getElementById('an-q').oninput=()=>{ clearTimeout(t); t=setTimeout(anRenderTable,120); };
-  ['an-kind','an-sort'].forEach(id=>document.getElementById(id).onchange=anRenderTable);
+  document.getElementById('an-kind').onchange=anRenderTable;
+  const anAsc=k=>!!(AN_COLS.find(c=>c[0]===k)||[])[2];
+  document.getElementById('an-sort').onchange=e=>{ AN.asc=anAsc(e.target.value); anRenderTable(); };
+  document.getElementById('an-body').addEventListener('click',e=>{ const b=e.target.closest('[data-ans]'); if(!b) return;
+    const sel=document.getElementById('an-sort'), k=b.dataset.ans;
+    if(sel.value===k) AN.asc=!AN.asc; else { sel.value=k; AN.asc=anAsc(k); }
+    anRenderTable(); });
   const boardBtn=document.getElementById('an-board');
   boardBtn.onclick=()=>{ AN.boardOnly=!AN.boardOnly; boardBtn.classList.toggle('on',AN.boardOnly);
     boardBtn.setAttribute('aria-pressed',String(AN.boardOnly)); anRenderTable(); };
@@ -317,7 +331,7 @@ function anBuildControls(){
   document.getElementById('an-clear').onclick=()=>{
     const per=document.getElementById('an-period'); if(per && per.value){ per.value=''; per.onchange(); }
     document.getElementById('an-q').value=''; document.getElementById('an-date').value='';
-    document.getElementById('an-kind').value=''; document.getElementById('an-sort').value='date';
+    document.getElementById('an-kind').value=''; document.getElementById('an-sort').value='date'; AN.asc=false;
     AN.boardOnly=true; boardBtn.classList.add('on'); boardBtn.setAttribute('aria-pressed','true');
     AN.material=true; matBtn.classList.add('on'); matBtn.setAttribute('aria-pressed','true');
     anRenderTable();
@@ -432,7 +446,8 @@ function anRows(){
   const byDate=(a,b)=>b.filed_at.localeCompare(a.filed_at);
   rows=rows.slice().sort(sort==='weight' ? (a,b)=>b.weight-a.weight||byDate(a,b)
     : sort==='order' ? (a,b)=>(anOrderYr(b)??-1)-(anOrderYr(a)??-1)||byDate(a,b)
-    : byDate);
+    : AN_KEY[sort] ? (a,b)=>{ const x=AN_KEY[sort](a), y=AN_KEY[sort](b), d=AN.asc?1:-1; return (x<y?-d:x>y?d:0)||byDate(a,b); }
+    : AN.asc ? (a,b)=>byDate(b,a) : byDate);
   return rows;
 }
 
@@ -443,7 +458,7 @@ function anRenderTable(){
   const rows=anRows();
   document.getElementById('an-count').textContent=`${fmtI(rows.length)} of ${fmtI(AN.data.announcements.length)}`;
   body.innerHTML = rows.length ? `<div class="mv-tablewrap"><table class="mv-table"><thead><tr>
-      <th>Filed</th><th>Company</th><th>Category</th><th>Summary</th>
+      ${anHead()}
     </tr></thead><tbody>${rows.map(anRowHtml).join('')}</tbody></table></div>`
     : `<p class="view-hint">No announcement matches — clear the search or pick another filter.</p>`;
 }

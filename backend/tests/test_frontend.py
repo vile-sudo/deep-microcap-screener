@@ -600,3 +600,29 @@ def test_deals_columns_sort_and_filter(site, browser):
     assert page.input_value("#dl-val") == "" and num(8) == sorted(num(8), reverse=True)
     assert not errors, f"JavaScript errors: {errors}"
     page.close()
+
+
+def test_announcement_columns_sort(site, browser):
+    """Deals -> Announcements: every column heading sorts, and a second click reverses it."""
+    page, errors = _open(browser, site + "/#v=deals")
+    page.wait_for_selector("#ds-splash", state="detached", timeout=60000)
+    page.evaluate("document.querySelector(\"[data-dltab='ann']\").click()")
+    page.wait_for_selector("#an-body table", timeout=30000)
+    assert page.locator("#an-body th [data-ans]").count() == 4
+    col = "(n) => [...document.querySelectorAll('#an-body tbody tr td:nth-child(' + n + ')')].map(td => (n === 1 ? Date.parse(td.textContent) : n === 2 ? td.querySelector('.mv-tick').textContent : td.querySelector('.an-cat').textContent))"
+    assert page.evaluate(col, 1) == sorted(page.evaluate(col, 1), reverse=True)        # opens on latest first
+    page.click("[data-ans='date']")
+    assert page.evaluate(col, 1) == sorted(page.evaluate(col, 1))
+    page.click("[data-ans='company']")
+    assert page.evaluate(col, 2) == sorted(page.evaluate(col, 2)) and page.input_value("#an-sort") == "company"
+    page.click("[data-ans='company']")
+    assert page.evaluate(col, 2) == sorted(page.evaluate(col, 2), reverse=True)
+    page.click("[data-ans='category']")
+    assert page.evaluate(col, 3) == sorted(page.evaluate(col, 3))
+    page.click("[data-ans='summary']")
+    texts = page.evaluate("() => [...document.querySelectorAll('#an-body tbody .an-summary')].map(td => td.textContent.replace(' ↗', '').trim().toLowerCase())")
+    assert texts == sorted(texts)
+    page.click("#an-clear")
+    assert page.input_value("#an-sort") == "date" and page.evaluate(col, 1) == sorted(page.evaluate(col, 1), reverse=True)
+    assert not errors, f"JavaScript errors: {errors}"
+    page.close()
