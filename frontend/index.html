@@ -28,7 +28,7 @@
 @media (prefers-reduced-motion:reduce){ #ds-splash *{animation:none !important} .sp-bar i{left:30%} }
 </style>
 <link rel="preload" href="/static/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/static/style.css?v=148">
+<link rel="stylesheet" href="/static/style.css?v=149">
 <link rel="stylesheet" href="/static/dark.css?v=87">
 </head>
 <body>
@@ -243,9 +243,43 @@
         <option value="BUY">Buy only</option>
         <option value="SELL">Sell only</option>
       </select>
-      <select class="gal-select" id="dl-sort" aria-label="Sort by">
-        <option value="value">Biggest deal value</option>
-        <option value="date">Most recent</option>
+      <select class="gal-select" id="dl-who" aria-label="Who the client is" title="Keep deals by who the client is. Promoters and insiders come from the company's own insider filings; the rest is a reading of the client's name.">
+        <option value="">Any client</option>
+        <option value="promoter">Promoters</option>
+        <option value="insider">Company insiders</option>
+        <option value="mf">Mutual funds</option>
+        <option value="fpi">Foreign investors</option>
+        <option value="insurance">Insurance</option>
+        <option value="bank">Banks</option>
+        <option value="fund">Funds / PMS</option>
+        <option value="company">Companies</option>
+        <option value="person">Individuals</option>
+        <option value="huf">HUFs</option>
+        <option value="trust">Trusts</option>
+        <option value="broker">Brokers</option>
+        <option value="trader">Same-day traders</option>
+      </select>
+      <select class="gal-select" id="dl-qty" aria-label="Smallest quantity">
+        <option value="">Any quantity</option>
+        <option value="100000">Qty 1 lakh+</option>
+        <option value="500000">Qty 5 lakh+</option>
+        <option value="1000000">Qty 10 lakh+</option>
+        <option value="5000000">Qty 50 lakh+</option>
+      </select>
+      <select class="gal-select" id="dl-price" aria-label="Price range">
+        <option value="">Any price</option>
+        <option value="u100">Under ₹100</option>
+        <option value="100">₹100 to ₹500</option>
+        <option value="500">₹500 to ₹2,000</option>
+        <option value="o2000">Above ₹2,000</option>
+      </select>
+      <select class="gal-select" id="dl-val" aria-label="Smallest deal value">
+        <option value="">Any value</option>
+        <option value="1">₹1 cr+</option>
+        <option value="5">₹5 cr+</option>
+        <option value="10">₹10 cr+</option>
+        <option value="25">₹25 cr+</option>
+        <option value="100">₹100 cr+</option>
       </select>
       <button class="btn" id="dl-board" type="button" aria-pressed="false">Board companies only</button>
       <button class="btn on" id="dl-clean" type="button" aria-pressed="true" title="Hides deals where the same client bought and sold the same stock on the same day and ended close to flat (trading firms, not positions). Click to show every deal.">Hide same-day round trips</button>
@@ -635,6 +669,6 @@
 <script src="/static/clock.js?v=1" defer></script>
 <script src="/static/asme-certified.js?v=5" defer></script>
 <script src="/static/navhist.js?v=1" defer></script>
-<script src="/static/app.js?v=185" defer></script>
+<script src="/static/app.js?v=186" defer></script>
 </body>
 </html>

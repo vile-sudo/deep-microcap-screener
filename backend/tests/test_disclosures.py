@@ -117,3 +117,41 @@ def test_the_route_passes_the_switches(archive, client):
     r = client.get("/api/disclosures/ann", params={"from": "2026-12-01", "to": "2026-12-31", "material": 1})
     assert r.json()["total"] == 2
     assert client.get("/api/disclosures/deals", params={"from": "x", "to": "y"}).status_code == 400
+
+
+def test_deals_sort_on_any_column_and_filter_by_size_and_client(archive):
+    rng = ("deals", "2026-12-01", "2026-12-31")
+    res = archive.query(*rng, sort="qty", asc=True)
+    qty = [r["quantity"] for r in res["rows"]]
+    assert qty == sorted(qty) and len(qty) == 7
+    names = [r["client"] for r in archive.query(*rng, sort="client", asc=True)["rows"]]
+    assert names == sorted(names)
+    assert archive.query(*rng, minq=200_000)["total"] == 2 and archive.query(*rng, minv=5)["total"] == 1
+    assert archive.query(*rng, pmin=500)["total"] == 0 and archive.query(*rng, pmax=500)["total"] == 7
+    res = archive.query(*rng, who="fund")
+    assert res["total"] == 2 and {r["client"] for r in res["rows"]} == {"PATIENT FUND"}
+    assert all(r["who"] == "fund" for r in res["rows"])
+
+
+def test_who_the_client_is():
+    from app import deal_clients as C
+
+    assert C.by_name("HDFC MUTUAL FUND") == "mf" and C.by_name("MORGAN STANLEY ASIA SINGAPORE PTE") == "fpi"
+    assert C.by_name("RAMESH JAIN (HUF)") == "huf" and C.by_name("ANKITA VISHAL SHAH") == "person"
+    assert C.by_name("PROGNOSIS SECURITIES PVT. LTD") == "broker" and C.by_name("YASHODA INN PVT LTD") == "company"
+    assert C.by_name("S A CAPITALS") == "company" and C.by_name("") == ""
+    # the company's own insider filings outrank the name, for that company only and whatever the word order
+    ins = C.insider_index([{"symbol": "AAA", "person": "Yashoda Inn Private Limited", "category": "Promoter Group"},
+                           {"symbol": "AAA", "person": "Shah Ankita Vishal", "category": "Director"}])
+    assert C.who("AAA", "YASHODA INN PVT LTD", ins) == "promoter" and C.who("BBB", "YASHODA INN PVT LTD", ins) == "company"
+    assert C.who("AAA", "ANKITA VISHAL SHAH", ins) == "insider"
+    # a client that is in and out the same day in most of its deals is a same-day trader
+    rows = [deal("2026-12-10", "AAA", "QUICK LLP", s, 1000) for s in ("BUY", "SELL")] * 3 + [deal("2026-12-11", "BBB", "SLOW LLP", "BUY", 1000)] * 6
+    traders = C.trader_set(C.round_trip_counts(rows))
+    assert C.who("AAA", "QUICK LLP", None, traders) == "trader" and C.who("BBB", "SLOW LLP", None, traders) == "company"
+
+
+def test_the_deals_feed_says_who_each_client_is(client):
+    deals = client.get("/api/deals").json()["deals"]
+    assert deals and all("who" in d for d in deals)
+    assert {"person", "company"} <= {d["who"] for d in deals}

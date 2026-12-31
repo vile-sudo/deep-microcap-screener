@@ -561,3 +561,42 @@ def test_compare_companies_side_by_side(site, browser):
     assert page.evaluate("() => [...document.querySelectorAll('.cmp thead th a')].map(a => a.dataset.co)") == codes
     assert not errors, errors
     page.close()
+
+
+def test_deals_columns_sort_and_filter(site, browser):
+    """Deals: every column heading sorts, each client carries who it is, and the new boxes filter."""
+    page, errors = _open(browser, site + "/#v=deals")
+    page.wait_for_selector("#dl-body table", timeout=60000)
+    assert page.locator("#dl-body th [data-dls]").count() == 8
+    col = "(n) => [...document.querySelectorAll('#dl-body tbody tr td:nth-child(' + n + ')')].map(td => td.firstChild.textContent.trim())"
+    num = lambda n: [float(x.replace(",", "").replace("₹", "")) for x in page.evaluate(col, n)]
+    assert num(8) == sorted(num(8), reverse=True)                     # opens on biggest value
+    page.click("[data-dls='qty']")
+    assert num(6) == sorted(num(6), reverse=True)
+    page.click("[data-dls='qty']")                                    # again: the other way round
+    assert num(6) == sorted(num(6))
+    page.click("[data-dls='price']")
+    assert num(7) == sorted(num(7), reverse=True)
+    page.click("[data-dls='company']")
+    names = page.evaluate("() => [...document.querySelectorAll('#dl-body tbody .mv-tick')].map(b => b.textContent)")
+    assert names == sorted(names)
+    page.click("[data-dls='date']")
+    days = page.evaluate("() => [...document.querySelectorAll('#dl-body tbody tr td:first-child')].map(td => Date.parse(td.textContent))")
+    assert days == sorted(days, reverse=True)
+    # who each client is, and the filter on it
+    assert page.locator("#dl-body .dl-who").count() > 0
+    page.select_option("#dl-who", "mf")
+    page.wait_for_function("() => document.querySelectorAll('#dl-body tbody tr').length > 0")
+    who = page.evaluate("() => [...document.querySelectorAll('#dl-body tbody tr')].map(tr => (tr.querySelector('.dl-who') || {}).textContent)")
+    assert who and set(who) == {"Mutual fund"}, set(who)
+    page.select_option("#dl-who", "")
+    page.select_option("#dl-val", "10")
+    assert min(num(8)) >= 10
+    page.select_option("#dl-qty", "1000000")
+    assert min(num(6)) >= 1_000_000
+    page.select_option("#dl-price", "100")
+    assert all(100 <= p < 500 for p in num(7))
+    page.click("#dl-clear")
+    assert page.input_value("#dl-val") == "" and num(8) == sorted(num(8), reverse=True)
+    assert not errors, f"JavaScript errors: {errors}"
+    page.close()

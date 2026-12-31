@@ -246,7 +246,25 @@ def archive_path() -> Path | None:
 
 
 # ---------------------------------------------------------------- queries
+_lookups: dict = {}
+
+
+def _client_lookups(path: Path, con: sqlite3.Connection):
+    """(insiders, traders) for app.deal_clients.who over the whole archive; rebuilt when the file changes."""
+    from . import deal_clients as DC
+    stamp = (str(path), path.stat().st_mtime)
+    if _lookups.get("stamp") != stamp:
+        ins = DC.insider_index({"symbol": s, "person": p, "category": c}
+                               for s, p, c in con.execute("SELECT DISTINCT symbol, person, category FROM ins"))
+        traders = DC.trader_set(con.execute("SELECT client, SUM(IFNULL(rt, 0)), COUNT(*) FROM deals GROUP BY client"))
+        _lookups.update(stamp=stamp, value=(ins, traders))
+    return _lookups["value"]
+
+
 SEARCH = {"deals": ("symbol", "name", "client"), "ann": ("symbol", "name", "summary"), "ins": ("symbol", "name", "person")}
+# deals sort on any column of the page's table, either way (query(asc=...)); the rest is the tie-break
+DEAL_SORT = {"value": "value_cr", "date": "date", "qty": "quantity", "price": "price", "company": "symbol",
+             "client": "client COLLATE NOCASE", "side": "side", "type": "CASE WHEN kind = 'bulk' THEN 'bulk' ELSE 'block' END"}
 SORTS = {"deals": {"value": "value_cr DESC", "date": "date DESC, value_cr DESC"},
          "ann": {"date": "filed_at DESC", "weight": "weight DESC, filed_at DESC"},
          "ins": {"date": "date DESC, value_cr DESC", "value": "value_cr DESC"}}
@@ -261,11 +279,20 @@ MATERIAL_WEIGHT = 3
 
 
 def query(kind: str, frm: str, to: str, *, q: str = "", filters: dict | None = None, board: list[str] | None = None,
-          sort: str = "date", offset: int = 0, limit: int = 200, clean: bool = False, material: bool = False) -> dict:
+          sort: str = "date", offset: int = 0, limit: int = 200, clean: bool = False, material: bool = False,
+          asc: bool = False, who: str = "", minq: float = 0, minv: float = 0, pmin: float = 0, pmax: float = 0) -> dict:
     path = archive_path()
     if path is None:
         return {"available": False, "error": _state["error"], "total": 0, "rows": []}
     where, args = ["date >= ?", "date <= ?"], [frm, to]
+    if kind == "deals":
+        for cond, val in (("quantity >= ?", minq), ("value_cr >= ?", minv), ("price >= ?", pmin), ("price < ?", pmax)):
+            if val and val > 0:
+                where.append(cond)
+                args.append(val)
+        if who:
+            where.append("who(symbol, client) = ?")
+            args.append(who)
     signal = None
     if kind == "deals" and clean:
         signal = "rt = 0"
@@ -287,14 +314,23 @@ def query(kind: str, frm: str, to: str, *, q: str = "", filters: dict | None = N
     w_all = " AND ".join(where)
     w = f"{w_all} AND {signal}" if signal else w_all
     order = SORTS[kind].get(sort) or next(iter(SORTS[kind].values()))
+    if kind == "deals" and sort in DEAL_SORT:
+        order = f"{DEAL_SORT[sort]} {'ASC' if asc else 'DESC'}, date DESC, value_cr DESC"
     cols = [c for c in COLS[kind] if c != "k"]
     con = sqlite3.connect(f"file:{path}?mode=ro", uri=True, timeout=30)
     try:
+        if kind == "deals":
+            from . import deal_clients as DC
+            insiders, traders = _client_lookups(path, con)
+            con.create_function("who", 2, lambda s, c: DC.who(s, c, insiders, traders), deterministic=True)
         total = con.execute(f"SELECT COUNT(*) FROM {kind} WHERE {w}", args).fetchone()[0]
         hidden = con.execute(f"SELECT COUNT(*) FROM {kind} WHERE {w_all}", args).fetchone()[0] - total if signal else 0
         cur = con.execute(f"SELECT {','.join(cols)} FROM {kind} WHERE {w} ORDER BY {order} LIMIT ? OFFSET ?",
                           args + [limit, offset])
         rows = [dict(zip(cols, r)) for r in cur.fetchall()]
+        if kind == "deals":
+            for r in rows:
+                r["who"] = DC.who(r.get("symbol"), r.get("client"), insiders, traders)
         span = con.execute(f"SELECT MIN(date), MAX(date) FROM {kind}").fetchone()
         extra = {}
         if kind == "ins":

@@ -4,7 +4,27 @@
    dashboard accumulates itself, since NSE's own CSV only ever serves the
    latest session). Fetched once; every filter runs client-side, same
    shape as News Channel below. */
-const DL={data:null, built:false, boardOnly:false, pendingQuery:null, pendingTab:null, clean:true, rows:null, churn:0, dups:0};
+const DL={data:null, built:false, boardOnly:false, pendingQuery:null, pendingTab:null, clean:true, rows:null, churn:0, dups:0, sort:'value', asc:false};
+/* Who the client is (app/deal_clients.py puts `who` on every deal): a promoter or insider of the very stock, by
+   the company's own insider filings; a same-day trader, by behaviour; otherwise a reading of the name. */
+const DL_WHO={promoter:['Promoter','On file as a promoter of this company in its insider-trading disclosures'],
+  insider:['Company insider','On file as a director, KMP or designated person of this company in its insider-trading disclosures'],
+  mf:['Mutual fund','Going by the name'], fpi:['Foreign investor','Going by the name'], insurance:['Insurance','Going by the name'],
+  bank:['Bank','Going by the name'], fund:['Fund / PMS','Going by the name'],
+  trader:['Same-day trader','Most of this client\'s deals are bought and sold on the same day'],
+  broker:['Broker','Going by the name'], company:['Company','Going by the name'], huf:['HUF','Hindu undivided family, going by the name'],
+  trust:['Trust','Going by the name'], person:['Individual','Going by the name']};
+/* the eight columns: [key, label, right-aligned, first click sorts ascending, what the first click does] */
+const DL_COLS=[['date','Date',0,0,'Latest first'],['company','Company',0,1,'A to Z'],['type','Type',0,1,'Block deals first'],
+  ['client','Client',0,1,'A to Z'],['side','Side',0,1,'Buys first'],['qty','Quantity',1,0,'Biggest first'],
+  ['price','Price',1,0,'Highest first'],['value','Value ₹cr',1,0,'Biggest first']];
+const DL_PRICE={u100:[0,100], '100':[100,500], '500':[500,2000], o2000:[2000,0]};
+function dlHead(){
+  return DL_COLS.map(([k,label,num,asc,tip])=>{ const on=DL.sort===k;
+    return `<th${num?' class="n"':''}><button type="button" class="in-th-sort${on?' on':''}" data-dls="${k}" title="${on?'Click to reverse the order':tip}">${label} ${on?(DL.asc?'&#9650;':'&#9660;'):'&#8597;'}</button></th>`; }).join('');
+}
+const DL_KEY={date:d=>d.date, company:d=>d.symbol, type:d=>d.kind==='bulk'?'bulk':'block', client:d=>(d.client||'').toUpperCase(), side:d=>d.side||'',
+  qty:d=>d.quantity||0, price:d=>d.price||0, value:d=>d.value_cr||0};
 /* Most of NSE's bulk-deal report is not a position being taken: a trading firm buys and sells the same
    stock on the same day and ends close to flat, and a deal done as a block is listed again as a bulk
    deal. dlPrepare marks the first kind (_rt: both sides on one day, net under a quarter of what was
@@ -80,7 +100,11 @@ function dlBuildControls(){
   dateSel.onchange=dlRenderTable;
   let t=0;
   document.getElementById('dl-q').oninput=()=>{ clearTimeout(t); t=setTimeout(dlRenderTable,120); };
-  ['dl-kind','dl-side','dl-sort'].forEach(id=>document.getElementById(id).onchange=dlRenderTable);
+  ['dl-kind','dl-side','dl-who','dl-qty','dl-price','dl-val'].forEach(id=>document.getElementById(id).onchange=dlRenderTable);
+  document.getElementById('dl-body').addEventListener('click',e=>{ const b=e.target.closest('[data-dls]'); if(!b) return;
+    const k=b.dataset.dls, col=DL_COLS.find(c=>c[0]===k);
+    if(DL.sort===k) DL.asc=!DL.asc; else { DL.sort=k; DL.asc=!!col[3]; }
+    dlRenderTable(); });
   const boardBtn=document.getElementById('dl-board');
   boardBtn.onclick=()=>{ DL.boardOnly=!DL.boardOnly; boardBtn.classList.toggle('on',DL.boardOnly);
     boardBtn.setAttribute('aria-pressed',String(DL.boardOnly)); dlRenderTable(); };
@@ -91,7 +115,8 @@ function dlBuildControls(){
     const per=document.getElementById('dl-period'); if(per && per.value){ per.value=''; per.onchange(); }
     document.getElementById('dl-q').value=''; document.getElementById('dl-date').value='';
     document.getElementById('dl-kind').value=''; document.getElementById('dl-side').value='';
-    document.getElementById('dl-sort').value='value';
+    ['dl-who','dl-qty','dl-price','dl-val'].forEach(id=>document.getElementById(id).value='');
+    DL.sort='value'; DL.asc=false;
     DL.boardOnly=false; boardBtn.classList.remove('on'); boardBtn.setAttribute('aria-pressed','false');
     DL.clean=true; cleanBtn.classList.add('on'); cleanBtn.setAttribute('aria-pressed','true');
     dlRenderTable();
@@ -104,17 +129,23 @@ function dlRows(){
   const dateF=(document.getElementById('dl-date')||{}).value||'';
   const kind=(document.getElementById('dl-kind')||{}).value||'';
   const side=(document.getElementById('dl-side')||{}).value||'';
-  const sort=(document.getElementById('dl-sort')||{}).value||'value';
+  const who=dhVal('dl-who'), minQ=+dhVal('dl-qty')||0, minV=+dhVal('dl-val')||0, band=DL_PRICE[dhVal('dl-price')];
   let rows=(DL.rows||DL.data.deals).filter(d=>{
     if(DL.clean && d._rt) return false;
     if(dateF && d.date!==dateF) return false;
     if(kind && d.kind!==kind && d.kind!=='both') return false;
     if(side && d.side!==side) return false;
     if(DL.boardOnly && !d.board_code) return false;
+    if(who && d.who!==who) return false;
+    if(minQ && !(d.quantity>=minQ)) return false;
+    if(minV && !(d.value_cr>=minV)) return false;
+    if(band && !(d.price>=band[0] && (!band[1] || d.price<band[1]))) return false;
     if(q && !(d.symbol.toLowerCase()+' '+(d.name||'').toLowerCase()+' '+(d.client||'').toLowerCase()).includes(q)) return false;
     return true;
   });
-  rows=rows.slice().sort(sort==='date' ? (a,b)=>b.date.localeCompare(a.date)||b.value_cr-a.value_cr : (a,b)=>b.value_cr-a.value_cr);
+  const key=DL_KEY[DL.sort]||DL_KEY.value, dir=DL.asc?1:-1;
+  rows=rows.slice().sort((a,b)=>{ const x=key(a), y=key(b);
+    return (x<y?-dir:x>y?dir:0) || b.date.localeCompare(a.date) || b.value_cr-a.value_cr; });
   return rows;
 }
 
@@ -126,7 +157,7 @@ function dlRenderTable(){
   document.getElementById('dl-count').textContent=`${fmtI(rows.length)} of ${fmtI(all)}`+
     (DL.clean && DL.churn ? ` · ${fmtI(DL.churn)} same-day round trips hidden` : '');
   body.innerHTML = rows.length ? `<div class="mv-tablewrap"><table class="mv-table"><thead><tr>
-      <th>Date</th><th>Company</th><th>Type</th><th>Client</th><th>Side</th><th class="n">Quantity</th><th class="n">Price</th><th class="n">Value ₹cr</th>
+      ${dlHead()}
     </tr></thead><tbody>${rows.map(dlRowHtml).join('')}</tbody></table></div>`
     : `<p class="view-hint">No deal matches — clear the search or pick another filter.</p>`;
 }
@@ -136,7 +167,7 @@ function dlRowHtml(d){
     <td>${esc(mvDay(d.date))}</td>
     <td><b class="mv-tick">${esc(d.symbol)}</b><span class="mv-name">${esc(d.name||d.symbol)}</span>${d.board_code?`<a href="#" class="mv-onboard" data-co="${ea(d.board_code)}" title="Open this company's page">On the board ›</a>`:''}</td>
     <td><span class="mv-badge ${d.kind==='bulk'?'mv-high':'mv-med'}">${d.kind==='both'?'Bulk + Block':d.kind==='block'?'Block':'Bulk'}</span></td>
-    <td>${esc(d.client||'—')}</td>
+    <td>${esc(d.client||'—')}${DL_WHO[d.who]?`<small class="dl-who dl-who-${d.who}" title="${ea(DL_WHO[d.who][1])}">${DL_WHO[d.who][0]}</small>`:''}</td>
     <td><span class="${d.side==='BUY'?'up':d.side==='SELL'?'dn':''}">${esc(d.side||'—')}</span></td>
     <td class="n">${fmtI(d.quantity)}</td>
     <td class="n">${bpInr(d.price,2)}</td>
@@ -152,8 +183,10 @@ function dlRowHtml(d){
    returns them a page at a time with the same filters applied. */
 const DH_TABS={
   deals:{render:()=>dlRenderTable(), p:'dl', kind:'deals', st:()=>DL, sortOk:['value','date'], row:d=>dlRowHtml(d),
-    head:'<th>Date</th><th>Company</th><th>Type</th><th>Client</th><th>Side</th><th class="n">Quantity</th><th class="n">Price</th><th class="n">Value ₹cr</th>',
-    params:()=>({type:dhVal('dl-kind'), side:dhVal('dl-side'), sort:dhVal('dl-sort')||'value', clean:DL.clean?'1':''}), noun:'deals',
+    head:()=>dlHead(),
+    params:()=>{ const b=DL_PRICE[dhVal('dl-price')]||[0,0];
+      return {type:dhVal('dl-kind'), side:dhVal('dl-side'), sort:DL.sort, asc:DL.asc?'1':'', who:dhVal('dl-who'), minq:dhVal('dl-qty'), minv:dhVal('dl-val'),
+        pmin:b[0]?String(b[0]):'', pmax:b[1]?String(b[1]):'', clean:DL.clean?'1':''}; }, noun:'deals',
     hid:'same-day round trips hidden'},
   ann:{render:()=>anRenderTable(), p:'an', kind:'ann', st:()=>AN, row:a=>anRowHtml(a),
     head:'<th>Filed</th><th>Company</th><th>Category</th><th>Summary</th>',
@@ -233,7 +266,7 @@ async function dhRender(tab, reset){
   st.rows=st.rows.concat(j.rows); st.total=j.total; st.offset=st.rows.length;
   cnt.textContent=`${fmtI(st.total)} ${c.noun} · ${mvDay(r[0])} – ${mvDay(r[1])}${st.rows.length<st.total?` · showing ${fmtI(st.rows.length)}`:''}${j.hidden?` · ${fmtI(j.hidden)} ${c.hid}`:''}`;
   document.getElementById('dl-asof').textContent=j.first?`History on file: ${mvDay(j.first)} – ${mvDay(j.last)}`:'';
-  body.innerHTML = st.rows.length ? `<div class="mv-tablewrap"><table class="mv-table"><thead><tr>${c.head}</tr></thead><tbody>${st.rows.map(c.row).join('')}</tbody></table></div>
+  body.innerHTML = st.rows.length ? `<div class="mv-tablewrap"><table class="mv-table"><thead><tr>${typeof c.head==='function'?c.head():c.head}</tr></thead><tbody>${st.rows.map(c.row).join('')}</tbody></table></div>
       ${st.rows.length<st.total?`<div class="dh-more"><button type="button" class="btn" id="${P}-more">Load ${fmtI(Math.min(200,st.total-st.rows.length))} more</button><span class="cp-sub">${fmtI(st.total-st.rows.length)} more in this period</span></div>`:''}`
     : `<p class="view-hint">Nothing matches in this period — widen the dates or clear a filter.</p>`;
   const more=document.getElementById(P+'-more'); if(more) more.onclick=()=>{ more.disabled=true; more.textContent='Loading…'; dhRender(tab,false); };

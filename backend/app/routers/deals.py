@@ -116,11 +116,42 @@ RESULTS_CALENDAR_IN_FILE = BASE_DIR / "data" / "results_calendar_in" / "latest.j
 TRANSCRIPTS_IN_DIR = BASE_DIR / "data" / "transcripts_in"
 
 
+_deals_who: dict = {}
+
+
 @router.get("/api/deals")
 def deals(request: Request):
-    return file_response(request, DATA_FILE,
-                         {"fetched_at": None, "from_date": None, "to_date": None,
-                          "count": 0, "board_count": 0, "deals": []})
+    """The nightly deals feed, with `who` on every deal: who the client is (app/deal_clients.py), from the
+    insider-trades feed, the client's own deals and its name. Built once per change of either file."""
+    import gzip
+    import json
+    from fastapi import Response
+    from .. import deal_clients as DC
+    try:
+        stamp = (DATA_FILE.stat().st_mtime, INSIDER_TRADES_FILE.stat().st_mtime if INSIDER_TRADES_FILE.exists() else 0)
+    except OSError:
+        return file_response(request, DATA_FILE,
+                             {"fetched_at": None, "from_date": None, "to_date": None,
+                              "count": 0, "board_count": 0, "deals": []})
+    if _deals_who.get("stamp") != stamp:
+        doc = json.loads(DATA_FILE.read_text(encoding="utf-8"))
+        try:
+            trades = json.loads(INSIDER_TRADES_FILE.read_text(encoding="utf-8")).get("trades") or []
+        except (OSError, ValueError):
+            trades = []
+        rows = doc.get("deals") or []
+        insiders, traders = DC.insider_index(trades), DC.trader_set(DC.round_trip_counts(rows))
+        for d in rows:
+            d["who"] = DC.who(d.get("symbol"), d.get("client"), insiders, traders)
+        raw = json.dumps(doc, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
+        _deals_who.update(stamp=stamp, raw=raw, gz=gzip.compress(raw, 6))
+    etag = f'"{int(stamp[0])}-{int(stamp[1])}-who1"'
+    headers = {"ETag": etag, "Cache-Control": "private, no-cache", "Vary": "Accept-Encoding"}
+    if request.headers.get("if-none-match") == etag:
+        return Response(status_code=304, headers=headers)
+    if "gzip" in request.headers.get("accept-encoding", ""):
+        return Response(_deals_who["gz"], media_type="application/json", headers={**headers, "Content-Encoding": "gzip"})
+    return Response(_deals_who["raw"], media_type="application/json", headers=headers)
 
 
 @router.get("/api/fii-dii")
@@ -145,7 +176,8 @@ def announcement_categories():
 @router.get("/api/disclosures/{kind}")
 def disclosures_history(kind: str, frm: str = Query(..., alias="from"), to: str = Query(...), q: str = "",
                         type: str = "", side: str = "", cat: str = "", mode: str = "", board: int = 0, sort: str = "date",
-                        offset: int = 0, limit: int = 200, clean: int = 0, material: int = 0):
+                        offset: int = 0, limit: int = 200, clean: int = 0, material: int = 0, asc: int = 0,
+                        who: str = "", minq: float = 0, minv: float = 0, pmin: float = 0, pmax: float = 0):
     """The Deals page's history (~3 years, app/disclosures_archive.py): one page of deals ("deals"),
     announcements ("ann") or insider trades ("ins") between two dates, with the page's own filters.
     clean=1 leaves out same-day round-trip deals and material=1 the low-weight filings; `hidden` in the
@@ -160,7 +192,8 @@ def disclosures_history(kind: str, frm: str = Query(..., alias="from"), to: str 
     bmap = board_map()
     res = A.query(kind, frm, to, q=q.strip()[:80], filters=filters, board=sorted(bmap) if board else None,
                   sort=sort, offset=max(0, offset), limit=max(1, min(limit, 500)),
-                  clean=bool(clean), material=bool(material))
+                  clean=bool(clean), material=bool(material), asc=bool(asc), who=who[:20] if kind == "deals" else "",
+                  minq=minq, minv=minv, pmin=pmin, pmax=pmax)
     for r in res["rows"]:
         r["board_code"] = bmap.get(r.get("symbol"))
     return res
