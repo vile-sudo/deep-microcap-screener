@@ -1,48 +1,163 @@
 {
- "updated": "2026-12-31T07:52+05:30",
+ "updated": "2027-01-01T07:33+05:30",
  "figures": [
   {
-   "label": "Brent crude (settle)",
-   "value": "$87.03/bbl",
-   "as_of": "2026-12-30",
-   "note": "-2.6% on the day",
-   "source": {
-    "publisher": "StockAnalysis (citing Reuters)",
-    "url": "https://stockanalysis.com/news/oil-falls-us-crude-inventories-build-december-2026/"
-   }
-  },
-  {
-   "label": "WTI crude (settle)",
-   "value": "$76.36/bbl",
-   "as_of": "2026-12-30",
-   "note": "-3.3% on the day",
-   "source": {
-    "publisher": "StockAnalysis",
-    "url": "https://stockanalysis.com/news/oil-falls-us-crude-inventories-build-december-2026/"
-   }
-  },
-  {
-   "label": "US commercial crude stocks",
-   "value": "428.3 million bbl",
-   "as_of": "2026-12-25",
-   "note": "+5 million bbl on the week (EIA, released 30 Dec)",
-   "source": {
-    "publisher": "BOE Report (Reuters)",
-    "url": "https://boereport.com/2026/12/30/us-crude-stocks-and-distillate-inventories-rise-gasoline-inventories-fall-eia-says/"
-   }
-  },
-  {
-   "label": "India domestic natural gas price",
-   "value": "$9.90/MMBtu",
+   "label": "Brent crude (March)",
+   "value": "$90.33/bbl",
    "as_of": "2026-12-31",
-   "note": "Notified for 1-31 December 2026, gross GCV basis",
+   "note": "+7.13% on the day",
+   "source": {
+    "publisher": "Clash Report",
+    "url": "https://clashreport.com/focus/articles/brent-s-war-year-iran-conflict-drives-oil-to-a-118-35-closing-high-in-2026-g6qzx4a2ssa"
+   }
+  },
+  {
+   "label": "WTI crude (February)",
+   "value": "$80.87/bbl",
+   "as_of": "2026-12-31",
+   "note": "+5.91% on the day",
+   "source": {
+    "publisher": "Wallstreetcn (via Longbridge)",
+    "url": "https://longbridge.com/en/news/310210433"
+   }
+  },
+  {
+   "label": "India domestic gas price",
+   "value": "$9.18/MMBtu",
+   "as_of": "2026-12-31",
+   "note": "January 2027; $7.00 cap for ONGC/OIL nomination fields",
    "source": {
     "publisher": "PPAC",
-    "url": "https://ppac.gov.in/"
+    "url": "https://ppac.gov.in/download.php?file=whatsnew/1798716163_Dom_Natural_Gas_Price_January_2027.pdf"
+   }
+  },
+  {
+   "label": "2027 Brent consensus",
+   "value": "$82.33/bbl",
+   "as_of": "2026-12-31",
+   "note": "Reuters poll; November: $84.05",
+   "source": {
+    "publisher": "Reuters (via Yahoo Finance)",
+    "url": "https://finance.yahoo.com/energy/articles/oil-prices-seen-easing-2027-111446632.html"
    }
   }
  ],
  "items": [
+  {
+   "date": "2026-12-31",
+   "title": "March Brent jumps 7.13% to $90.33 as Trump is reported to be weighing new strikes on Iran",
+   "text": "March Brent, now the front month, settled at $90.33 a barrel, up $6.01 from its own previous close of $84.32; against the expired February contract's $87.03 the rise is 3.8%. The move followed a New York Times report that President Trump was weighing new strikes on Iran. Higher crude helps upstream realisations at ONGC and Oil India but raises input costs for the state refiner-marketers.",
+   "tone": "watch",
+   "companies": [
+    "ONGC",
+    "OIL",
+    "IOC",
+    "BPCL",
+    "HINDPETRO"
+   ],
+   "sources": [
+    {
+     "publisher": "Clash Report",
+     "title": "Brent Crude 2026: Iran War Year, $118.35 Closing High, Annotated",
+     "url": "https://clashreport.com/focus/articles/brent-s-war-year-iran-conflict-drives-oil-to-a-118-35-closing-high-in-2026-g6qzx4a2ssa",
+     "date": "2026-12-31"
+    },
+    {
+     "publisher": "House of Saud",
+     "title": "Brent rises 5.3% to $88.80 as March takes over from February",
+     "url": "https://houseofsaud.com/brent-crude-88-80-march-contract-saudi-oil-prices-december-31/",
+     "date": "2026-12-31"
+    }
+   ],
+   "added": "2027-01-01"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Petronet LNG renews force majeure to GAIL, IOC and BPCL as Qatar January volumes remain unknown",
+   "text": "Petronet renewed force majeure notices to its offtakers, citing continuing hostilities and the blockage of the Strait of Hormuz, and issued a new notice to QatarEnergy for its LNG tankers. It has had no word from QatarEnergy on volumes to be loaded from January 2027 and says the material impact cannot yet be estimated. This leaves contracted LNG supply to Indian gas buyers uncertain; Petronet is offering extra slots and regasification capacity to offtakers.",
+   "tone": "bad",
+   "companies": [
+    "PETRONET",
+    "GAIL",
+    "IOC",
+    "BPCL"
+   ],
+   "sources": [
+    {
+     "publisher": "CNBC TV18 (via TradingView)",
+     "title": "Petronet LNG renews force majeure on gas supplies to GAIL, IOCL, BPCL amid Hormuz blockage",
+     "url": "https://www.tradingview.com/news/cnbctv:43b574b8a094b:0/",
+     "date": "2026-12-31"
+    }
+   ],
+   "added": "2027-01-01"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "January domestic gas price set at $9.18/MMBtu; ONGC and Oil India stay capped at $7.00",
+   "text": "PPAC notified the domestic natural gas price for January 2027 at $9.18/MMBtu (GCV basis), down from $9.90 in December. Gas from ONGC and Oil India nomination fields remains subject to the $7.00 ceiling, so the lower formula price does not change what they receive on that gas.",
+   "tone": "info",
+   "companies": [
+    "ONGC",
+    "OIL"
+   ],
+   "sources": [
+    {
+     "publisher": "PPAC",
+     "title": "Domestic Natural Gas Price for the period 1st January 2027 to 31st January 2027",
+     "url": "https://ppac.gov.in/download.php?file=whatsnew/1798716163_Dom_Natural_Gas_Price_January_2027.pdf",
+     "date": "2026-12-31"
+    },
+    {
+     "publisher": "PPAC",
+     "title": "Domestic Natural Gas Price for the period 1st December 2026 to 31st December 2026",
+     "url": "https://ppac.gov.in/download.php?file=whatsnew/1796060435_Dom_Gas_price_Dec_2026.pdf",
+     "date": "2026-11-30"
+    }
+   ],
+   "added": "2027-01-01"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Reuters poll cuts 2027 Brent forecast to $82.33 as Gulf exports recover",
+   "text": "A December poll of 29 economists and analysts sees Brent averaging $82.33 a barrel in 2027, down from $84.05 in November's poll, with a surplus of about 2.5 million b/d. The consensus is below the $90.33 year-end settlement, a downside signal for ONGC and Oil India realisations, though analysts flag geopolitical disruption as the main upside risk.",
+   "tone": "watch",
+   "companies": [
+    "ONGC",
+    "OIL"
+   ],
+   "sources": [
+    {
+     "publisher": "Reuters (via Yahoo Finance)",
+     "title": "Oil prices seen easing in 2027 as supply set to grow: Reuters poll",
+     "url": "https://finance.yahoo.com/energy/articles/oil-prices-seen-easing-2027-111446632.html",
+     "date": "2026-12-31"
+    }
+   ],
+   "added": "2027-01-01"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Gulf exports hit a wartime high in December, but attacks on Hormuz shipping continue",
+   "text": "Kpler data cited by Bloomberg put Middle East crude and product exports at 23.8 million b/d in December, and the seven-day average of oil leaving Hormuz at 12.9 million b/d last Friday, about 75% of pre-war levels. The Joint Maritime Information Center (JMIC) counts 22 vessels struck in Hormuz since 1 December. Recovering flows ease supply for India, but the route remains exposed.",
+   "tone": "watch",
+   "companies": [
+    "IOC",
+    "BPCL",
+    "HINDPETRO",
+    "RELIANCE",
+    "PETRONET"
+   ],
+   "sources": [
+    {
+     "publisher": "Cornerstone Futures",
+     "title": "Morning Highlights: Brent Jumps 6% as Trump Weighs a Return to Major Strikes, Gulf Exports Hit a Wartime High",
+     "url": "https://www.cornerstonefuturesllc.com/post/morning-highlights-brent-jumps-6-as-trump-weighs-a-return-to-major-strikes-gulf-exports-hit-a-war",
+     "date": "2026-12-31"
+    }
+   ],
+   "added": "2027-01-01"
+  },
   {
    "date": "2026-12-30",
    "title": "Brent settles at $87.03, down 2.6%, after a surprise 5-million-barrel US crude stock build",
@@ -892,35 +1007,6 @@
     }
    ],
    "added": "2026-11-18"
-  },
-  {
-   "date": "2026-11-16",
-   "title": "Brent settles at $92.44, down 3.6%, as Middle East exports recover and IEA sees Q4 surplus",
-   "text": "Brent futures settled down $3.40 at $92.44/bbl and WTI fell $2.84 to $85.72 on 16 November. The IEA expects Q4 supply of 105 million bpd, 1.7 million bpd above forecast demand, reversing its earlier deficit forecast; BMI called the recovery of OPEC+ export flows 'fragile'. Lower crude weighs on realisations for upstream producers such as ONGC and Oil India, while easing import-bill and margin pressure for refiners and gas distributors.",
-   "tone": "watch",
-   "companies": [
-    "ONGC",
-    "OIL",
-    "RELIANCE",
-    "IOC",
-    "BPCL",
-    "HINDPETRO"
-   ],
-   "sources": [
-    {
-     "publisher": "Yahoo Finance (Reuters)",
-     "title": "Oil settles lower as recovering Middle East exports bolster surplus outlook",
-     "url": "https://finance.yahoo.com/energy/articles/oil-prices-fall-expectations-coming-020042042.html",
-     "date": "2026-11-16"
-    },
-    {
-     "publisher": "CNBC",
-     "title": "Oil falls as recovering Middle East exports bolster surplus outlook",
-     "url": "https://www.cnbc.com/2026/11/16/oil-prices-brent-wti-latest.html",
-     "date": "2026-11-16"
-    }
-   ],
-   "added": "2026-11-17"
   }
  ]
 }

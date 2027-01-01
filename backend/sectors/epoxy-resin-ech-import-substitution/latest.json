@@ -1,18 +1,95 @@
 {
- "updated": "2026-12-31T07:39+05:30",
+ "updated": "2027-01-01T07:21+05:30",
  "figures": [
   {
-   "label": "Brent crude",
-   "value": "$87.03/bbl",
-   "as_of": "2026-12-30",
-   "note": "-2.62% on the day",
+   "label": "Brent crude (ICE, March)",
+   "value": "$90.33/bbl",
+   "as_of": "2026-12-31",
+   "note": "+7.13% on the day; about +3.8% vs expired February contract",
    "source": {
-    "publisher": "Investing.com",
-    "url": "https://www.investing.com/commodities/brent-oil-historical-data"
+    "publisher": "The Circuitry",
+    "url": "https://thecircuitry.to/article/brent-settles-at-9033-and-wti-at-8087-as-iran-strike-fears-lift-oil-myc2yiuo"
    }
   }
  ],
  "items": [
+  {
+   "date": "2026-12-31",
+   "title": "Adani Wind's 5 MW turbine, with a 91.2 m blade, gets MNRE ALMM-Wind listing",
+   "text": "Adani New Industries' MWL-185 5.0 MW turbine has been listed on ALMM-Wind, and the company says independent power producers have ordered about 1,000 MW of the platform. Its 91.2-metre blade has been in production at Mundra since October 2026. Large blades are a source of epoxy demand, while the listing adds competition for Suzlon and Inox Wind.",
+   "tone": "watch",
+   "companies": [
+    "SUZLON",
+    "INOXWIND"
+   ],
+   "sources": [
+    {
+     "publisher": "Saur Energy",
+     "title": "Adani Wind's 5 MW Turbine Secures MNRE Listing As 1 GW Orders Come In",
+     "url": "https://www.saurenergy.com/solar-energy-news/adani-winds-5-mw-turbine-secures-mnre-listing-as-1-gw-orders-come-in-12968537",
+     "date": "2026-12-31"
+    }
+   ],
+   "added": "2027-01-01"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Brent settles at $90.33, up 7.13%, on reports US is weighing new Iran strikes",
+   "text": "ICE Brent for March delivery rose $6.01 to settle at $90.33 a barrel on reports that President Trump is considering renewed strikes on Iran. Part of the jump reflects the contract roll: the gain against the expired February contract ($87.03) is about 3.8%. A sustained rise could raise petrochemical feedstock costs across the epoxy chain, including for BPA and propylene.",
+   "tone": "watch",
+   "companies": [],
+   "sources": [
+    {
+     "publisher": "Tilt",
+     "title": "Brent surges 7.1% to settle at $90.33 to close 2026 on Iran strike risks",
+     "url": "https://tilt.now/news/story/2026-12-31-brent-surges-7-1-to-settle-at-90-33-to-close-2026-on-iran-6zsdkvrn2izlcarnpssbbsgg7",
+     "date": "2026-12-31"
+    },
+    {
+     "publisher": "The Circuitry",
+     "title": "Brent settles at $90.33 and WTI at $80.87 as Iran strike fears lift oil",
+     "url": "https://thecircuitry.to/article/brent-settles-at-9033-and-wti-at-8087-as-iran-strike-fears-lift-oil-myc2yiuo",
+     "date": "2026-12-31"
+    }
+   ],
+   "added": "2027-01-01"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Deepak Nitrite and Deepak Phenolics put Rs 170 cr into Deepak Chem Tech",
+   "text": "Deepak Chem Tech allotted 9% optionally convertible redeemable preference shares worth Rs 130 crore to Deepak Phenolics and Rs 40 crore to Deepak Nitrite. The stated uses are project expenses, general corporate purposes and loan repayments. Deepak Chem Tech is the entity behind the group's board-approved BPA project, the missing domestic link in the epoxy chain, but the report does not say this money is for BPA.",
+   "tone": "info",
+   "companies": [
+    "DEEPAKNTR"
+   ],
+   "sources": [
+    {
+     "publisher": "Tulsian AI",
+     "title": "Deepak Nitrite Subsidiary Raises ₹170 Crore OCRPS",
+     "url": "https://news.tulsian.ai/news/company-news/deepak-nitrite-subsidiary-raises-170-crore-ocrps.html",
+     "date": "2026-12-30"
+    }
+   ],
+   "added": "2027-01-01"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Inox Wind hits 52-week low as the stock exits the F&O segment",
+   "text": "Inox Wind fell as much as 5% intraday to Rs 46.83 on 30 December, after an 8.16% fall the previous day, as it left the futures and options segment. The report also notes a roughly 43% drop in July-September net profit and an order book down to about 3.8 GW in October from 4.4 GW in July. Weaker orders or execution at wind turbine makers would matter for blade-related epoxy demand.",
+   "tone": "bad",
+   "companies": [
+    "INOXWIND"
+   ],
+   "sources": [
+    {
+     "publisher": "EquityPandit",
+     "title": "Inox Wind Shares Hit 52-Week Low on F&O Exit Day",
+     "url": "https://www.equitypandit.com/inox-wind-shares-hit-52-week-low-on-fo-exit-day/",
+     "date": "2026-12-30"
+    }
+   ],
+   "added": "2027-01-01"
+  },
   {
    "date": "2026-12-28",
    "title": "MNRE starts assessing 25 GW of older wind projects for repowering",

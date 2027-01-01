@@ -1,48 +1,73 @@
 {
- "updated": "2026-12-31T08:21+05:30",
+ "updated": "2027-01-01T08:03+05:30",
  "figures": [
   {
-   "label": "China TiO2, anatase grade",
-   "value": "10,750 yuan/t (average)",
-   "as_of": "2026-12-25",
-   "note": "Range 10,500-11,000 yuan/t",
+   "label": "Brent crude (March contract)",
+   "value": "$90.33/bbl",
+   "as_of": "2026-12-31",
+   "note": "+7.1% on the day",
    "source": {
-    "publisher": "Shanghai Metals Market (SMM)",
-    "url": "https://news.metal.com/newscontent/JQI2SXQUGLE642AER4BKLU2N3UHIG4MYRDDAZ3I-titanium-market-divergence-intensifies-who-will-break-the-deadlock-first-in-the-tug-of-war-at-the-bottom-of-the-titanium-industry-chain-smm-titanium-weekly-review"
+    "publisher": "Global Oil Shock",
+    "url": "https://globaloilshock.com/en/news/brent-crude-price-trump-iran-strikes-red-sea-mines-31-december-2026/"
    }
   },
   {
-   "label": "China TiO2, rutile grade",
-   "value": "12,000 yuan/t (average)",
-   "as_of": "2026-12-25",
-   "note": "Range 11,500-12,500 yuan/t",
+   "label": "China TiO2 spot (SunSirs)",
+   "value": "13,260",
+   "as_of": "2026-12-31",
+   "note": "Flat on the day; 13,320 on 29 Dec. Page states no unit or grade (SunSirs normall",
    "source": {
-    "publisher": "Shanghai Metals Market (SMM)",
-    "url": "https://news.metal.com/newscontent/JQI2SXQUGLE642AER4BKLU2N3UHIG4MYRDDAZ3I-titanium-market-divergence-intensifies-who-will-break-the-deadlock-first-in-the-tug-of-war-at-the-bottom-of-the-titanium-industry-chain-smm-titanium-weekly-review"
-   }
-  },
-  {
-   "label": "Sulphur, CFR East Coast India",
-   "value": "$430/t",
-   "as_of": "2026-12-24",
-   "note": "-$20 week on week",
-   "source": {
-    "publisher": "Hellenic Shipping News (S&P Global Energy)",
-    "url": "https://www.hellenicshippingnews.com/asian-sulfur-prices-slump-to-13-month-lows-on-weak-downstream-demand/"
-   }
-  },
-  {
-   "label": "Meghmani Organics (MOL) share price",
-   "value": "Rs 46.95",
-   "as_of": "2026-12-30",
-   "note": "-1.90% on the day",
-   "source": {
-    "publisher": "Tickertape",
-    "url": "https://www.tickertape.in/stocks/meghmani-organics-MOM"
+    "publisher": "SunSirs",
+    "url": "https://www.sunsirs.com/uk/prodetail-645.html"
    }
   }
  ],
  "items": [
+  {
+   "date": "2026-12-31",
+   "title": "Brent settles up 7% at $90.33 on reports US may resume Iran strikes",
+   "text": "Brent for March delivery settled at $90.33 a barrel on 31 December, up $6.01 or 7.1%, on reports that Washington may resume strikes on Iran; President Trump said no decision had been made, and holiday trading likely magnified the move. If the jump holds, it adds to crude-linked input costs for Indian paint makers, the main users of TiO2.",
+   "tone": "watch",
+   "companies": [
+    "ASIANPAINT",
+    "BERGEPAINT",
+    "KANSAINER",
+    "INDIGOPNTS"
+   ],
+   "sources": [
+    {
+     "publisher": "Global Oil Shock",
+     "title": "Brent Crude Price: $90.33 Close as Trump Weighs Iran Strikes",
+     "url": "https://globaloilshock.com/en/news/brent-crude-price-trump-iran-strikes-red-sea-mines-31-december-2026/",
+     "date": "2026-12-31"
+    },
+    {
+     "publisher": "Longbridge",
+     "title": "Oil Prices Soar on Last Day of 2026! Brent Crude Surges 7% in a Single Day",
+     "url": "https://longbridge.com/en/news/310210433",
+     "date": "2026-12-31"
+    }
+   ],
+   "added": "2027-01-01"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "China TiO2 spot quote slips to 13,260 at year-end on SunSirs",
+   "text": "SunSirs' China titanium dioxide spot price fell to 13,260 on 30 December from 13,320 on 29 December, and was unchanged on 31 December. The move is small, but further softness in Chinese prices would lower the cost of imports competing with Indian producers such as Meghmani's Kilburn unit, even with the anti-dumping duty in place.",
+   "tone": "watch",
+   "companies": [
+    "MOL"
+   ],
+   "sources": [
+    {
+     "publisher": "SunSirs",
+     "title": "China Titanium Dioxide spot price",
+     "url": "https://www.sunsirs.com/uk/prodetail-645.html",
+     "date": "2026-12-31"
+    }
+   ],
+   "added": "2027-01-01"
+  },
   {
    "date": "2026-12-30",
    "title": "Asian sulphur falls again; CFR East Coast India at $430/t, down nearly 61% from July peak",

@@ -1,48 +1,114 @@
 {
- "updated": "2026-12-31T07:28+05:30",
+ "updated": "2027-01-01T07:08+05:30",
  "figures": [
   {
-   "label": "Scheme outlay left after Round I",
-   "value": "Rs 26,454.75 cr",
-   "as_of": "2026-12-28",
-   "note": "of Rs 37,500 cr",
-   "source": {
-    "publisher": "Ministry of Coal",
-    "url": "https://coal.gov.in/sites/default/files/2026-12/29-12-2026b-wn.pdf"
-   }
-  },
-  {
-   "label": "Incentive committed in Round I",
-   "value": "Rs 11,045.25 cr",
-   "as_of": "2026-12-28",
-   "note": "urea, SNG, DRI and syngas",
-   "source": {
-    "publisher": "Ministry of Coal",
-    "url": "https://coal.gov.in/sites/default/files/2026-12/29-12-2026b-wn.pdf"
-   }
-  },
-  {
-   "label": "Brent crude (settlement)",
-   "value": "$87.03/bbl",
-   "as_of": "2026-12-30",
-   "note": "-2.62% on the day",
-   "source": {
-    "publisher": "Nation Thailand",
-    "url": "https://www.nationthailand.com/news/world/40075254"
-   }
-  },
-  {
-   "label": "European gas (TTF)",
-   "value": "EUR 64.47/MWh",
+   "label": "Brent crude (March)",
+   "value": "$90.33/bbl",
    "as_of": "2026-12-31",
-   "note": "+1.31% on the day; intraday quote, gas/LNG price proxy",
+   "note": "+7.1% on the day",
+   "source": {
+    "publisher": "Global Oil Shock",
+    "url": "https://globaloilshock.com/en/news/brent-crude-price-trump-iran-strikes-red-sea-mines-31-december-2026/"
+   }
+  },
+  {
+   "label": "Asian LNG (JKM)",
+   "value": "$20.30/MMBtu",
+   "as_of": "2026-12-30",
+   "note": "-0.76% on the day",
    "source": {
     "publisher": "Trading Economics",
-    "url": "https://tradingeconomics.com/commodity/eu-natural-gas"
+    "url": "https://tradingeconomics.com/commodity/liquefied-natural-gas-japan-korea"
+   }
+  },
+  {
+   "label": "India gas consumption (November)",
+   "value": "173 mmscmd",
+   "as_of": "2026-12-31",
+   "note": "-11% year on year; date is the report's publication",
+   "source": {
+    "publisher": "ANI (via Webindia123)",
+    "url": "https://news.webindia123.com/news/Articles/Business/20261231/4538855.html"
    }
   }
  ],
  "items": [
+  {
+   "date": "2026-12-31",
+   "title": "Petronet LNG serves fresh force majeure notices on GAIL, IOC and BPCL over Qatar supply",
+   "text": "Petronet issued force majeure notices to GAIL, IOCL and BPCL, saying it has not received QatarEnergy's word on January 2027 volumes; it cannot yet estimate the financial or operational impact. QatarEnergy cut Petronet's 2027 contracted allocation in December from 7.5 million tonnes to about 5 million tonnes. The disruption is a risk for GAIL and, in our view, strengthens the import-substitution case for coal-based syngas, SNG and urea.",
+   "tone": "bad",
+   "companies": [
+    "GAIL"
+   ],
+   "sources": [
+    {
+     "publisher": "ANI (via Webindia123)",
+     "title": "Petronet LNG extends force majeure notices to GAIL, IOCL and BPCL amid Qatar supply disruptions",
+     "url": "https://news.webindia123.com/news/Articles/Business/20261231/4539106.html",
+     "date": "2026-12-31"
+    }
+   ],
+   "added": "2027-01-01"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "India's gas use fell 11% in November; Equirus expects only a gradual recovery",
+   "text": "Gas consumption was 173 mmscmd in November, down 11% year on year, with fertiliser use down 10% to 53 mmscmd and spot LNG averaging about $30/mmBtu. Equirus Securities sees spot LNG cooling to about $20/mmBtu, and $17-19 for the rest of 2027, with a slow demand rebound. In our view, LNG prices are a key benchmark for whether coal-based SNG and urea can compete.",
+   "tone": "watch",
+   "companies": [
+    "GAIL"
+   ],
+   "sources": [
+    {
+     "publisher": "ANI (via Webindia123)",
+     "title": "India's gas demand may recover gradually as Qatar supplies return, LNG prices ease: Report",
+     "url": "https://news.webindia123.com/news/Articles/Business/20261231/4538855.html",
+     "date": "2026-12-31"
+    }
+   ],
+   "added": "2027-01-01"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Brent jumps 7.1% to $90.33 on reports of possible new US strikes on Iran",
+   "text": "Brent for March delivery rose $6.01 to settle at $90.33 a barrel on 31 December, up about 48% over 2026, after reports that Washington may resume strikes on Iran; President Trump said no decision had been made. Holiday-thinned trading may have amplified the move. Costlier or disrupted energy imports add to the case for domestic coal-to-chemicals, though the effect on project economics is indirect.",
+   "tone": "watch",
+   "companies": [],
+   "sources": [
+    {
+     "publisher": "Global Oil Shock",
+     "title": "Brent Crude Price: $90.33 Close as Trump Weighs Iran Strikes",
+     "url": "https://globaloilshock.com/en/news/brent-crude-price-trump-iran-strikes-red-sea-mines-31-december-2026/",
+     "date": "2026-12-31"
+    },
+    {
+     "publisher": "Forbes",
+     "title": "Oil Futures End 2026 Up 47% In London. What's In Store For 2027?",
+     "url": "https://www.forbes.com/sites/gauravsharma/2026/12/31/oil-futures-end-2026-up-47-in-london-whats-in-store-for-2027/",
+     "date": "2026-12-31"
+    }
+   ],
+   "added": "2027-01-01"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "BHEL gets Rs 100-150 cr early-works notice for OPGCL's 1,320 MW thermal expansion",
+   "text": "BHEL received a Limited Notice to Proceed from Odisha Power Generation Corp for engineering and long-lead orders on the IB Thermal Power Station Stage-III boiler-turbine-generator package. The main plant package, valued at Rs 8,000-10,000 cr, is to be awarded after the notice period as per contract provisions. This is a thermal power order, not a gasification one, but it matters for BHEL's order book.",
+   "tone": "good",
+   "companies": [
+    "BHEL"
+   ],
+   "sources": [
+    {
+     "publisher": "CNBC TV18 (via TradingView)",
+     "title": "BHEL secures Rs 100-150 crore order from Odisha Power Generation Corp for 1,320 MW project",
+     "url": "https://www.tradingview.com/news/cnbctv:0cec29f7d094b:0/",
+     "date": "2026-12-30"
+    }
+   ],
+   "added": "2027-01-01"
+  },
   {
    "date": "2026-12-30",
    "title": "Lok Sabha reply: 15 gasification projects approved under two schemes",

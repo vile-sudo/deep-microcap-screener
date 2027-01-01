@@ -1,38 +1,86 @@
 {
- "updated": "2026-12-31T08:17+05:30",
+ "updated": "2027-01-01T07:59+05:30",
  "figures": [
   {
-   "label": "Brent crude (settlement)",
-   "value": "$87.03/bbl",
-   "as_of": "2026-12-30",
-   "note": "-2.62% on the day",
+   "label": "Brent crude",
+   "value": "$90.33/bbl",
+   "as_of": "2026-12-31",
+   "note": "+7.13% on the day; about +48% in 2026",
    "source": {
-    "publisher": "Nation Thailand",
-    "url": "https://www.nationthailand.com/news/world/40075254"
+    "publisher": "GlobalEye24",
+    "url": "https://globaleye24.com/news/oil-jumps-more-than-5-pct-to-close-2026-near-annual-highs-7822"
    }
   },
   {
    "label": "Natural rubber RSS4, Kottayam",
-   "value": "Rs 28,900/100 kg",
-   "as_of": "2026-12-30",
-   "note": "Reference price; excludes 5% GST and transport and other costs",
+   "value": "Rs 29,000/quintal",
+   "as_of": "2026-12-31",
+   "note": "+Rs 100 on the day",
    "source": {
-    "publisher": "Rubber Board",
-    "url": "https://rubberboard.gov.in/public"
+    "publisher": "The Canara Post",
+    "url": "https://thecanarapost.com/todays-rubber-prices-kottayam-and-international-market/"
    }
   },
   {
-   "label": "Natural rubber RSS4, Bangkok",
-   "value": "Rs 27,269/100 kg",
-   "as_of": "2026-12-30",
-   "note": "US$291.20 per 100 kg",
+   "label": "Rupee per US dollar",
+   "value": "93.46",
+   "as_of": "2026-12-31",
+   "note": "Up 25 paise on the day; down 3.90% in 2026",
    "source": {
-    "publisher": "Rubber Board",
-    "url": "https://rubberboard.gov.in/public"
+    "publisher": "ThePrint",
+    "url": "https://theprint.in/economy/rupee-ends-2026-at-93-46-us-dollar-registers-ninth-annual-drop/3141387/"
    }
   }
  ],
  "items": [
+  {
+   "date": "2026-12-31",
+   "title": "Brent jumps 7.13% to $90.33 as US weighs new Iran strikes",
+   "text": "Brent settled at $90.33 a barrel on 31 December, up $6.01 or 7.13%, ending 2026 about 48% higher. Reports that the US is weighing fresh strikes on Iran, Houthi attacks on Saudi Arabia and thin holiday trading were cited for the rise. Our read: sustained high crude would raise costs of crude-linked inputs for Indian tyre makers, an important end market for high-dispersion silica.",
+   "tone": "bad",
+   "companies": [
+    "APOLLOTYRE",
+    "JKTYRE",
+    "CEATLTD",
+    "BALKRISIND"
+   ],
+   "sources": [
+    {
+     "publisher": "GlobalEye24",
+     "title": "Oil jumps more than 5% to close 2026 near annual highs",
+     "url": "https://globaleye24.com/news/oil-jumps-more-than-5-pct-to-close-2026-near-annual-highs-7822",
+     "date": "2026-12-31"
+    },
+    {
+     "publisher": "The Irish Times",
+     "title": "Oil prices jump 5% amid reports US is weighing new Iran strikes",
+     "url": "https://www.irishtimes.com/business/markets/2026/12/31/oil-prices-jump-5-amid-reports-us-is-weighing-new-iran-strikes/",
+     "date": "2026-12-31"
+    }
+   ],
+   "added": "2027-01-01"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Kottayam RSS4 rubber rises to Rs 29,000 per quintal",
+   "text": "Natural rubber (RSS4, Kottayam) was quoted at Rs 29,000 per quintal on 31 December, up Rs 100 from the previous day. Our read: firm rubber keeps input-cost pressure on Indian tyre makers, which matters for silica demand if it squeezes their margins or spending.",
+   "tone": "bad",
+   "companies": [
+    "APOLLOTYRE",
+    "JKTYRE",
+    "CEATLTD",
+    "BALKRISIND"
+   ],
+   "sources": [
+    {
+     "publisher": "The Canara Post",
+     "title": "Today's Rubber price (Kottayam and International market)",
+     "url": "https://thecanarapost.com/todays-rubber-prices-kottayam-and-international-market/",
+     "date": "2026-12-31"
+    }
+   ],
+   "added": "2027-01-01"
+  },
   {
    "date": "2026-12-30",
    "title": "US off-road tyre subsidy review: Balkrishna at de minimis 0.40%; unreviewed Indian makers at 12.47%",

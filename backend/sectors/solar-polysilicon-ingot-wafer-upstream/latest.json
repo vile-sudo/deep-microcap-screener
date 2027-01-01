@@ -1,48 +1,133 @@
 {
- "updated": "2026-12-31T08:14+05:30",
+ "updated": "2027-01-01T07:56+05:30",
  "figures": [
   {
-   "label": "China 18X wafer",
-   "value": "0.80-0.82 yuan/pc",
-   "as_of": "2026-12-29",
-   "note": "Stopped falling, held steady",
+   "label": "China polysilicon price index (SMM)",
+   "value": "34.75 yuan/kg",
+   "as_of": "2026-12-31",
+   "note": "Largely stable on the week",
    "source": {
-    "publisher": "SMM",
-    "url": "https://news.metal.com/newscontent/QV4DBYCN3ERXQDHUM2NX2GRSFAFWTB3YML6XE7A-smm-silicon-based-pv-morning-meeting-summary-solar-cell-210n-quotes-move-down-film-new-round-of-monthly-price-negotiations-begins"
+    "publisher": "Shanghai Metals Market",
+    "url": "https://news.metal.com/newscontent/SFNLFPDNOOL4YQJ55XSLGJYNW72JZ4MTJYHJMOA-polysilicon-output-cuts-deepen-in-january-module-prices-stabilize"
    }
   },
   {
-   "label": "China n-type polysilicon",
-   "value": "CNY36.5/kg",
-   "as_of": "2026-12-23",
-   "note": "-1.3% week on week",
+   "label": "China N-type 183 wafer",
+   "value": "0.80-0.82 yuan/piece",
+   "as_of": "2026-12-31",
+   "note": "SMM quote",
    "source": {
-    "publisher": "Bernreuter Research",
-    "url": "https://www.bernreuter.com/polysilicon/price-trend/"
+    "publisher": "Shanghai Metals Market",
+    "url": "https://news.metal.com/newscontent/SFNLFPDNOOL4YQJ55XSLGJYNW72JZ4MTJYHJMOA-polysilicon-output-cuts-deepen-in-january-module-prices-stabilize"
    }
   },
   {
-   "label": "ALMM List-II cell capacity",
-   "value": "49.95 GW",
-   "as_of": "2026-12-30",
-   "note": "+943 MW in 16th revision",
+   "label": "Waaree Energies share price",
+   "value": "₹1,826",
+   "as_of": "2026-12-31",
+   "note": "-1.98% on the day",
    "source": {
-    "publisher": "Energetica India",
-    "url": "https://www.energetica-india.net/news/solar-cell-capacity-under-almm-nears-50-gw-in-december-2026"
+    "publisher": "Screener",
+    "url": "https://www.screener.in/company/WAAREEENER/consolidated/"
    }
   },
   {
-   "label": "TOPCon module, outside China (average)",
-   "value": "US$0.112/W",
-   "as_of": "2026-12-23",
-   "note": "Held steady (InfoLink, week of 17-23 Dec)",
+   "label": "Premier Energies share price",
+   "value": "₹694",
+   "as_of": "2026-12-31",
+   "note": "+0.23% on the day",
    "source": {
-    "publisher": "Green Building Africa (via Now.Solar)",
-    "url": "https://now.solar/2026/12/28/solar-panel-prices-hold-firm-in-china-as-us-market-edges-higher-green-building-africa/"
+    "publisher": "Screener",
+    "url": "https://www.screener.in/company/PREMIERENE/consolidated/"
    }
   }
  ],
  "items": [
+  {
+   "date": "2027-01-01",
+   "title": "China's tougher polysilicon energy limits take effect",
+   "text": "Mandatory energy-consumption standards take effect on 1 January 2027; brokerage estimates cited by IntelliNews put compliant polysilicon capacity under 2 million tonnes, down from about 3.5 million, against expected 2027 demand of about 1.5 million. SMM estimates about 50% of capacity could be phased out, though only about 1.3 million tonnes was running in H1 2026. India imports all its polysilicon, so any tightening of Chinese supply matters for input costs and for the case for local plants.",
+   "tone": "watch",
+   "companies": [],
+   "sources": [
+    {
+     "publisher": "IntelliNews (via Yahoo Finance)",
+     "title": "China's solar and battery squeeze starts on January 1, before Beijing has written a single quota",
+     "url": "https://finance.yahoo.com/energy/articles/chinas-solar-battery-squeeze-starts-003623276.html",
+     "date": "2026-12-27"
+    },
+    {
+     "publisher": "Shanghai Metals Market",
+     "title": "Polysilicon 2026 Review and 2027 Market Outlook Under Policy Influence [SMM Analysis]",
+     "url": "https://news.metal.com/newscontent/GXL43ELJ3MZ4H4IZJRVLYPIB5RDCTIUN4EDTCMQ-polysilicon-2026-review-and-2027-market-outlook-under-policy-influence-smm-analysis",
+     "date": "2026-12-29"
+    }
+   ],
+   "added": "2027-01-01"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "ALMM cell rule now covers new net-metering and open-access solar",
+   "text": "Net-metering and open-access plants commissioned after 31 December 2026 must use cells from ALMM List-II, although projects meeting set progress criteria can file for case-by-case time extensions until 15 January 2027. This widens the market for domestic cells, where listed capacity is more than 49 GW against over 231 GW of listed module capacity.",
+   "tone": "good",
+   "companies": [
+    "WAAREEENER",
+    "PREMIERENE",
+    "TATAPOWER",
+    "SAATVIKGL",
+    "WEBELSOLAR",
+    "ADANIENT"
+   ],
+   "sources": [
+    {
+     "publisher": "Adhvanik Energy",
+     "title": "ALMM List-II after 31 Dec 2026: MNRE order",
+     "url": "https://adhvanik.com/news/almm-list-ii-31-december-2026/",
+     "date": "2026-12-19"
+    },
+    {
+     "publisher": "pv magazine India",
+     "title": "India's solar and energy storage sectors enter a new growth phase",
+     "url": "https://www.pv-magazine-india.com/2026/12/31/indias-solar-and-energy-storage-sectors-enter-a-new-growth-phase/",
+     "date": "2026-12-31"
+    }
+   ],
+   "added": "2027-01-01"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "China polysilicon flat at year-end; producers cut January output",
+   "text": "SMM's polysilicon price index was 34.75 yuan/kg, with N-type 183 wafers at 0.80-0.82 yuan per piece and 210mm wafers at 1.012-1.030 yuan. Several polysilicon producers began cutting output in January, and wafer production is expected to slip slightly from December. Low Chinese prices are the benchmark that planned Indian ingot-wafer capacity has to compete against.",
+   "tone": "watch",
+   "companies": [],
+   "sources": [
+    {
+     "publisher": "Shanghai Metals Market",
+     "title": "Polysilicon output cuts deepen in January; module prices stabilize",
+     "url": "https://news.metal.com/newscontent/SFNLFPDNOOL4YQJ55XSLGJYNW72JZ4MTJYHJMOA-polysilicon-output-cuts-deepen-in-january-module-prices-stabilize",
+     "date": "2026-12-31"
+    }
+   ],
+   "added": "2027-01-01"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Waaree completes move of Tumb and Nandigram module lines to Chikhli",
+   "text": "Waaree reported that relocation of machinery from its 1.0 GW Tumb and 1.11 GW Nandigram units to the Chikhli plant is complete, with operations expected from Q4 FY27. The move consolidates existing module capacity rather than adding to it, so it does not change the sector's upstream gap.",
+   "tone": "info",
+   "companies": [
+    "WAAREEENER"
+   ],
+   "sources": [
+    {
+     "publisher": "Screener (company filings listing)",
+     "title": "Waaree Energies Ltd: announcements",
+     "url": "https://www.screener.in/company/WAAREEENER/consolidated/",
+     "date": "2026-12-31"
+    }
+   ],
+   "added": "2027-01-01"
+  },
   {
    "date": "2026-12-30",
    "title": "Parliamentary panel seeks PLI-style scheme for polysilicon, ingots and wafers",

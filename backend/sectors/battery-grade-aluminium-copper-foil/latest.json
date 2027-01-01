@@ -1,38 +1,92 @@
 {
- "updated": "2026-12-31T07:20+05:30",
+ "updated": "2027-01-01T07:02+05:30",
  "figures": [
   {
-   "label": "LME aluminium, 3-month",
-   "value": "$2,532/t",
-   "as_of": "2026-12-30",
-   "note": "-1.1% vs 29 Dec; -4.1% vs 24 Dec",
+   "label": "LME copper, 3-month (official)",
+   "value": "$12,100/t",
+   "as_of": "2026-12-31",
+   "note": "+0.7% vs $12,016.50 on 30 Dec; cash $12,280",
    "source": {
     "publisher": "Westmetall",
-    "url": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Al_cash"
+    "url": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Cu_cash&year=2026"
    }
   },
   {
-   "label": "LME copper, 3-month",
-   "value": "$12,016.50/t",
-   "as_of": "2026-12-30",
-   "note": "+0.2% vs 29 Dec; +0.1% vs 24 Dec",
+   "label": "LME aluminium, 3-month (official)",
+   "value": "$2,465.50/t",
+   "as_of": "2026-12-31",
+   "note": "-2.6% vs $2,532.00 on 30 Dec; cash $2,485",
    "source": {
     "publisher": "Westmetall",
-    "url": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Cu_cash"
+    "url": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Al_cash&year=2026"
    }
   },
   {
    "label": "LME aluminium stocks",
-   "value": "221,975 t",
-   "as_of": "2026-12-30",
-   "note": "down from 223,325 t on 29 Dec",
+   "value": "221,425 t",
+   "as_of": "2026-12-31",
+   "note": "221,975 t on 30 Dec; 509,250 t on 2 Jan 2026",
    "source": {
     "publisher": "Westmetall",
-    "url": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Al_cash"
+    "url": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Al_cash&year=2026"
    }
   }
  ],
  "items": [
+  {
+   "date": "2026-12-31",
+   "title": "US puts 15% tariff on refined copper from 1 January; copper jumps and Hindalco gains",
+   "text": "The US set a 15% tariff on refined copper imports from 1 January 2027, rising to 30% from 1 January 2028; London copper rose as much as 9% on the news. LME official three-month copper was $12,100/t on 31 December against $12,016.50 a day earlier, and Hindalco closed up 4.41% on the BSE. Copper is the basic input for planned Indian anode-foil capacity, so a sustained rise would lift its raw-material cost, while Hindalco's copper business depends more on processing charges than on the metal price alone.",
+   "tone": "watch",
+   "companies": [
+    "HINDALCO"
+   ],
+   "sources": [
+    {
+     "publisher": "Reuters (via Yahoo Finance)",
+     "title": "Trump hits refined copper imports with 15% tariff",
+     "url": "https://finance.yahoo.com/economy/policy/articles/trump-signs-proclamation-imposing-15-025544416.html",
+     "date": "2026-12-31"
+    },
+    {
+     "publisher": "The Week (wire)",
+     "title": "Metal stocks rally Hindustan Copper surges nearly 7 pc",
+     "url": "https://www.theweek.in/wire-updates/business/2026/12/31/metal-stocks-rally-hindustan-copper-surges-nearly-7-pc.amp.html",
+     "date": "2026-12-31"
+    },
+    {
+     "publisher": "The Free Press Journal",
+     "title": "Hindustan Copper Shares Surge 10%, Hindalco Gains 5% As Donald Trump Announces 15% Tariff On Refined Copper Imports",
+     "url": "https://www.freepressjournal.in/business/hindustan-copper-shares-surge-10-hindalco-gains-5-as-donald-trump-announces-15-tariff-on-refined-copper-imports",
+     "date": "2026-12-31"
+    },
+    {
+     "publisher": "Westmetall",
+     "title": "LME copper cash-settlement, 3-month and stock, 2026",
+     "url": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Cu_cash&year=2026",
+     "date": "2026-12-31"
+    }
+   ],
+   "added": "2027-01-01"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "LME aluminium ends 2026 lower; three-month official price at $2,465.50/t",
+   "text": "LME official three-month aluminium fell to $2,465.50/t on 31 December from $2,532.00 on 30 December, and cash settlement fell to $2,485.00 from $2,538.00. The three-month price was $3,010.50 on 2 January 2026. Aluminium is the input for cathode foil, so lower prices ease metal cost for foil makers but weigh on upstream aluminium realisations at producers such as Hindalco.",
+   "tone": "watch",
+   "companies": [
+    "HINDALCO"
+   ],
+   "sources": [
+    {
+     "publisher": "Westmetall",
+     "title": "LME aluminium cash-settlement, 3-month and stock, 2026",
+     "url": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Al_cash&year=2026",
+     "date": "2026-12-31"
+    }
+   ],
+   "added": "2027-01-01"
+  },
   {
    "date": "2026-12-30",
    "title": "LME aluminium slides as squeeze unwinds; three-month price down about 4% since 24 December",

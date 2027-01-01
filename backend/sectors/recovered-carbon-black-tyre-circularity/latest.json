@@ -1,38 +1,115 @@
 {
- "updated": "2026-12-31T07:57+05:30",
+ "updated": "2027-01-01T07:38+05:30",
  "figures": [
   {
-   "label": "Brent crude (settlement)",
-   "value": "$87.03/bbl",
-   "as_of": "2026-12-30",
-   "note": "-2.62% on the day",
+   "label": "Brent crude (March contract)",
+   "value": "$90.33/bbl",
+   "as_of": "2026-12-31",
+   "note": "+7.1% on the day",
    "source": {
-    "publisher": "Reuters via Investing.com",
-    "url": "https://www.investing.com/news/commodities-news/oil-prices-dip-despite-fresh-houthi-strikes-on-saudi-energy-facilities-5107009"
+    "publisher": "Global Oil Shock",
+    "url": "https://globaloilshock.com/en/news/brent-crude-price-trump-iran-strikes-red-sea-mines-31-december-2026/"
    }
   },
   {
    "label": "Natural rubber RSS4, Kottayam",
-   "value": "Rs 28,900/100 kg",
-   "as_of": "2026-12-30",
-   "note": "+Rs 300 on the day",
+   "value": "Rs 29,000/100 kg",
+   "as_of": "2026-12-31",
+   "note": "Rubber Board reference price, excl. GST",
    "source": {
-    "publisher": "The Canara Post (Rubber Board data)",
-    "url": "https://thecanarapost.com/todays-rubber-prices-kottayam-and-international-market/"
+    "publisher": "Rubber Board, India",
+    "url": "https://rubberboard.gov.in/public"
    }
   },
   {
-   "label": "Natural rubber RSS4, Bangkok",
-   "value": "Rs 27,269/100 kg",
-   "as_of": "2026-12-30",
-   "note": "+Rs 385 on the day",
+   "label": "2027 Brent forecast (Reuters poll)",
+   "value": "$82.33/bbl",
+   "as_of": "2026-12-31",
+   "note": "Down from $84.05 in November's poll",
    "source": {
-    "publisher": "The Canara Post (Rubber Board data)",
-    "url": "https://thecanarapost.com/todays-rubber-prices-kottayam-and-international-market/"
+    "publisher": "Reuters (via Duke FM)",
+    "url": "https://duke.fm/2026/12/31/oil-prices-seen-easing-in-2027-as-supply-set-to-grow-reuters-poll-2/"
    }
   }
  ],
  "items": [
+  {
+   "date": "2026-12-31",
+   "title": "Brent March contract jumps 7.1% to $90.33 as US weighs new Iran strikes",
+   "text": "Brent for March delivery settled at $90.33 a barrel, up $6.01 (7.1%), on reports that the US may resume strikes on Iran. Do not compare it directly with the $87.03 reported for 30 December: that was the expiring February contract, while March closed at $84.32. Our reading: if sustained, dearer oil supports pyrolysis oil and rCB pricing against virgin carbon black but raises tyre makers' synthetic rubber and carbon black costs.",
+   "tone": "watch",
+   "companies": [
+    "TINNARUBR",
+    "GRPLTD",
+    "HIGREEN",
+    "PCBL",
+    "APOLLOTYRE",
+    "CEATLTD",
+    "JKTYRE"
+   ],
+   "sources": [
+    {
+     "publisher": "Global Oil Shock",
+     "title": "Brent Crude Price: $90.33 Close as Trump Weighs Iran Strikes",
+     "url": "https://globaloilshock.com/en/news/brent-crude-price-trump-iran-strikes-red-sea-mines-31-december-2026/",
+     "date": "2026-12-31"
+    },
+    {
+     "publisher": "House of Saud",
+     "title": "Brent rises 5.3% to $88.80 as March takes over from February",
+     "url": "https://houseofsaud.com/brent-crude-88-80-march-contract-saudi-oil-prices-december-31/",
+     "date": "2026-12-31"
+    },
+    {
+     "publisher": "DSIJ",
+     "title": "Crude Oil Jumps Over 4%, Copper Surges Up to 9%: Which Indian Stocks Could Gain or Lose?",
+     "url": "https://insights.dsij.in/dsijarticledetail/crude-oil-jumps-over-4-copper-surges-up-to-9-which-indian-stocks-could-gain-or-lose-61309",
+     "date": "2026-12-31"
+    }
+   ],
+   "added": "2027-01-01"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Reuters poll cuts 2027 Brent forecast to $82.33 and sees a supply surplus",
+   "text": "A Reuters poll of 29 economists and analysts puts average 2027 Brent at $82.33 a barrel, down from $84.05 in November's poll, with a surplus of about 2.5 million barrels a day. Geopolitical disruption remains the main upside risk. Our reading: softer oil would weaken the price support for pyrolysis oil and rCB at Indian recyclers, while easing crude-linked costs for tyre makers.",
+   "tone": "watch",
+   "companies": [
+    "TINNARUBR",
+    "GRPLTD",
+    "HIGREEN",
+    "PCBL"
+   ],
+   "sources": [
+    {
+     "publisher": "Reuters (via Duke FM)",
+     "title": "Oil prices seen easing in 2027 as supply set to grow: Reuters poll",
+     "url": "https://duke.fm/2026/12/31/oil-prices-seen-easing-in-2027-as-supply-set-to-grow-reuters-poll-2/",
+     "date": "2026-12-31"
+    }
+   ],
+   "added": "2027-01-01"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Kottayam natural rubber (RSS4) ends 2026 at Rs 29,000 per 100 kg",
+   "text": "The Rubber Board's domestic reference price for RSS4 at Kottayam was Rs 29,000 per 100 kg on 31 December, excluding 5% GST and transport and other incidental costs. That compares with the Rs 28,900 already reported for 30 December. Natural rubber is a major tyre input, so high prices keep cost pressure on tyre makers; rCB substitutes for carbon black, not rubber.",
+   "tone": "watch",
+   "companies": [
+    "APOLLOTYRE",
+    "CEATLTD",
+    "JKTYRE"
+   ],
+   "sources": [
+    {
+     "publisher": "Rubber Board, India",
+     "title": "Rubber Board: daily domestic and international rubber prices",
+     "url": "https://rubberboard.gov.in/public",
+     "date": "2026-12-31"
+    }
+   ],
+   "added": "2027-01-01"
+  },
   {
    "date": "2026-12-30",
    "title": "Brent settles at $87.03 as oil market looks past new Houthi attack claims on Saudi sites",

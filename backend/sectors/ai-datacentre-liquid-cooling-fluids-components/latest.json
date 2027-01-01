@@ -1,48 +1,91 @@
 {
- "updated": "2026-12-31T07:16+05:30",
+ "updated": "2027-01-01T06:59+05:30",
  "figures": [
   {
-   "label": "Aeroflex share price (NSE)",
-   "value": "Rs 488.95",
-   "as_of": "2026-12-30",
-   "note": "-3.68% on the day",
+   "label": "MCX copper (early high)",
+   "value": "Rs 1,253.15/kg",
+   "as_of": "2026-12-31",
+   "note": "vs previous close of Rs 1,149.70",
    "source": {
-    "publisher": "Sharekhan",
-    "url": "https://www.sharekhan.com/stock/aeroflex-industries-ltd"
+    "publisher": "Upstox",
+    "url": "https://upstox.com/news/market-news/stocks/voltas-blue-star-amber-enterprises-shares-decline-up-to-6-here-s-why-ac-stocks-are-falling-on-dec-31/article-205892/"
    }
   },
   {
-   "label": "KRN Heat Exchanger share price (NSE)",
-   "value": "Rs 1,020.55",
-   "as_of": "2026-12-30",
-   "note": "-4.15% on the day",
+   "label": "LME 3-month copper (intraday high)",
+   "value": "$12,962/t",
+   "as_of": "2026-12-31",
+   "note": "highest since 13 November",
    "source": {
-    "publisher": "Sharekhan",
-    "url": "https://www.sharekhan.com/stock/krn-heat-exchanger-and-refrigeration-ltd"
+    "publisher": "TradingKey",
+    "url": "https://www.tradingkey.com/analysis/commodities/metal/262366097-copper-price-donald-trump-us-tariff-tradingkey"
    }
   },
   {
-   "label": "Venus Pipes share price",
-   "value": "Rs 1,798.80",
-   "as_of": "2026-12-30",
-   "note": "-1.78% on the day",
+   "label": "Blue Star (intraday low)",
+   "value": "Rs 1,516",
+   "as_of": "2026-12-31",
+   "note": "down 5% at the low; not a closing price",
    "source": {
-    "publisher": "Tickertape",
-    "url": "https://www.tickertape.in/stocks/venus-pipes-and-tubes-VENUS"
-   }
-  },
-  {
-   "label": "India operational data-centre capacity (ICRA)",
-   "value": "about 1.90 GW",
-   "as_of": "2026-09-30",
-   "note": "September 2026; ICRA sees 3.85-3.90 GW by March 2029",
-   "source": {
-    "publisher": "Dataquest",
-    "url": "https://www.dqindia.com/business-technologies/india-data-centre-capacity-double-3-9-gw-2029-hyderabad-second-largest-hub-12960650"
+    "publisher": "Upstox",
+    "url": "https://upstox.com/news/market-news/stocks/voltas-blue-star-amber-enterprises-shares-decline-up-to-6-here-s-why-ac-stocks-are-falling-on-dec-31/article-205892/"
    }
   }
  ],
  "items": [
+  {
+   "date": "2026-12-31",
+   "title": "Andhra Pradesh clears AirTrunk's 1,800 MW data-centre campuses worth Rs 1.03 lakh crore",
+   "text": "The state approved two hyperscale campuses in Anakapalli district, 1,400 MW at Tootipala and 400 MW at Rambilli, with a stated investment of Rs 1,03,018.10 crore, to be built in phases by AirTrunk's vehicles with JCK Infra. It adds to India's potential cooling demand, but the reports give no construction timetable or cooling technology, so no liquid-cooling order can be inferred yet.",
+   "tone": "good",
+   "companies": [],
+   "sources": [
+    {
+     "publisher": "Business Upturn",
+     "title": "Andhra Pradesh clears two data centre campuses of 1,800 MW in Anakapalli for Rs 1.03 lakh crore",
+     "url": "https://businessupturn.com/technology/andhra-pradesh-clears-two-data-centre-campuses-of-1-800-mw-in-anakapalli-for-rs-1-03-lakh-crore/",
+     "date": "2027-01-01"
+    },
+    {
+     "publisher": "The Hans India",
+     "title": "AP nods Rs 1.03 Lakh-cr AirTrunk data centre projects",
+     "url": "https://www.thehansindia.com/news/cities/amaravati/ap-nods-rs-103-lakh-cr-airtrunk-data-centre-projects-1158049",
+     "date": "2027-01-01"
+    }
+   ],
+   "added": "2027-01-01"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "US copper tariff lifts copper sharply; Blue Star falls up to 5% intraday",
+   "text": "The US on 30 December imposed a 15% tariff on refined copper imports from 1 January 2027 (30% from 2028), and MCX copper hit Rs 1,253.15/kg early on 31 December against a previous close of Rs 1,149.70. Blue Star fell as much as 5% to Rs 1,516. Copper is also a major input for KRN, which, according to a November Value Research analysis, resets customer prices once a quarter, so a sudden rise hits it first.",
+   "tone": "bad",
+   "companies": [
+    "BLUESTARCO",
+    "KRN"
+   ],
+   "sources": [
+    {
+     "publisher": "Upstox",
+     "title": "Voltas, Blue Star, Amber Enterprises shares decline up to 6%: Here's why AC stocks are falling on Dec 31",
+     "url": "https://upstox.com/news/market-news/stocks/voltas-blue-star-amber-enterprises-shares-decline-up-to-6-here-s-why-ac-stocks-are-falling-on-dec-31/article-205892/",
+     "date": "2026-12-31"
+    },
+    {
+     "publisher": "TradingKey",
+     "title": "Copper Prices Surge 8% in Single Day as US Imposes 15% Tariff on Refined Copper",
+     "url": "https://www.tradingkey.com/analysis/commodities/metal/262366097-copper-price-donald-trump-us-tariff-tradingkey",
+     "date": "2026-12-31"
+    },
+    {
+     "publisher": "Value Research",
+     "title": "KRN Heat Exchanger share price: PE halved",
+     "url": "https://www.valueresearchonline.com/stories/230191/krn-heat-exchanger-share-price-pe-halved/",
+     "date": "2026-11-10"
+    }
+   ],
+   "added": "2027-01-01"
+  },
   {
    "date": "2026-12-29",
    "title": "ICRA sees India data-centre capacity at 3.85-3.90 GW by March 2029",

@@ -1,48 +1,95 @@
 {
- "updated": "2026-12-31T07:42+05:30",
+ "updated": "2027-01-01T07:24+05:30",
  "figures": [
   {
-   "label": "Battery-grade lithium carbonate (China, SMM)",
-   "value": "US$13,130.63/t",
-   "as_of": "2026-12-30",
-   "note": "+0.39% on the day",
+   "label": "Battery-grade lithium carbonate (SMM average)",
+   "value": "$13,288.64/t",
+   "as_of": "2026-12-31",
+   "note": "+1.20% on the previous assessment",
    "source": {
     "publisher": "Shanghai Metals Market",
     "url": "https://www.metal.com/lithium"
    }
   },
   {
-   "label": "Pace Digitek share price",
-   "value": "Rs 160",
-   "as_of": "2026-12-30",
-   "note": "Close, -2.87% on the day; market cap Rs 3,458 crore",
+   "label": "SECI ESS-IV standalone BESS tariff (lowest)",
+   "value": "Rs 7.66/kWh",
+   "as_of": "2026-12-31",
+   "note": "800 MW/3,200 MWh auction; date is that of the report",
    "source": {
-    "publisher": "Screener",
-    "url": "https://www.screener.in/company/PACEDIGITK/consolidated/"
-   }
-  },
-  {
-   "label": "India commissioned grid-scale BESS",
-   "value": "21 GWh",
-   "as_of": "2026-12-28",
-   "note": "IESA; 0.8 GWh a year earlier",
-   "source": {
-    "publisher": "Energy-Storage.news (ESS News)",
-    "url": "https://www.ess-news.com/2026/12/28/india-commissions-20-2-gwh-of-bess-capacity-in-2026/"
-   }
-  },
-  {
-   "label": "BESS tenders open going into 2027",
-   "value": "131 GWh",
-   "as_of": "2026-12-28",
-   "note": "IESA annual report",
-   "source": {
-    "publisher": "Energy-Storage.news (ESS News)",
-    "url": "https://www.ess-news.com/2026/12/28/india-commissions-20-2-gwh-of-bess-capacity-in-2026/"
+    "publisher": "Renewable Watch",
+    "url": "https://renewablewatch.in/news/seci-auctions-3200-mwh-bess-12968907"
    }
   }
  ],
  "items": [
+  {
+   "date": "2026-12-31",
+   "title": "Draft storage VGF rules would require 40% Indian content but allow imported cells",
+   "text": "Reuters-sourced reports say draft guidelines dated 11 December for the Rs 14,500 crore storage scheme require Indian-made components to be at least 40% of a battery system's cost, with containers and key electrical equipment largely made locally, while cells may be imported, including from China. The draft also proposes Rs 15 lakh per MWh of support and a 15-month commissioning deadline for battery projects. If finalised, this could favour local container and pack assemblers on scheme projects; the rules are not yet final.",
+   "tone": "watch",
+   "companies": [
+    "PACEDIGITK",
+    "WAAREEENER",
+    "VIKRAMSOLR",
+    "PREMIERENE",
+    "ARE&M",
+    "EXIDEIND"
+   ],
+   "sources": [
+    {
+     "publisher": "The Tribune (ANI)",
+     "title": "India eyes domestic battery storage manufacturing push, to allow cell imports from China: Report",
+     "url": "https://www.tribuneindia.com/news/business/india-eyes-domestic-battery-storage-manufacturing-push-to-allow-cell-imports-from-china-report",
+     "date": "2026-12-31"
+    },
+    {
+     "publisher": "Lapaas Voice",
+     "title": "India Plans 40% Local Content Rule for Battery Storage, Keeps China Cell Imports Open",
+     "url": "https://lapaasvoice.com/india-plans-40-local-content-rule-for-battery-storage-keeps-china-cell-imports-open",
+     "date": "2026-12-31"
+    }
+   ],
+   "added": "2027-01-01"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "NTPC Green's Tranche II BESS EPC tender totals 25,240 MWh; bids due 18 January",
+   "text": "NTPC Green Energy is seeking EPC contractors for 6,310 MW/25,240 MWh of battery storage in five blocks across six states, with bids due on 18 January 2027. The scope includes 15 years of operation and maintenance. This is a large order opportunity for Indian BESS EPC firms and integrators, though no awards have been made.",
+   "tone": "good",
+   "companies": [],
+   "sources": [
+    {
+     "publisher": "Saur Energy",
+     "title": "NTPC Green Energy Floats 25.24 GWh BESS EPC Tender Across Five Regions",
+     "url": "https://www.saurenergy.com/solar-energy-news/ntpc-green-energy-floats-2524-gwh-bess-epc-tender-across-five-regions-12970000",
+     "date": "2026-12-31"
+    },
+    {
+     "publisher": "Mercom India",
+     "title": "NTPC Green Energy Invites Bids for Battery Storage Projects",
+     "url": "https://www.mercomindia.com/ntpc-green-energy-invites-bids-for-battery-storage-projects",
+     "date": "2026-12-31"
+    }
+   ],
+   "added": "2027-01-01"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "SECI's 3,200 MWh standalone BESS auction clears at Rs 7.66-7.67 per kWh",
+   "text": "In SECI's ESS-IV auction, ACME Solar won 370 MW/1,480 MWh, Juniper Green 225 MW/900 MWh and Resolven Six 100 MW/400 MWh, each at Rs 7.66 per kWh, while ReNew took 105 MW/420 MWh at Rs 7.67. None of the winners is among the integrators and EPC names tracked on this page. The 800 MW/3,200 MWh of projects could become a source of supply and EPC orders for those companies.",
+   "tone": "info",
+   "companies": [],
+   "sources": [
+    {
+     "publisher": "Renewable Watch",
+     "title": "SECI auctions 3,200 MWh BESS",
+     "url": "https://renewablewatch.in/news/seci-auctions-3200-mwh-bess-12968907",
+     "date": "2026-12-31"
+    }
+   ],
+   "added": "2027-01-01"
+  },
   {
    "date": "2026-12-29",
    "title": "Only 1,060 MWh of 12,230 MWh awarded under budget-funded BESS VGF is commissioned",

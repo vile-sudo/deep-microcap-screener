@@ -1,48 +1,128 @@
 {
- "updated": "2026-12-31T07:47+05:30",
+ "updated": "2027-01-01T07:29+05:30",
  "figures": [
   {
-   "label": "Acutaas share price (NSE)",
-   "value": "Rs 4,200.00",
-   "as_of": "2026-12-30",
-   "note": "-6.00% on the day",
+   "label": "PCBL Chemical share price",
+   "value": "Rs 224",
+   "as_of": "2026-12-31",
+   "note": "-3.43% on the day",
    "source": {
-    "publisher": "INDmoney",
-    "url": "https://www.indmoney.com/stocks/acutaas-chemicals-ltd-share-price"
+    "publisher": "Screener",
+    "url": "https://www.screener.in/company/PCBL/consolidated/"
    }
   },
   {
-   "label": "PCBL Chemical share price (NSE)",
-   "value": "Rs 231.80",
-   "as_of": "2026-12-30",
-   "note": "-1.65% on the day",
+   "label": "Acutaas Chemicals share price",
+   "value": "Rs 4,255",
+   "as_of": "2026-12-31",
+   "note": "+1.31% on the day",
    "source": {
-    "publisher": "INDmoney",
-    "url": "https://www.indmoney.com/stocks/pcbl-chemical-ltd-share-price"
+    "publisher": "Screener",
+    "url": "https://www.screener.in/company/ACUTAAS/consolidated/"
    }
   },
   {
-   "label": "Neogen Chemicals share price (NSE)",
-   "value": "Rs 2,495.50",
-   "as_of": "2026-12-30",
-   "note": "-0.55% on the day",
+   "label": "Neogen Chemicals share price",
+   "value": "Rs 2,456",
+   "as_of": "2026-12-31",
+   "note": "-1.57% on the day",
    "source": {
-    "publisher": "INDmoney",
-    "url": "https://www.indmoney.com/stocks/neogen-chemicals-ltd-share-price"
+    "publisher": "Screener",
+    "url": "https://www.screener.in/company/NEOGEN/consolidated/"
    }
   },
   {
-   "label": "China electrolyte, ternary power (SMM average)",
-   "value": "27,550 yuan/mt",
-   "as_of": "2026-12-24",
-   "note": "Stable in the short term; VC still falling",
+   "label": "Himadri Speciality share price",
+   "value": "Rs 567",
+   "as_of": "2026-12-31",
+   "note": "+5.44% on the day",
    "source": {
-    "publisher": "Shanghai Metals Market",
-    "url": "https://news.metal.com/newscontent/ZACZAOXY6MEI5OAFPULHVLUKBTHJOSIDRAQVUCI-electrolyte-prices-remained-stable-this-week-20261221-1224-smm-lithium-battery-electrolyte-market-weekly-review"
+    "publisher": "Screener",
+    "url": "https://www.screener.in/company/HSCL/consolidated/"
    }
   }
  ],
  "items": [
+  {
+   "date": "2027-01-01",
+   "title": "China's battery export VAT rebate ends today, as announced in January 2026",
+   "text": "The rebate on listed battery products, cut from 9% to 6% for April-December 2026, is removed from 1 January 2027. ESS News lists lithium hexafluorophosphate (an electrolyte salt) among covered materials; the pages checked do not mention VC, FEC or acetylene black. Watch whether Chinese export prices rise, which could help Indian suppliers compete but raise input costs for Indian battery makers.",
+   "tone": "watch",
+   "companies": [],
+   "sources": [
+    {
+     "publisher": "Berg International",
+     "title": "China's battery export rebate ends on 1 January: why the departure date matters",
+     "url": "https://berg-intl.com/insights/chinas-battery-export-rebate-ends-on-1-january-why-the-departure-date-matters",
+     "date": "2026-11-24"
+    },
+    {
+     "publisher": "ESS News",
+     "title": "Battery export costs set to rise as China cuts VAT rebates",
+     "url": "https://www.ess-news.com/2026/01/09/battery-export-costs-set-to-rise-as-china-cuts-vat-rebates/",
+     "date": "2026-01-09"
+    }
+   ],
+   "added": "2027-01-01"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Draft storage scheme rules ask 40% local content but still allow imported cells",
+   "text": "Draft guidelines dated 11 December for the Rs 14,500 crore storage subsidy scheme, reported by Reuters on 31 December, would require at least 40% of a battery system's cost to be Indian-made, while allowing cell imports, including from China. The scheme includes 30 GWh of battery storage by 2030-31. If finalised this way, it would not by itself require domestically made cells, limiting the pull for local cell additives such as acetylene black or VC/FEC.",
+   "tone": "watch",
+   "companies": [],
+   "sources": [
+    {
+     "publisher": "Free Press Journal",
+     "title": "Centre Plans 40% Domestic Content Requirement Under ₹14,500 Crore Energy Storage Scheme: Report",
+     "url": "https://www.freepressjournal.in/business/centre-plans-40-domestic-content-requirement-under-14500-crore-energy-storage-scheme-report",
+     "date": "2026-12-31"
+    },
+    {
+     "publisher": "MENAFN (KNN India)",
+     "title": "India May Mandate 40% Local Content For Battery Storage Systems, Allow Cell Imports: Report",
+     "url": "https://menafn.com/1112185542/India-May-Mandate-40-Local-Content-For-Battery-Storage-Systems-Allow-Cell-Imports-Report",
+     "date": "2026-12-31"
+    }
+   ],
+   "added": "2027-01-01"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "PCBL falls a further 3.43% to close at Rs 224",
+   "text": "PCBL Chemical closed at Rs 224 on 31 December, down 3.43% on the day, against a 52-week range of Rs 220-374 shown by Screener. It is one of the two names with a confirmed ECMS approval for these additives (acetylene black). The announcements listed on the page showed no company filing that explains the fall.",
+   "tone": "bad",
+   "companies": [
+    "PCBL"
+   ],
+   "sources": [
+    {
+     "publisher": "Screener",
+     "title": "PCBL Chemical Ltd share price and announcements",
+     "url": "https://www.screener.in/company/PCBL/consolidated/",
+     "date": "2026-12-31"
+    }
+   ],
+   "added": "2027-01-01"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Himadri discloses ICRA AA (Stable)/A1+ rating; exchange queries volume surge",
+   "text": "Himadri disclosed on 30 December that ICRA assigned AA (Stable)/A1+ to Rs 2,480.86 crore of working capital limits and reaffirmed A1+ on Rs 500 crore of commercial paper. The exchange also sought clarification the same day on a movement in trading volume. The rating concerns the company's overall credit and is not specific to battery materials.",
+   "tone": "good",
+   "companies": [
+    "HSCL"
+   ],
+   "sources": [
+    {
+     "publisher": "Screener",
+     "title": "Himadri Speciality Chemical Ltd share price and announcements",
+     "url": "https://www.screener.in/company/HSCL/consolidated/",
+     "date": "2026-12-30"
+    }
+   ],
+   "added": "2027-01-01"
+  },
   {
    "date": "2026-12-30",
    "title": "Acutaas shares fall 6% to Rs 4,200; no company-specific trigger reported",

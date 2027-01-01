@@ -1,48 +1,76 @@
 {
- "updated": "2026-12-31T07:43+05:30",
+ "updated": "2027-01-01T07:25+05:30",
  "figures": [
   {
-   "label": "Shanghai freight index (SCFI)",
-   "value": "3,881.20",
-   "as_of": "2026-12-25",
-   "note": "+1.79% week on week",
-   "source": {
-    "publisher": "FreightCurrent",
-    "url": "https://freightcurrent.com/posts/scfi-climbs-fifth-week-3881-points-ccfi-jumps-dec25"
-   }
-  },
-  {
    "label": "Drewry World Container Index",
-   "value": "$4,609/40ft",
-   "as_of": "2026-12-17",
-   "note": "+6% on the week; latest reading found",
+   "value": "$4,924 per 40ft",
+   "as_of": "2026-12-31",
+   "note": "+7% week on week",
    "source": {
     "publisher": "Drewry",
-    "url": "https://www.drewry.co.uk/supply-chain-advisors/supply-chain-expertise/world-container-index-assessed-by-drewry"
+    "url": "https://www.drewry.co.uk/supply-chain-advisors/world-container-index-assessed-by-drewry"
    }
   },
   {
-   "label": "APPL Containers share price",
-   "value": "Rs 860",
-   "as_of": "2026-12-30",
-   "note": "-1.06% on the day; issue price Rs 819",
+   "label": "Kalyani Cast-Tech (BSE)",
+   "value": "Rs 920",
+   "as_of": "2026-12-31",
+   "note": "-6.06% on the day; 52-week range Rs 438.65-1,404.05",
    "source": {
-    "publisher": "Screener",
-    "url": "https://www.screener.in/company/APPLCONTNR/consolidated/"
+    "publisher": "PL Capital",
+    "url": "https://www.plindia.com/stocks/kalyani-casttech-ltd/"
    }
   },
   {
-   "label": "Kalyani Cast-Tech share price",
-   "value": "Rs 979",
-   "as_of": "2026-12-30",
-   "note": "-0.80% on the day",
+   "label": "DCM Shriram (NSE)",
+   "value": "Rs 777.05",
+   "as_of": "2026-12-31",
+   "note": "+0.60% on the day; 52-week low Rs 768.25",
    "source": {
-    "publisher": "Screener",
-    "url": "https://www.screener.in/company/544023/"
+    "publisher": "ICICI Direct",
+    "url": "https://www.icicidirect.com/stocks/dcm-shriram-ltd-share-price"
    }
   }
  ],
  "items": [
+  {
+   "date": "2026-12-31",
+   "title": "Drewry World Container Index jumps 7% to $4,924 per 40ft, highest since September 2024",
+   "text": "Drewry's composite index rose 7% week on week, with Shanghai-Rotterdam up 9% to $5,331 and Shanghai-New York up 6% to $8,132 per 40ft box. Drewry expects rates to rise further the following week. This measures freight rates, not the price of new containers, but it is a relevant demand-side signal for India's push to make its own boxes.",
+   "tone": "watch",
+   "companies": [],
+   "sources": [
+    {
+     "publisher": "Drewry",
+     "title": "World Container Index - 31 Dec",
+     "url": "https://www.drewry.co.uk/supply-chain-advisors/world-container-index-assessed-by-drewry",
+     "date": "2026-12-31"
+    }
+   ],
+   "added": "2027-01-01"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Kalyani Cast-Tech falls about 6% to Rs 920 on the last day of 2026",
+   "text": "The BSE-listed container maker was quoted at Rs 920 after market hours, down Rs 59.3 (-6.06%), having traded between Rs 881.4 and Rs 1,000.05. An earlier intraday report showed it down 9.12% at Rs 890 and said a company-specific reason had not been established. It matters because Kalyani is one of the few listed companies with confirmed container manufacturing, and the price is well below its 52-week high of Rs 1,404.05.",
+   "tone": "bad",
+   "companies": [],
+   "sources": [
+    {
+     "publisher": "PL Capital",
+     "title": "Kalyani Cast-Tech Ltd Share Price Today",
+     "url": "https://www.plindia.com/stocks/kalyani-casttech-ltd/",
+     "date": "2026-12-31"
+    },
+    {
+     "publisher": "Univest",
+     "title": "Kalyani Cast-Tech Share Price News: Price Action and Metrics",
+     "url": "https://univest.in/blogs/why-kalyani-cast-tech-share-price-fall-today-2026",
+     "date": "2026-12-31"
+    }
+   ],
+   "added": "2027-01-01"
+  },
   {
    "date": "2026-12-30",
    "title": "Shipping Ministry's year-end review restates the Rs 10,000 crore container scheme",

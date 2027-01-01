@@ -1,0 +1,883 @@
+{
+ "slug": "vehicle-active-safety-mandate",
+ "name": "Mandated Vehicle Active Safety: Truck & Bus Emergency Braking, Stability Control and Driver Alerts",
+ "icon": "chip",
+ "edition": "2026-W53",
+ "updated": "2027-01-01",
+ "scope": "India's 2027-2028 truck and bus safety rules (stability control, emergency braking, driver alerts), the added content per vehicle, and which listed companies have real exposure.",
+ "summary": {
+  "one_line": "The first truck and bus deadline takes effect today for new models, but volume fitment starts on 1 October 2027; ZF CVCS India is the only listed company we found with confirmed truck and bus orders for these systems, and its shares are down about 21% in a year (S1, S7, S18).",
+  "key_points": [
+   "The conflicting dates are both right: stability control and emergency braking apply from 1 January 2027 to new models and from 1 October 2027 to all models in bus (M2, M3) and truck (N2, N3) categories (S1).",
+   "Lane-departure, drowsiness, blind-spot and moving-off systems follow by 1 January 2028 (S2); one secondary source puts new models earlier, at 1 October 2027 (S4).",
+   "ZF CVCS India says stability control alone adds nearly Rs 10,000 per vehicle and that its content could rise from Rs 40,000-43,000 to Rs 50,000-55,000 (S6, S7). An earlier call summary gave a much higher, 'highly indicative' Rs 25,000 for stability control (S17).",
+   "Our arithmetic: Rs 10,000 on the 463,000 vehicles above 6 tonnes built in FY26 (S5, S6) is a ceiling of about Rs 463 crore a year. A 70% share would be about Rs 324 crore, or 7.5% of ZF CVCS India's FY26 revenue of Rs 4,302 crore (S5).",
+   "Emergency braking and driver alerts are more contested than stability control: truck makers are buying them separately from brakes (S5), and Aptiv and Valeo have each won an Indian commercial-vehicle programme (S14, S15).",
+   "Bosch shares rose about 61% in a year (S19), but management said the 2030 car emergency-braking proposal brings no added content because its new-generation ESP already covers it (S10). We found no evidence tying the rise to the truck mandate.",
+   "Sterling Tools' January 2026 tie-up with China's MINIEYE (S11) was not mentioned in the transcript page we read for its October 2026 call (S12). We found no definitive agreement, approval or order."
+  ],
+  "for_investors": [
+   {
+    "title": "Who benefits",
+    "tone": "good",
+    "points": [
+     "ZF CVCS India: stability-control nominations from three major truck makers and a goal of about 70% or more of that market (S7).",
+     "Unlisted or foreign-listed system suppliers: Aptiv's programme spans 14 models and more than 30 variants (S14), and Valeo will build its system at Sanand, Gujarat (S15)."
+    ]
+   },
+   {
+    "title": "Who is hurt / risks",
+    "tone": "bad",
+    "points": [
+     "Suppliers facing cost lags: ZF CVCS India said material costs rose ahead of customer recoveries (S5), and Bosch's chassis unit grew EBITDA only 4.7% on 27.9% revenue growth in Q2 FY27 (S10).",
+     "Holders of names bought on the theme alone: a January 2026 media list included seven stocks (S24), but we found a commercial-vehicle driver-assistance order for none of them.",
+     "Truck volumes: ICRA forecasts only 1-3% growth in medium and heavy trucks in FY27, after 15.7% in FY26 (S22)."
+    ]
+   },
+   {
+    "title": "What to watch",
+    "tone": "watch",
+    "points": [
+     "1 October 2027, when all new trucks and buses in scope need stability control and emergency braking (S1).",
+     "ZF CVCS India's quarterly content per vehicle: about Rs 45,500 in Q3 FY26, lifted by one-offs, then about Rs 39,500-40,000 in Q4 FY26 (S5).",
+     "Any named customer, product approval or capex line from Sterling Tools or Minda Corporation for driver assistance (S11, S13)."
+    ]
+   }
+  ]
+ },
+ "kpis": [
+  {
+   "label": "ESC + AEBS: new models",
+   "value": "1 Jan 2027",
+   "sub": "M2, M3, N2, N3 categories (S1)"
+  },
+  {
+   "label": "ESC + AEBS: all models",
+   "value": "1 Oct 2027",
+   "sub": "M2, M3, N2, N3 categories (S1)"
+  },
+  {
+   "label": "Driver alerts deadline",
+   "value": "1 Jan 2028",
+   "sub": "Lane, drowsiness, blind-spot, moving-off (S2)"
+  },
+  {
+   "label": "ESC added content",
+   "value": "~Rs 10,000",
+   "sub": "Per vehicle, ZF CVCS India, Nov 2026 (S6)"
+  },
+  {
+   "label": "Vehicles above 6 tonnes",
+   "value": "463,000",
+   "sub": "FY26 production, as cited by ZF CVCS India (S5)"
+  },
+  {
+   "label": "ZF CVCS India 1-year return",
+   "value": "-20.6%",
+   "sub": "To 31 Dec 2026 (S18)"
+  }
+ ],
+ "sections": [
+  {
+   "id": "theme_explainer",
+   "title": "What the systems do and who makes them",
+   "subsections": [
+    {
+     "title": "The systems in plain terms",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Two different purchases sit inside this mandate. Stability control (ESC) is a braking product: ZF CVCS India describes it as an upgrade from the basic anti-lock brakes already on its vehicles (S5). Emergency braking (AEBS) and the driver alerts are a sensing product built on cameras, radar and software (S9, S15). The two work in tandem, but most truck makers have separated them and may use one or two suppliers (S5)."
+      },
+      {
+       "type": "table",
+       "caption": "Mandated systems",
+       "columns": [
+        "System",
+        "What it does",
+        "Main parts",
+        "Indian standard"
+       ],
+       "rows": [
+        [
+         "Stability control (ESC)",
+         "Helps keep the vehicle stable, building on anti-lock brakes (S5)",
+         "Brake valves and actuators, wheel-speed sensors, control unit (S5, S8)",
+         "IS 11852:2019 stability function (S1)"
+        ],
+        [
+         "Emergency braking (AEBS)",
+         "Brakes automatically if the driver does not respond (S2)",
+         "Front camera, mid-range radar, image processor (S9)",
+         "AIS-162 (S1)"
+        ],
+        [
+         "Lane-departure warning",
+         "Warns when the vehicle leaves its lane",
+         "Camera and software (S15)",
+         "AIS-188 (S2)"
+        ],
+        [
+         "Drowsiness warning",
+         "Detects and alerts a tired driver (S2)",
+         "Software, with a driver-facing camera in some designs",
+         "AIS-184 (S2)"
+        ],
+        [
+         "Blind-spot and moving-off information",
+         "Helps protect pedestrians and cyclists near the vehicle (S15)",
+         "Short-range radar (S9)",
+         "AIS-186 and AIS-187 (S2)"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Made in India versus imported",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Brake hardware is largely a local business; the electronics and sensing layers are less so. No source we found gives an import share for radar, cameras or software."
+      },
+      {
+       "type": "table",
+       "caption": "Localisation evidence by layer",
+       "columns": [
+        "Layer",
+        "What is confirmed",
+        "Gap"
+       ],
+       "rows": [
+        [
+         "Valves and actuators",
+         "ZF CVCS India has new actuator and valve assembly lines at Ambattur, Jamshedpur, Lucknow and Pantnagar (S7)",
+         "Import share not disclosed"
+        ],
+        [
+         "Stability-control unit",
+         "ZF CVCS India is at about 40-50% localisation for the new product and expects above 75% by start of production, with the control unit made through local electronics partners (S8)",
+         "Target, not yet achieved"
+        ],
+        [
+         "Bosch control units",
+         "Bosch's chassis unit buys control units from a sister plant, Bosch Automotive Electronics (S10)",
+         "No commercial-vehicle detail"
+        ],
+        [
+         "Radar and camera box",
+         "Valeo will make its three-radar, one-camera system at Sanand (S15)",
+         "Aptiv's article does not say where its units will be made (S14)"
+        ],
+        [
+         "Testing",
+         "ZF CVCS India's stability-control test track is booked until Q2 FY28, with close to 200 vehicles queued (S7)",
+         "Industry-wide test capacity not found"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "policy_and_capex",
+   "title": "The rules, the market size and supplier investment",
+   "subsections": [
+    {
+     "title": "What the final rules require",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "The rules were notified as G.S.R. 834(E) of 11 November 2025 and amended by G.S.R. 862(E) of 24 November 2025. The amendment added rule 96(12), which sets the stability-control and emergency-braking dates (S1). We could not open the gazette text, so this section relies on a compliance summary, a report of the minister's Lok Sabha reply and company material."
+      },
+      {
+       "type": "table",
+       "caption": "Compliance timeline",
+       "columns": [
+        "Requirement",
+        "New models",
+        "All models",
+        "Status"
+       ],
+       "rows": [
+        [
+         "Stability control and AEBS: M2, M3, N2, N3",
+         "1 Jan 2027 (S1)",
+         "1 Oct 2027 (S1)",
+         "Final"
+        ],
+        [
+         "Lane, drowsiness, blind-spot, moving-off",
+         "1 Oct 2027, one secondary source (S4)",
+         "1 Jan 2028 (S2, S4)",
+         "Final"
+        ],
+        [
+         "AEBS on passenger cars (M1)",
+         "1 Oct 2030 (S16)",
+         "1 Oct 2032 (S16)",
+         "Draft, Oct 2026"
+        ],
+        [
+         "Cars and light goods vehicles already fitted with AEBS: meet AIS-185",
+         "1 Oct 2028 (S16)",
+         "1 Oct 2028 (S16)",
+         "Draft, Oct 2026"
+        ],
+        [
+         "Vehicle-to-vehicle communication",
+         "1 Oct 2028 (S16)",
+         "1 Oct 2028 (S16)",
+         "Draft"
+        ]
+       ]
+      },
+      {
+       "type": "callout",
+       "tone": "info",
+       "text": "Why sources disagree: the minister's February 2026 reply, as reported, gave only 1 October 2027 for trucks (S2). That is the all-models date. The 1 January 2027 date covers new models only (S1)."
+      },
+      {
+       "type": "bullets",
+       "items": [
+        "Existing vehicles on the road do not need retrofitting, and small pickups and three-wheelers are outside the rule (S4).",
+        "ZF CVCS India's roadmap shows carve-outs: four-axle N3 trucks for stability control, and city and special applications for emergency braking and alerts (S3). We have not confirmed these against the gazette.",
+        "Buses are already part-way there: stability control has been mandatory on all buses except Type 1 city buses since September 2025, according to ZF CVCS India (S5).",
+        "We found no amendment deferring the 2027 dates as of 1 January 2027."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "How big is the market?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "No primary estimate of the annual market was found, so the figures below are our arithmetic. They are ceilings: some buses and oil tankers already carry stability control (S5), and some trucks may be exempt (S3)."
+      },
+      {
+       "type": "table",
+       "caption": "Illustrative annual market on FY26 volume of 463,000 vehicles above 6 tonnes (S5)",
+       "columns": [
+        "Content assumption",
+        "Basis",
+        "Theoretical ceiling (our calculation)"
+       ],
+       "rows": [
+        [
+         "Rs 10,000, stability control",
+         "Management, Nov 2026 (S6)",
+         "About Rs 463 crore"
+        ],
+        [
+         "Rs 25,000, stability control",
+         "Summary of an earlier ZF CVCS India call (S17)",
+         "About Rs 1,158 crore"
+        ],
+        [
+         "Rs 40,000, stability control plus driver assistance",
+         "Same summary, 'highly indicative' (S17)",
+         "About Rs 1,852 crore"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "The gap between Rs 10,000 and Rs 25,000 is unexplained. It may reflect a different product mix or measuring the increase over anti-lock brakes instead of the full system. We give more weight to the lower figure because it is more recent (S6, S7)."
+      }
+     ]
+    },
+    {
+     "title": "Supplier investment",
+     "blocks": [
+      {
+       "type": "bullets",
+       "items": [
+        "ZF CVCS India guided to Rs 180-190 crore of FY27 capex, split between new products, replacements and upgrades (S5).",
+        "It commissioned seven production lines in Q2 FY27 (S7) and plans further capacity across brake products, without giving an amount (S6).",
+        "Those lines cover crankshafts, actuators and valves (S7), so they are not evidence of capacity dedicated to the mandate.",
+        "Sterling Tools raised FY27 capex to about Rs 150 crore across its businesses; the split discussed was fasteners and two subsidiaries, not driver assistance (S12)."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "listed_company_impact",
+   "title": "Listed companies: who has real exposure",
+   "subsections": [
+    {
+     "title": "The three core names",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "ZF CVCS India has the clearest link. It holds stability-control nominations from three major truck makers (S7, S8). In driver assistance it reported full-suite awards from two customers in May 2026 (S5) and cited three or four nominations in November (S6). A bus programme announced in March 2026 targets production in Q1 2027; the customer is unnamed (S9)."
+      },
+      {
+       "type": "p",
+       "text": "Little current revenue depends on the 2027 wave. Management expected the effect to show in the year after FY27, with first mandated truck deliveries in October 2027 (S5). Domestic sales to vehicle makers were Rs 1,978 crore of FY26 revenue, alongside Rs 1,025 crore of goods exports and Rs 583 crore of aftermarket sales (S5)."
+      },
+      {
+       "type": "p",
+       "text": "Bosch bought its chassis unit in 2026. The unit had revenue of Rs 4,893.5 crore in FY26 and Rs 1,506.2 crore in Q2 FY27. Growth was led by passenger cars and two-wheelers, and the transcript gives no commercial-vehicle braking figure (S10). The truck and bus share is therefore undisclosed, not zero."
+      },
+      {
+       "type": "p",
+       "text": "Sterling Tools' filing describes perception tuning and on-ground adaptation of MINIEYE's systems for commercial and passenger vehicles. It gives no order, investment or production date (S11). Direct investment from China still needs government approval, and an official said even a 1% stake could need it if paired with technology transfer and control (S25). That matters if the tie-up becomes a joint venture. We found no rule aimed at Chinese driver-assistance parts."
+      }
+     ]
+    },
+    {
+     "title": "Other listed names: order or adjacency?",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "Evidence of an India truck or bus safety programme",
+       "columns": [
+        "Company",
+        "What is documented",
+        "Confirmed truck/bus order?"
+       ],
+       "rows": [
+        [
+         "Minda Corporation",
+         "December 2026 cooperation pact with China's Hirain covering driver assistance for passenger and commercial vehicles; no value disclosed (S13)",
+         "None found"
+        ],
+        [
+         "Uno Minda",
+         "Named in a media list, which says it is not a core driver-assistance developer (S24)",
+         "None found"
+        ],
+        [
+         "Pricol",
+         "Alerts could raise the value of its instrument clusters, per the same list (S24)",
+         "None found"
+        ],
+        [
+         "KPIT Technologies",
+         "Software and validation adjacency, per the same list (S24)",
+         "None found"
+        ],
+        [
+         "Tata Elxsi",
+         "Design and validation adjacency, per the same list (S24)",
+         "None found"
+        ],
+        [
+         "Varroc, Rane group",
+         "Searched; nothing relevant surfaced",
+         "None found"
+        ]
+       ]
+      },
+      {
+       "type": "callout",
+       "tone": "warn",
+       "text": "This is a narrow niche. Only ZF CVCS India clears the bar of a confirmed commercial-vehicle programme. The mid- and small-cap names are partnerships or adjacency, and we have not padded the list to fill size tiers."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "research_house_views",
+   "title": "What the market and outside views say",
+   "subsections": [
+    {
+     "title": "Is it priced in?",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "Returns and valuation at 31 December 2026",
+       "columns": [
+        "Company",
+        "6 months",
+        "12 months",
+        "Trailing P/E",
+        "Share-count adjustment"
+       ],
+       "rows": [
+        [
+         "ZF CVCS India",
+         "-23.6% (S18)",
+         "-20.6% (S18)",
+         "42.9 (S18)",
+         "5-for-1 bonus, record date 24 June 2026 (S5)"
+        ],
+        [
+         "Bosch",
+         "+43.1% (S19)",
+         "+60.7% (S19, S21)",
+         "60.9 (S19) or 66.7 (S21)",
+         "1 share became 20, effective 23 December 2026 (S21)"
+        ],
+        [
+         "Sterling Tools",
+         "-23.4% (S20)",
+         "-32.1% (S20)",
+         "55.8 (S20)",
+         "None identified"
+        ]
+       ]
+      },
+      {
+       "type": "chart",
+       "title": "Share-price returns to 31 December 2026",
+       "unit": "%",
+       "series": [
+        {
+         "name": "6 months",
+         "points": [
+          [
+           "ZF CVCS India",
+           -23.55
+          ],
+          [
+           "Bosch",
+           43.11
+          ],
+          [
+           "Sterling Tools",
+           -23.36
+          ]
+         ]
+        },
+        {
+         "name": "12 months",
+         "points": [
+          [
+           "ZF CVCS India",
+           -20.62
+          ],
+          [
+           "Bosch",
+           60.73
+          ],
+          [
+           "Sterling Tools",
+           -32.05
+          ]
+         ]
+        }
+       ],
+       "source": "Source: ICICI Direct (S18, S19, S20)"
+      },
+      {
+       "type": "p",
+       "text": "Prices do not show a theme-driven re-rating. The company with the strongest link has fallen, though at about 43 times earnings it is not cheaply valued (S18). Bosch has risen most, but its management sees no added content from the car proposal (S10). A chassis acquisition, strong growth at that unit (S10) and the split and bonus (S21) all fell in the same year. How much each contributed cannot be measured from our sources."
+      }
+     ]
+    },
+    {
+     "title": "Outside views",
+     "blocks": [
+      {
+       "type": "bullets",
+       "items": [
+        "ICRA expects domestic commercial-vehicle wholesale volumes to grow 4-6% in FY27, with medium and heavy trucks at 1-3% (S22).",
+        "Trade Brains, a retail-investor site, listed seven potential beneficiaries in January 2026: KPIT, Tata Elxsi, Bosch, Uno Minda, Sterling Tools, Pricol and Genesys (S24). It left out ZF CVCS India.",
+        "The chief executive of drivebuddyAI, a vendor with an interest in the outcome, argues that certification is a limited predictor of real-road performance (S23).",
+        "We found no dated broker note that isolates the mandate's value for any listed company. An Anand Rathi analyst did ask ZF CVCS India about orders and market share under the rules on its May 2026 call (S5)."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "risks_and_catalysts",
+   "title": "Risks and catalysts",
+   "subsections": [
+    {
+     "title": "Main risks",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "Risk map",
+       "columns": [
+        "Risk",
+        "Evidence",
+        "Why it matters"
+       ],
+       "rows": [
+        [
+         "Deferral",
+         "Earlier drafts proposed April and October 2026; final dates moved to 2027-28 (S4)",
+         "The timetable has slipped once already"
+        ],
+        [
+         "Exemptions",
+         "ZF CVCS India's roadmap excludes four-axle trucks from stability control and city use from emergency braking (S3)",
+         "Shrinks the addressable volume"
+        ],
+        [
+         "Cycle and pre-buying",
+         "Production above 6 tonnes rose 47.7% in Q2 FY27 (S3), while ICRA forecasts 1-3% truck growth for the year (S22)",
+         "Implies a weaker second half; buying ahead of October 2027 could add to later swings, though no source confirms it"
+        ],
+        [
+         "Pricing and cost lag",
+         "ZF CVCS India expected FY27 margins to be broadly flat to slightly higher, citing cost pressure (S5)",
+         "Extra content may not lift profit at the same pace"
+        ],
+        [
+         "Competition",
+         "ZF CVCS India says many rivals offer standalone driver assistance (S8); Aptiv and Valeo have wins (S14, S15)",
+         "The higher-value sensing layer may go elsewhere"
+        ],
+        [
+         "Imported content",
+         "Stability-control localisation is only about 40-50% so far (S8)",
+         "Exposes margins to currency and supply"
+        ],
+        [
+         "Indian road performance",
+         "A cited IIIT Hyderabad study found models trained on European roads lost almost half their accuracy on Indian roads (S23)",
+         "False alerts could hurt driver acceptance. We found no Indian false-braking data"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Catalyst calendar",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "What to track",
+       "columns": [
+        "When",
+        "Event",
+        "What it would show"
+       ],
+       "rows": [
+        [
+         "1 Jan 2027",
+         "New-model date for stability control and emergency braking (S1)",
+         "Whether launches comply without relief"
+        ],
+        [
+         "Q1 2027",
+         "ZF CVCS India's bus driver-assistance production start (S9)",
+         "First proof of revenue from sensing"
+        ],
+        [
+         "Each quarter",
+         "ZF CVCS India content per vehicle against Rs 40,000-43,000 (S6)",
+         "Whether the mandate reaches sales"
+        ],
+        [
+         "1 Oct 2027",
+         "All-models date (S1)",
+         "Start of volume fitment"
+        ],
+        [
+         "1 Jan 2028",
+         "Driver-alert date (S2)",
+         "Full sensing suite on trucks and buses"
+        ],
+        [
+         "Undated",
+         "Final versions of the car emergency-braking and vehicle-to-vehicle drafts (S16)",
+         "Next leg of demand beyond trucks"
+        ],
+        [
+         "Undated",
+         "Orders or agreements at Sterling Tools and Minda Corporation (S11, S13)",
+         "Whether partnerships become business"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "companies": [
+  {
+   "name": "ZF Commercial Vehicle Control Systems India",
+   "nse": "ZFCVINDIA",
+   "bse": "533023",
+   "bucket": "braking_stability_systems",
+   "role": "Makes braking, stability-control and related systems for trucks and buses, with stability-control nominations from three major truck makers (S7).",
+   "impact": "Most direct exposure: nearly Rs 10,000 of added content per vehicle and a goal of about 70% or more of the stability-control market (S6, S7). First mandated truck deliveries are due in October 2027 (S5). Driver assistance is more contested (S8)."
+  },
+  {
+   "name": "Bosch",
+   "nse": "BOSCHLTD",
+   "bse": "500530",
+   "bucket": "braking_stability_systems",
+   "role": "Owns Bosch Chassis Systems India, which makes anti-lock brakes, electronic stability programs and brake boosters (S10).",
+   "impact": "Growth at the unit is led by passenger cars and two-wheelers, with no truck or bus figure disclosed. Management sees no added content from the car emergency-braking proposal (S10)."
+  },
+  {
+   "name": "Sterling Tools",
+   "nse": "STERTOOLS",
+   "bse": "530759",
+   "bucket": "adas_driver_monitoring_entrants",
+   "role": "Fastener maker that partnered with China's MINIEYE in January 2026 to adapt driver-assistance and driver-monitoring systems for India (S11).",
+   "impact": "Still an option, not a business: the topic did not appear in the page we read for its October 2026 call (S12), and we found no order or definitive agreement."
+  },
+  {
+   "name": "Minda Corporation",
+   "nse": "MINDACORP",
+   "bse": null,
+   "bucket": "adas_driver_monitoring_entrants",
+   "role": "Auto-components maker that signed a cooperation pact with China's Hirain in December 2026, covering driver assistance among other electronics (S13).",
+   "impact": "The pact covers commercial as well as passenger vehicles, but no value, product or customer was disclosed (S13)."
+  },
+  {
+   "name": "Uno Minda",
+   "nse": "UNOMINDA",
+   "bse": "532539",
+   "bucket": "other",
+   "role": "Supplies sensors, switches, lighting and electronics; a media list notes it is not a core driver-assistance developer (S24).",
+   "impact": "Adjacency only. The list expects higher electronic content per vehicle to help (S24); we found no truck or bus order."
+  },
+  {
+   "name": "Pricol",
+   "nse": "PRICOLLTD",
+   "bse": null,
+   "bucket": "other",
+   "role": "Makes instrument clusters and digital cockpits, where driver alerts can be displayed (S24).",
+   "impact": "Could gain from more complex clusters (S24), but we found no truck or bus safety order tied to the mandate."
+  },
+  {
+   "name": "KPIT Technologies",
+   "nse": "KPITTECH",
+   "bse": null,
+   "bucket": "other",
+   "role": "Provides embedded vehicle software and driver-assistance validation (S24).",
+   "impact": "Possible demand for software and validation is a media view (S24); we found no Indian truck or bus programme."
+  },
+  {
+   "name": "Tata Elxsi",
+   "nse": "TATAELXSI",
+   "bse": null,
+   "bucket": "other",
+   "role": "Provides vehicle electronics design, software development and system validation (S24).",
+   "impact": "Possible demand for design and validation is a media view (S24); we found no Indian truck or bus programme."
+  }
+ ],
+ "sources": [
+  {
+   "id": "S1",
+   "publisher": "TeamLease RegTech",
+   "title": "MoRTH issued amendments to the Central Motor Vehicles (Sixth Amendment) Rules, 2025 (summary of G.S.R. 862(E))",
+   "url": "https://teamleaseregtech.com/updates/article/49869/morth-issued-amendments-to-the-central-motor-vehicles-sixth-amendment-/",
+   "date": "2025-11-28",
+   "kind": "other"
+  },
+  {
+   "id": "S2",
+   "publisher": "Autocar Professional",
+   "title": "Government Mandates Advanced Safety Systems for Heavy Commercial Vehicles",
+   "url": "https://www.autocarpro.in/news/government-mandates-advanced-safety-systems-for-heavy-commercial-vehicles-131176",
+   "date": "2026-02-13",
+   "kind": "news"
+  },
+  {
+   "id": "S3",
+   "publisher": "Multibagg AI",
+   "title": "ZF CVCS maps broader 2027 ESC, AEB and EDR rollout in India (summary of company presentation)",
+   "url": "https://www.multibagg.ai/market-pulse/articles/zf-cvcs-2027-safety-roadmap-ppt-cmx89kjf4001u2womw4v154tf",
+   "date": "2026-12-04",
+   "kind": "news"
+  },
+  {
+   "id": "S4",
+   "publisher": "BookMyVahan",
+   "title": "ADAS for Trucks and Buses: AEBS Mandatory from 2027",
+   "url": "https://www.bookmyvahan.in/news/adas-mandatory-trucks-buses-2027",
+   "date": "2026-10-07",
+   "kind": "other"
+  },
+  {
+   "id": "S5",
+   "publisher": "ZF Commercial Vehicle Control Systems India",
+   "title": "Q4 FY2025-26 Earnings Call Transcript",
+   "url": "https://www.zf.com/master/media/corporate/m_zf_com/company/bonds_relations_/wabco_india_ir/04_shareholder_investor_meeting/61._ZF_CVCS_India_Q4_FY_2025-26_-_Earnings_Call_Transcript_-_May_15_2026.pdf",
+   "date": "2026-05-15",
+   "kind": "company"
+  },
+  {
+   "id": "S6",
+   "publisher": "gloom.sh",
+   "title": "ZF Commercial Vehicle Control Systems India Q2 FY27 Earnings Call Transcript and Summary (automated)",
+   "url": "https://gloom.sh/stocks/zfcvindia:nse/transcripts/q2-2027",
+   "date": "2026-11-23",
+   "kind": "other"
+  },
+  {
+   "id": "S7",
+   "publisher": "Autocar Professional",
+   "title": "ZF India's ESC Test Track Booked Until Q2 FY28 as Nearly 200 OEM Vehicles Queue for Testing",
+   "url": "https://www.autocarpro.in/news/zf-indias-esc-test-track-booked-until-q2-fy28-as-nearly-200-oem-vehicles-queue-for-testing-136219",
+   "date": "2026-11-28",
+   "kind": "news"
+  },
+  {
+   "id": "S8",
+   "publisher": "StockAnalysis",
+   "title": "ZF Commercial Vehicle Control Systems India Q1 FY27 Earnings Call Transcript",
+   "url": "https://stockanalysis.com/quote/nse/ZFCVINDIA/transcripts/670652-q1-26-27/",
+   "date": "2026-07-28",
+   "kind": "other"
+  },
+  {
+   "id": "S9",
+   "publisher": "InvestyWise",
+   "title": "ZF Commercial Vehicle Control Systems India Limited Secures New ADAS Business Nomination from Indian Bus OEM",
+   "url": "https://www.investywise.com/zf-commercial-vehicle-control-systems-india-secures-new-adas-business-nomination/",
+   "date": "2026-03-31",
+   "kind": "news"
+  },
+  {
+   "id": "S10",
+   "publisher": "StockAnalysis",
+   "title": "Bosch Q2 FY27 Earnings Call Transcript (page undated; access date shown)",
+   "url": "https://stockanalysis.com/quote/bom/500530/transcripts/729716-q2-26-27/",
+   "date": "2027-01-01",
+   "kind": "other"
+  },
+  {
+   "id": "S11",
+   "publisher": "Sterling Tools",
+   "title": "Exchange filing: Sterling Tools Partners with China's MINIEYE to Provide ADAS and Driver Monitoring Solutions for the Indian Market",
+   "url": "https://stlfasteners.com/assets/upload/investors/20260119154923-pressreleaseminieye-934677950318.pdf",
+   "date": "2026-01-19",
+   "kind": "company"
+  },
+  {
+   "id": "S12",
+   "publisher": "gloom.sh",
+   "title": "Sterling Tools Q2 FY27 Earnings Call Transcript and Summary (automated)",
+   "url": "https://gloom.sh/stocks/stertools:nse/transcripts/q2-2027",
+   "date": "2026-10-28",
+   "kind": "other"
+  },
+  {
+   "id": "S13",
+   "publisher": "Autocar Professional",
+   "title": "Minda Corporation Signs Pact With Hirain for India EV Tech",
+   "url": "https://www.autocarpro.in/news/minda-corporation-signs-pact-with-hirain-for-india-ev-tech-136808",
+   "date": "2026-12-25",
+   "kind": "news"
+  },
+  {
+   "id": "S14",
+   "publisher": "Automotive World",
+   "title": "Aptiv wins Indian commercial vehicle ADAS deal",
+   "url": "https://www.automotiveworld.com/news/aptiv-wins-indian-commercial-vehicle-adas-deal/",
+   "date": "2026-01-06",
+   "kind": "news"
+  },
+  {
+   "id": "S15",
+   "publisher": "Autocar Professional",
+   "title": "Valeo To Supply ADAS System for Commercial Vehicles to Indian OEM",
+   "url": "https://www.autocarpro.in/news/valeo-to-supply-adas-system-for-commercial-vehicles-to-indian-oem-132566",
+   "date": "2026-05-13",
+   "kind": "news"
+  },
+  {
+   "id": "S16",
+   "publisher": "Autocar Professional",
+   "title": "MoRTH Proposes Mandatory Emergency Braking for All Cars From October 2032",
+   "url": "https://www.autocarpro.in/news/morth-proposes-mandatory-emergency-braking-for-all-cars-from-october-2032-135415",
+   "date": "2026-10-23",
+   "kind": "news"
+  },
+  {
+   "id": "S17",
+   "publisher": "gloom.sh",
+   "title": "ZF Commercial Vehicle Control Systems India Q4 FY25 Earnings Call Transcript and Summary (automated; seen in search results only)",
+   "url": "https://gloom.sh/stocks/zfcvindia:nse/transcripts/q4-2025",
+   "date": "2025-05-16",
+   "kind": "other"
+  },
+  {
+   "id": "S18",
+   "publisher": "ICICI Direct",
+   "title": "ZF Commercial Vehicle Control System India share price",
+   "url": "https://www.icicidirect.com/stocks/zf-commercial-vehicle-control-system-india-ltd-share-price",
+   "date": "2026-12-31",
+   "kind": "other"
+  },
+  {
+   "id": "S19",
+   "publisher": "ICICI Direct",
+   "title": "Bosch share price",
+   "url": "https://www.icicidirect.com/stocks/bosch-ltd-share-price",
+   "date": "2026-12-31",
+   "kind": "other"
+  },
+  {
+   "id": "S20",
+   "publisher": "ICICI Direct",
+   "title": "Sterling Tools share price",
+   "url": "https://www.icicidirect.com/stocks/sterling-tools-ltd-share-price",
+   "date": "2026-12-31",
+   "kind": "other"
+  },
+  {
+   "id": "S21",
+   "publisher": "StockAnalysis",
+   "title": "Bosch (NSE:BOSCHLTD) Statistics",
+   "url": "https://stockanalysis.com/quote/nse/BOSCHLTD/statistics/",
+   "date": "2026-12-31",
+   "kind": "other"
+  },
+  {
+   "id": "S22",
+   "publisher": "ICRA",
+   "title": "Wholesale volumes see strong 19% YoY growth in Q1 FY2027; pace of growth to ease to 4-6% for full year FY2027",
+   "url": "https://www.icra.in/Research/ViewResearchReport/wholesale-volumes-see-strong-19-yoy-growth-in-q1-fy2027-pace-of-growth-to-ease-to-4-6-for-full-year-fy2027/7088",
+   "date": "2026-08-31",
+   "kind": "research"
+  },
+  {
+   "id": "S23",
+   "publisher": "Autocar Professional (opinion, Nisarg Pandya of drivebuddyAI)",
+   "title": "Driver Acceptance Will Decide India's ADAS Mandate",
+   "url": "https://www.autocarpro.in/opinion-column/driver-acceptance-will-decide-indias-adas-mandate-136226",
+   "date": "2026-11-29",
+   "kind": "other"
+  },
+  {
+   "id": "S24",
+   "publisher": "Trade Brains",
+   "title": "KPIT and 6 stocks to benefit as Govt makes ADAS and DDAWS mandatory in 2027",
+   "url": "https://tradebrains.in/kpit-and-6-stocks-to-benefit-as-govt-makes-adas-and-ddaws-mandatory-in-2027/",
+   "date": "2026-01-20",
+   "kind": "news"
+  },
+  {
+   "id": "S25",
+   "publisher": "Autocar Professional",
+   "title": "Govt Clarifies FDI Easing Under Press Note 3 Not Meant for Chinese Firms: BS Report",
+   "url": "https://www.autocarpro.in/news/govt-clarifies-fdi-easing-under-press-note-3-not-meant-for-chinese-firms-bs-report-131599",
+   "date": "2026-03-12",
+   "kind": "news"
+  }
+ ],
+ "method": "First edition, researched on 1 January 2027 through web searches and page reads. We read the ZF CVCS India Q4 FY26 transcript and the Sterling Tools filing as original documents; most web pages were read through an automated page summariser, and S17 was seen only in search results. The gazette text of G.S.R. 834(E) and 862(E) could not be opened, so rule details, and especially exemptions, rest on secondary and company sources. The Q1 and Q2 FY27 call transcripts are third-party or automated versions and may contain errors. The numbers.json file mentioned in the task was not in the folder, so share-price data comes from ICICI Direct and StockAnalysis. Market-size figures are our own arithmetic and are labelled as such. 'None found' means our searches surfaced nothing; it does not prove that no order exists. BSE codes are left blank where we did not see them in a source.",
+ "bucket_labels": {
+  "braking_stability_systems": [
+   "Braking & Stability Control Suppliers",
+   "Established makers of electronic stability control, braking and related safety systems"
+  ],
+  "adas_driver_monitoring_entrants": [
+   "ADAS & Driver-Monitoring Entrants",
+   "Newer entrants with announced plans for driver alert and assistance systems, not yet shown to have orders"
+  ],
+  "other": [
+   "Other",
+   ""
+  ]
+ },
+ "kind": "theme"
+}

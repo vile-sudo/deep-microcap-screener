@@ -1,28 +1,66 @@
 {
- "updated": "2026-12-31T07:31+05:30",
+ "updated": "2027-01-01T07:12+05:30",
  "figures": [
   {
-   "label": "BEML share price (NSE)",
-   "value": "Rs 2,395.60",
-   "as_of": "2026-12-30",
-   "note": "-1.10% on the day",
+   "label": "ACE share price",
+   "value": "Rs 1,359",
+   "as_of": "2026-12-31",
+   "note": "+3.10% on the day (close)",
    "source": {
-    "publisher": "ICICI Direct",
-    "url": "https://www.icicidirect.com/stocks/beml-ltd-share-price"
+    "publisher": "Screener",
+    "url": "https://www.screener.in/company/ACE/consolidated/"
    }
   },
   {
-   "label": "ACE share price (NSE)",
-   "value": "Rs 1,318.10",
-   "as_of": "2026-12-30",
-   "note": "-0.83% on the day",
+   "label": "BEML share price",
+   "value": "Rs 2,382",
+   "as_of": "2026-12-31",
+   "note": "-0.57% on the day (close)",
    "source": {
-    "publisher": "ICICI Direct",
-    "url": "https://www.icicidirect.com/stocks/action-construction-equipment-ltd-share-price"
+    "publisher": "Screener",
+    "url": "https://www.screener.in/company/BEML/consolidated/"
+   }
+  },
+  {
+   "label": "Escorts Kubota share price",
+   "value": "Rs 2,481",
+   "as_of": "2026-12-31",
+   "note": "+1.66% on the day (close)",
+   "source": {
+    "publisher": "Screener",
+    "url": "https://www.screener.in/company/ESCORTS/consolidated/"
+   }
+  },
+  {
+   "label": "Larsen & Toubro share price",
+   "value": "Rs 4,200",
+   "as_of": "2026-12-31",
+   "note": "+0.30% on the day (close)",
+   "source": {
+    "publisher": "Screener",
+    "url": "https://www.screener.in/company/LT/consolidated/"
    }
   }
  ],
  "items": [
+  {
+   "date": "2026-12-31",
+   "title": "ACE's ESG rating from NSE Sustainability rises to 64 (Adequate) from 55",
+   "text": "NSE Sustainability assigned Action Construction Equipment an ESG rating of 64 (Adequate) for FY2026, up from 55, according to the company's filing listed on 31 December. This is a sustainability score, not a credit rating, and it has no direct bearing on the CIE scheme.",
+   "tone": "info",
+   "companies": [
+    "ACE"
+   ],
+   "sources": [
+    {
+     "publisher": "Screener (company filing listing)",
+     "title": "Action Construction Equipment Ltd: announcements",
+     "url": "https://www.screener.in/company/ACE/consolidated/",
+     "date": "2026-12-31"
+    }
+   ],
+   "added": "2027-01-01"
+  },
   {
    "date": "2026-12-30",
    "title": "CIE scheme rules reported: Rs 125 cr net worth and Rs 200 cr investment hurdles for OEMs",

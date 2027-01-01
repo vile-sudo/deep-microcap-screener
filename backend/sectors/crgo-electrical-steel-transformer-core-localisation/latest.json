@@ -1,48 +1,82 @@
 {
- "updated": "2026-12-31T07:33+05:30",
+ "updated": "2027-01-01T07:15+05:30",
  "figures": [
   {
    "label": "Jay Bee Laminations",
-   "value": "₹52.0",
-   "as_of": "2026-12-30",
-   "note": "-5.71% on the day; listed low ₹50.5",
+   "value": "₹50.8",
+   "as_of": "2026-12-31",
+   "note": "-2.31% on the day; Screener low ₹50.0",
    "source": {
-    "publisher": "Screener.in",
+    "publisher": "Screener",
     "url": "https://www.screener.in/company/JAYBEE/"
    }
   },
   {
    "label": "Vilas Transcore",
-   "value": "₹276",
-   "as_of": "2026-12-30",
-   "note": "+2.84% on the day; listed low ₹262",
+   "value": "₹282",
+   "as_of": "2026-12-31",
+   "note": "+2.54% on the day",
    "source": {
-    "publisher": "Screener.in",
+    "publisher": "Screener",
     "url": "https://www.screener.in/company/VILAS/"
    }
   },
   {
-   "label": "JSW Steel",
-   "value": "₹1,287",
-   "as_of": "2026-12-30",
-   "note": "-2.43% on the day",
+   "label": "MCX copper",
+   "value": "₹1,218.65/kg",
+   "as_of": "2026-12-31",
+   "note": "+6% after US tariff order",
    "source": {
-    "publisher": "Screener.in",
-    "url": "https://www.screener.in/company/JSWSTEEL/consolidated/"
+    "publisher": "Gujarat Samachar",
+    "url": "https://english.gujaratsamachar.com/news/business/us-copper-tariff-triggers-global-price-rally-mcx-copper-jumps-6percent-indian-metal-and-cable-stocks-surge-39958144044"
    }
   },
   {
-   "label": "CG Power",
-   "value": "₹735",
-   "as_of": "2026-12-30",
-   "note": "-5.27% on the day",
+   "label": "JSW Steel",
+   "value": "₹1,307",
+   "as_of": "2026-12-31",
+   "note": "+1.58% on the day",
    "source": {
-    "publisher": "Screener.in",
-    "url": "https://www.screener.in/company/CGPOWER/consolidated/"
+    "publisher": "Screener",
+    "url": "https://www.screener.in/company/JSWSTEEL/consolidated/"
    }
   }
  ],
  "items": [
+  {
+   "date": "2026-12-30",
+   "title": "US copper tariff order lifts MCX copper 6%, a cost watch for transformer makers",
+   "text": "A US order signed on 30 December puts a 15% duty on refined copper imports from 1 January 2027, rising to 30% from 2028. MCX copper futures rose 6% to ₹1,218.65 per kg and LME copper rose more than 10% at one point. The report does not mention transformers, but copper is a winding material, so a sustained rise could raise input costs for Indian transformer makers; this is not a change in CRGO supply.",
+   "tone": "watch",
+   "companies": [],
+   "sources": [
+    {
+     "publisher": "Gujarat Samachar",
+     "title": "US copper tariff triggers global price rally; MCX copper jumps 6%",
+     "url": "https://english.gujaratsamachar.com/news/business/us-copper-tariff-triggers-global-price-rally-mcx-copper-jumps-6percent-indian-metal-and-cable-stocks-surge-39958144044",
+     "date": "2026-12-31"
+    }
+   ],
+   "added": "2027-01-01"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "BHEL gets ₹100-150 crore initial go-ahead for 1,320 MW Odisha thermal project",
+   "text": "BHEL received a Limited Notice to Proceed from Odisha Power Generation Corporation for two 660 MW units, worth ₹100-150 crore. The main plant package that would follow is put at ₹8,000-10,000 crore. This is a thermal-plant order rather than a transformer or CRGO development, so its direct bearing on the core-steel theme is small.",
+   "tone": "good",
+   "companies": [
+    "BHEL"
+   ],
+   "sources": [
+    {
+     "publisher": "Free Press Journal",
+     "title": "BHEL secures ₹150 crore preliminary order, eyes ₹10,000 crore Odisha thermal power project",
+     "url": "https://www.freepressjournal.in/business/bhel-secures-150-crore-preliminary-order-eyes-10000-crore-odisha-thermal-power-project",
+     "date": "2026-12-30"
+    }
+   ],
+   "added": "2027-01-01"
+  },
   {
    "date": "2026-12-30",
    "title": "Transformer and power-equipment stocks fall 5-7%, far more than the Sensex",

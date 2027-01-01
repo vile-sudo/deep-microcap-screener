@@ -1,28 +1,72 @@
 {
- "updated": "2026-12-31T07:38+05:30",
+ "updated": "2027-01-01T07:19+05:30",
  "figures": [
   {
-   "label": "LME copper (cash settlement)",
-   "value": "$11,985/t",
-   "as_of": "2026-12-30",
-   "note": "+0.5% vs 29 Dec; -4.7% vs 2 Jan 2026 (our calculation)",
+   "label": "LME copper, cash (official)",
+   "value": "$12,280.00/t",
+   "as_of": "2026-12-31",
+   "note": "Three-month: $12,100.00/t",
    "source": {
     "publisher": "Westmetall",
-    "url": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Cu_cash"
+    "url": "https://www.westmetall.com/en/markdaten.php"
    }
   },
   {
-   "label": "LME aluminium (cash settlement)",
-   "value": "$2,538/t",
-   "as_of": "2026-12-30",
-   "note": "-0.9% vs 29 Dec; -15.0% vs 2 Jan 2026 (our calculation)",
+   "label": "LME aluminium, cash (official)",
+   "value": "$2,485.00/t",
+   "as_of": "2026-12-31",
+   "note": "Three-month: $2,465.50/t",
    "source": {
     "publisher": "Westmetall",
-    "url": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Al_cash"
+    "url": "https://www.westmetall.com/en/markdaten.php"
+   }
+  },
+  {
+   "label": "KEI Industries, NSE close",
+   "value": "Rs 3,690",
+   "as_of": "2026-12-31",
+   "note": "+6.82% on the day",
+   "source": {
+    "publisher": "EquityPandit",
+    "url": "https://www.equitypandit.com/kei-industries-shares-surge-8-as-copper-price-rally/"
    }
   }
  ],
  "items": [
+  {
+   "date": "2026-12-30",
+   "title": "US sets 15% tariff on refined copper from 2027; London and Shanghai copper jump",
+   "text": "A US proclamation imposes a 15% tariff on refined copper imports, including copper alloys, from 1 January 2027 and 30% from 1 January 2028. Reuters reported on 31 December that London and Shanghai copper jumped as much as 9% and US copper as much as 19% before paring to about 10% higher. For Indian cable makers this is a conductor-cost issue rather than an insulation-compound one: margins depend on how much of a higher copper price they can pass on.",
+   "tone": "watch",
+   "companies": [
+    "APARINDS",
+    "KEI",
+    "POLYCAB",
+    "UNIVCABLES",
+    "FINCABLES"
+   ],
+   "sources": [
+    {
+     "publisher": "The White House",
+     "title": "Fact Sheet: President Donald J. Trump Addresses National Security Risks by Protecting the American Copper Refining Industry",
+     "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/",
+     "date": "2026-12-30"
+    },
+    {
+     "publisher": "Reuters via Yahoo Finance",
+     "title": "Trump hits refined copper imports with 15% tariff",
+     "url": "https://finance.yahoo.com/economy/policy/articles/trump-signs-proclamation-imposing-15-025544416.html",
+     "date": "2026-12-31"
+    },
+    {
+     "publisher": "Upstox",
+     "title": "Hindustan Copper shares jump 10%, Polycab, KEI rally as Trump announces US copper tariffs",
+     "url": "https://upstox.com/news/market-news/stocks/hindustan-copper-shares-jump-10-polycab-kei-rally-as-trump-announces-us-copper-tariffs/article-205866/",
+     "date": "2026-12-31"
+    }
+   ],
+   "added": "2027-01-01"
+  },
   {
    "date": "2026-12-29",
    "title": "LME aluminium touches weakest since June 2025; copper trades near $12,000",

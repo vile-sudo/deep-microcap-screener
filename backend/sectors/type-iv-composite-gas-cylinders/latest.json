@@ -1,35 +1,131 @@
 {
- "updated": "2026-12-21T05:08+05:30",
+ "updated": "2027-01-01T08:08+05:30",
  "figures": [
   {
-   "label": "Brent crude",
-   "value": "$91.63/bbl",
-   "as_of": "2026-12-04",
-   "note": "-1.31 (-1.41%) on the day; the page's stats section shows $91.44 (-1.61%)",
+   "label": "Brent crude (March contract)",
+   "value": "$90.33/bbl",
+   "as_of": "2026-12-31",
+   "note": "+7.1% on the day, settlement",
+   "source": {
+    "publisher": "Global Oil Shock",
+    "url": "https://globaloilshock.com/en/news/brent-crude-price-trump-iran-strikes-red-sea-mines-31-december-2026/"
+   }
+  },
+  {
+   "label": "APM gas price ceiling (ONGC/OIL)",
+   "value": "$7.00/MMBtu",
+   "as_of": "2026-12-31",
+   "note": "For January 2027; notified price $9.18",
+   "source": {
+    "publisher": "PPAC",
+    "url": "https://ppac.gov.in/download.php?file=whatsnew/1798716163_Dom_Natural_Gas_Price_January_2027.pdf"
+   }
+  },
+  {
+   "label": "Asia LNG (JKM)",
+   "value": "$20.30/MMBtu",
+   "as_of": "2026-12-30",
+   "note": "-0.76% on the day; CFD-based, not an official benchmark",
    "source": {
     "publisher": "Trading Economics",
-    "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
+    "url": "https://tradingeconomics.com/commodity/liquefied-natural-gas-japan-korea"
+   }
+  },
+  {
+   "label": "CNG retail price, Mumbai (MGL)",
+   "value": "Rs 91.50/kg",
+   "as_of": "2026-11-15",
+   "note": "Up Rs 1.50; latest revision found",
+   "source": {
+    "publisher": "Infralog",
+    "url": "https://www.infralog.in/mgl-hikes-cng-price-by-%E2%82%B91-50-to-%E2%82%B991-50-kg-eighth-increase-this-year-indian-psu/"
    }
   }
  ],
  "items": [
   {
-   "date": "2026-11-13",
-   "title": "Everest Kanto Q2 FY27: sales Rs 399 cr (+11%), net profit Rs 20 cr",
-   "text": "Everest Kanto's board approved Q2 FY27 results on 13 Nov. Per Screener's quarterly table (not the results PDF), consolidated sales were Rs 399 cr versus Rs 360 cr a year earlier, operating profit Rs 58 cr (15% margin versus 12%) and net profit Rs 20 cr versus Rs 14 cr. This reverses the weak Q1 FY27 and gives a better base for its Type 4 and Egypt expansion. The board also reappointed Sanjiv Kapur as Whole-time Director for three years.",
-   "tone": "good",
+   "date": "2026-12-31",
+   "title": "Petronet LNG renews force majeure to GAIL, IOC and BPCL over Hormuz blockage",
+   "text": "Petronet LNG renewed force majeure on gas supplies to the three offtakers, citing continuing hostilities and the blockage of the Strait of Hormuz, and said it has no word yet from QatarEnergy on cargo volumes from January 2027. It is offering extra slots and regasification capacity and cannot yet estimate the impact. A prolonged LNG shortfall is a risk to city gas supply costs, and so to the CNG demand that supports cascade orders.",
+   "tone": "bad",
    "companies": [
-    "EKC"
+    "GAIL",
+    "IOC",
+    "BPCL"
    ],
    "sources": [
     {
-     "publisher": "Screener.in",
-     "title": "Everest Kanto Cylinder Ltd - consolidated",
-     "url": "https://www.screener.in/company/EKC/consolidated/",
-     "date": "2026-11-13"
+     "publisher": "CNBC-TV18 (via TradingView)",
+     "title": "Petronet LNG renews force majeure on gas supplies to GAIL, IOCL, BPCL amid Hormuz blockage",
+     "url": "https://www.tradingview.com/news/cnbctv:43b574b8a094b:0/",
+     "date": "2026-12-31"
     }
    ],
-   "added": "2026-11-15"
+   "added": "2027-01-01"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Brent settles at $90.33, up 7.1% on reports of possible new US strikes on Iran",
+   "text": "The March Brent contract rose $6.01 to settle at $90.33 a barrel on 31 December, amid reports that Washington may resume strikes on Iran and of sea mines; thin holiday trading may have amplified the move. For this sector, costlier oil fuels could help CNG's relative appeal, but the same regional disruption threatens LNG supply and gas costs.",
+   "tone": "watch",
+   "companies": [
+    "IOC",
+    "BPCL",
+    "HINDPETRO"
+   ],
+   "sources": [
+    {
+     "publisher": "Global Oil Shock",
+     "title": "Brent Crude Price: $90.33 Close as Trump Weighs Iran Strikes",
+     "url": "https://globaloilshock.com/en/news/brent-crude-price-trump-iran-strikes-red-sea-mines-31-december-2026/",
+     "date": "2026-12-31"
+    },
+    {
+     "publisher": "Stock Titan",
+     "title": "Stock Market Today, December 31, 2026",
+     "url": "https://stocktitan.net/articles/stock-market-today-live-december-31-2026",
+     "date": "2026-12-31"
+    }
+   ],
+   "added": "2027-01-01"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "January domestic gas price set at $9.18/MMBtu; ONGC/OIL APM gas stays capped at $7",
+   "text": "PPAC notified the domestic natural gas price for 1-31 January 2027 at US$9.18/MMBtu on a gross calorific value basis. Gas from ONGC and OIL nomination fields remains subject to a US$7.00/MMBtu ceiling, below the notified price. APM gas is an input for city gas, so the cap limits cost pressure on that part of CNG supply.",
+   "tone": "info",
+   "companies": [],
+   "sources": [
+    {
+     "publisher": "PPAC, Ministry of Petroleum & Natural Gas",
+     "title": "Domestic Natural Gas Price for the period 1st January 2027 to 31st January 2027",
+     "url": "https://ppac.gov.in/download.php?file=whatsnew/1798716163_Dom_Natural_Gas_Price_January_2027.pdf",
+     "date": "2026-12-31"
+    }
+   ],
+   "added": "2027-01-01"
+  },
+  {
+   "date": "2026-12-25",
+   "title": "MNRE year-end review: 7 more hydrogen mobility pilots, 33 vehicles and 7 refuelling stations",
+   "text": "The seven new pilots under the National Green Hydrogen Mission add 17 fuel cell buses and 16 trucks on 11 routes, with about ₹202.86 crore of viability gap funding. Cumulative transport pilots are now 12, with 70 vehicles, 16 refuelling stations, 21 routes and about ₹411 crore sanctioned. This matters for on-board and station hydrogen storage demand, though volumes remain pilot-scale and the reports cited name no cylinder supplier.",
+   "tone": "good",
+   "companies": [],
+   "sources": [
+    {
+     "publisher": "DD India",
+     "title": "New & Renewable Energy Ministry year-end review 2026: India crosses 300 GW non-fossil energy capacity milestone",
+     "url": "https://ddindia.co.in/2026/12/new-renewable-capacity-reaches-309-70-gw-in-2026/",
+     "date": "2026-12-25"
+    },
+    {
+     "publisher": "Autocar Professional",
+     "title": "MNRE Review: New Hydrogen Pilots Add 17 Buses, 16 Trucks to India's Trials",
+     "url": "https://www.autocarpro.in/news/mnre-review-new-hydrogen-pilots-add-17-buses-16-trucks-to-indias-trials-136819",
+     "date": "2026-12-26"
+    }
+   ],
+   "added": "2027-01-01"
   }
  ]
 }

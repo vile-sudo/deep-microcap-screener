@@ -1,28 +1,95 @@
 {
- "updated": "2026-12-31T07:46+05:30",
+ "updated": "2027-01-01T07:28+05:30",
  "figures": [
   {
-   "label": "Lithium carbonate, battery grade (China spot)",
-   "value": "93,250 yuan/mt",
-   "as_of": "2026-12-24",
-   "note": "+1.5% week on week (SMM average)",
+   "label": "Lithium carbonate, battery grade (China spot, SMM)",
+   "value": "88,400 yuan/t",
+   "as_of": "2026-12-31",
+   "note": "-3.3% on the week",
    "source": {
     "publisher": "Shanghai Metals Market",
-    "url": "https://news.metal.com/newscontent/XFUYJ4DNDNILS7MJS3SS6KBY5OPKDHIBV7ZOSUQ-smm-analysis-spot-lithium-carbonate-average-price-rose-15-wow-production-continued-to-decline-destocking-narrowed"
+    "url": "https://news.metal.com/newscontent/SQLPBRIEZACVFOEEJS4ISYGSOIAOZAZ6USZGZBQ-lithium-carbonate-output-hits-phase-low-inventory-keeps-falling-price-elasticity-expected"
    }
   },
   {
-   "label": "Lithium carbonate futures (most-traded)",
-   "value": "87,840 yuan/mt",
-   "as_of": "2026-12-24",
-   "note": "-3.5% week on week",
+   "label": "Lithium carbonate futures (China, most-traded)",
+   "value": "87,080 yuan/t",
+   "as_of": "2026-12-31",
+   "note": "+1.5% on the week",
    "source": {
     "publisher": "Shanghai Metals Market",
-    "url": "https://news.metal.com/newscontent/XFUYJ4DNDNILS7MJS3SS6KBY5OPKDHIBV7ZOSUQ-smm-analysis-spot-lithium-carbonate-average-price-rose-15-wow-production-continued-to-decline-destocking-narrowed"
+    "url": "https://news.metal.com/newscontent/SQLPBRIEZACVFOEEJS4ISYGSOIAOZAZ6USZGZBQ-lithium-carbonate-output-hits-phase-low-inventory-keeps-falling-price-elasticity-expected"
+   }
+  },
+  {
+   "label": "China battery export VAT rebate",
+   "value": "0%",
+   "as_of": "2027-01-01",
+   "note": "was 6% until 31 Dec 2026",
+   "source": {
+    "publisher": "Berg Insights",
+    "url": "https://berg-intl.com/insights/chinas-battery-export-rebate-ends-on-1-january-why-the-departure-date-matters"
    }
   }
  ],
  "items": [
+  {
+   "date": "2027-01-01",
+   "title": "China's VAT export rebate on battery products ends today",
+   "text": "China's rebate on listed battery products, including lithium-ion accumulators, is cancelled for exports from 1 January 2027, after being cut from 9% to 6% for April-December 2026. Berg cites an estimate from Roland Berger's Fu Qiang of cumulative price increases of 6-9% across battery categories (1-2% for consumer batteries) over the full phase-out. Our read: costlier Chinese cells could help Indian cell makers compete but raise costs for importers; this does not by itself show any effect on separator film or other cell materials.",
+   "tone": "watch",
+   "companies": [
+    "EXIDEIND",
+    "ARE&M"
+   ],
+   "sources": [
+    {
+     "publisher": "Berg Insights",
+     "title": "China's battery export rebate ends on 1 January: why the departure date matters",
+     "url": "https://berg-intl.com/insights/chinas-battery-export-rebate-ends-on-1-january-why-the-departure-date-matters",
+     "date": "2026-11-24"
+    },
+    {
+     "publisher": "LookupTax",
+     "title": "China abolishes the VAT export refund on battery products from 1 January 2027",
+     "url": "https://www.lookuptax.com/tax-changes/china/battery-export-vat-refund-abolished-2027",
+     "date": "2026-01-08"
+    }
+   ],
+   "added": "2027-01-01"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Draft storage scheme rules would still allow imported battery cells, including Chinese",
+   "text": "Reuters, as carried by ANI, reports that draft guidelines dated 11 December for the Rs 14,500 crore storage scheme would require local battery containers and key electrical equipment, and at least 40% Indian-made content by cost, while allowing cell imports, including from China. The scheme targets 30 GWh of battery storage within 92 GWh by FY31, with a subsidy of Rs 15 lakh per MWh. If finalised this way, it would not by itself create assured demand for Indian-made cells or the materials that go into them.",
+   "tone": "watch",
+   "companies": [],
+   "sources": [
+    {
+     "publisher": "Punjab Kesari (ANI, citing Reuters)",
+     "title": "India eyes domestic battery storage manufacturing push, to allow cell imports from China: Report",
+     "url": "https://english.punjabkesari.com/business/india-eyes-domestic-battery-storage-manufacturing-push-to-allow-cell-imports-from-china-report",
+     "date": "2026-12-31"
+    }
+   ],
+   "added": "2027-01-01"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "China lithium carbonate spot down 3.3% on the week to 88,400 yuan/t",
+   "text": "SMM's battery-grade lithium carbonate average was 88,400 yuan/t on Thursday 31 December, down 3,000 yuan on the week and about 26% below the 119,500 yuan at the start of the year. The most-traded futures contract closed at 87,080 yuan/t, up 1,320 yuan on the week. Lithium feeds LFP cathode and electrolyte salts, so price swings matter for Indian firms building capacity in these materials.",
+   "tone": "info",
+   "companies": [],
+   "sources": [
+    {
+     "publisher": "Shanghai Metals Market",
+     "title": "Lithium carbonate output hits phase low; inventory keeps falling, price elasticity expected",
+     "url": "https://news.metal.com/newscontent/SQLPBRIEZACVFOEEJS4ISYGSOIAOZAZ6USZGZBQ-lithium-carbonate-output-hits-phase-low-inventory-keeps-falling-price-elasticity-expected",
+     "date": "2026-12-31"
+    }
+   ],
+   "added": "2027-01-01"
+  },
   {
    "date": "2026-12-29",
    "title": "Ministry: only 1.4 GWh of 40 GWh awarded under battery PLI is commissioned; no incentive paid",

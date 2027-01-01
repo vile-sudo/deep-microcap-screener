@@ -1,48 +1,132 @@
 {
- "updated": "2026-12-31T07:29+05:30",
+ "updated": "2027-01-01T07:10+05:30",
  "figures": [
   {
-   "label": "Commissioned CBG plants",
-   "value": "218",
-   "as_of": "2026-12-29",
-   "note": "of 1,440 registered",
-   "source": {
-    "publisher": "BioEnergy Times (citing PIB)",
-    "url": "https://bioenergytimes.com/india-commissions-218-compressed-biogas-plants-as-rs-23731-crore-scheme-rolls-out/"
-   }
-  },
-  {
-   "label": "Commissioned CBG capacity",
-   "value": "2,040 TPD",
-   "as_of": "2026-12-29",
-   "note": "total commissioned capacity",
-   "source": {
-    "publisher": "BioEnergy Times (citing PIB)",
-    "url": "https://bioenergytimes.com/india-commissions-218-compressed-biogas-plants-as-rs-23731-crore-scheme-rolls-out/"
-   }
-  },
-  {
    "label": "Brent crude",
-   "value": "$87.03/bbl",
-   "as_of": "2026-12-30",
-   "note": "settlement, -2.62% on the day",
-   "source": {
-    "publisher": "Nation Thailand",
-    "url": "https://www.nationthailand.com/news/world/40075254"
-   }
-  },
-  {
-   "label": "Asian LNG (JKM)",
-   "value": "$20.30/MMBtu",
-   "as_of": "2026-12-30",
-   "note": "-0.76% on the day",
+   "value": "$90.26/bbl",
+   "as_of": "2026-12-31",
+   "note": "+7.04% on the day; aggregator quote, not an exchange settlement",
    "source": {
     "publisher": "Trading Economics",
-    "url": "https://tradingeconomics.com/commodity/liquefied-natural-gas-japan-korea"
+    "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
+   }
+  },
+  {
+   "label": "Asian LNG (JKM front-month futures)",
+   "value": "$20.59/MMBtu",
+   "as_of": "2027-01-01",
+   "note": "Futures quote, not a spot assessment",
+   "source": {
+    "publisher": "OilPriceAPI",
+    "url": "https://www.oilpriceapi.com/live/jkm-lng-price"
+   }
+  },
+  {
+   "label": "India domestic gas price (January)",
+   "value": "$9.18/MMBtu",
+   "as_of": "2026-12-31",
+   "note": "vs $9.90 in December; ONGC/OIL nomination gas capped at $7.00",
+   "source": {
+    "publisher": "PPAC",
+    "url": "https://ppac.gov.in/download.php?file=whatsnew/1798716163_Dom_Natural_Gas_Price_January_2027.pdf"
    }
   }
  ],
  "items": [
+  {
+   "date": "2026-12-31",
+   "title": "City gas use up 9% y/y in November even as India's total gas consumption fell 11%",
+   "text": "Total consumption fell to 173 mmscmd with spot LNG averaging about $30/mmbtu, but city gas distribution rose 9% year on year to 50 mmscmd. Equirus Securities expects overall consumption to recover only gradually. City gas matters for CBG because the blending obligation applies to CNG and piped gas, so growth there raises the CBG volume needed.",
+   "tone": "info",
+   "companies": [
+    "IGL",
+    "MGL",
+    "GUJENERGY",
+    "GAIL"
+   ],
+   "sources": [
+    {
+     "publisher": "The Free Press Journal",
+     "title": "India's natural gas consumption falls 11% in Nov as high LNG prices hit power sector demand",
+     "url": "https://www.freepressjournal.in/business/indias-natural-gas-consumption-falls-11-in-nov-as-high-lng-prices-hit-power-sector-demand",
+     "date": "2026-12-31"
+    },
+    {
+     "publisher": "The Tribune (ANI)",
+     "title": "India's gas demand may recover gradually as Qatar supplies return, LNG prices ease: Report",
+     "url": "https://www.tribuneindia.com/news/city-gas-distribution/indias-gas-demand-may-recover-gradually-as-qatar-supplies-return-lng-prices-ease-report",
+     "date": "2026-12-31"
+    }
+   ],
+   "added": "2027-01-01"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Domestic gas price cut to $9.18/MMBtu for January; ONGC/Oil India cap stays at $7",
+   "text": "PPAC notified the January 2027 domestic gas price at $9.18/MMBtu (GCV), down from $9.90 in December. Gas from ONGC and Oil India nomination fields remains capped at $7.00/MMBtu in both months, so the lower formula price does not change what that gas fetches. It is a conventional-gas benchmark to set beside CBG's separately fixed price.",
+   "tone": "info",
+   "companies": [
+    "OIL"
+   ],
+   "sources": [
+    {
+     "publisher": "PPAC",
+     "title": "Domestic Natural Gas Price for the period 1st January 2027 to 31st January 2027",
+     "url": "https://ppac.gov.in/download.php?file=whatsnew/1798716163_Dom_Natural_Gas_Price_January_2027.pdf",
+     "date": "2026-12-31"
+    },
+    {
+     "publisher": "PPAC",
+     "title": "Domestic Natural Gas Price for the period 1st December 2026 to 31st December 2026",
+     "url": "https://ppac.gov.in/download.php?file=whatsnew/1796060435_Dom_Gas_price_Dec_2026.pdf",
+     "date": "2026-11-30"
+    }
+   ],
+   "added": "2027-01-01"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Brent jumps on the year's last day as US weighs fresh strikes on Iran",
+   "text": "Brent rose 7.04% to $90.26/bbl on 31 December, according to Trading Economics, on reports that President Trump was seriously considering further attacks on Iran; no decision had been made. Houthi attacks on Saudi energy facilities added to supply concerns. A Gulf disruption is a risk to the LNG and gas costs of India's city gas distributors.",
+   "tone": "watch",
+   "companies": [
+    "IGL",
+    "MGL",
+    "GUJENERGY",
+    "GAIL"
+   ],
+   "sources": [
+    {
+     "publisher": "Trading Economics",
+     "title": "Brent crude oil - price and news",
+     "url": "https://tradingeconomics.com/commodity/brent-crude-oil",
+     "date": "2026-12-31"
+    }
+   ],
+   "added": "2027-01-01"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Gujarat signs CBG and bio-CNG MoUs, including Avenique's proposal of up to Rs 1,000 crore",
+   "text": "Ahead of Vibrant Gujarat 2027, Avenique signed a state MoU for CBG units with proposed investment of up to Rs 1,000 crore. Other MoUs include Anand Bio Renewable's Rs 500 crore bio-CNG project in Surat and Kedareshwar Khandsari Udyog's Rs 100 crore, 15 TPD CBG plant in Tapi. These are proposals, not commissioned capacity, but they add to the developer pipeline in a state that has just launched a CBG policy.",
+   "tone": "info",
+   "companies": [],
+   "sources": [
+    {
+     "publisher": "Multibagg AI",
+     "title": "Avenique Limited signs Rs 1,000 crore Gujarat CBG MoU",
+     "url": "https://www.multibagg.ai/market-pulse/articles/avenique-gujarat-cbg-investment-mou-announcement",
+     "date": "2026-12-30"
+    },
+    {
+     "publisher": "The Reader",
+     "title": "Vibrant Gujarat MoUs include Rs 2,000-cr Campa Cola plant, food export campus",
+     "url": "https://thereader.ai/news/business/vibrant-gujarat-mous-include-2000-cr-campa-cola-plant-food-export-campus-6b362fe89aad75affc07c8bd",
+     "date": "2026-12-31"
+    }
+   ],
+   "added": "2027-01-01"
+  },
   {
    "date": "2026-12-30",
    "title": "Gujarat launches CBG Policy 2026 with capital aid of up to Rs 15 crore per project",

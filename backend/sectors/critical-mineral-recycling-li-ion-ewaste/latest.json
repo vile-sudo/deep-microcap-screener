@@ -1,20 +1,30 @@
 {
- "updated": "2026-12-31T07:35+05:30",
+ "updated": "2027-01-01T07:17+05:30",
  "figures": [
   {
-   "label": "Lithium carbonate (China)",
-   "value": "CNY 87,450/t",
-   "as_of": "2026-12-30",
-   "note": "+0.23% on the day; -26.20% year on year",
+   "label": "Lithium carbonate, battery grade (China)",
+   "value": "88,400 yuan/t",
+   "as_of": "2026-12-31",
+   "note": "-5.2% from 24 Dec; +3.7% in December",
+   "source": {
+    "publisher": "Shanghai Metals Market (SMM)",
+    "url": "https://news.metal.com/newscontent/I42MCFNG7P6AINZDBRMHM73KLHL5XFZ25WVDLIY-brazil-spodumene-falls-25-after-lithium-carbonate-drop"
+   }
+  },
+  {
+   "label": "Nickel",
+   "value": "$14,675/t",
+   "as_of": "2026-12-31",
+   "note": "+0.86% on the day; -8.42% over a month",
    "source": {
     "publisher": "Trading Economics",
-    "url": "https://tradingeconomics.com/commodity/lithium"
+    "url": "https://tradingeconomics.com/commodity/nickel"
    }
   },
   {
    "label": "Cobalt",
    "value": "$49,585/t",
-   "as_of": "2026-12-30",
+   "as_of": "2026-12-31",
    "note": "flat on the day; +6.46% over a month",
    "source": {
     "publisher": "Trading Economics",
@@ -22,27 +32,89 @@
    }
   },
   {
-   "label": "Nickel",
-   "value": "$14,705/t",
-   "as_of": "2026-12-29",
-   "note": "from $14,810/t previously",
-   "source": {
-    "publisher": "SP Angel (via Share Talk)",
-    "url": "https://www.share-talk.com/sp-angel-todays-market-view-tuesday-29th-december-2026/"
-   }
-  },
-  {
    "label": "Gravita India share price",
-   "value": "Rs 1,349",
-   "as_of": "2026-12-30",
-   "note": "closing price; market cap Rs 9,956 cr",
+   "value": "Rs 1,348.80",
+   "as_of": "2026-12-31",
+   "note": "-27.4% from a year earlier",
    "source": {
-    "publisher": "Screener",
-    "url": "https://www.screener.in/company/GRAVITA/consolidated/"
+    "publisher": "TickerStat",
+    "url": "https://tickerstat.com/GRAVITA-NSE"
    }
   }
  ],
  "items": [
+  {
+   "date": "2026-12-31",
+   "title": "Lithium carbonate falls 5.2% in a week to 88,400 yuan/t; spodumene down 2.5%",
+   "text": "SMM put battery-grade lithium carbonate at 88,400 yuan/t on 31 December, down from 93,250 yuan/t on 24 December, though still up 3.7% over the month. Brazilian spodumene fell 2.5% on the week to US$1,175/t, and SMM expects demand to stay weak through the year-end off-season. Softer lithium prices lower the value Indian recyclers can recover, particularly from lithium-dependent LFP scrap.",
+   "tone": "bad",
+   "companies": [],
+   "sources": [
+    {
+     "publisher": "Shanghai Metals Market (SMM)",
+     "title": "Brazil spodumene falls 2.5% after lithium carbonate drop",
+     "url": "https://news.metal.com/newscontent/I42MCFNG7P6AINZDBRMHM73KLHL5XFZ25WVDLIY-brazil-spodumene-falls-25-after-lithium-carbonate-drop",
+     "date": "2027-01-01"
+    }
+   ],
+   "added": "2027-01-01"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Gravita discloses GST order: Rs 92.68 lakh credit recovery and Rs 9.27 lakh penalty",
+   "text": "Gravita India reported a GST order confirming recovery of Rs 92.68 lakh of input tax credit plus interest, and a Rs 9.27 lakh penalty. The company plans to appeal. It is a tax matter unrelated to its lithium-ion recycling plans, and the amounts look small for the company.",
+   "tone": "info",
+   "companies": [
+    "GRAVITA"
+   ],
+   "sources": [
+    {
+     "publisher": "Screener (exchange filing listing)",
+     "title": "Gravita India Ltd: announcements",
+     "url": "https://www.screener.in/company/GRAVITA/consolidated/",
+     "date": "2026-12-31"
+    }
+   ],
+   "added": "2027-01-01"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Government drafting guidelines for Rs 2,814 crore critical mineral processing scheme",
+   "text": "Mines Minister G. Kishan Reddy told the Lok Sabha that guidelines are being prepared for the Rs 2,814 crore scheme approved on 4 November, which gives a 30% capital subsidy to two lithium and two nickel processing plants. He said about 35% of critical minerals could potentially be recovered from used electronics such as phones and laptops, against nearly 95% import dependence today. The guidelines are the next thing to watch for companies weighing a move into refining.",
+   "tone": "info",
+   "companies": [],
+   "sources": [
+    {
+     "publisher": "Autocar Professional",
+     "title": "India Plans ₹2,814-Crore Scheme to Boost Critical Mineral Processing, Recycling",
+     "url": "https://www.autocarpro.in/news/india-plans-rs-2814-crore-scheme-to-boost-critical-mineral-processing-recycling-136905",
+     "date": "2026-12-30"
+    },
+    {
+     "publisher": "The Morning Voice",
+     "title": "G Kishan Reddy Announces Rs 2,814 Crore Scheme to Boost Critical Mineral Processing in India",
+     "url": "https://tmv.in/article/g-kishan-reddy-announces-rs-2814-crore-scheme-to-boost-critical-mineral-processing-in-india",
+     "date": "2026-12-31"
+    }
+   ],
+   "added": "2027-01-01"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "China black mass splits at year-end: cobalt-bearing grades rebound, LFP keeps sliding",
+   "text": "SMM's year-end review says ternary and LCO black mass rebounded rapidly, while LFP black mass kept grinding lower with lithium chemicals. In November, the latest month it quantifies, LCO payables rose about 26% and ternary payables about 10%, after Congo announced a cobalt export suspension. For Indian recyclers the chemistry of the feedstock matters more: cobalt-rich scrap is gaining value relative to LFP.",
+   "tone": "watch",
+   "companies": [],
+   "sources": [
+    {
+     "publisher": "Shanghai Metals Market (SMM)",
+     "title": "Ternary and LCO black mass rebound rapidly at year-end amid cobalt-lithium resonance, while LFP black mass fluctuates downward with lithium chemicals",
+     "url": "https://news.metal.com/newscontent/C3M4ZASFAS32OYY6BZZHV42ZZXOOSDGAAEQZXMQ-smm-analysis-ternary-and-lco-black-mass-rebound-rapidly-at-year-end-amid-cobalt-lithium-resonance-while-lfp-black-mass-fluctuates-downward-with-lithium-chemicals",
+     "date": "2026-12-30"
+    }
+   ],
+   "added": "2027-01-01"
+  },
   {
    "date": "2026-12-29",
    "title": "Nickel eases as Chinese producers in Indonesia shelve output cuts; cobalt flat",

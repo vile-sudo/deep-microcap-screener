@@ -1,38 +1,134 @@
 {
- "updated": "2026-12-31T07:55+05:30",
+ "updated": "2027-01-01T07:36+05:30",
  "figures": [
   {
-   "label": "Brent crude",
-   "value": "$87.03/bbl",
-   "as_of": "2026-12-30",
-   "note": "-2.62% on the day (settlement)",
-   "source": {
-    "publisher": "Nation Thailand",
-    "url": "https://www.nationthailand.com/news/world/40075254"
-   }
-  },
-  {
    "label": "LME copper (3-month)",
-   "value": "$12,016.50/t",
-   "as_of": "2026-12-30",
-   "note": "vs $11,995/t on 29 Dec",
+   "value": "$12,972/t",
+   "as_of": "2026-12-31",
+   "note": "+8.05%, intraday after US tariff news; not a closing price",
    "source": {
-    "publisher": "Westmetall",
-    "url": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Cu_cash"
+    "publisher": "IBTimes UK",
+    "url": "https://www.ibtimes.co.uk/ftse-100-copper-miners-us-tariff-sixth-gain-1842113"
    }
   },
   {
-   "label": "LME copper (cash settlement)",
-   "value": "$11,985/t",
-   "as_of": "2026-12-30",
-   "note": "vs $11,926/t on 29 Dec",
+   "label": "Brent crude (March)",
+   "value": "$90.33/bbl",
+   "as_of": "2026-12-31",
+   "note": "Settlement; +7.13% on the same contract",
    "source": {
-    "publisher": "Westmetall",
-    "url": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Cu_cash"
+    "publisher": "The Circuitry",
+    "url": "https://thecircuitry.to/article/brent-settles-at-9033-and-wti-at-8087-as-iran-strike-fears-lift-oil-myc2yiuo"
+   }
+  },
+  {
+   "label": "USD/INR",
+   "value": "Rs 93.45",
+   "as_of": "2026-12-31",
+   "note": "Provisional close; rupee up 26 paise on the day",
+   "source": {
+    "publisher": "The Hans India",
+    "url": "https://www.thehansindia.com/business/rupee-ends-2026-at-9345us-dollar-registers-ninth-annual-drop-1157961"
+   }
+  },
+  {
+   "label": "China manufacturing PMI",
+   "value": "49.5",
+   "as_of": "2026-12-31",
+   "note": "December reading; 49.4 in November",
+   "source": {
+    "publisher": "StockAnalysis",
+    "url": "https://stockanalysis.com/news/china-official-manufacturing-pmi-december-2026/"
    }
   }
  ],
  "items": [
+  {
+   "date": "2026-12-31",
+   "title": "Brent settles at $90.33 as reports of possible US strikes on Iran lift oil",
+   "text": "March Brent settled at $90.33 a barrel, up 7.13% on that contract's previous close, or about 3.8% above the expired February contract's $87.03. The move followed reports that the White House is weighing new strikes on Iran. Sustained higher oil would pressure energy and petrochemical-linked input costs, including phthalic anhydride, for Indian pigment makers.",
+   "tone": "bad",
+   "companies": [
+    "MOL",
+    "SUDARSCHEM",
+    "ASAHISONG"
+   ],
+   "sources": [
+    {
+     "publisher": "The Circuitry",
+     "title": "Brent settles at $90.33 and WTI at $80.87 as Iran strike fears lift oil",
+     "url": "https://thecircuitry.to/article/brent-settles-at-9033-and-wti-at-8087-as-iran-strike-fears-lift-oil-myc2yiuo",
+     "date": "2026-12-31"
+    },
+    {
+     "publisher": "Clash Report",
+     "title": "Brent Crude 2026: Iran War Year, $118.35 Closing High, Annotated",
+     "url": "https://clashreport.com/focus/articles/brent-s-war-year-iran-conflict-drives-oil-to-a-118-35-closing-high-in-2026-g6qzx4a2ssa",
+     "date": "2026-12-31"
+    }
+   ],
+   "added": "2027-01-01"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "China factory PMI at 49.5 in December, below 50 for a third month",
+   "text": "China's official manufacturing PMI edged up to 49.5 from 49.4, with new orders at 49.3 and new export orders at 48.5. The factory-gate price index was 45.2, signalling falling output prices across manufacturing. This is not pigment-specific, but weak Chinese demand is worth watching given the price pressure Indian makers face from Chinese excess capacity.",
+   "tone": "watch",
+   "companies": [
+    "MOL"
+   ],
+   "sources": [
+    {
+     "publisher": "StockAnalysis",
+     "title": "China's official manufacturing PMI rises slightly from 49.4 to 49.5 in December",
+     "url": "https://stockanalysis.com/news/china-official-manufacturing-pmi-december-2026/",
+     "date": "2026-12-31"
+    }
+   ],
+   "added": "2027-01-01"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Rupee ends 2026 at 93.45 per dollar, down 3.90% over the year",
+   "text": "The rupee gained 26 paise on the day to close at a provisional 93.45 per US dollar, but fell 351 paise, or 3.90%, over 2026. The exchange rate affects both export realisations and imported input costs for Indian pigment makers.",
+   "tone": "info",
+   "companies": [],
+   "sources": [
+    {
+     "publisher": "The Hans India",
+     "title": "Rupee ends 2026 at 93.45/US dollar; registers ninth annual drop",
+     "url": "https://www.thehansindia.com/business/rupee-ends-2026-at-9345us-dollar-registers-ninth-annual-drop-1157961",
+     "date": "2026-12-31"
+    }
+   ],
+   "added": "2027-01-01"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "US sets 15% tariff on refined copper; LME copper jumps as much as 9%",
+   "text": "The US imposed a 15% tariff on refined copper and copper alloys from 1 January 2027, rising to 30% from 1 January 2028. Three-month LME copper rose as much as 9% to $13,088 a tonne before retreating from that high. Copper is a key input for copper phthalocyanine, so if the higher price holds it would raise costs for Indian blue and green pigment makers.",
+   "tone": "watch",
+   "companies": [
+    "MOL",
+    "SUDARSCHEM",
+    "ASAHISONG"
+   ],
+   "sources": [
+    {
+     "publisher": "The White House",
+     "title": "Fact Sheet: President Donald J. Trump Addresses National Security Risks by Protecting the American Copper Refining Industry",
+     "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/",
+     "date": "2026-12-30"
+    },
+    {
+     "publisher": "Yahoo Finance UK",
+     "title": "Copper prices surge worldwide as Trump imposes 15% import tariff, raising fears of supply shortages",
+     "url": "https://uk.finance.yahoo.com/news/copper-prices-surge-worldwide-trump-103036703.html",
+     "date": "2026-12-31"
+    }
+   ],
+   "added": "2027-01-01"
+  },
   {
    "date": "2026-12-30",
    "title": "LME copper holds near $12,000 a tonne as forecasters split on 2027",

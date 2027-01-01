@@ -1,28 +1,102 @@
 {
- "updated": "2026-12-31T08:12+05:30",
+ "updated": "2027-01-01T07:53+05:30",
  "figures": [
   {
-   "label": "LME aluminium (cash)",
-   "value": "$2,538/t",
-   "as_of": "2026-12-30",
-   "note": "-0.9% vs 29 Dec; -4.5% vs 24 Dec",
+   "label": "Aluminium (frame input)",
+   "value": "$2,491.20/t",
+   "as_of": "2026-12-31",
+   "note": "Flat on the day; -12.03% over the month, -17.59% over a year (Trading Economics ",
    "source": {
-    "publisher": "Westmetall",
-    "url": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Al_cash"
+    "publisher": "Trading Economics",
+    "url": "https://tradingeconomics.com/commodity/aluminum"
    }
   },
   {
-   "label": "Borosil Renewables share price",
-   "value": "Rs 335",
-   "as_of": "2026-12-30",
-   "note": "+0.15% on the day; near the Rs 332 low of its listed range",
+   "label": "Borosil Renewables close",
+   "value": "Rs 333.25",
+   "as_of": "2026-12-31",
+   "note": "-38.6% over one year",
    "source": {
-    "publisher": "Screener.in",
-    "url": "https://www.screener.in/company/BORORENEW/consolidated/"
+    "publisher": "Tickerstat",
+    "url": "https://tickerstat.com/BORORENEW-NSE"
+   }
+  },
+  {
+   "label": "Waaree Energies close",
+   "value": "Rs 1,826",
+   "as_of": "2026-12-31",
+   "note": "-38.5% in 2026",
+   "source": {
+    "publisher": "Univest",
+    "url": "https://univest.in/blogs/waaree-energies-stock-performance-review-and-outlook"
    }
   }
  ],
  "items": [
+  {
+   "date": "2026-12-31",
+   "title": "ALMM List-II cell exemption cutoff passes; delayed projects have until 15 January to file claims",
+   "text": "The 31 December deadline for net-metering and open-access projects to commission without ALMM List-II cells has passed. Projects that meet MNRE's conditions can claim more time and an exemption through the DCR portal until 15 January 2027, and may commission with List-I modules for up to two months while a claim is pending. The terms were set out earlier in December; how many claims succeed will affect near-term demand for domestic-cell modules and so for their frames, glass and encapsulant.",
+   "tone": "watch",
+   "companies": [],
+   "sources": [
+    {
+     "publisher": "Now.Solar (TradingView repost)",
+     "title": "ALMM solar cell: Net metering, open access projects can submit time extension claims till January 15",
+     "url": "https://now.solar/2026/12/30/almm-solar-cell-net-metering-open-access-projects-can-submit-time-extension-claims-till-january-15-tradingview/",
+     "date": "2026-12-30"
+    },
+    {
+     "publisher": "Renewable Watch",
+     "title": "MNRE mandates ALMM List-II for open access and net-metering projects",
+     "url": "https://renewablewatch.in/news/mnre-mandates-almm-list-ii-for-open-access-and-net-metering-projects-12932405",
+     "date": "2026-12-21"
+    }
+   ],
+   "added": "2027-01-01"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Borosil Renewables hits a new 52-week low on the last trading day of 2026",
+   "text": "Borosil Renewables touched a new 52-week low of Rs 330 intraday on 31 December, and Tickerstat shows a close of Rs 333.25, down 38.6% over a year. The fall in the sector's listed solar glass maker comes despite the strong profit growth MarketsMojo reports for it.",
+   "tone": "bad",
+   "companies": [
+    "BORORENEW"
+   ],
+   "sources": [
+    {
+     "publisher": "MarketsMojo",
+     "title": "Borosil Renewables Ltd Falls to 52-Week Low of Rs 330 as Sell-Off Deepens",
+     "url": "https://www.marketsmojo.com/news/stocks-in-action/borosil-renewables-ltd-falls-to-52-week-low-of-rs330-amidst-continued-underperformance-4312251",
+     "date": "2026-12-31"
+    },
+    {
+     "publisher": "Tickerstat",
+     "title": "Borosil Renewables Stock (BORORENEW): Price, Financials & Valuation",
+     "url": "https://tickerstat.com/BORORENEW-NSE",
+     "date": "2026-12-31"
+    }
+   ],
+   "added": "2027-01-01"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Waaree Energies ends 2026 at Rs 1,826, down 38.5%, after a fresh 52-week low",
+   "text": "Waaree closed at Rs 1,826 on 31 December, 1.0% above the 52-week low of Rs 1,808 it hit the same day, against a 3.1% fall in the Nifty 50 over the year. Univest cites reported concerns including US minimum import prices on cells and modules, softer module prices and uncertainty over the PM Surya Ghar rooftop scheme, though it does not present them as confirmed causes.",
+   "tone": "bad",
+   "companies": [
+    "WAAREEENER"
+   ],
+   "sources": [
+    {
+     "publisher": "Univest",
+     "title": "Waaree Energies stock performance in 2026: Returns and 2027 Outlook",
+     "url": "https://univest.in/blogs/waaree-energies-stock-performance-review-and-outlook",
+     "date": "2026-12-31"
+    }
+   ],
+   "added": "2027-01-01"
+  },
   {
    "date": "2026-12-29",
    "title": "Waaree drops its Rs 3,900 crore solar glass plant for a 26% stake in a Vishakha Renewables JV",

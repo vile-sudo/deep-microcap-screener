@@ -1,0 +1,934 @@
+{
+ "slug": "aluminium-fluoride-smelter-flux",
+ "name": "Aluminium Fluoride (AlF3): Smelter Flux Import Substitution from Fertiliser Fluorine By-Product",
+ "icon": "chip",
+ "edition": "2026-W53",
+ "updated": "2027-01-01",
+ "scope": "India's aluminium fluoride (AlF3) supply chain: import dependence, the smelter build-out driving flux demand, the fertiliser FSA by-product route, and the listed makers, entrants and smelter buyers.",
+ "summary": {
+  "one_line": "India imported 77,529 t of AlF3 in FY26, about four times what Alufluoride sold, so the import-substitution case is real. But feedstock (FSA) limits how fast local makers can grow, Chinese prices have stopped rising, and only one small listed company is a true pure play.",
+  "key_points": [
+   "Import dependence, now quantified: India imported 77,529 t of AlF3 worth Rs 684 cr in FY26, with China supplying 57.7% by value (S8). Alufluoride, which makes only AlF3, sold 18,866 t that year (S3).",
+   "Imports are falling in volume but costing more: Apr-Sep 2026 volume fell 20.3% to 25,859 t while the bill rose about 15% to Rs 294 cr (S8). Our arithmetic puts the landed value at about Rs 1.14 lakh/t, against Rs 0.79 lakh/t a year earlier.",
+   "The China price rally is fading: SMM quoted 13,400-13,800 yuan/t on 17 Dec (S9). On 31 Dec it said cost support was loosening and smelters were pushing for lower prices, so a slight pullback is possible, though tight spot supply limits the downside (S10).",
+   "SPIC is not an AlF3 producer: its own May 2026 environmental filing says the Tuticorin AlF3 unit is 'now with' Greenstar Fertilizers (S12), a separate group company. This corrects our earlier editions, which listed SPIC as a maker.",
+   "Feedstock is the bottleneck: Alufluoride's named FSA supply is over 17,500 tpa from IFFCO Paradeep and about 4,500 tpa from Coromandel (S3). When sulphur and ammonia shipments were disrupted, its June-quarter sales fell to Rs 27 cr, before recovering to Rs 64 cr in the September quarter (S4).",
+   "Demand is coming in steps: BALCO's 435,000 tpa line was running at 50% in October (S24), Hindalco's 374,000 tpa is due by FY2028-29 (S22), and NALCO's roughly 500,000 tpa is targeted for December 2030 to Q1 2031 (S21). Together these imply about 18,300-26,200 tpa of AlF3 (our arithmetic at 14-20 kg/t (S3)).",
+   "Paradeep's 15,000 tpa plant is small for the company: guided revenue of Rs 180-200 cr (S1) is under 1% of trailing sales of Rs 23,939 cr (numbers.json). We found no AlF3 order or progress filing since July (S14).",
+   "NALCO has announced no result from its AlF3 partner search, which closed on 30 Oct (S20), and its filings to 31 Dec show nothing on it (S15)."
+  ],
+  "for_investors": [
+   {
+    "title": "Who benefits",
+    "tone": "good",
+    "points": [
+     "Alufluoride is the only listed pure play: AlF3 is all of its revenue (S5), capacity rose to 24,000 tpa in June 2026 (S3), and Q2 FY27 profit rose 91% to Rs 15.2 cr (S6).",
+     "Domestic makers face a large market to displace: FY26 imports of 77,529 t (S8) exceed the combined 40,500 tpa capacity of Alufluoride (S3) and Tanfac (S16).",
+     "Fertiliser makers with phosphoric acid plants can earn more from a by-product: Paradeep now sells all of its 9,000-10,000 tpa of FSA to outside buyers and wants to convert it instead (S1)."
+    ]
+   },
+   {
+    "title": "Who is hurt / risks",
+    "tone": "bad",
+    "points": [
+     "Alufluoride depends on a few counterparties: its top two customers provide over 72% of revenue, and FSA and aluminium hydroxide are 70-75% of material cost (S5).",
+     "Its 36.1% Q2 EBITDA margin was helped by cheaper inventory, a benefit that will taper (S6). The FY26 margin was 22.1% (S3).",
+     "Smelters that import flux pay more: the landed value per tonne rose about 44% year on year in Apr-Sep 2026 (our arithmetic on (S8)).",
+     "SPIC holders have no direct AlF3 exposure, because the unit sits in Greenstar (S12)."
+    ]
+   },
+   {
+    "title": "What to watch",
+    "tone": "watch",
+    "points": [
+     "Alufluoride's December-quarter results, expected around February 2027: do volumes hold, and how far does the margin normalise (S6)?",
+     "NALCO's shortlist, tender or joint venture (S19), and its smelter project report, due January-February 2027 (S21).",
+     "China's January pricing, after SMM's 31 Dec warning of a slight pullback (S10).",
+     "Environmental approval for Paradeep's phosphoric acid expansion (S23), which its AlF3 plant needs for enough feedstock."
+    ]
+   }
+  ]
+ },
+ "kpis": [
+  {
+   "label": "India AlF3 imports",
+   "value": "77,529 t",
+   "sub": "FY26, +6.3%; Rs 684 cr (S8)"
+  },
+  {
+   "label": "Imports, half year",
+   "value": "25,859 t (-20.3%)",
+   "sub": "Apr-Sep 2026; Rs 294 cr (S8)"
+  },
+  {
+   "label": "AlF3 use per tonne of aluminium",
+   "value": "14-20 kg",
+   "sub": "Alufluoride, Jul 2026 (S3)"
+  },
+  {
+   "label": "China AlF3 price",
+   "value": "13,400-13,800 yuan/t",
+   "sub": "SMM, 17 Dec 2026 (S9)"
+  },
+  {
+   "label": "Alufluoride AlF3 sales",
+   "value": "18,866 t",
+   "sub": "FY26, up from 15,831 t (S3)"
+  },
+  {
+   "label": "Alufluoride share price",
+   "value": "Rs 656",
+   "sub": "31 Dec 2026 close; market cap Rs 513 cr (S4)"
+  }
+ ],
+ "sections": [
+  {
+   "id": "theme_explainer",
+   "title": "What AlF3 is, and how much India imports",
+   "subsections": [
+    {
+     "title": "The product and the import gap",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Aluminium fluoride is a flux: it lowers the melting point of alumina in the electrolytic process that makes aluminium (S16). Smelters use 14-20 kg of it per tonne of metal, and India has fewer than five makers (S3). Demand therefore follows primary aluminium output."
+      },
+      {
+       "type": "chart",
+       "title": "India's AlF3 imports (tonnes)",
+       "unit": "t",
+       "series": [
+        {
+         "name": "Imports",
+         "points": [
+          [
+           "FY21",
+           61224
+          ],
+          [
+           "FY22",
+           74347
+          ],
+          [
+           "FY23",
+           55141
+          ],
+          [
+           "FY24",
+           54863
+          ],
+          [
+           "FY25",
+           72955
+          ],
+          [
+           "FY26",
+           77529
+          ]
+         ]
+        }
+       ],
+       "source": "Source: Department of Commerce data via RasayanXchange, HS 28261200 (S8)"
+      },
+      {
+       "type": "table",
+       "caption": "What a tonne of AlF3 is worth in India (Rs per tonne; all figures are our arithmetic from the cited totals)",
+       "columns": [
+        "Measure",
+        "Period",
+        "Rs per tonne",
+        "Basis"
+       ],
+       "rows": [
+        [
+         "Import value, before duty",
+         "FY26",
+         "~88,200",
+         "Rs 684 cr / 77,529 t (S8)"
+        ],
+        [
+         "Import value, before duty",
+         "Apr-Sep 2025",
+         "~78,900",
+         "Rs 256 cr / 32,435 t (S8)"
+        ],
+        [
+         "Import value, before duty",
+         "Apr-Sep 2026",
+         "~113,700",
+         "Rs 294 cr / 25,859 t (S8)"
+        ],
+        [
+         "Alufluoride average revenue",
+         "FY26",
+         "~110,700",
+         "Rs 208.76 cr / 18,866 t (S3)"
+        ],
+        [
+         "Paradeep guidance at full output",
+         "From ~mid-2028",
+         "~120,000-133,000",
+         "Rs 180-200 cr / 15,000 t (S1)"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Market-share figures do not fully agree. CRISIL credits Alufluoride with about 25% of the domestic AlF3 market (S5). Its 18,866 t of sales (S3) set against 77,529 t of imports (S8) implies less than 20%, before counting other local makers. The gap may reflect grades or non-smelter uses; neither source explains it."
+      }
+     ]
+    },
+    {
+     "title": "China sets the reference price",
+     "blocks": [
+      {
+       "type": "bullets",
+       "items": [
+        "China exported about 133,501 t in January-October 2026, up 13.6%. SMM expects about 160,000 t for the full year, and India returned to the top destinations in October (S11).",
+        "SMM quoted 13,400-13,800 yuan/t on 17 Dec. Spot supply was tight and producers were prioritising long-term contracts, while fluorite and sulphuric acid costs were weakening (S9).",
+        "On 31 Dec SMM said cost support was loosening further and prices could slip slightly, with limited spot supply restricting the fall (S10)."
+       ]
+      },
+      {
+       "type": "callout",
+       "tone": "info",
+       "text": "Chinese spot moves do not reach Alufluoride's revenue straight away. It sells under annual pricing agreements (S6), and the current contracts were finalised in May 2026 (S3). Our reading is that the next contract round matters more than month-to-month Chinese prices."
+      }
+     ]
+    },
+    {
+     "title": "The fertiliser by-product route and its limit",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Phosphoric acid plants release fluorine, which is recovered as hydrofluosilicic acid (FSA, also called HFSA) and reacted with aluminium hydroxide to make AlF3 (S12). Supply of FSA therefore depends on how hard fertiliser plants run, not on AlF3 demand."
+      },
+      {
+       "type": "table",
+       "caption": "FSA available to the two listed by-product players",
+       "columns": [
+        "AlF3 maker",
+        "FSA source",
+        "FSA (tpa)",
+        "AlF3 capacity it must feed"
+       ],
+       "rows": [
+        [
+         "Alufluoride",
+         "IFFCO Paradeep (long-term)",
+         "Over 17,500; potential 19,000 (S3)",
+         "24,000 tpa (S3)"
+        ],
+        [
+         "Alufluoride",
+         "Coromandel, Visakhapatnam and Kakinada",
+         "~4,500 combined (S3)",
+         "As above"
+        ],
+        [
+         "Alufluoride",
+         "Paradeep Phosphates",
+         "As available (S3)",
+         "As above"
+        ],
+        [
+         "Paradeep Phosphates",
+         "Own plant",
+         "9,000-10,000 (S1)",
+         "15,000 tpa, planned (S1)"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "By reaction chemistry, one tonne of pure FSA yields at most about 1.17 t of AlF3 (our calculation, assuming the quoted tonnages are on a 100% basis, which the companies do not state). On that basis Alufluoride's named supply could just about fill its plant. Paradeep's current FSA could support only about 10,500-11,700 tpa. Management says 15,000 tpa reflects expanded capacity within two years (S1)."
+      },
+      {
+       "type": "bullets",
+       "items": [
+        "The 2026 shock: conflict around the Strait of Hormuz disrupted sulphur and ammonia shipments to Indian fertiliser plants, which cut FSA supply. Alufluoride scaled back production (S3).",
+        "Paradeep's management said in July that sulphur was above $1,000/t, against a Q1 average of about $850, all bought at spot (S1).",
+        "Paradeep's phosphoric acid output fell 18.9% to 97,600 t in the September quarter (S23). By November management expected sulphur prices to soften (S25)."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "policy_and_capex",
+   "title": "Smelter build-out and the AlF3 supply response",
+   "subsections": [
+    {
+     "title": "New smelting capacity and the flux it needs",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "Announced smelter additions and implied AlF3 need at 14-20 kg/t (S3); demand figures are our arithmetic",
+       "columns": [
+        "Project",
+        "Added capacity (tpa)",
+        "Status and timing",
+        "Implied AlF3 (tpa)"
+       ],
+       "rows": [
+        [
+         "BALCO (Vedanta Aluminium)",
+         "435,000",
+         "At 50% of capacity in October 2026 (S24)",
+         "6,090-8,700, about half already running"
+        ],
+        [
+         "Hindalco Aditya, two phases",
+         "374,000 (181,000 + 193,000) (S22)",
+         "Company capacity target dated FY2028-29; second-phase pot-shell contract disclosed 4 Dec 2026 (S22)",
+         "5,236-7,480"
+        ],
+        [
+         "NALCO Angul",
+         "~500,000",
+         "Project report Jan-Feb 2027; mechanical completion Dec 2030; commissioning Q1 2031 (S21)",
+         "7,000-10,000"
+        ],
+        [
+         "Total",
+         "~1,309,000",
+         "2026 to 2031",
+         "~18,300-26,200"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Alufluoride's own estimate is higher: 21,600-30,900 tpa on 1.55 million tpa of planned capacity, equal to 36% of existing Indian smelting capacity (S7). That implies roughly 4.3 million tpa of existing capacity and a current need of about 60,000-86,000 tpa (our arithmetic), broadly consistent with the scale of imports."
+      },
+      {
+       "type": "bullets",
+       "items": [
+        "BALCO's ramp-up is the nearest demand step. ICICI Direct's 29 Oct note reported the line at 50%, but its stated date for full output, the end of Q2 FY27, had already passed (S24). We found no later update.",
+        "Hindalco announced the Aditya expansion in January 2026 at Rs 21,000 cr for 3.6 lakh tpa (S13). Later reporting puts the two phases at 374,000 tpa (S22).",
+        "NALCO's project is still at the planning stage: one call summary puts the smelter at Rs 17,000-18,000 cr, with board approval targeted for February 2027 (S21)."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Who is adding AlF3 supply",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "Indian AlF3 capacity and plans",
+       "columns": [
+        "Company",
+        "Capacity (tpa)",
+        "Status at 1 Jan 2027"
+       ],
+       "rows": [
+        [
+         "Alufluoride",
+         "24,000",
+         "Expansion from 18,000 completed June 2026 (S3); second site under evaluation, no decision (S7)"
+        ],
+        [
+         "Tanfac",
+         "16,500",
+         "ICRA figure, April 2025 (S16); new Cuddalore investment is in other fluorinated chemicals (S17)"
+        ],
+        [
+         "Greenstar Fertilizers (unlisted)",
+         "Not confirmed",
+         "Runs the former SPIC unit at Tuticorin (S12)"
+        ],
+        [
+         "Paradeep Phosphates",
+         "15,000 planned",
+         "Rs 250 cr, approved July 2026; 22-24 months to commission (S1)"
+        ],
+        [
+         "NALCO",
+         "Not specified",
+         "Partner search closed 30 Oct 2026; responses not disclosed (S20)"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "NALCO invited partners for AlF3, calcined petroleum coke and coal-tar pitch. It will consider an equity joint venture, preferably near Angul, or a long-term supply partnership with assured offtake. Applicants must show a source of FSA or alumina hydrate and a record of supplying smelters (S19). It buys through tenders today, including one for 2,520 t in January 2026 (S20)."
+      },
+      {
+       "type": "p",
+       "text": "On our reading, Alufluoride fits best: it makes AlF3, has FSA contracts and already serves NALCO (S3). Tanfac also has AlF3 manufacturing experience (S16). Paradeep has feedstock but no AlF3 production record yet (S1). None has said it applied."
+      },
+      {
+       "type": "callout",
+       "tone": "warn",
+       "text": "The 21,000 tpa of recent and planned additions (6,000 at Alufluoride, 15,000 at Paradeep) would offset only about a quarter of FY26 imports (S3)(S1)(S8). The market can absorb the tonnes; the question is whether enough FSA is available to make them."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "listed_company_impact",
+   "title": "Listed company impact",
+   "subsections": [
+    {
+     "title": "Alufluoride: the pure play",
+     "blocks": [
+      {
+       "type": "chart",
+       "title": "Alufluoride quarterly sales (Rs cr)",
+       "unit": "Rs cr",
+       "series": [
+        {
+         "name": "Sales",
+         "points": [
+          [
+           "Jun-25",
+           44
+          ],
+          [
+           "Sep-25",
+           55
+          ],
+          [
+           "Dec-25",
+           59
+          ],
+          [
+           "Mar-26",
+           52
+          ],
+          [
+           "Jun-26",
+           27
+          ],
+          [
+           "Sep-26",
+           64
+          ]
+         ]
+        }
+       ],
+       "source": "Source: screener.in, consolidated (S4)"
+      },
+      {
+       "type": "table",
+       "caption": "Alufluoride: volumes, profit and margin",
+       "columns": [
+        "Measure",
+        "Earlier period",
+        "Latest period",
+        "Source"
+       ],
+       "rows": [
+        [
+         "AlF3 production",
+         "16,377 t (FY25)",
+         "17,787 t (FY26)",
+         "(S3)"
+        ],
+        [
+         "AlF3 sales",
+         "15,831 t (FY25)",
+         "18,866 t (FY26)",
+         "(S3)"
+        ],
+        [
+         "Revenue",
+         "Rs 54.8 cr (Q2 FY26)",
+         "Rs 63.9 cr (Q2 FY27)",
+         "(S6)"
+        ],
+        [
+         "EBITDA margin",
+         "25.4% (Q2 FY26)",
+         "36.1% (Q2 FY27)",
+         "(S6)"
+        ],
+        [
+         "Profit after tax",
+         "Rs 7.9 cr (Q2 FY26)",
+         "Rs 15.2 cr (Q2 FY27)",
+         "(S6)"
+        ],
+        [
+         "First-half revenue",
+         "Rs 98.6 cr (H1 FY26)",
+         "Rs 90.5 cr (H1 FY27)",
+         "(S6)"
+        ]
+       ]
+      },
+      {
+       "type": "bullets",
+       "items": [
+        "Reliability: FY26 output was about 99% of the old 18,000 tpa capacity (our arithmetic on (S3)), so the plant runs full when FSA arrives. The supplier reported the 2026 shortage resolved on 15 July (S6).",
+        "Customers: it is qualified at Hindalco, Vedanta and NALCO (S3), but the top two customers are over 72% of revenue (S5).",
+        "Balance sheet: CRISIL assigned BBB+/Stable to Rs 60 cr of facilities on 7 Dec, citing low gearing and about Rs 60 cr of liquid funds, and noting small scale and a single product (S5).",
+        "NSE access: the shares were permitted to trade on NSE from 17 Aug 2026 under its 'Permitted to Trade' category, which is not a full listing (S18).",
+        "Insiders: relatives of directors disclosed market purchases of 2,000 shares in Nov-Dec and 700 shares on 17 Dec (S4)."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "The others: small or indirect exposure",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Paradeep Phosphates guides to Rs 180-200 cr of AlF3 revenue and at least Rs 50 cr of EBITDA (S1); a third-party summary of the same call says about Rs 60 cr (S25). Revenue at that level is under 1% of trailing sales of Rs 23,939 cr (numbers.json). Fertiliser matters far more: September-quarter profit fell 64.1% to Rs 122.4 cr (S23), and unpaid subsidy was about Rs 4,600 cr at the end of June (S1)."
+      },
+      {
+       "type": "p",
+       "text": "Tanfac has meaningful AlF3 capacity, but it does not disclose AlF3 revenue in the documents we read. Its latest step is unrelated to AlF3: on 26 Dec it started the first phase of a 20,000 tpa fluorinated chemicals plant at Cuddalore (S17)."
+      },
+      {
+       "type": "p",
+       "text": "SPIC's May 2026 filing to the environment ministry says the AlF3 unit at Tuticorin is now with Greenstar Fertilizers (S12). We therefore treat SPIC as an affiliate link, not as a producer."
+      },
+      {
+       "type": "p",
+       "text": "Hindalco, Vedanta Aluminium and NALCO are buyers. For NALCO the aim is supply security (S19). Calcined petroleum coke is a far more visible cost issue: one call summary shows it moving from about Rs 44,600 to Rs 70,600 per tonne (S21)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "research_house_views",
+   "title": "Research views and what the market has priced in",
+   "subsections": [
+    {
+     "title": "Coverage and share prices",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "We found no broker or mainstream media report grouping these stocks as an AlF3 theme. Coverage is company by company or from trade publications."
+      },
+      {
+       "type": "bullets",
+       "items": [
+        "CRISIL on Alufluoride: a leading maker of low-bulk-density AlF3 with strong debt cover, held back by scale, customer concentration and raw-material exposure. It says no debt-funded expansion is planned, though proposals are being evaluated (S5).",
+        "SMM on China: prices may ease slightly from high levels, with tight spot supply limiting the fall (S10).",
+        "ICICI Direct on Vedanta Aluminium: it expects sales volume growth of about 5% a year over FY26-29, supported by BALCO, and names slower ramp-up as a key risk (S24). The note does not discuss AlF3.",
+        "ICRA on Tanfac (April 2025): Chinese imports limit its pricing power, and AlF3 prices are volatile (S16)."
+       ]
+      },
+      {
+       "type": "table",
+       "caption": "How the shares stand (Rs; 31 Dec 2026 close)",
+       "columns": [
+        "Company",
+        "Price",
+        "52-week high / low",
+        "Below high",
+        "AlF3 news already in the price?"
+       ],
+       "rows": [
+        [
+         "Alufluoride",
+         "656",
+         "721 / 378 (S4)",
+         "9%",
+         "Largely re-rated: about 74% above its low"
+        ],
+        [
+         "Paradeep Phosphates",
+         "141",
+         "168 / 99.7 (S14)",
+         "16%",
+         "Plant-news jump has faded: it hit 159.50 on 29 July (S2)"
+        ],
+        [
+         "Tanfac",
+         "3,311",
+         "4,094 / 1,633 (S17)",
+         "19%",
+         "Re-rated, but on other fluorine products"
+        ],
+        [
+         "NALCO",
+         "284",
+         "445 / 268 (S15)",
+         "36%",
+         "No sign of an AlF3 effect"
+        ]
+       ]
+      },
+      {
+       "type": "callout",
+       "tone": "info",
+       "text": "The percentages in the table are our arithmetic, and the last column is our reading, not a sourced view. Paradeep's July jump also coincided with strong quarterly results (S2), so it cannot be credited to AlF3 alone."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "risks_and_catalysts",
+   "title": "Risks and catalysts",
+   "subsections": [
+    {
+     "title": "Risks",
+     "blocks": [
+      {
+       "type": "bullets",
+       "items": [
+        "Feedstock: one supply disruption roughly halved Alufluoride's quarterly sales, from Rs 52 cr to Rs 27 cr (S4). FSA freight from distant plants is also rising (S6).",
+        "Supplier becomes rival: Paradeep supplies Alufluoride as available (S3) but intends to use all its own FSA once its plant runs (S1).",
+        "Price: Chinese production costs are falling (S9). If spot supply loosens too, import prices could drop before Alufluoride's next annual contracts.",
+        "Qualification: Alufluoride calls smelter approval slow and exacting (S3). Paradeep's management says its product needs no trial period (S1). Both cannot be fully right, and a delay would hurt Paradeep's ramp-up.",
+        "Timing: NALCO's demand does not arrive until about 2031 (S21), and Paradeep's acid expansion still awaits environmental approval (S23).",
+        "Liquidity: Alufluoride's market value is only Rs 513 cr (S4) and promoters hold 59.93% (numbers.json), so few shares trade freely."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Catalysts over the next 6-12 months and beyond",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "What to watch, and when",
+       "columns": [
+        "When",
+        "Event",
+        "Why it matters"
+       ],
+       "rows": [
+        [
+         "January 2027",
+         "China's new-month AlF3 pricing",
+         "Tests SMM's call for a slight pullback (S10)"
+        ],
+        [
+         "Jan-Feb 2027",
+         "NALCO project report and board approval",
+         "Firms up the largest single demand step (S21)"
+        ],
+        [
+         "About February 2027",
+         "Alufluoride December-quarter results",
+         "First look at margins as the inventory benefit tapers (S6)"
+        ],
+        [
+         "Undated",
+         "NALCO AlF3 shortlist, tender or joint venture",
+         "Could bring an assured buyer for new capacity (S19)"
+        ],
+        [
+         "About May 2027",
+         "Alufluoride's next annual sales contracts (our inference from the 2026 timing)",
+         "Resets its selling price (S3)(S6)"
+        ],
+        [
+         "Apr-Jun 2027",
+         "Paradeep phosphoric acid expansion, first phase",
+         "More acid means more FSA (S25). In July management had said the first 1 lakh tonnes would come by December 2026 (S1)"
+        ],
+        [
+         "About mid-2028",
+         "Paradeep AlF3 plant",
+         "15,000 tpa of new supply if the 22-24 month plan holds (S1)"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "We searched for anti-dumping or customs-duty action on AlF3 and found none, so no trade-protection benefit should be assumed."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "companies": [
+  {
+   "name": "Alufluoride Ltd",
+   "nse": "ALUFLUOR",
+   "bse": "524634",
+   "bucket": "dedicated_alf3_makers",
+   "role": "Converts fertiliser FSA into AlF3 at Visakhapatnam, with 24,000 tpa of capacity. Qualified at Hindalco, Vedanta and NALCO (S3).",
+   "impact": "The most direct exposure: AlF3 is all of its revenue (S5). Q2 FY27 profit rose 91% to Rs 15.2 cr, helped by cheaper inventory (S6). Growth depends on FSA supply and on two customers that provide over 72% of revenue (S5)."
+  },
+  {
+   "name": "Tanfac Industries Ltd",
+   "nse": "TANFACIND",
+   "bse": "506854",
+   "bucket": "dedicated_alf3_makers",
+   "role": "Fluorochemicals maker with 16,500 tpa of AlF3 capacity as of April 2025, alongside hydrofluoric acid and sulphuric acid (S16).",
+   "impact": "Could gain from import substitution, but AlF3 revenue is not disclosed in the documents we read. Its newest investment, started on 26 Dec 2026, is a fluorinated chemicals plant (S17)."
+  },
+  {
+   "name": "Paradeep Phosphates Ltd",
+   "nse": "PARADEEP",
+   "bse": "543530",
+   "bucket": "fertiliser_byproduct_entrants",
+   "role": "Phosphate fertiliser maker producing 9,000-10,000 tpa of FSA. Plans a Rs 250 cr, 15,000 tpa AlF3 plant aimed at Odisha smelters (S1).",
+   "impact": "Guided AlF3 revenue of Rs 180-200 cr (S1) is under 1% of trailing sales (numbers.json). Useful diversification away from subsidy, but fertiliser margins and sulphur costs drive earnings. Q2 FY27 profit fell 64.1% (S23)."
+  },
+  {
+   "name": "Coromandel International Ltd",
+   "nse": "COROMANDEL",
+   "bse": "506395",
+   "bucket": "fertiliser_byproduct_entrants",
+   "role": "Supplies FSA to Alufluoride from Visakhapatnam and, since April 2026, Kakinada: about 4,500 tpa combined (S3).",
+   "impact": "A feedstock supplier only; we found no AlF3 plant plan. The income is immaterial against trailing sales of Rs 33,242 cr (numbers.json), but its output matters to Alufluoride."
+  },
+  {
+   "name": "National Aluminium Company Ltd (NALCO)",
+   "nse": "NATIONALUM",
+   "bse": "532234",
+   "bucket": "smelter_backward_integration",
+   "role": "State-owned smelter adding about 500,000 tpa at Angul (S21). Sought partners to make or supply AlF3, with the window closing on 30 Oct 2026 (S20).",
+   "impact": "Would gain supply security, not meaningful new profit. No outcome appears in its filings to 31 Dec (S15). The expansion implies 7,000-10,000 tpa of extra AlF3 from about 2031 (our arithmetic on (S3) and (S21))."
+  },
+  {
+   "name": "Hindalco Industries Ltd",
+   "nse": "HINDALCO",
+   "bse": "500440",
+   "bucket": "smelter_backward_integration",
+   "role": "AlF3 buyer and Alufluoride customer (S3). Adding 374,000 tpa of smelting at Aditya in two phases (S22).",
+   "impact": "Implies about 5,200-7,500 tpa of extra AlF3 demand once both phases run (our arithmetic on (S3) and (S22)). We found no captive AlF3 plan."
+  },
+  {
+   "name": "Vedanta Aluminium Metal Ltd (VAML)",
+   "nse": "VAML",
+   "bse": "544780",
+   "bucket": "smelter_backward_integration",
+   "role": "India's largest primary aluminium producer, with about 2.9 million tpa of capacity. Ramping up a 435,000 tpa line at BALCO (S24).",
+   "impact": "The nearest-term source of extra AlF3 demand, as the line was at 50% in October (S24). Vedanta is an Alufluoride customer (S3). We found no captive AlF3 plan."
+  },
+  {
+   "name": "Southern Petrochemicals Industries Corporation (SPIC)",
+   "nse": "SPIC",
+   "bse": "590030",
+   "bucket": "other",
+   "role": "Fertiliser maker whose former AlF3 unit at Tuticorin is now with Greenstar Fertilizers, according to its own May 2026 filing (S12).",
+   "impact": "No direct AlF3 earnings on this evidence. Moved out of the producer group this week; the link is to an unlisted affiliate."
+  }
+ ],
+ "sources": [
+  {
+   "id": "S1",
+   "publisher": "Paradeep Phosphates Ltd",
+   "title": "Q1 FY27 Earnings Conference Call transcript",
+   "url": "https://www.paradeepphosphates.com/uploads/content/antique-paradeepphos-jul31-20261786019126.pdf",
+   "date": "2026-07-31",
+   "kind": "company"
+  },
+  {
+   "id": "S2",
+   "publisher": "Business Today",
+   "title": "Paradeep Phosphates shares jump 15% on strong Q1 results, Rs 250-crore AlF3 plant approval",
+   "url": "https://www.businesstoday.in/markets/stocks/story/paradeep-phosphates-shares-jump-13-on-strong-q1-results-rs-250-crore-alf3-plant-approval-545880-2026-07-29",
+   "date": "2026-07-29",
+   "kind": "news"
+  },
+  {
+   "id": "S3",
+   "publisher": "Alufluoride Ltd",
+   "title": "32nd Annual General Meeting presentation, FY 2025-26",
+   "url": "https://www.alufluoride.com/wp-content/uploads/2026/07/Alufluoride%20AGM%20FY%202026%20Presentation.pdf",
+   "date": "2026-07-16",
+   "kind": "company"
+  },
+  {
+   "id": "S4",
+   "publisher": "screener.in",
+   "title": "Alufluoride Ltd - price, quarterly results and announcements",
+   "url": "https://www.screener.in/company/ALUFLUOR/consolidated/",
+   "date": "2026-12-31",
+   "kind": "other"
+  },
+  {
+   "id": "S5",
+   "publisher": "CRISIL Ratings",
+   "title": "Rating rationale: Alufluoride Limited, Crisil BBB+/Stable assigned",
+   "url": "https://www.crisil.com/mnt/winshare/Ratings/RatingList/RatingDocs/AlufluorideLimited_December%2007_%202026_RR_412200.html",
+   "date": "2026-12-07",
+   "kind": "primary"
+  },
+  {
+   "id": "S6",
+   "publisher": "Multibagg (summary of Alufluoride's Q2 FY27 presentation)",
+   "title": "Alufluoride recovers as distant FSA freight costs rise",
+   "url": "https://www.multibagg.ai/market-pulse/articles/alufluoride-fsa-supply-recovery-freight-ppt-cmwgq1rnb00ku2rpbb42hcnlm",
+   "date": "2026-11-14",
+   "kind": "news"
+  },
+  {
+   "id": "S7",
+   "publisher": "AlCircle",
+   "title": "Alufluoride assesses demand potential from 1.55 MTPA of planned Indian aluminium smelter capacity",
+   "url": "https://www.alcircle.com/news/alufluoride-assesses-demand-potential-from-1-55-mtpa-of-planned-indian-aluminium-smelter-capacity-121986",
+   "date": "2026-11-17",
+   "kind": "news"
+  },
+  {
+   "id": "S8",
+   "publisher": "RasayanXchange (Department of Commerce Export Import Data Bank)",
+   "title": "Aluminium fluoride Imports into India 2025-26: Volume, Growth & Sources",
+   "url": "https://rasayanxchange.com/import-opportunities/aluminium-fluoride",
+   "date": "2026-12-08",
+   "kind": "other"
+  },
+  {
+   "id": "S9",
+   "publisher": "Shanghai Metals Market (SMM)",
+   "title": "Tight spot supply supports prices fluctuating at highs [SMM Fluoride Salt Weekly Review]",
+   "url": "https://news.metal.com/newscontent/SKJNHM7QD2RYFA5IVUUJBP2SFQQKFDO7VEGGOHI-raw-material-under-pressure-costs-shifting-down-tight-spot-supply-supports-prices-fluctuating-at-highs-smm-fluoride-salt-weekly-review",
+   "date": "2026-12-17",
+   "kind": "research"
+  },
+  {
+   "id": "S10",
+   "publisher": "Shanghai Metals Market (SMM)",
+   "title": "SMM Aluminum Flash: Aluminum Fluoride Prices Face Slight Pullback Pressure",
+   "url": "https://news.metal.com/newscontent/7ULAYI5A7FOZ43264VJN2XMBD6UEMOUN2BZGQRA-smm-aluminum-flash-aluminum-fluoride-prices-face-slight-pullback-pressure",
+   "date": "2026-12-31",
+   "kind": "research"
+  },
+  {
+   "id": "S11",
+   "publisher": "Shanghai Metals Market (SMM)",
+   "title": "China's Aluminum Fluoride Exports Surge in 2026, Driven by Global Capacity Expansion",
+   "url": "https://news.metal.com/newscontent/4CXAHBPYHDPJKAHR2H5CV26AYQIQERVUS7PPJHQ-chinas-aluminum-fluoride-exports-surge-in-2026-driven-by-global-capacity-expansion-smm-analysis",
+   "date": "2026-11-30",
+   "kind": "research"
+  },
+  {
+   "id": "S12",
+   "publisher": "SPIC (filing to the Ministry of Environment, Forest and Climate Change)",
+   "title": "Half Yearly Compliance Status Report, October 2025 to March 2026",
+   "url": "https://www.spic.in/wp-content/uploads/2026/06/SPIC-Half-yearly-compliance-Oct-2025-Mar2026.pdf",
+   "date": "2026-05-22",
+   "kind": "company"
+  },
+  {
+   "id": "S13",
+   "publisher": "Hindalco Industries Ltd",
+   "title": "Hindalco announces Rs 21,000-crore smelter expansion; commissions FRP and battery foil facilities in Odisha",
+   "url": "https://www.hindalco.com/media/press-releases/hindalco-announces-rs21000-crore-smelter-expansion-commissions-frp-and-battery-foil-facilities-odisha",
+   "date": "2026-01-27",
+   "kind": "company"
+  },
+  {
+   "id": "S14",
+   "publisher": "screener.in",
+   "title": "Paradeep Phosphates Ltd - price, results and announcements",
+   "url": "https://www.screener.in/company/PARADEEP/consolidated/",
+   "date": "2026-12-31",
+   "kind": "other"
+  },
+  {
+   "id": "S15",
+   "publisher": "screener.in",
+   "title": "National Aluminium Company Ltd - price, results and announcements",
+   "url": "https://www.screener.in/company/NATIONALUM/consolidated/",
+   "date": "2026-12-31",
+   "kind": "other"
+  },
+  {
+   "id": "S16",
+   "publisher": "ICRA",
+   "title": "Tanfac Industries Limited: Ratings reaffirmed; rated amount enhanced",
+   "url": "https://www.icra.in/Rating/GetRationalReportFilePdf?Id=134486",
+   "date": "2025-04-14",
+   "kind": "primary"
+  },
+  {
+   "id": "S17",
+   "publisher": "screener.in",
+   "title": "Tanfac Industries Ltd - price, results and announcements",
+   "url": "https://www.screener.in/company/TANFACIND/",
+   "date": "2026-12-31",
+   "kind": "other"
+  },
+  {
+   "id": "S18",
+   "publisher": "ScanX",
+   "title": "Alufluoride shares permitted to trade on NSE from August 17",
+   "url": "https://scanx.trade/stock-market-news/equity-markets/alufluoride-shares-permitted-trade-nse-august-17/48517124",
+   "date": "2026-08-17",
+   "kind": "news"
+  },
+  {
+   "id": "S19",
+   "publisher": "AlCircle",
+   "title": "NALCO to cut the import cord; invites EoI for aluminium fluoride and smelter inputs",
+   "url": "https://www.alcircle.com/news/nalco-to-cut-the-import-cord-invites-eoi-for-aluminium-fluoride-and-smelter-inputs-121254",
+   "date": "2026-09-21",
+   "kind": "news"
+  },
+  {
+   "id": "S20",
+   "publisher": "Shanghai Metals Market (SMM)",
+   "title": "NALCO Extends EOI Deadline for Aluminium Smelter Raw Materials to Oct 30",
+   "url": "https://news.metal.com/newscontent/104157399-nalco-extends-eoi-deadline-for-aluminium-smelter-raw-materials-to-oct-30",
+   "date": "2026-10-14",
+   "kind": "news"
+  },
+  {
+   "id": "S21",
+   "publisher": "CompoundingAI (call summary)",
+   "title": "NATIONALUM Q2 FY27 earnings call summary",
+   "url": "https://compoundingai.in/market-news/nationalum-q2-fy27-earnings-call",
+   "date": "2026-11-03",
+   "kind": "research"
+  },
+  {
+   "id": "S22",
+   "publisher": "Shanghai Metals Market (SMM)",
+   "title": "Hindalco Awards $22M Contract for 374,000 mtpa Aluminium Smelter Expansion in Odisha",
+   "url": "https://news.metal.com/newscontent/G4MYZQASER3M6PGPXKZ7WWOV76D7EDSEL6IV33Y-hindalco-awards-22m-contract-for-374000-mtpa-aluminium-smelter-expansion-in-odisha",
+   "date": "2026-12-07",
+   "kind": "news"
+  },
+  {
+   "id": "S23",
+   "publisher": "Multibagg (summary of Paradeep's Q2 FY27 presentation)",
+   "title": "Paradeep Phosphates Limited acid project on track, Goa cuts energy",
+   "url": "https://www.multibagg.ai/market-pulse/articles/paradeep-phosphates-acid-expansion-ppt-cmvzln1s3002z2vpenbu2bq6e",
+   "date": "2026-11-02",
+   "kind": "news"
+  },
+  {
+   "id": "S24",
+   "publisher": "ICICI Direct Research",
+   "title": "Vedanta Aluminium Metal: Company Update, Q2 FY27",
+   "url": "https://mailcontent.icicidirect.com/mailcontent/idirect_vedantaaluminiummetal_q2fy27.pdf",
+   "date": "2026-10-29",
+   "kind": "research"
+  },
+  {
+   "id": "S25",
+   "publisher": "Sovrenn",
+   "title": "Paradeep Phosphates concall summary (Q2 FY27, Q1 FY27, Q3 FY26)",
+   "url": "https://www.sovrenn.com/concall-summary/paradeep-phosphates",
+   "date": "2026-11-04",
+   "kind": "research"
+  }
+ ],
+ "method": "Refresh of the 2026-W51 edition, researched on 1 Jan 2027 by web search and by opening the cited pages, except S18, which was read only as a search result because the page blocked access. Sources have been renumbered since the last edition. What changed: (1) India's AlF3 import tonnage is now included; it comes from an aggregator quoting Department of Commerce data, and we did not check the government database directly. (2) SPIC was moved to 'other' after its May 2026 filing showed the AlF3 unit is with Greenstar Fertilizers. (3) Tanfac's AlF3 capacity was added from ICRA; it dates from April 2025 and an aggregator shows a lower figure. (4) Alufluoride's FY26 volumes and FSA supply tonnages were added from its AGM deck. (5) BALCO is now shown as half ramped. (6) The earlier claim that Alufluoride's largest customer was 54% of FY26 revenue was dropped because we could not re-confirm it; CRISIL's top-two figure replaces it. (7) Alufluoride's NSE status was corrected to 'Permitted to Trade'. Share prices are 31 Dec 2026 closes from screener.in; items marked numbers.json use the supplied file, dated 31 Dec. Several quarterly figures come from third-party summaries of company presentations (S6, S21, S23, S25), not the original filings. Not found: NALCO's respondents, Alufluoride's Q2 FY27 tonnage, AlF3 revenue at Tanfac, Greenstar's current AlF3 capacity, a January 2027 Chinese tender price, or any anti-dumping action on AlF3. NALCO's own notice could not be opened, so trade-press reports are cited. Market-cap coverage: one small-cap pure play (Alufluoride) and one small cap with only an affiliate link (SPIC); the rest are larger companies for which AlF3 is minor or undisclosed. Searches for AlF3 projects at other fertiliser and fluorine companies found no qualifying addition, so the list stops at eight. Demand, per-tonne and FSA-yield figures marked as ours are simple arithmetic. No ratings or price targets are given.",
+ "bucket_labels": {
+  "dedicated_alf3_makers": [
+   "Dedicated AlF3 producers",
+   "Small caps already making aluminium fluoride and expanding capacity"
+  ],
+  "fertiliser_byproduct_entrants": [
+   "Fertiliser by-product entrants",
+   "Phosphate fertiliser makers converting fluorine by-product into AlF3"
+  ],
+  "smelter_backward_integration": [
+   "Smelter backward integration",
+   "Aluminium producers planning captive or partnered AlF3 supply"
+  ],
+  "other": [
+   "Other",
+   ""
+  ]
+ },
+ "kind": "theme"
+}

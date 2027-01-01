@@ -1,31 +1,31 @@
 {
- "updated": "2026-12-31T08:10+05:30",
+ "updated": "2027-01-01T07:51+05:30",
  "figures": [
   {
-   "label": "Battery-grade lithium carbonate (SMM)",
-   "value": "$13,288.64/t",
+   "label": "China battery-grade lithium carbonate (SMM spot avg)",
+   "value": "88,400 yuan/t",
    "as_of": "2026-12-31",
-   "note": "+1.20% on the day",
+   "note": "down 3,000 yuan/t (3.3%) from previous Friday",
    "source": {
     "publisher": "Shanghai Metals Market",
-    "url": "https://www.metal.com/lithium"
+    "url": "https://news.metal.com/newscontent/SQLPBRIEZACVFOEEJS4ISYGSOIAOZAZ6USZGZBQ-lithium-carbonate-output-hits-phase-low-inventory-keeps-falling-price-elasticity-expected"
    }
   },
   {
-   "label": "Tata Chemicals (NSE)",
-   "value": "₹622.25",
-   "as_of": "2026-12-30",
-   "note": "-1.18% on the day",
+   "label": "Tata Chemicals share price",
+   "value": "₹638.25",
+   "as_of": "2026-12-31",
+   "note": "+2.57% on the day",
    "source": {
-    "publisher": "Tickertape",
-    "url": "https://www.tickertape.in/stocks/tata-chemicals-TTCH"
+    "publisher": "INDmoney",
+    "url": "https://www.indmoney.com/stocks/tata-chemicals-ltd-share-price"
    }
   },
   {
-   "label": "KPIT Technologies (NSE)",
-   "value": "₹531.85",
-   "as_of": "2026-12-30",
-   "note": "-1.44% on the day",
+   "label": "KPIT Technologies share price",
+   "value": "₹528.00",
+   "as_of": "2026-12-31",
+   "note": "-0.72% on the day",
    "source": {
     "publisher": "Tickertape",
     "url": "https://www.tickertape.in/stocks/kpit-technologies-KPIE"
@@ -33,6 +33,70 @@
   }
  ],
  "items": [
+  {
+   "date": "2027-01-01",
+   "title": "China's VAT export rebate on battery products ends from 1 January",
+   "text": "Under a notice issued in January 2026, China cut the VAT export rebate on battery products from 9% to 6% from April 2026 and cancels it for exports from 1 January 2027. This could raise the cost of Chinese batteries for Indian storage buyers. The notice's product list was not checked, so the treatment of sodium-ion cells specifically is unconfirmed.",
+   "tone": "watch",
+   "companies": [],
+   "sources": [
+    {
+     "publisher": "State Taxation Administration, Guangdong",
+     "title": "财政部 税务总局关于调整光伏等产品出口退税政策的公告 (MOF/STA Announcement No. 2 of 2026)",
+     "url": "https://guangdong.chinatax.gov.cn/gdsw/zjfg/2026-01/12/content_6d140aff9c574a0698127d4f5acad20d.shtml",
+     "date": "2026-01-12"
+    }
+   ],
+   "added": "2027-01-01"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Draft storage subsidy rules seek 40% local content but leave cell imports open, report says",
+   "text": "Draft guidelines dated 11 December, reported on 31 December, would require Indian-made components to make up at least 40% of a battery storage system's cost under the Rs 14,500 crore subsidy scheme for 92 GWh, of which 30 GWh is battery storage. Cells could still be imported, including from China, while containers and key electrical equipment would need local manufacture. The rules are still a draft; as reported, they would leave Indian cell developers, sodium-ion ones included, exposed to imported cells.",
+   "tone": "watch",
+   "companies": [],
+   "sources": [
+    {
+     "publisher": "The Tribune (ANI)",
+     "title": "India eyes domestic battery storage manufacturing push, to allow cell imports from China: Report",
+     "url": "https://www.tribuneindia.com/news/business/india-eyes-domestic-battery-storage-manufacturing-push-to-allow-cell-imports-from-china-report",
+     "date": "2026-12-31"
+    }
+   ],
+   "added": "2027-01-01"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "China battery-grade lithium carbonate spot fell 3.3% in the week to 31 December",
+   "text": "SMM's average battery-grade lithium carbonate spot price was 88,400 yuan/t on Thursday 31 December, down 3,000 yuan/t from the previous Friday, while the most-traded futures contract rose 1.5% to 87,080 yuan/t. Cheaper lithium generally narrows the room for sodium-ion to compete with LFP on cost, including in Indian stationary storage.",
+   "tone": "bad",
+   "companies": [],
+   "sources": [
+    {
+     "publisher": "Shanghai Metals Market",
+     "title": "Lithium carbonate output hits phase low; inventory keeps falling, price elasticity expected",
+     "url": "https://news.metal.com/newscontent/SQLPBRIEZACVFOEEJS4ISYGSOIAOZAZ6USZGZBQ-lithium-carbonate-output-hits-phase-low-inventory-keeps-falling-price-elasticity-expected",
+     "date": "2026-12-31"
+    }
+   ],
+   "added": "2027-01-01"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Chinese researchers and HiNa report 270Ah sodium-ion cell keeping 89.2% after 3,333 cycles",
+   "text": "The Institute of Physics (Chinese Academy of Sciences) and HiNa reported an experimental 270Ah cell with 168 Wh/kg that kept 89.2% of capacity after 3,333 cycles at 1C, and 92.8% at -40°C at a 0.33C discharge. The results have not been independently validated and commercial manufacturing is not established. It signals the pace of Chinese technology that Indian developers must compete with.",
+   "tone": "info",
+   "companies": [],
+   "sources": [
+    {
+     "publisher": "Electronics For You",
+     "title": "Sodium-Ion Battery Retains 89 Per Cent Capacity After 3,333 Cycles",
+     "url": "https://electronicsforu.com/news/sodium-ion-battery-retains-89-per-cent-capacity-after-3333-cycles",
+     "date": "2026-12-30"
+    }
+   ],
+   "added": "2027-01-01"
+  },
   {
    "date": "2026-12-30",
    "title": "Delhi discom BYPL to study MW-scale non-lithium storage, including sodium-ion",

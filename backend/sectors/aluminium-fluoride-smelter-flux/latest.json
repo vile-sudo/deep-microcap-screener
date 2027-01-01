@@ -1,48 +1,88 @@
 {
- "updated": "2026-12-31T07:18+05:30",
+ "updated": "2027-01-01T07:01+05:30",
  "figures": [
   {
-   "label": "LME aluminium (3-month)",
-   "value": "$2,532/t",
-   "as_of": "2026-12-30",
-   "note": "-1.1% vs 29 Dec",
+   "label": "Aluminium (Trading Economics benchmark)",
+   "value": "$2,491.20/t",
+   "as_of": "2026-12-31",
+   "note": "-0.50% on the day; CFD-based quote, not the LME official price",
    "source": {
-    "publisher": "Westmetall",
-    "url": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Al_cash"
+    "publisher": "Trading Economics",
+    "url": "https://tradingeconomics.com/commodity/aluminum"
    }
   },
   {
-   "label": "China aluminium fluoride",
-   "value": "13,400-13,800 yuan/t",
-   "as_of": "2026-12-24",
-   "note": "steady in SMM weekly review",
+   "label": "China spot aluminium (SMM A00)",
+   "value": "17,850 yuan/t",
+   "as_of": "2026-12-31",
+   "note": "Down 22.2% from 22,940 yuan/t on 1 December",
    "source": {
     "publisher": "Shanghai Metals Market (SMM)",
-    "url": "https://news.metal.com/newscontent/QS4JAVAGC3ZT4TBJK2LNSXHJZPSGCDXFGTXBZIQ-raw-material-market-continues-to-weaken-while-tight-spot-cargo-supply-supports-stable-prices-smm-fluoride-salt-weekly-review"
-   }
-  },
-  {
-   "label": "China cryolite",
-   "value": "8,600-9,400 yuan/t",
-   "as_of": "2026-12-24",
-   "note": "stable",
-   "source": {
-    "publisher": "Shanghai Metals Market (SMM)",
-    "url": "https://news.metal.com/newscontent/QS4JAVAGC3ZT4TBJK2LNSXHJZPSGCDXFGTXBZIQ-raw-material-market-continues-to-weaken-while-tight-spot-cargo-supply-supports-stable-prices-smm-fluoride-salt-weekly-review"
-   }
-  },
-  {
-   "label": "Alufluoride share price",
-   "value": "Rs 652",
-   "as_of": "2026-12-30",
-   "note": "-1.42% on the day; market cap Rs 510 cr",
-   "source": {
-    "publisher": "Screener",
-    "url": "https://www.screener.in/company/ALUFLUOR/"
+    "url": "https://news.metal.com/newscontent/7CLKFJIJDPIARHPEASNGZZSHS6FY3JW2QHYIRMA-december-aluminum-prices-plunge-loss-pressure-gradually-emerges-smm-analysis"
    }
   }
  ],
  "items": [
+  {
+   "date": "2026-12-31",
+   "title": "SMM sees China AlF3 prices edging down in January as aluminium slumps",
+   "text": "SMM expects China's aluminium fluoride prices to edge down slightly in January 2027, after inelastic demand lifted fluoride salt prices slightly in December. It said its China spot aluminium price fell from 22,940 yuan/t on 1 December to 17,850 yuan/t on 31 December, a 22.2% drop. A softer Chinese AlF3 market could lower the price of competing imports into India, while weaker metal prices would pressure smelter earnings if they carry through globally.",
+   "tone": "watch",
+   "companies": [
+    "ALUFLUOR",
+    "TANFACIND",
+    "NATIONALUM",
+    "HINDALCO",
+    "VAML"
+   ],
+   "sources": [
+    {
+     "publisher": "Shanghai Metals Market (SMM)",
+     "title": "December Aluminum Prices Plunge, Loss Pressure Gradually Emerges [SMM Analysis]",
+     "url": "https://news.metal.com/newscontent/7CLKFJIJDPIARHPEASNGZZSHS6FY3JW2QHYIRMA-december-aluminum-prices-plunge-loss-pressure-gradually-emerges-smm-analysis",
+     "date": "2026-12-31"
+    }
+   ],
+   "added": "2027-01-01"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Vedanta Aluminium's Rs 3,400 crore buyback at Rs 425 a share runs 1-7 January",
+   "text": "Vedanta Aluminium Metal's tender offer for up to 8 crore shares at Rs 425 each runs from 1 to 7 January 2027, funded from internal surplus cash. Business Today put the price at a premium of about 21% to a Rs 338.20 close and reported the stock trading 3% higher at Rs 348.80 on 31 December. It is a capital return by a major aluminium smelter, with no direct effect on AlF3 demand.",
+   "tone": "info",
+   "companies": [
+    "VAML"
+   ],
+   "sources": [
+    {
+     "publisher": "Business Today",
+     "title": "Vedanta Aluminium Metal share buyback: Check key dates, offer price, premium on the issue",
+     "url": "https://businesstoday.in/markets/stocks/story/vedanta-aluminium-metal-share-buyback-check-key-dates-offer-price-premium-on-the-issue-576579-2026-12-31",
+     "date": "2026-12-31"
+    }
+   ],
+   "added": "2027-01-01"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "EGA restores full production at Al Taweelah smelter ahead of schedule",
+   "text": "Emirates Global Aluminium has restored full production at Al Taweelah, shut after attacks on 28 March, with the last of 1,262 reduction cells restarted on 28 December. The smelter produced 1.6 million tonnes of cast metal in 2025. The returning Gulf supply is a headwind for aluminium prices and so for Indian producers' realisations.",
+   "tone": "bad",
+   "companies": [
+    "NATIONALUM",
+    "HINDALCO",
+    "VAML"
+   ],
+   "sources": [
+    {
+     "publisher": "Gulf News",
+     "title": "EGA Restores Al Taweelah Smelter Ahead of Schedule, Saving $125 Million",
+     "url": "https://gulfnews.com/business/ega-restores-al-taweelah-before-2026-ends-beats-target-1.500800563",
+     "date": "2026-12-30"
+    }
+   ],
+   "added": "2027-01-01"
+  },
   {
    "date": "2026-12-30",
    "title": "LME aluminium three-month falls to $2,532/t, down about 4% since 24 December",

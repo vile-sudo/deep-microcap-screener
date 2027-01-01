@@ -1,48 +1,172 @@
 {
- "updated": "2026-12-31T07:25+05:30",
+ "updated": "2027-01-01T07:06+05:30",
  "figures": [
   {
-   "label": "Kingboard FR-4 laminate price rise",
-   "value": "+10%",
-   "as_of": "2026-12-28",
-   "note": "Thin-cloth prepreg +20%",
-   "source": {
-    "publisher": "Sohu",
-    "url": "https://www.sohu.com/a/1121498183_121059119"
-   }
-  },
-  {
-   "label": "LME copper, cash settlement",
-   "value": "$11,985/t",
-   "as_of": "2026-12-30",
-   "note": "3-month $12,016.50/t",
+   "label": "LME copper (cash)",
+   "value": "$12,280/t",
+   "as_of": "2026-12-31",
+   "note": "+2.5% vs $11,985 on 30 Dec (our calculation)",
    "source": {
     "publisher": "Westmetall",
-    "url": "https://www.westmetall.com/en/markdaten.php"
+    "url": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Cu_cash&year=2026"
    }
   },
   {
-   "label": "Ratnaveer share price (NSE)",
-   "value": "Rs 228.20",
-   "as_of": "2026-12-30",
+   "label": "Ratnaveer share price",
+   "value": "Rs 217",
+   "as_of": "2026-12-31",
    "note": "-5.00% on the day",
    "source": {
-    "publisher": "Dhan",
-    "url": "https://dhan.co/stocks/ratnaveer-precision-engineering-ltd-share-price/"
+    "publisher": "Screener",
+    "url": "https://www.screener.in/company/RATNAVEER/"
    }
   },
   {
-   "label": "Kaynes share price (NSE)",
-   "value": "Rs 2,328",
-   "as_of": "2026-12-30",
-   "note": "-9.94% on the day",
+   "label": "Kaynes share price",
+   "value": "Rs 2,311",
+   "as_of": "2026-12-31",
+   "note": "-0.73% on the day",
    "source": {
-    "publisher": "Repute Today",
-    "url": "https://www.reputetoday.com/business/kaynes-technology-shares-plunge-10-to-52-week-low-as-two-day-sell-off-wipes-out-nearly-14/14697/"
+    "publisher": "Screener",
+    "url": "https://www.screener.in/company/KAYNES/consolidated/"
+   }
+  },
+  {
+   "label": "Syrma SGS share price",
+   "value": "Rs 1,652",
+   "as_of": "2026-12-31",
+   "note": "-3.36% on the day",
+   "source": {
+    "publisher": "Screener",
+    "url": "https://www.screener.in/company/SYRMA/consolidated/"
    }
   }
  ],
  "items": [
+  {
+   "date": "2026-12-31",
+   "title": "Syrma SGS falls on copper cost worry while Hindalco gains after US tariff move",
+   "text": "Syrma SGS closed at Rs 1,652, down 3.36%, after falling nearly 6% intraday as reports linked the drop to higher copper costs; Equitypandit noted the company had given no specific reason. Hindalco, which has a copper business, closed at Rs 909, a 3.87% move higher, though Business Upturn noted the US duty affects it only indirectly. The split shows how a copper spike can hurt electronics makers' margins while helping sentiment on metal producers.",
+   "tone": "watch",
+   "companies": [
+    "SYRMA",
+    "HINDALCO"
+   ],
+   "sources": [
+    {
+     "publisher": "Equitypandit",
+     "title": "Syrma SGS Shares Drop as Copper Surge Raises Cost Worries",
+     "url": "https://www.equitypandit.com/syrma-sgs-shares-drop-as-copper-surge-raises-cost-worries/",
+     "date": "2026-12-31"
+    },
+    {
+     "publisher": "CNBC TV18 via TradingView",
+     "title": "News by CNBC TV18 on TradingView, 31 December 2026",
+     "url": "https://www.tradingview.com/news/cnbctv:46e60fe50094b:0/",
+     "date": "2026-12-31"
+    },
+    {
+     "publisher": "Business Upturn",
+     "title": "Hindalco share price rises 3.9% on copper rally",
+     "url": "https://businessupturn.com/finance/stock-market/hindalco-shares-rise-3-9-to-rs909-as-copper-rallies-on-us-refined-copper-tariff/",
+     "date": "2026-12-31"
+    },
+    {
+     "publisher": "Screener",
+     "title": "Syrma SGS Technology Ltd share price",
+     "url": "https://www.screener.in/company/SYRMA/consolidated/",
+     "date": "2026-12-31"
+    }
+   ],
+   "added": "2027-01-01"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Ratnaveer drops another 5% to Rs 217, further below its Rs 264 rights price",
+   "text": "Ratnaveer closed at Rs 217 on 31 December, down 5%, with a market value of about Rs 1,820 crore. The slide has continued despite the company's earlier denial of social media rumours tying it to Enforcement Directorate searches. As a key listed name in India's planned domestic laminate capacity, its fall matters for sentiment on the theme.",
+   "tone": "bad",
+   "companies": [
+    "RATNAVEER"
+   ],
+   "sources": [
+    {
+     "publisher": "Screener",
+     "title": "Ratnaveer Precision Engineering Ltd share price",
+     "url": "https://www.screener.in/company/RATNAVEER/",
+     "date": "2026-12-31"
+    },
+    {
+     "publisher": "Univest",
+     "title": "Ratnaveer Precision Engineering Lower Circuit Streak",
+     "url": "https://univest.in/blogs/why-ratnaveer-share-lower-circuit-consecutive-2026",
+     "date": "2026-12-31"
+    },
+    {
+     "publisher": "DSIJ",
+     "title": "10 Stocks Hit Back-to-Back Lower Circuits",
+     "url": "https://insights.dsij.in/dsijarticledetail/10-stocks-hit-back-to-back-lower-circuits-61291",
+     "date": "2026-12-30"
+    }
+   ],
+   "added": "2027-01-01"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Kaynes ends 2026 at Rs 2,311, down 42.4% for the year",
+   "text": "Kaynes closed at Rs 2,311 on 31 December, down 0.73% on the day and down from Rs 4,013 at the end of 2025, against a 3.1% fall in the Nifty 50. Univest's review points to sharp falls after the May results, when reports cited missed guidance and execution delays, and after weak Q2 FY27 results in November. Execution on its new PCB plant, due for commercial rollout in Q4 FY27, is a key thing to watch.",
+   "tone": "bad",
+   "companies": [
+    "KAYNES"
+   ],
+   "sources": [
+    {
+     "publisher": "Univest",
+     "title": "Kaynes Technology stock performance in 2026: Returns and 2027 Outlook",
+     "url": "https://univest.in/blogs/kaynes-technology-stock-performance-review-and-outlook",
+     "date": "2026-12-31"
+    },
+    {
+     "publisher": "Screener",
+     "title": "Kaynes Technology India Ltd share price",
+     "url": "https://www.screener.in/company/KAYNES/consolidated/",
+     "date": "2026-12-31"
+    }
+   ],
+   "added": "2027-01-01"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "US puts 15% tariff on refined copper from 1 January; LME copper rises on 31 December",
+   "text": "A proclamation signed on 30 December imposes a 15% tariff on refined copper imports into the US from 1 January 2027, rising to 30% from 1 January 2028; Reuters lists cathodes, wire bars, billets and unwrought alloys among the covered products. LME cash copper was $12,280 a tonne on 31 December against $11,985 a day earlier, while three-month metal rose less, to $12,100 from $12,016.50. Copper foil is a core laminate input, so a sustained rise would matter for India's planned CCL plants and PCB makers; that link is our inference, as the duty itself applies to US imports.",
+   "tone": "watch",
+   "companies": [
+    "HINDALCO",
+    "SYRMA",
+    "RATNAVEER",
+    "KAYNES"
+   ],
+   "sources": [
+    {
+     "publisher": "The White House",
+     "title": "Further Strengthening Actions Taken to Adjust Imports of Copper into the United States",
+     "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/",
+     "date": "2026-12-30"
+    },
+    {
+     "publisher": "BOE Report (Reuters)",
+     "title": "What do Trump's new copper tariffs cover and who supplies the US?",
+     "url": "https://boereport.com/2026/12/31/what-do-trumps-new-copper-tariffs-cover-and-who-supplies-the-us/",
+     "date": "2026-12-31"
+    },
+    {
+     "publisher": "Westmetall",
+     "title": "LME Copper cash-settlement, 3-month and stock, 2026",
+     "url": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Cu_cash&year=2026",
+     "date": "2026-12-31"
+    }
+   ],
+   "added": "2027-01-01"
+  },
   {
    "date": "2026-12-30",
    "title": "Ratnaveer falls to Rs 228, about 56% down in six sessions, below its Rs 264 rights price",
@@ -232,24 +356,6 @@
     }
    ],
    "added": "2026-11-20"
-  },
-  {
-   "date": "2026-11-16",
-   "title": "Kaynes Q2 FY27 PAT falls 65% to Rs 39.8 crore; stock hits 52-week low",
-   "text": "Kaynes reported Q2 FY27 revenue from operations of Rs 952.5 crore (+4.4% YoY) and EBITDA of Rs 125.6 crore (-16.2%). Consolidated net profit fell 65% YoY to Rs 39.8 crore from Rs 115.7 crore; the order book was Rs 10,625.2 crore (about +31%). The shares hit a 52-week low of Rs 2,744 on 16 Nov. The source does not mention PCB or CCL plans, so the weaker core EMS earnings raise the bar for the PCB/laminate angle to offset them. Other outlets give slightly different profit figures.",
-   "tone": "bad",
-   "companies": [
-    "KAYNES"
-   ],
-   "sources": [
-    {
-     "publisher": "Goodreturns",
-     "title": "Kaynes Technology Shares Crashes 14% Today After Q2 Net Profit Falls 65% YoY, Stock Hits 52-Week Low",
-     "url": "https://www.goodreturns.in/news/kaynes-technology-shares-crashes-14-today-after-q2-net-profit-falls-65-yoy-stock-hits-52-week-low-1547201.html",
-     "date": "2026-11-16"
-    }
-   ],
-   "added": "2026-11-17"
   }
  ]
 }

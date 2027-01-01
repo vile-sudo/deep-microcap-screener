@@ -1,38 +1,120 @@
 {
- "updated": "2026-12-31T08:19+05:30",
+ "updated": "2027-01-01T08:01+05:30",
  "figures": [
   {
-   "label": "Brent crude (Feb contract settlement)",
-   "value": "$87.03/bbl",
-   "as_of": "2026-12-30",
-   "note": "-2.62% on the day; early Dec 31 trade was quoted at $86.33, +2.4% (contract mont",
+   "label": "Brent crude (March)",
+   "value": "$90.33/bbl",
+   "as_of": "2026-12-31",
+   "note": "+7.13% on the day",
    "source": {
-    "publisher": "The Nation Thailand",
-    "url": "https://www.nationthailand.com/news/world/40075254"
+    "publisher": "GlobalEye24",
+    "url": "https://globaleye24.com/news/oil-jumps-more-than-5-pct-to-close-2026-near-annual-highs-7822"
    }
   },
   {
-   "label": "WTI crude (settlement)",
-   "value": "$76.36/bbl",
-   "as_of": "2026-12-30",
-   "note": "-3.26% on the day",
+   "label": "WTI crude",
+   "value": "$80.87/bbl",
+   "as_of": "2026-12-31",
+   "note": "+5.9% on the day",
    "source": {
-    "publisher": "The Nation Thailand",
-    "url": "https://www.nationthailand.com/news/world/40075254"
+    "publisher": "Global Oil Shock",
+    "url": "https://globaloilshock.com/en/news/brent-crude-price-trump-iran-strikes-red-sea-mines-31-december-2026/"
    }
   },
   {
-   "label": "Domestic ATF, Delhi",
-   "value": "Rs 1,15,008.77/kl",
-   "as_of": "2026-12-01",
-   "note": "Down about 17% at the December monthly revision; conventional jet fuel, not SAF",
+   "label": "Brent 2027 forecast (Reuters poll)",
+   "value": "$82.33/bbl",
+   "as_of": "2026-12-31",
+   "note": "vs $84.05 in November poll",
    "source": {
-    "publisher": "OfficeNewz",
-    "url": "https://officenewz.com/2026/12/01/atf-prices-fall-nearly-17-in-december-for-domestic-airlines-15-for-international-spicejet-indigo-gain-up-to-5/"
+    "publisher": "Reuters (via WKZO)",
+    "url": "https://wkzo.com/2026/12/31/oil-prices-seen-easing-in-2027-as-supply-set-to-grow-reuters-poll/"
+   }
+  },
+  {
+   "label": "Praj Industries (NSE)",
+   "value": "Rs 225.74",
+   "as_of": "2026-12-31",
+   "note": "52-week low Rs 220.20",
+   "source": {
+    "publisher": "Dhan",
+    "url": "https://dhan.co/stocks/praj-industries-ltd-share-price/"
    }
   }
  ],
  "items": [
+  {
+   "date": "2026-12-31",
+   "title": "Brent settles up 7.1% at $90.33 as US strikes on Iran are weighed",
+   "text": "Brent's March contract settled at $90.33 a barrel on 31 December, up $6.01 or 7.1%, and WTI settled at $80.87. Reported drivers included possible renewed US strikes on Iran and Red Sea and Hormuz shipping risks, with holiday trading possibly amplifying the move. A sustained rise would lift crude costs for Indian refiners and feed into the price of conventional jet fuel that SAF is measured against.",
+   "tone": "bad",
+   "companies": [
+    "IOC",
+    "BPCL",
+    "HINDPETRO",
+    "MRPL"
+   ],
+   "sources": [
+    {
+     "publisher": "Global Oil Shock",
+     "title": "Brent Crude Price: $90.33 Close as Trump Weighs Iran Strikes",
+     "url": "https://globaloilshock.com/en/news/brent-crude-price-trump-iran-strikes-red-sea-mines-31-december-2026/",
+     "date": "2026-12-31"
+    },
+    {
+     "publisher": "GlobalEye24",
+     "title": "Oil jumps more than 5% to close 2026 near annual highs",
+     "url": "https://globaleye24.com/news/oil-jumps-more-than-5-pct-to-close-2026-near-annual-highs-7822",
+     "date": "2026-12-31"
+    }
+   ],
+   "added": "2027-01-01"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Reuters poll cuts 2027 Brent forecast to $82.33 as Gulf supply recovers",
+   "text": "A December poll of 29 economists and analysts put Brent's 2027 average at $82.33 a barrel, down from $84.05 in November, and WTI at $76.90, down from $78.54. It cites an expected surplus of about 2.5 million barrels per day, with geopolitical disruption the main upside risk. For Indian refiners this points to lower crude costs than the year-end spike implies, though it is only a forecast.",
+   "tone": "watch",
+   "companies": [
+    "IOC",
+    "BPCL",
+    "HINDPETRO",
+    "MRPL"
+   ],
+   "sources": [
+    {
+     "publisher": "Reuters (via WKZO)",
+     "title": "Oil prices seen easing in 2027 as supply set to grow: Reuters poll",
+     "url": "https://wkzo.com/2026/12/31/oil-prices-seen-easing-in-2027-as-supply-set-to-grow-reuters-poll/",
+     "date": "2026-12-31"
+    }
+   ],
+   "added": "2027-01-01"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Praj Industries touches 52-week low of Rs 220.20",
+   "text": "Praj traded at Rs 225.74 on the NSE late on 31 December, flat on the day, after touching Rs 220.20, its 52-week low. That is below the Rs 241.35 low of 30 October noted in the weekly edition. The sector's main listed SAF technology supplier remains under pressure.",
+   "tone": "bad",
+   "companies": [
+    "PRAJIND"
+   ],
+   "sources": [
+    {
+     "publisher": "Dhan",
+     "title": "Praj Industries Share Price Today - PRAJIND Live Updates NSE/BSE",
+     "url": "https://dhan.co/stocks/praj-industries-ltd-share-price/",
+     "date": "2026-12-31"
+    },
+    {
+     "publisher": "ICICI Direct",
+     "title": "Praj Industries Share Price - Live NSE/BSE Updates",
+     "url": "https://www.icicidirect.com/stocks/praj-industries-ltd-share-price",
+     "date": "2026-12-31"
+    }
+   ],
+   "added": "2027-01-01"
+  },
   {
    "date": "2026-12-31",
    "title": "Oil rebounds in early trade after new Houthi strikes, following a 3% fall",
