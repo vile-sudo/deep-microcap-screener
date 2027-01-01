@@ -28,7 +28,7 @@
 @media (prefers-reduced-motion:reduce){ #ds-splash *{animation:none !important} .sp-bar i{left:30%} }
 </style>
 <link rel="preload" href="/static/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/static/style.css?v=152">
+<link rel="stylesheet" href="/static/style.css?v=153">
 <link rel="stylesheet" href="/static/dark.css?v=87">
 </head>
 <body>
@@ -234,12 +234,12 @@
       <select class="gal-select" id="dl-date" aria-label="Trading day"></select>
       <input id="dl-q" class="gal-search" type="search" autocomplete="off" spellcheck="false" placeholder="Search symbol, company or client">
       <select class="gal-select" id="dl-kind" aria-label="Deal type">
-        <option value="">Bulk and block</option>
+        <option value="">All types</option>
         <option value="bulk">Bulk only</option>
         <option value="block">Block only</option>
       </select>
       <select class="gal-select" id="dl-side" aria-label="Side">
-        <option value="">Buy and sell</option>
+        <option value="">Both sides</option>
         <option value="BUY">Buy only</option>
         <option value="SELL">Sell only</option>
       </select>
@@ -260,7 +260,7 @@
         <option value="trader">Same-day traders</option>
       </select>
       <select class="gal-select" id="dl-qty" aria-label="Smallest quantity">
-        <option value="">Any quantity</option>
+        <option value="">Any qty</option>
         <option value="100000">Qty 1 lakh+</option>
         <option value="500000">Qty 5 lakh+</option>
         <option value="1000000">Qty 10 lakh+</option>
@@ -281,8 +281,8 @@
         <option value="25">₹25 cr+</option>
         <option value="100">₹100 cr+</option>
       </select>
-      <button class="btn" id="dl-board" type="button" aria-pressed="false">Board companies only</button>
-      <button class="btn on" id="dl-clean" type="button" aria-pressed="true" title="Hides deals where the same client bought and sold the same stock on the same day and ended close to flat (trading firms, not positions). Click to show every deal.">Hide same-day round trips</button>
+      <button class="btn" id="dl-board" type="button" aria-pressed="false" title="Keep only deals in companies on the board">Board only</button>
+      <button class="btn on" id="dl-clean" type="button" aria-pressed="true" title="Hides deals where the same client bought and sold the same stock on the same day and ended close to flat (trading firms, not positions). Click to show every deal.">Hide round trips</button>
       <button class="theme-back" id="dl-clear" type="button">Clear</button>
     </div>
     <div class="mv-count" id="dl-count"></div>
@@ -672,6 +672,6 @@
 <script src="/static/clock.js?v=1" defer></script>
 <script src="/static/asme-certified.js?v=5" defer></script>
 <script src="/static/navhist.js?v=1" defer></script>
-<script src="/static/app.js?v=190" defer></script>
+<script src="/static/app.js?v=191" defer></script>
 </body>
 </html>

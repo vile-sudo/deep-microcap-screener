@@ -158,3 +158,17 @@
 .in-w-card li u{text-decoration:none;font-weight:600}
 .in-dlv{display:block;margin-top:1px;font-size:11px;color:var(--muted);white-space:nowrap;cursor:help}
 .in-prom-dlv{cursor:help}
+/* Deals tab: every filter on one line, and the whole table inside the screen (a long client name wraps) */
+#dltab-deals .mv-toolbar{flex-wrap:nowrap;gap:5px}
+#dltab-deals .mv-toolbar:has(.dh-custom:not([hidden])){flex-wrap:wrap}
+#dltab-deals .mv-toolbar .gal-select{flex:0 0 auto;min-width:0;padding:0 2px 0 8px;font-size:12.5px}
+#dltab-deals .mv-toolbar #dl-date{max-width:118px}
+#dltab-deals .mv-toolbar .dh-period{flex:0 1 auto;min-width:0;flex-wrap:nowrap}
+#dltab-deals .mv-toolbar .gal-search{flex:1 1 90px;min-width:90px;padding:0 9px;font-size:12.5px}
+#dltab-deals .mv-toolbar .btn,#dltab-deals .mv-toolbar .theme-back{flex:none;white-space:nowrap;padding-left:9px;padding-right:9px;font-size:12.5px}
+@media(max-width:1330px){#dltab-deals .mv-toolbar{flex-wrap:wrap}}
+#dl-body .mv-table{width:100%}
+#dl-body .mv-table th,#dl-body .mv-table td{padding-left:8px;padding-right:8px}
+#dl-body .mv-table td:nth-child(2){white-space:normal;max-width:190px}
+#dl-body .mv-table td:nth-child(4){white-space:normal;overflow-wrap:anywhere;min-width:180px}
+#dl-body .mv-table td:last-child,#dl-body .mv-table th:last-child{min-width:0;white-space:nowrap}

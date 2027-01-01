@@ -95,7 +95,7 @@ function dlBuildControls(){
   DL.built=true; dhInject('deals');
   const dates=[...new Set(DL.data.deals.map(d=>d.date))].sort().reverse();
   const dateSel=document.getElementById('dl-date');
-  dateSel.innerHTML='<option value="">Every day on record</option>'+
+  dateSel.innerHTML='<option value="">All days</option>'+
     dates.map(d=>`<option value="${d}">${esc(mvDay(d))}${d===dates[0]?' (latest)':''}</option>`).join('');
   dateSel.onchange=dlRenderTable;
   let t=0;
@@ -207,7 +207,7 @@ function dhInject(tab){
   const yNow=new Date().getFullYear(), years=[]; for(let y=yNow;y>=DH_FIRST_YEAR;y--) years.push(y);
   const wrap=document.createElement('span'); wrap.className='dh-period';
   wrap.innerHTML=`<select class="gal-select" id="${P}-period" aria-label="Period" title="Pick a period in the last 3 years, a calendar year, or your own dates">
-      <option value="">Recent (nightly feed)</option><option value="3m">Last 3 months</option><option value="6m">Last 6 months</option>
+      <option value="" title="The nightly feed: about the last four months">Recent</option><option value="3m">Last 3 months</option><option value="6m">Last 6 months</option>
       <option value="1y">Last 1 year</option><option value="3y">Last 3 years</option>
       <optgroup label="Calendar year">${years.map(y=>`<option value="y${y}">${y}</option>`).join('')}</optgroup>
       <option value="custom">Custom dates…</option></select>
@@ -532,6 +532,7 @@ async function openInsiderTrades(){
 
 function inBuildControls(){
   IN.built=true; dhInject('ins');
+  { const dp=document.getElementById('dl-period'); if(dp){ dp.options[0].textContent='Recent'; dp.title='Recent: the nightly feed, about four months. Or pick a period in the last 3 years, a calendar year, or your own dates'; } }
   { const per=document.getElementById('in-period'); if(per){ per.options[0].textContent='Recent'; per.title='Recent: the nightly feed, about four months. Or pick a period in the last 3 years, a calendar year, or your own dates'; } }
   const dates=[...new Set(IN.data.trades.map(t=>t.date))].sort().reverse();
   const dateSel=document.getElementById('in-date');
