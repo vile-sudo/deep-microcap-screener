@@ -484,6 +484,9 @@ def test_insider_starred_companies_are_followed(site, browser):
     assert page.locator("#in-starred [data-in-card]").get_attribute("data-in-card") == symbol
     assert page.locator(".in-prom-row .al-star.on").count() == 1 and page.locator("#in-starred li").count() >= 1
     assert not page.locator("#in-starred .upd-new").count()           # nothing is new the moment it is starred
+    check = page.locator("#in-starred [data-in-card] .in-w-check")     # the promoter-selling check, one verdict a card
+    assert check.count() == 1 and ("Promoter selling" in check.inner_text()) == (page.locator("#in-starred .in-w-card.psell").count() == 1)
+    assert "Promoter selling" in check.inner_text() or "No promoter selling" in check.inner_text()
     saved = page.evaluate("() => JSON.parse(localStorage.getItem('dms.inwatch'))")
     assert saved["syms"] == [symbol] and saved["seen"], saved
     # a later visit, with filings that arrived in between
@@ -624,5 +627,78 @@ def test_announcement_columns_sort(site, browser):
     assert texts == sorted(texts)
     page.click("#an-clear")
     assert page.input_value("#an-sort") == "date" and page.evaluate(col, 1) == sorted(page.evaluate(col, 1), reverse=True)
+    assert not errors, f"JavaScript errors: {errors}"
+    page.close()
+
+
+def test_company_order_flow_tab(site, browser):
+    """A company's Order flow tab: the live order book, the recorded footprint and the day-by-day record
+    (answers stubbed here -- the real ones need Zerodha), and a visitor who may not see it gets no tab."""
+    import json
+    import urllib.request
+    code = json.load(urllib.request.urlopen(site + "/api/companies"))[0]["code"]
+    bars, px = {}, 100.0
+    for i in range(20):                                   # 09:15 .. 10:50
+        t = f"{9 + (15 + 5 * i) // 60:02d}:{(15 + 5 * i) % 60:02d}"
+        o, px = px, round(px + (0.1 if i % 3 else -0.05), 2)
+        bars[t] = {"o": o, "h": max(o, px), "l": min(o, px), "c": px, "v": 500, "buy": 300, "sell": 200,
+                   "lv": {f"{o:.2f}": [200, 0], f"{px:.2f}": [0, 300]}}
+    summary = {"date": "2026-12-31", "buy": 6000, "sell": 4000, "delta": 2000, "recorded": 10000, "volume": 12000,
+               "close": px, "prev_close": 99.0, "bars": 20, "tbq": 5000, "tsq": 7000}
+    day = {"code": code, "date": "2026-12-31", "summary": summary, "bars": bars, "depth": [], "last": None}
+    depth = {"status": "live", "code": code, "symbol": "TESTCO", "exchange": "NSE", "market_open": False, "as_of": "15:30:00",
+             "ltp": 101.5, "ltq": 1, "ltt": "15:29", "atp": 100.9, "vol": 12000, "tbq": 5000, "tsq": 7000, "open": 100.0,
+             "high": 102.0, "low": 99.5, "prev_close": 99.0, "lower_circuit": 89.1, "upper_circuit": 108.9,
+             "bids": [[101.45 - i / 100, 50 + i, 1] for i in range(5)], "asks": [[101.55 + i / 100, 60 + i, 2] for i in range(5)]}
+    state = {"allowed": True}
+
+    def handle(route):
+        url = route.request.url
+        if "127.0.0.1" not in url:
+            return route.abort()
+        if "/api/orderflow/status" in url:
+            return route.fulfill(json={"allowed": state["allowed"]})
+        if "/api/orderflow/depth" in url:
+            return route.fulfill(json=depth)
+        if "/api/orderflow/day" in url:
+            older = "date=2026-12-30" in url
+            return route.fulfill(json={"days": ["2026-12-30", "2026-12-31"], "recording": False,
+                                       "history": [summary, {**summary, "date": "2026-12-30", "delta": -900}],
+                                       "day": {**day, "date": "2026-12-30", "bars": dict(list(bars.items())[:3])} if older else day})
+        return route.continue_()
+
+    page = browser.new_page(viewport={"width": 1440, "height": 900})
+    errors = []
+    page.on("pageerror", lambda e: errors.append(str(e)))
+    page.route("**/*", handle)
+    page.goto(f"{site}/#v=company&c={code}&ct=orderflow", wait_until="load")
+    page.wait_for_selector(".of-fp", timeout=60000)
+    assert page.locator(".cp-tabs [data-cpt='orderflow'].on").count() == 1
+    assert page.locator(".of-book tbody tr").count() == 10 and "101.50" in page.inner_text(".of-head")
+    assert "5,000" in page.inner_text(".of-book:not(.of-sell) tfoot") and "7,000" in page.inner_text(".of-sell tfoot")
+    heads = lambda: page.evaluate("() => [...document.querySelectorAll('.of-fp thead th')].slice(1).map(th => th.textContent)")  # noqa: E731
+    assert len(heads()) == 12 and heads()[-1] == "10:50"                      # opens on the latest bars
+    assert page.is_disabled("[data-of-step='1']")
+    page.click("[data-of-step='-1']")
+    assert heads()[-1] == "10:20" and not page.is_disabled("[data-of-step='1']")
+    page.click("[data-of-step='-1']")
+    assert heads()[0] == "09:15" and page.is_disabled("[data-of-step='-1']")
+    assert "+100" in page.inner_text(".of-fp tfoot .of-delta")                # 300 bought, 200 sold in every bar
+    assert page.evaluate("() => { const w=document.querySelector('.of-wrap'); return w.scrollWidth <= w.clientWidth + 1; }")
+    assert page.locator(".of-hist tbody tr").count() == 2
+    page.click(".of-hist tbody tr[data-of-day='2026-12-30']")
+    page.wait_for_function("document.querySelectorAll('.of-fp thead th').length === 4")
+    assert page.input_value("#of-date") == "2026-12-30"
+    assert not errors, f"JavaScript errors: {errors}"
+    page.close()
+
+    state["allowed"] = False                                                  # a member: no tab, and the address falls back
+    page = browser.new_page(viewport={"width": 1440, "height": 900})
+    page.on("pageerror", lambda e: errors.append(str(e)))
+    page.route("**/*", handle)
+    page.goto(f"{site}/#v=company&c={code}&ct=orderflow", wait_until="load")
+    page.wait_for_selector(".cp-tabs", timeout=60000)
+    page.wait_for_timeout(800)
+    assert page.locator(".cp-tabs [data-cpt='orderflow']").count() == 0 and page.locator(".of-card").count() == 0
     assert not errors, f"JavaScript errors: {errors}"
     page.close()

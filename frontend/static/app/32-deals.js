@@ -737,20 +737,34 @@ function inwStar(sym){
   const on=INW.syms.has(sym);
   return `<button type="button" class="al-star${on?' on':''}" data-in-star="${ea(sym)}" aria-pressed="${on}" title="${on?'Stop following this company':'Follow: flag every new insider buy or sell on this company'}">${on?'&#9733;':'&#9734;'}</button>`;
 }
+/* the promoter check on a starred card: have the promoters (promoter, promoter group, promoter and director)
+   sold at all in the period on file? A sale can sit below the four latest trades the card lists, so it is
+   called out on a line of its own -- red with the count, shares, value and latest date, else a green all-clear. */
+function inwPromCheck(tr){
+  const p=tr.filter(inIsProm), sells=p.filter(t=>t.side==='SELL'), buys=p.filter(t=>t.side==='BUY');
+  const sum=(a,k)=>a.reduce((s,t)=>s+(+t[k]||0),0), n=(c,w)=>`${fmtI(c)} ${w}${c===1?'':'s'}`;
+  if(sells.length){
+    const mkt=sells.filter(t=>/market/i.test(t.mode||'')).length, who=[...new Set(sells.map(t=>t.person).filter(Boolean))];
+    return {sell:true, html:`<p class="in-w-check sell" title="${ea(who.join(', '))}"><b>&#9888; Promoter selling</b> ${n(sells.length,'sale')} · ${fmtI(sum(sells,'quantity'))} sh · ₹${fmt(sum(sells,'value_cr'),2)} cr · latest ${esc(inShortDay(sells[0].date))}
+      · ${mkt===sells.length?'all in the market':mkt?`${mkt} in the market`:'none in the market'}${buys.length?` · also bought ${fmtI(sum(buys,'quantity'))} sh`:''}</p>`};
+  }
+  return {sell:false, html:`<p class="in-w-check ok"><b>&#10003; No promoter selling</b> in the last four months${buys.length?` · promoters bought ${fmtI(sum(buys,'quantity'))} sh on ${n(new Set(buys.map(t=>t.date)).size,'day')}`:''}</p>`};
+}
 function inwPanelHtml(){
   if(!INW.syms.size) return '';
   const since=INW.from;
   const cards=[...INW.syms].map(sym=>{
     const tr=inwTrades(sym), fresh=since?tr.filter(t=>inStamp(t)>since).length:0;
-    return {sym, tr, fresh, name:(tr[0]||{}).name||sym};
-  }).sort((a,b)=>b.fresh-a.fresh || a.sym.localeCompare(b.sym));
+    return {sym, tr, fresh, name:(tr[0]||{}).name||sym, chk:inwPromCheck(tr)};
+  }).sort((a,b)=>b.fresh-a.fresh || (b.chk.sell-a.chk.sell) || a.sym.localeCompare(b.sym));
   return `<section class="in-starred" id="in-starred"><h4>&#9733; Starred companies</h4>
-    <p>Every insider buy or sell on these, checked each time the data refreshes (every evening and overnight). <b>New</b> marks what was filed since your last visit.</p>
-    <div class="in-w-grid">${cards.map(c=>`<div class="in-w-card${c.fresh?' fresh':''}" data-in-card="${ea(c.sym)}">
+    <p>Every insider buy or sell on these, checked each time the data refreshes (every evening and overnight). <b>New</b> marks what was filed since your last visit. Each card also says whether the promoters have sold.</p>
+    <div class="in-w-grid">${cards.map(c=>`<div class="in-w-card${c.fresh?' fresh':''}${c.chk.sell?' psell':''}" data-in-card="${ea(c.sym)}">
       <div class="in-w-head">${inwStar(c.sym)}<b class="mv-tick">${esc(c.sym)}</b><span class="in-w-name">${esc(c.name)}</span>${c.fresh?`<span class="upd-new">${c.fresh} new</span>`:''}
         <button type="button" class="btn" data-in-prom="${ea(c.sym)}">See trades</button></div>
+      ${c.chk.html}
       ${c.tr.length?`<ul>${c.tr.slice(0,Math.max(4,Math.min(c.fresh,10))).map(t=>`<li><span>${esc(inShortDay(t.date))}</span><b class="${t.side==='BUY'?'up':'dn'}">${t.side==='BUY'?'Buy':'Sell'}</b>
-        <i>${esc(t.person||'—')} · ${esc(t.category||'—')}${t.mode?` · <u>${esc(t.mode)}</u>`:''} · ${fmtI(t.quantity)} sh · ₹${fmt(t.value_cr,2)} cr${inDlv(t)!=null?` · <span title="${ea(inDlvTip(t.quantity,t.dlv[1],t.dlv[0]))}">${inDlvTxt(inDlv(t))} of delivery</span>`:''}</i>${since && inStamp(t)>since?'<span class="upd-new">New</span>':''}</li>`).join('')}</ul>
+        <i${t.side==='SELL'&&inIsProm(t)?' class="psell"':''}>${esc(t.person||'—')} · ${esc(t.category||'—')}${t.mode?` · <u>${esc(t.mode)}</u>`:''} · ${fmtI(t.quantity)} sh · ₹${fmt(t.value_cr,2)} cr${inDlv(t)!=null?` · <span title="${ea(inDlvTip(t.quantity,t.dlv[1],t.dlv[0]))}">${inDlvTxt(inDlv(t))} of delivery</span>`:''}</i>${since && inStamp(t)>since?'<span class="upd-new">New</span>':''}</li>`).join('')}</ul>
         ${c.tr.length>4?`<small>${fmtI(c.tr.length)} trades on record in this period</small>`:''}`
         :'<small>No insider buying or selling on record in the last four months.</small>'}
     </div>`).join('')}</div></section>`;

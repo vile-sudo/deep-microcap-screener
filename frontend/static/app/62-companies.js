@@ -156,7 +156,7 @@ function coListRender(){
 
 /* ---------- one company's page ---------- */
 const CO_TABS=[['overview','Overview'],['concall','Concall Summary'],['filings','Transcripts & Filings'],['financials','Financials'],
-               ['ownership','Ownership'],['peers','Peers'],['documents','Documents']];
+               ['ownership','Ownership'],['peers','Peers'],['documents','Documents'],['orderflow','Order flow']];
 /* "On the board" beside a name -- in Movers, Deals, Announcements, Insider Trading and the mover pop-up --
    opens that company's page. Caught on the way down so the row's own click (a pop-up, a sort) does not also fire. */
 document.addEventListener('click', e=>{
@@ -205,7 +205,7 @@ function coPageRender(){
     Promise.all(need).then(()=>{ if(VIEW==='company' && CO.code===d.code) coPageRender(); }); if(el.dataset.code!==d.code) return; }
   el.dataset.code=d.code;
   const m=coMetrics(d);
-  const tabHtml={overview:coOverview, concall:coConcall, filings:coFilings, financials:coFinancials, ownership:coOwnership, peers:coPeers, documents:coDocuments}[CO.tab] || coOverview;
+  const tabHtml={overview:coOverview, concall:coConcall, filings:coFilings, financials:coFinancials, ownership:coOwnership, peers:coPeers, documents:coDocuments, orderflow:ofAllowed()?coOrderflow:null}[CO.tab] || coOverview;
   const bse=/^\d+$/.test(String(d.code)) ? d.code : d.bse_code;
   el.innerHTML=`<nav class="cp-crumb"><a href="#" data-cp-nav="list">Companies</a> / <a href="#" data-cp-ind="${ea(base(d))}">${esc(shortT(base(d)))}</a> / <span>${esc(d.name)}</span></nav>
     <header class="cp-head">${coAvatar(d,true)}<div class="cp-title"><h2>${esc(d.name)}
@@ -215,7 +215,7 @@ function coPageRender(){
       <p>${d.nse_code&&!/^\d+$/.test(d.nse_code)?`NSE: <b>${esc(d.nse_code)}</b>`:''}${bse?`${d.nse_code&&!/^\d+$/.test(d.nse_code)?' · ':''}BSE: <b>${esc(bse)}</b>`:''}</p></div>
       <div class="cp-price"><b>₹${m.price!=null?m.price.toLocaleString('en-IN',{maximumFractionDigits:2}):'—'}</b>${m.chg!=null?`<span class="cp-chg ${m.chg>=0?'up':'dn'}">${m.chg>0?'+':''}${fmt(m.chg,2)}%</span>`:''}
         <small>${m.asof?`(${rcDayLong(m.asof)} close price)`:''}</small></div></header>
-    <div class="cp-tabs" role="tablist">${CO_TABS.map(([k,l])=>`<button type="button" role="tab" data-cpt="${k}" class="${CO.tab===k?'on':''}">${l}</button>`).join('')}</div>
+    <div class="cp-tabs" role="tablist">${CO_TABS.filter(t=>t[0]!=='orderflow'||ofAllowed()).map(([k,l])=>`<button type="button" role="tab" data-cpt="${k}" class="${CO.tab===k?'on':''}">${l}</button>`).join('')}</div>
     <div class="cp-pane">${tabHtml(d,m)}</div>`;
   el.querySelectorAll('[data-cpt]').forEach(b=>b.onclick=()=>{ CO.tab=b.dataset.cpt; coPageRender(); syncURL(); });
   el.querySelectorAll('[data-cp-nav]').forEach(a=>a.onclick=e=>{ e.preventDefault(); setView('companies'); });
@@ -231,6 +231,7 @@ function coPageRender(){
   el.querySelectorAll('[data-cp-range]').forEach(b=>b.onclick=()=>{ CO.range=b.dataset.cpRange; coPageRender(); });
   el.querySelectorAll('[data-cp-ft]').forEach(b=>b.onclick=()=>{ CO.ft=b.dataset.cpFt; coPageRender(); });
   el.querySelectorAll('[data-cp-more]').forEach(b=>b.onclick=()=>{ CO.more[b.dataset.cpMore]=!CO.more[b.dataset.cpMore]; coPageRender(); });
+  if(CO.tab==='orderflow' && ofAllowed()) ofMount(d.code);
 }
 
 function coTile(l, v, t){ return `<div class="cp-m"${t?` title="${ea(t)}"`:''}><span>${esc(l)}</span><b>${v}</b></div>`; }

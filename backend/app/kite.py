@@ -203,7 +203,13 @@ def ohlc(instruments: list[str]) -> dict:
     return out
 
 
-_INSTRUMENTS: dict = {"day": None, "map": {}}
+def quote(instruments: list[str]) -> dict:
+    """The full quote -- last trade, day's volume and average price, circuit limits, total quantity waiting
+    on each side and the five best bids and asks: {"NSE:INFY": {...}}. Up to 500 instruments a call."""
+    return _get("/quote", params=[("i", x) for x in instruments[:500]]).json().get("data") or {}
+
+
+_INSTRUMENTS: dict = {"day": None, "map": {}, "tokens": {}}
 
 
 def tradingsymbols() -> dict[tuple[str, str], str]:
@@ -216,7 +222,7 @@ def tradingsymbols() -> dict[tuple[str, str], str]:
     with _lock:
         if _INSTRUMENTS["day"] == today and _INSTRUMENTS["map"]:
             return _INSTRUMENTS["map"]
-    mapping = {}
+    mapping, tokens = {}, {}
     for exch in ("NSE", "BSE"):
         text = _get(f"/instruments/{exch}").text
         for row in csv.DictReader(io.StringIO(text)):
@@ -227,9 +233,19 @@ def tradingsymbols() -> dict[tuple[str, str], str]:
             # the plain symbol wins over a suffixed duplicate
             if (exch, base) not in mapping or ts == base:
                 mapping[(exch, base)] = ts
+                try:
+                    tokens[(exch, base)] = int(row["instrument_token"])
+                except (KeyError, ValueError):
+                    pass
     with _lock:
-        _INSTRUMENTS.update(day=today, map=mapping)
+        _INSTRUMENTS.update(day=today, map=mapping, tokens=tokens)
     return mapping
+
+
+def instrument_tokens() -> dict[tuple[str, str], int]:
+    """(exchange, exchange symbol) -> Kite instrument token, which is what the live feed is subscribed by."""
+    tradingsymbols()
+    return _INSTRUMENTS["tokens"]
 
 
 # ----------------------------------------------------------- market hours

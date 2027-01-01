@@ -1,0 +1,47 @@
+/* A company's Order flow tab (static/app/63-orderflow.js): the live order book and the recorded footprint. */
+.of-up{color:var(--good)} .of-dn{color:var(--crit)}
+.of-head{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:12px;font-variant-numeric:tabular-nums}
+.of-head b{font-size:16px} .of-head small{color:var(--muted)} .of-ltp{font-size:20px;font-weight:700;margin-left:6px}
+.of-tiles{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px 16px;margin-bottom:16px}
+.of-t span{display:block;font-size:12px;color:var(--muted)} .of-t b{font-size:15px;font-variant-numeric:tabular-nums}
+.of-books{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--grid)}
+.of-book{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;table-layout:fixed}
+.of-book.of-sell{border-left:1px solid var(--grid)}
+.of-book caption{text-align:left;font-weight:600;padding:10px 12px 4px;caption-side:top}
+.of-book th{font-weight:400;font-size:12px;color:var(--muted);padding:6px 12px}
+.of-book td{padding:6px 12px}
+.of-book th:first-child,.of-book td:first-child{text-align:left} .of-book th:last-child,.of-book td:last-child{text-align:right}
+.of-book th:nth-child(2),.of-book td:nth-child(2){text-align:right}
+.of-book.of-sell th:nth-child(2),.of-book.of-sell td:nth-child(2){text-align:left}
+.of-book tfoot td{border-top:1px solid var(--grid);color:var(--muted)}
+.of-q{position:relative} .of-q span{position:relative}
+.of-q i{position:absolute;top:2px;bottom:2px;opacity:.22;border-radius:2px}
+.of-qb i{right:0;background:var(--good)} .of-qs i{left:0;background:var(--crit)}
+
+.of-tools{display:flex;gap:6px;align-items:center}
+.of-date{font:inherit;font-size:13px;padding:5px 8px;border:1px solid var(--ring);border-radius:8px;background:var(--surface);color:var(--ink)}
+.of-sum{margin:0 0 10px}
+.of-wrap{overflow-x:auto}
+.of-fp{width:100%;min-width:860px;border-collapse:collapse;table-layout:fixed;font-size:11px;font-variant-numeric:tabular-nums}
+.of-fp th{font-weight:400;color:var(--muted);padding:1px 6px;text-align:right;white-space:nowrap}
+.of-fp thead th{text-align:center;padding-bottom:6px;font-size:12px}
+.of-fp tr>th:first-child{width:78px;text-align:right}
+.of-c{position:relative;height:18px;padding:0 3px 0 9px;white-space:nowrap;text-align:center;border-left:1px solid var(--grid)}
+.of-c .s,.of-c .b{display:inline-block;width:50%;padding:0 2px}
+.of-c .s{color:var(--crit);text-align:right} .of-c .b{color:var(--good);text-align:left}
+.of-c.bi{background:color-mix(in srgb,var(--good) 16%,transparent)} .of-c.si{background:color-mix(in srgb,var(--crit) 16%,transparent)}
+.of-c.poc{outline:1px solid var(--warn);outline-offset:-1px}
+.of-c.vah{box-shadow:inset 0 1px 0 var(--warn)} .of-c.val{box-shadow:inset 0 -1px 0 var(--warn)}
+.of-c.vah.val{box-shadow:inset 0 1px 0 var(--warn),inset 0 -1px 0 var(--warn)}
+.of-k{position:absolute;left:3px;top:0;bottom:0;width:1px} .of-k.of-kb{left:1px;width:5px}
+.of-k.u{background:var(--good)} .of-k.d{background:var(--crit)}
+.of-fp tfoot td{text-align:center;padding:3px 2px;border-left:1px solid var(--grid);font-size:12px}
+.of-fp tfoot tr:first-child td,.of-fp tfoot tr:first-child th{border-top:1px solid var(--axis);padding-top:6px}
+.of-fp tfoot .of-delta td{font-weight:700}
+.of-key{display:flex;flex-wrap:wrap;gap:6px 18px;margin:10px 0 0;font-size:12px;color:var(--muted)}
+.of-key i{display:inline-block;width:14px;height:10px;margin-right:6px;vertical-align:-1px}
+.of-key .k-poc{outline:1px solid var(--warn);outline-offset:-1px} .of-key .k-va{border-top:1px solid var(--warn);border-bottom:1px solid var(--warn)}
+.of-key .k-bi{background:color-mix(in srgb,var(--good) 30%,transparent)} .of-key .k-si{background:color-mix(in srgb,var(--crit) 30%,transparent)}
+.of-hist tbody tr{cursor:pointer} .of-hist tbody tr.on td{background:var(--surface-2)}
+.of-hist td,.of-hist th{text-align:right} .of-hist td:first-child,.of-hist th:first-child{text-align:left}
+@media (max-width:760px){ .of-tiles{grid-template-columns:repeat(2,minmax(0,1fr))} .of-books{grid-template-columns:1fr} .of-book.of-sell{border-left:0} }

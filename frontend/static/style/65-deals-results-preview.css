@@ -109,6 +109,11 @@
 .in-w-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(380px,1fr));gap:10px}
 .in-w-card{min-width:0;padding:10px 12px;border:1px solid var(--grid);border-radius:8px}
 .in-w-card.fresh{border-color:#e0a100}
+.in-w-card.psell{border-color:var(--crit)}
+.in-w-check{margin:0 0 6px;padding:5px 8px;border-radius:6px;font-size:12px;color:var(--ink2)}
+.in-w-check.sell{background:color-mix(in srgb,var(--crit) 12%,transparent)} .in-w-check.sell b{color:var(--crit)}
+.in-w-check.ok{background:color-mix(in srgb,var(--good) 10%,transparent)} .in-w-check.ok b{color:var(--good-ink)}
+.in-w-card li>i.psell{color:var(--crit)}
 .in-w-head{display:flex;align-items:center;gap:8px;margin-bottom:6px}
 .in-w-name{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:12px;color:var(--muted)}
 .in-w-head .btn{padding:4px 10px;font-size:12px}

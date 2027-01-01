@@ -19,7 +19,7 @@ from . import news_channel as news_feed
 from . import push, us_alerts, webpush
 from .routers import (account, alerts, asme, auth as auth_routes, charts, companies, deals, ipo_reports,
                        logic_gates, marginpulse, market, meta, movers, news_channel, push as push_routes,
-                       push_web as push_web_routes, reports, sectors, today as today_routes, watchlist, mcp as mcp_routes)
+                       push_web as push_web_routes, reports, sectors, today as today_routes, watchlist, mcp as mcp_routes, orderflow as orderflow_routes)
 
 settings = get_settings()
 
@@ -216,6 +216,20 @@ async def _sector_intraday_loop():
         await asyncio.sleep(60)
 
 
+async def _orderflow_loop():
+    """Every minute: start the order book / order flow recorder for watchlist companies when the market
+    session is on, Zerodha is connected and it isn't already running (app/orderflow.py)."""
+    from . import orderflow
+    log = logging.getLogger("deepsweep")
+    await asyncio.sleep(35)
+    while True:
+        try:
+            await asyncio.to_thread(orderflow.tick)
+        except Exception as e:  # noqa: BLE001
+            log.warning("order flow recorder failed to start: %s", e)
+        await asyncio.sleep(60)
+
+
 async def _disclosures_warmup():
     """Fetch the Deals page's history file (app/disclosures_archive.py) soon after startup, so the first
     person to open an older period doesn't wait for the download."""
@@ -241,7 +255,7 @@ async def lifespan(app: FastAPI):
     ensure_admin()
     # BACKGROUND_JOBS=false (tests, a staging copy): serve what is saved, fetch and send nothing.
     jobs = [_news_refresher, _us_alerts_loop, _desktop_push_loop, _filing_alerts_loop,
-            _sector_intraday_loop, _disclosures_warmup] if settings.background_jobs else []
+            _sector_intraday_loop, _orderflow_loop, _disclosures_warmup] if settings.background_jobs else []
     tasks = [asyncio.create_task(job()) for job in jobs]
     try:
         yield
@@ -289,6 +303,7 @@ app.include_router(news_channel.router)
 app.include_router(push_routes.router)
 app.include_router(push_web_routes.router)
 app.include_router(mcp_routes.router)
+app.include_router(orderflow_routes.router)
 
 
 @app.get("/healthz", tags=["ops"])
