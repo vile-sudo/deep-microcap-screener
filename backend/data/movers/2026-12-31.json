@@ -1,7 +1,7 @@
 {
  "trade_date": "2026-12-31",
  "threshold_percent": 4.0,
- "generated_at": "2026-12-31T18:24:10+05:30",
+ "generated_at": "2027-01-01T14:33:29+05:30",
  "stats": {
   "scanned": 3480,
   "flagged": 474,
@@ -50,7 +50,7 @@
   },
   {
    "symbol": "DNAMEDIA",
-   "name": "DNAMEDIA",
+   "name": "DILIGENT MEDIA CORP",
    "board_code": null,
    "series": "EQ",
    "direction": "UP",
@@ -80,9 +80,24 @@
    "raw_pct_change": 18.81,
    "corporate_action": null,
    "why": {
-    "headline": "No disclosed reason",
-    "confidence": "none",
-    "evidence": []
+    "headline": "Bulk deal of Rs 11.7 crore",
+    "confidence": "medium",
+    "evidence": [
+     {
+      "tier": "deal",
+      "kind": "bulk deal",
+      "detail": "HRTI PRIVATE LIMITED sell 571,620 shares (Rs 11.7 crore)",
+      "url": "",
+      "source": ""
+     },
+     {
+      "tier": "deal",
+      "kind": "bulk deal",
+      "detail": "HRTI PRIVATE LIMITED buy 520,404 shares (Rs 10.7 crore)",
+      "url": "",
+      "source": ""
+     }
+    ]
    },
    "news_checked": true
   },
@@ -115,6 +130,20 @@
       "detail": "Jeena Sikho snaps 4-day losing run, jumps 10% on steady promoter stake buys",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZmlkdTZSWFppT1REY1lCWUVVaFc1NV9mWmJXZmc3dWFxV0NfM2VDNlhZZEQ3T3VkUk0xY0JCbjVvSWsxRFU2SHlQYlpta3RZcmtYamdKbVRLNXRaY080eDJKNlRON0JuWHBjMUoxcXJmX1h1Vmd6Um9hbFdMZmhORTJNZERGQXJUc1VNV2h6czdVYlJ5dXc3LWVvSEY2OTNtazh2X1Jqem1DbVE3TVdrNExWTTkxZjg2VkFhQkRNenFSWFRERHZ5Y2EwMDV4ME1QcXptdFAzd9IB3AFBVV95cUxNTGlyOW9yNkJuZjMtRjJUSGpRYlB2NVRfc3k0aENLY3BudUtVejJkSUJrTHNrWjhXcVBFeEE1OXN3OUdsb3dCN2VHUnc3NmZTUHNOWEIyaWN4dF9OdVdWQWlKTWJpbGlBWUsweGVrM1RTU2N0d1l4c0U5dHRvR2ltaFpQT3JrVDBwZ3Q5TlBXRk1oYzdvdjJIbTExNE1OMzlHZThhTnVmSDZmMUFleFdmWEJhY1lvRnd3U3pIcUZfMWhGenZ4RTBtMU8xSG9FRGNjRXoycDBLd2E4ZHNP?oc=5",
       "source": "Business Standard"
+     },
+     {
+      "tier": "deal",
+      "kind": "bulk deal",
+      "detail": "MICROCURVES TRADING PRIVATE LIMITED sell 2,526,230 shares (Rs 63.3 crore)",
+      "url": "",
+      "source": ""
+     },
+     {
+      "tier": "deal",
+      "kind": "bulk deal",
+      "detail": "MICROCURVES TRADING PRIVATE LIMITED buy 2,526,230 shares (Rs 63.2 crore)",
+      "url": "",
+      "source": ""
      }
     ]
    },
@@ -209,9 +238,31 @@
    "raw_pct_change": 15.54,
    "corporate_action": null,
    "why": {
-    "headline": "No disclosed reason",
-    "confidence": "none",
-    "evidence": []
+    "headline": "Results (Economic Times)",
+    "confidence": "medium",
+    "evidence": [
+     {
+      "tier": "news",
+      "kind": "results",
+      "detail": "Dilip Buildcon Yearly results, Financial Summary",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPOUJKcWdJcEg4RUNxdUVnVndpRG5QTHdjeHZwT1MzWmtPY01yS2dfT0JVaEdGSTdXLW5WZ0hKdGlMc2RCRHI3VFlIcFVDNTF5T2pDeHJDa28zdkNGQ3V3Q2tSR3BfSHJWajNsQmgycDc3MFBMRFNtUzU2WjhIcW9kT2U0cXRZdW45MkwwVg?oc=5",
+      "source": "Economic Times"
+     },
+     {
+      "tier": "deal",
+      "kind": "bulk deal",
+      "detail": "MICROCURVES TRADING PRIVATE LIMITED sell 908,194 shares (Rs 35.0 crore)",
+      "url": "",
+      "source": ""
+     },
+     {
+      "tier": "deal",
+      "kind": "bulk deal",
+      "detail": "MICROCURVES TRADING PRIVATE LIMITED buy 908,194 shares (Rs 35.0 crore)",
+      "url": "",
+      "source": ""
+     }
+    ]
    },
    "news_checked": true
   },
@@ -564,7 +615,7 @@
    "raw_pct_change": 10.63,
    "corporate_action": null,
    "why": {
-    "headline": "Investor Meeting disclosed to the exchange",
+    "headline": "Investor Meeting, reported by Mint",
     "confidence": "high",
     "evidence": [
      {
@@ -573,6 +624,27 @@
       "detail": "IKIO Technologies Limited has informed the Exchange about Investors/Analysts meet Outcome dated 30/12/2026",
       "url": "https://nsearchives.nseindia.in/corporate/IKIO_30122026175008_Investoroutcome30122026Signed.pdf",
       "source": "30 Dec 17:50"
+     },
+     {
+      "tier": "news",
+      "kind": "explainer",
+      "detail": "IKIO Technologies shares rally nearly 11% on heavy volumes: What's driving the LED lighting stock?",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxORHpyaWZIejcxcnhxV3d4anlOTDFhZ0FLc01DNkt5MGhsVjJ4Z2lkcVVHcFkyVmZSemVxTFJaeVpENmpDVWdfR0lFcXBMN1piU29nc0tURjhDb0VIM3p4YUpwMVA2a1VmcEd0ZkZjR0ppS0tFUE1LS2lOTEhpdlFBalZ0YnQyVEh0NEE2di1YVWx6dW12WDdZQk1GTlAxX3ZLOHQ4OGN4RXc0U0N6aVNEamlnTE9Gc2xEWVA5d3BRM3NNa0RhbXFsRHpRVEd6aW1GWjRUNDYxQnh0d2JZaE1rZ2xOMF9oZk1RQnpWY0VDcnNyZV9GT0x30gH8AUFVX3lxTE10WE13LW9TX0JwbFhpOE0yWTNyMnpXWnlvRlM0b1pMVmVwc1JtMzRpR2t3eWJRM3RaNzNnN28xY1BWS2FoRzRUMWJybUhGUktCM1RaWUVGNE4tbWhsXzVGS2RRdXo2WnBXQnplVzBkRVY1bWNiaENSUWdrUHkxZDRZRUxWWUJIbllRdlpBV0MtOUswNmJ6VVRHaGVPODlOdFRHMmFDSXVMSW9XWFhhdWc3RnhpSmNuYlpyNUlIeWlUc0dBTzVWdnB6R19TYTlTbmprRnpMeWd2N0JFZHR1c1M5T1dWZnNvM1VaSXNVYklRZEJkMmk1VVF5WlZxYg?oc=5",
+      "source": "Mint"
+     },
+     {
+      "tier": "deal",
+      "kind": "bulk deal",
+      "detail": "MICROCURVES TRADING PRIVATE LIMITED sell 1,232,501 shares (Rs 21.8 crore)",
+      "url": "",
+      "source": ""
+     },
+     {
+      "tier": "deal",
+      "kind": "bulk deal",
+      "detail": "MICROCURVES TRADING PRIVATE LIMITED buy 1,232,501 shares (Rs 21.8 crore)",
+      "url": "",
+      "source": ""
      }
     ]
    },
@@ -721,9 +793,24 @@
    "raw_pct_change": 9.98,
    "corporate_action": null,
    "why": {
-    "headline": "No disclosed reason",
-    "confidence": "none",
-    "evidence": []
+    "headline": "Bulk deal of Rs 1.3 crore",
+    "confidence": "medium",
+    "evidence": [
+     {
+      "tier": "deal",
+      "kind": "bulk deal",
+      "detail": "DASHRATH DHAKALU GOTARANE sell 431,500 shares (Rs 1.3 crore)",
+      "url": "",
+      "source": ""
+     },
+     {
+      "tier": "deal",
+      "kind": "bulk deal",
+      "detail": "NIRAJ UMESH JOSHI buy 354,000 shares (Rs 1.0 crore)",
+      "url": "",
+      "source": ""
+     }
+    ]
    },
    "news_checked": true
   },
@@ -843,15 +930,15 @@
    "raw_pct_change": 9.57,
    "corporate_action": null,
    "why": {
-    "headline": "Capital Action (Scanx)",
-    "confidence": "low",
+    "headline": "Capital Action (Mint)",
+    "confidence": "medium",
     "evidence": [
      {
       "tier": "news",
       "kind": "capital action",
-      "detail": "Sheetal Cool Products fixes January 7 record date for 5:1 bonus issue",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZ0dXenVOYld2NVpfTEh0S1FOQkg0ZVR5ajJVT2tuMnpJRDNqRnpkcjlsUWFGTFc2QUpUOFJCUm9pb0RaZEhSeW1oQU52Rnc4VWR3VTJxU3BHeEdjUzg1ektlSUtIOC1UbDVkeDJJNTVDVFdfcmRxNWdvdWQ5Z0E5enBOM0hjYW0wTHpmczJ0djVVeXdzb2kzZllNSGNIdXpXTER3NmtpM1FyRFNvN0liX2hyb3cxLWxaaFZXT3VxUQ?oc=5",
-      "source": "Scanx"
+      "detail": "Upcoming dividend, bonus, split in January 2027: TCS, Sheetal Cool Products, Shukra Medtech, more - Check record dates",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOemJRWHMtZDZldWF1a3RfUndESUd2ODAwbzVTbG1PVWYzTF9CcUdJU1JRRXJ2Q2hTVGU3bG5yaHVpdDR6cXFBRGEwZGZWcE5jenVMYnRYNXZGN0V4Tkx5MVhuNXRIMWYzYUlaYTlXVm9vRkFrQWNtZ3otZnZBWEdqaUFqQzJ3MUFBVTdRSFppS3UyenBXUnRFd2ZBdUZxQUhQazlHMG5jS2lBV3BRZGFDRm01M2xwd3B3Y3NjcW84MzNRWjhVZEtMRTFvd1dld3l6NDFiNF9qQ0UxRDVTYVpXTlVtVXhRMVVJa3NXMVZ2X1BIdWZoLUw4aHQ2NEhjZVIyandVVGhxUjZxVXdQNDlz0gGUAkFVX3lxTE9BVmlUa1k4VG5IUVYySURMNlV3S3RNdlV3d2cxLVhNTUdZLXh4V3VJRXBtd3ZVa1lEaktjUVQ2M2dOVzRrYzMtdXdDTHNBcGU3bjkwSUlwa2ROb203Y3djNG15MkoxSXlLQUo0UERFQkR5OENZMDZvbG9xdDc5Y2EyQUdZYzl3UVJzTkRMZS1rcnVna19RTlljbFlaZHRtaVk0dVdocTYyOVlYWFpCaEZ1MXZNUUwxUEM2dkc5S0tubHJiQmx3QnBqd2Q3SEFyREdKaFA2MGpaUmlLNU9HRnZsdmt1bGpuQUNIa1dZOURXUG5pZkJNSnVfWjNLc2JZZWRrUlh3WWhzdXRjLXBjT3Rkb2NWYQ?oc=5",
+      "source": "Mint"
      }
     ]
    },
@@ -1092,7 +1179,7 @@
    "raw_pct_change": 8.78,
    "corporate_action": null,
    "why": {
-    "headline": "Investor Meeting disclosed to the exchange",
+    "headline": "Investor Meeting, reported by Mint",
     "confidence": "high",
     "evidence": [
      {
@@ -1101,6 +1188,27 @@
       "detail": "Shukra Medtech Limited has informed the Exchange regarding Proceedings of Extraordinary General Meeting held on December 31, 2026",
       "url": "https://nsearchives.nseindia.in/corporate/SHUKRA_31122026140023_EGM_Proceedings.pdf",
       "source": "31 Dec 14:00"
+     },
+     {
+      "tier": "news",
+      "kind": "capital action",
+      "detail": "Upcoming dividend, bonus, split in January 2027: TCS, Sheetal Cool Products, Shukra Medtech, more - Check record dates",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOemJRWHMtZDZldWF1a3RfUndESUd2ODAwbzVTbG1PVWYzTF9CcUdJU1JRRXJ2Q2hTVGU3bG5yaHVpdDR6cXFBRGEwZGZWcE5jenVMYnRYNXZGN0V4Tkx5MVhuNXRIMWYzYUlaYTlXVm9vRkFrQWNtZ3otZnZBWEdqaUFqQzJ3MUFBVTdRSFppS3UyenBXUnRFd2ZBdUZxQUhQazlHMG5jS2lBV3BRZGFDRm01M2xwd3B3Y3NjcW84MzNRWjhVZEtMRTFvd1dld3l6NDFiNF9qQ0UxRDVTYVpXTlVtVXhRMVVJa3NXMVZ2X1BIdWZoLUw4aHQ2NEhjZVIyandVVGhxUjZxVXdQNDlz0gGUAkFVX3lxTE9BVmlUa1k4VG5IUVYySURMNlV3S3RNdlV3d2cxLVhNTUdZLXh4V3VJRXBtd3ZVa1lEaktjUVQ2M2dOVzRrYzMtdXdDTHNBcGU3bjkwSUlwa2ROb203Y3djNG15MkoxSXlLQUo0UERFQkR5OENZMDZvbG9xdDc5Y2EyQUdZYzl3UVJzTkRMZS1rcnVna19RTlljbFlaZHRtaVk0dVdocTYyOVlYWFpCaEZ1MXZNUUwxUEM2dkc5S0tubHJiQmx3QnBqd2Q3SEFyREdKaFA2MGpaUmlLNU9HRnZsdmt1bGpuQUNIa1dZOURXUG5pZkJNSnVfWjNLc2JZZWRrUlh3WWhzdXRjLXBjT3Rkb2NWYQ?oc=5",
+      "source": "Mint"
+     },
+     {
+      "tier": "deal",
+      "kind": "bulk deal",
+      "detail": "PLUTUS WEALTH MANAGEMENT LLP sell 3,800,723 shares (Rs 38.7 crore)",
+      "url": "",
+      "source": ""
+     },
+     {
+      "tier": "deal",
+      "kind": "bulk deal",
+      "detail": "PLUTUS WEALTH MANAGEMENT LLP buy 3,800,723 shares (Rs 38.7 crore)",
+      "url": "",
+      "source": ""
      }
     ]
    },
@@ -1119,9 +1227,24 @@
    "raw_pct_change": 8.71,
    "corporate_action": null,
    "why": {
-    "headline": "No disclosed reason",
-    "confidence": "none",
-    "evidence": []
+    "headline": "Order Win (Business Upturn)",
+    "confidence": "medium",
+    "evidence": [
+     {
+      "tier": "news",
+      "kind": "order win",
+      "detail": "Nitco gives back part of its gain a session after winning a Rs 140.73 crore marble and tiles order",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPbG5ySURtTlU4S1F2SFB4UUVjWEJwUUREbUg4eVd6dDVnVGFYMUk4TjdqSWx0N1FxQXdhVTA2RWF2aWE2RHRWamIzRlhHWkdRdGhQWnQyNzJmV1d1Y1A4WWxDbXlvbGlIMjRNRW5pWFQ5Wm5yT0owR2ZNdURGS3I5eV9haWRpT2o3dTVsekItNzI5dHVMNjhBZE9UUndJd0ZJQVE2SERUMDdHR3lKUXhzSHZlU0tVS0dqbjJJUTZVXzlBTS1JaFhpSmN6Zi1HZU4tUTRBOS13S2Z2TkxCT3JBNg?oc=5",
+      "source": "Business Upturn"
+     },
+     {
+      "tier": "news",
+      "kind": "order win",
+      "detail": "NITCO secures Rs 140.73 crore order from Prestige Group, aggregate order value reaches Rs 487.82 crore",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZE1EcFNCS3duUDExMHVwZkdGYkFSSVhCVWlhMnBiSFVVVldoUDNaN05SRkFaYkFmdFF2ZnNDend0Y0NfMk0xbUQxV1MwcFRCVkVrZlpLcVlsUzljdVlsQXk4VE0yMERXYUNxVUlIOVVIRGpVOXVIWUJmSnJHT3dqSkVST1kwaDJRdHQ4TWFuYUo5RHZsZzZzZ00yOVQxOW9jZ2laTjFWRzVhWFAwTGFtNE9JYXplSnBxQXkzeHh3RHNERU53YUtSUWFCYllfTGFwc3plVw?oc=5",
+      "source": "Business Upturn"
+     }
+    ]
    },
    "news_checked": true
   },
@@ -1190,8 +1313,22 @@
       "tier": "news",
       "kind": "order win",
       "detail": "Thirumalai Chemicals receives reduced tax demand order of Rs. 134.02 lakhs",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNakI0UlZZNUNlRnZ4OGV5MzNwc0ozWC01Mzh0RTBoTVFmOG12MUgtS3VuWkpha0lRWS1Ic2ZtV2VET29KU210dTBxTkJBc1JpenFqUG1CVldTTGl4U3BCMlRSS0tMMEV0VUpVM0pOaG8yQU5rWUE4Y2txRGdFV1dSSXRwXzVvdEhCd0pkX21WVW5Wb0NpU0hNZ1BsbkExMDVKbm5jMG9sRWViWXp5bGwzNHpjWGM?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORVhpcmVQMU9tQmNRVkVraWV6UjhheG0yaGV4dVNxVlhWVmFjbGUtei1pUzdhLURjZXFheXRZeHJjN0h2VjRLd3NzRnFhNUxnZ2NmclBBR0R3M245eDFreWg2R3l5RGpUV0QxLVNnb094UVprWGt6eWJHT2NGcUgzY2gzVWZqNTJzWGZtRGJaMVg5Z2w4VXBUR0FRbjB6aDMxdm03bU9Tb0Y1VXRCVzBF?oc=5",
       "source": "Business Upturn"
+     },
+     {
+      "tier": "deal",
+      "kind": "bulk deal",
+      "detail": "ALGOCORE TRADING LLP sell 1,204,982 shares (Rs 13.1 crore)",
+      "url": "",
+      "source": ""
+     },
+     {
+      "tier": "deal",
+      "kind": "bulk deal",
+      "detail": "ALGOCORE TRADING LLP buy 1,204,982 shares (Rs 13.1 crore)",
+      "url": "",
+      "source": ""
      }
     ]
    },
@@ -1229,7 +1366,7 @@
    "raw_pct_change": 8.24,
    "corporate_action": null,
    "why": {
-    "headline": "General Updates disclosed to the exchange",
+    "headline": "Results, reported by Scanx",
     "confidence": "high",
     "evidence": [
      {
@@ -1238,6 +1375,20 @@
       "detail": "Capri Global Capital Limited has informed the Exchange about General Updates - Certificate for Payment of Interest (BSE Listed)",
       "url": "https://nsearchives.nseindia.in/corporate/CGCL_30122026201017_Interest_Payment_Certificate_30122026.pdf",
       "source": "30 Dec 20:10"
+     },
+     {
+      "tier": "news",
+      "kind": "results",
+      "detail": "Capri Global Capital Q2FY27 results: Net profit up 77% YoY to ₹4,183 crore",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVVJnTHhJaUpTS3N5ZGdCMWtfVEtseHhjVVN0RmJZYW5BNm0zcnlIVzZ6YVZLelVJTVN2dDV0U1AyTWJ6MXJIZDVUOTd3dnRnOEpDamJoc2ZUMjhmdk5LbXVodWhEYVl5THhCWDR1c2dDcGpkU3Z6OEhuczZhaXhuQW5hZm0zZEx4Y3dxZm1yeHp4V1NlZ21IQWpib044Yk1pbW5wd25URDlNYVEybFhhazYwRFcyWFNITlVSR1BhbGdZeEE?oc=5",
+      "source": "Scanx"
+     },
+     {
+      "tier": "news",
+      "kind": "M&A or stake",
+      "detail": "SMALLCAP World Fund raises Capri Global Capital stake to 6.3178%",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaWgtWkM1TGxlaERqaVNha3gyWHB4QXpoUDh4Um9qdGx3QzZxbVJzNW9fSXNROVBRQzdmc0VhSHg0d1dfYmNNZ3hTbmRHVVJEREJKMmQ5M25NZmVoQWttNDFUMGNZZXpoaXFWSlBzU0t3b1ROX1ZPM2hWRDZZSGsweDdUbzd1UEY1UUswcm1tTkZfRW52dlhHalhEb3BNSWlZaWtJZGd6TzFTbFZfTjRRc0lxRTJPNGhK?oc=5",
+      "source": "Scanx"
      }
     ]
    },
@@ -1313,10 +1464,10 @@
      },
      {
       "tier": "news",
-      "kind": "results",
-      "detail": "Polycab shares rally 10%, KEI Industries jumps 8% as copper prices soar; earnings outlook in focus",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQLXNycU51U2hRVXN6ekJMSWlhdGROTlBBZHM5Z0JwZGF6UG12aXZOVzJNbWJaZzVKTURGYXBsczBUem9VMHAyNXZTQUxSallrQmFIYzVaZFRPdGhlUnBadVBiUmoxTU14LUZpVVc2bXBkNFFnWXZCdXZ5YnBLTHctZmJxeU5DNWxzSFlLTE9oLVF0MXFtNHZRbS1aWmxhWlhmYTFQYjAxb3BDa3lLRElOQWZzTmNSdjU5R3pjemRqZWtsaEJ2YXBZN0FLLUZHNW56MkgxWFZQUlJnek54V051aTE0ZXJoSWFBWHZGT0xCcELSAfYBQVVfeXFMTmlhSmRLa25LTTFfVWw4RHFTd0xGYUZoRkVEQUZHNXJVU0Z0dGFsb0o3VDRYOTFNWGFKdE1GVDNFbjVGaEM1cXl1RjEyQUxYMDZSTE1mNEFScFVESXBLTUgySDdLaUl4Q1hpenRyREpzZHJZSUJQSTJCcE5tUUpSRGM4TDh4ZmVwUU9uVVFabFVRSkJjSFZIZlJrNzdLS09uRzExUVp1eFlSSXZoWmxPdHlVdG0zQW9rRU00YmZoUjFFNDJfbzBSUF9OTV80VExXampHRU1FZG84cmEzOURPTnpEd3kwMzF0WjNfaWtaQWJpMDZQbE13?oc=5",
-      "source": "Moneycontrol"
+      "kind": "sector pricing",
+      "detail": "Polycab shares jump 9% as US tariff lifts copper prices",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdk9Db2Z1UUdGUjVIY0NPc29oakpWY3FEX1BJd3JMVGVCd0R4RldPU2NxWmhVeTNfYTlaWTdleTB2aG9ZWW1FRXBaQ0s4M2Z4U0ZMR0RnTzVLSms2OExWbUNNNUVzSnZ2M0pxdU1kY0JoLWVhMDVuNEJDYm93VnJpVU53SXRUSzNhNmcwRjZWRTN4aWk1bEZ1ZWxjTGhpWDVORDlUWjJ0eVBCYzFiYUVLUDlSNDdXTUFSOGZxZEJ2NGV5bl9RZFNIbFlSeVhmQdIB1AFBVV95cUxOc0JyTjZZa0p1eWp3Y0lzOFRSMlJfbDBXRnNHMVhsQVMyaXFXOWRhLU9YSUxnbDdOZU93cTRUNDVlUmViaVppQ3dycXcwNGI0bmFoWFR0bmplV0NDZUpTc19xTFprWXJQZ3hrRVFKMUsybFhyZ2pKUV8xdHFobWpqdHQteHFHbU1rbHJuOFRDa0ZyUzFsYW1YbkxheUNZa1UzMTRuOGhEdE9fcHBkX2JPYkdfUklhSWF2ek5iak1Rd3pkbGIxVUdZcGhQT09ERHBYbkFwTA?oc=5",
+      "source": "Hindu BusinessLine"
      }
     ]
    },
@@ -1335,9 +1486,24 @@
    "raw_pct_change": 8.16,
    "corporate_action": null,
    "why": {
-    "headline": "No disclosed reason",
-    "confidence": "none",
-    "evidence": []
+    "headline": "Bulk deal of Rs 62.0 crore",
+    "confidence": "medium",
+    "evidence": [
+     {
+      "tier": "deal",
+      "kind": "bulk deal",
+      "detail": "CARNELIAN ASSET MANAGEMENT & ADVISORS PRIVATE LIMITED A/C CARNELIAN BESPOKE PORTFOLIO buy 1,542,999 shares (Rs 62.0 crore)",
+      "url": "",
+      "source": ""
+     },
+     {
+      "tier": "deal",
+      "kind": "bulk deal",
+      "detail": "KHIVRAJ MOTORS PRIVATE LIMITED sell 560,608 shares (Rs 22.5 crore)",
+      "url": "",
+      "source": ""
+     }
+    ]
    },
    "news_checked": true
   },
@@ -1392,17 +1558,9 @@
    "raw_pct_change": 7.93,
    "corporate_action": null,
    "why": {
-    "headline": "Results (Scanx)",
-    "confidence": "low",
-    "evidence": [
-     {
-      "tier": "news",
-      "kind": "results",
-      "detail": "Kanoria Chemicals Q1 Results: Net Profit Surges 673% YoY to ₹264 Crore",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTkdJVkFSX0FUWFQtQUt2VUQ3YTI2SDE5Qms3Y1Z2RktXM3RxVXcwcWVYeFdCNnpqa09NR2lNeTFZZVBMVUYzUDJfTUNkQ0lkMGt5cVN5QnQ0ejJOTGdTTGdRV2RaUW9OMndUNmxHVkdRTXZjeEU5QmZnV0gxU2pCdGgzTXhSY0lwdUF2djRVRFk5R1NmSG9wU1RrUHhVeG1ueEhxaWdwSlhjeTdOTGFhdXl3RTZ5RlpjN0w2d282TjFOZw?oc=5",
-      "source": "Scanx"
-     }
-    ]
+    "headline": "No disclosed reason",
+    "confidence": "none",
+    "evidence": []
    },
    "news_checked": true
   },
@@ -1431,17 +1589,17 @@
      },
      {
       "tier": "news",
+      "kind": "operations",
+      "detail": "KEI Industries retains 25% FY27 growth target as Sanand plant ramps up: Anil Gupta",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQd1p0VjFYcWlIaTRIa3AyaUQ5U0oxVl9zQ2k0RldTNFBtZE5IMngydlFaM3pMM0RKUG1wNFFsQVZqTXdVdUpscjFQSnI1RFViTFVVTTRCaTY5RmpCbmxKWWtTWmgteU1mcWVfQkJtQXJUOTZwd20wOURsZUpZZlBGTVVjcTB3S0JtTWNYWDBHMElpZkU3NGVMeWNFQjh1Nkt4Zjlqc3k3a05KUdIBrwFBVV95cUxPNDRHcWdxanN0dklPbTVyQWloQWpoQ3JxSHd4dkxqaWV4S0ROd3RWMUU4WDRuVGlJN2VoMHUxcWw1cWExWFl6bnExMm9nNHc1YTZvTi12RTliQTEwdHhZUXhMZEgxUFFKRjN5RlB1bC1fX0tfWGtTUmMwUGFJYlc3bXNZZi1HOHJZdlY3YmVuZlZXbTdtZktVWEgzYWtqenpVQW9ISUs3MkJqWVFPc1Rn?oc=5",
+      "source": "CNBC TV18"
+     },
+     {
+      "tier": "news",
       "kind": "sector pricing",
       "detail": "Hindustan Copper, Polycab, KEI Industries Rally Up To 9% As US Copper Tariffs Lift Prices",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQX182dXVVOV9GY2xZcTUwQWhja253eFJTU1hJMTBQellaa1RGeVU5NkkwNkRSUnVNYTB1ZE5xWUJTQ1I3enE3Z1E4dVdsUTlaYlVmRTZhRkRzRWk5UnRicENIenY4TUVHRWRheFZJX0VPWXc1NG9ydU9UNGJtb3JRUDRXb0owZmNXWkltQ1RpRTYwaC1jZm54aXotNE9naVVieFk4ZWJJNVhNZEFnalpYbU5La3ExeURTTTMwU3pyNlUwb3Y3OTNhY01R0gHSAUFVX3lxTE1mMUZVeTcxNkV2bGNWTFdjaFFHNzJSRzNCdzNGUU0zVVE5TFZ6Yk5fb01QTDNKZnlBZERKWFh4YlJaWXNzZ29nOTB1dkR0QkhJTnZNMzVZdHNrUmNBVDlfVlExSWV5VVlCRUtRNF9GSlZjZ2NHcDV0OHFSMkpyR3A4V2w5N1JyS0dWY2w1dGlBSDdGb1ptT2lBQ0NUZk91UzBGa2o4RkdoblcyVlVYS09PSV9EUk9UOEpCUHh4UVFqRFV4NFYzT0dreWpyS041S21udw?oc=5",
       "source": "NDTV Profit"
-     },
-     {
-      "tier": "news",
-      "kind": "explainer",
-      "detail": "Polycab India, Hindustan Copper, KEI Industries, RR Kabel shares rise up to 10%; here's why",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNOHd4czBYVzBqYU9XWDJJcUR4cXpDRWhWQTJJcnFBTVhsN09BanFPaXM2VVA1dnFtLTBaM296ZnhwZWRXTGdDckZ3U1lJNWVLWVN3ZWZwZ1E1VkhhTmVYUWZxTjlrdWF4Z2Yzd29MZ0FTWVhmNGF1elJBSG9VcC1FNlFOS0VtbnBPYUJUUHBHYkFmdzN3MXdTOHRPc1UyY1FDSEU3bWRlNTh6aU5Ed1dNV1JsWktHWjRtVkJYTUliaVQ2NEVVajFyMmNTc1VsbldoWEhBZnVGaXo2ZDM4bi1LNWhqT0ZKNkhV0gHuAUFVX3lxTE5DMVhzdnNxTE1oR2JhNTBOQ2ZTV3BsdkZEV3ZwQmNOeTd3VVlSYWZFVk5Vd2hhd05zQWU0M0E2ZWtsRkRsVk4wa2NMNmlUNDg0OVJaaVJUXzFRMGFZbENZRE03R1g4Y0NZLUdUT1dmY3JhZTJaaWJZVXgxX0tWWVdmODZoZTdjTGM2LXQ4MmtOMFlvUVFGYUJrWmROOE9zZU8zekJydDdwSEUwSTJTR0VRR1g5NUtZZkh6bTZraXhDcDRoajNnZldkQ05rVGxZMEs4S29Sem9PZDI4QTJnTmxIdVFLYVd1NEJOcWpnZ3c?oc=5",
-      "source": "Business Today"
      }
     ]
    },
@@ -1513,9 +1671,24 @@
    "raw_pct_change": 7.39,
    "corporate_action": null,
    "why": {
-    "headline": "No disclosed reason",
-    "confidence": "none",
-    "evidence": []
+    "headline": "Bulk deal of Rs 11.5 crore",
+    "confidence": "medium",
+    "evidence": [
+     {
+      "tier": "deal",
+      "kind": "bulk deal",
+      "detail": "MICROCURVES TRADING PRIVATE LIMITED sell 236,616 shares (Rs 11.5 crore)",
+      "url": "",
+      "source": ""
+     },
+     {
+      "tier": "deal",
+      "kind": "bulk deal",
+      "detail": "MICROCURVES TRADING PRIVATE LIMITED buy 236,616 shares (Rs 11.5 crore)",
+      "url": "",
+      "source": ""
+     }
+    ]
    },
    "news_checked": true
   },
@@ -1977,9 +2150,17 @@
    "raw_pct_change": 6.47,
    "corporate_action": null,
    "why": {
-    "headline": "No disclosed reason",
-    "confidence": "none",
-    "evidence": []
+    "headline": "Order Win (Scanx)",
+    "confidence": "low",
+    "evidence": [
+     {
+      "tier": "news",
+      "kind": "order win",
+      "detail": "Black Box wins Rs 5000 Cr order, total engagement hits Rs 11240 Cr",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOOXRkRmEwVnZNb3VhWVBKUkJwekctTld4VmFJMG5odldidjAxZ29KQi1IZzd1akJ3Q2NTVVhCeDM4UW5wVXdCTVYzYnIwYlQ3b0FCVG43UDZocGpqTGFMbm1sVXRWbDlJdkZNdTU3S3BOUlJNeHU4VVdPZEVGX0tmZ1BTbkdVb2tQZ2N2ODhFZVNZZGo3N3JEMGNvN1FpcmtYZTdqR2xDVHlZZnQxandUTHdXLUhDZmV4UEFmdGhxZE05MDRa?oc=5",
+      "source": "Scanx"
+     }
+    ]
    },
    "news_checked": true
   },
@@ -2137,17 +2318,9 @@
    "raw_pct_change": 6.22,
    "corporate_action": null,
    "why": {
-    "headline": "Results (Scanx)",
-    "confidence": "low",
-    "evidence": [
-     {
-      "tier": "news",
-      "kind": "results",
-      "detail": "Exicom Q2FY27 Results: EBITDA turns positive, Tritium sale targets net cash",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaFZpVzZuTlNsdVZsV3V3RW9nZ1JEclFRSVNjMnhxelhadVR1a09SbXdNcVdkUzNFeHZrN1BYVWZLZ25vVGVlZE02NGRVQ2hPeVFjdzUtNzdLMS0xZjIxcUZaRXJjT25JdkVPZFRsckpKS0hBczYwYmFSRjEwTnd1T1doOU0zODdMT2NPMVJGeVIyRFN0djRqVnh4dkFlLWw3Smw2NzN4MlFPbEMyeUNibVprVFNBZw?oc=5",
-      "source": "Scanx"
-     }
-    ]
+    "headline": "No disclosed reason",
+    "confidence": "none",
+    "evidence": []
    },
    "news_checked": true
   },
@@ -2164,17 +2337,9 @@
    "raw_pct_change": 6.15,
    "corporate_action": null,
    "why": {
-    "headline": "Fundraise Or Deal (Scanx)",
-    "confidence": "low",
-    "evidence": [
-     {
-      "tier": "news",
-      "kind": "fundraise or deal",
-      "detail": "Sai Parenterals redirects ₹1,018.57 crore IPO funds for M&A",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPX0syblNWTkZKT09UQllqUzZXaFpLTEZpQzRVcUNObHpKeWRUWUVkVGd2ellhdmtYYXBhczRsZGVPU3Y4MVZSMzBHWkt1RWp6WlBtQkVmRGcxT2VOaXlWeDlfNVVNaS1JNU5jOUpyMjViS2I2UHhZM1Nac2tVaTdZOHZSZDNkc0QtTkZScGxMSXNQVTZJWWIxT0FJcVo4ZFptWXpRVzRMLV94ZzdQRVE?oc=5",
-      "source": "Scanx"
-     }
-    ]
+    "headline": "No disclosed reason",
+    "confidence": "none",
+    "evidence": []
    },
    "news_checked": true
   },
@@ -2210,9 +2375,17 @@
    "raw_pct_change": 6.12,
    "corporate_action": null,
    "why": {
-    "headline": "No disclosed reason",
-    "confidence": "none",
-    "evidence": []
+    "headline": "Order Win (Scanx)",
+    "confidence": "low",
+    "evidence": [
+     {
+      "tier": "news",
+      "kind": "order win",
+      "detail": "Envirotech Systems wins Rs 1.07 crore order from GKR Future Technologies",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMmxON1VfVGdvWFRyRl9IMHFZTXVnZl9mT1AtMk14el9CdWRPdHpTZGZhVDBOUVVBVzdxMWQyb0taVktOWFo0eXRpUVRiTWNWRU4yN080SlRsS0x6MjNfUGYzeFJ4cE5Cd3F3dDJSdnlRWHp1Z0d1Tzdjcmg4c1c0V0JQOWl5Y1FQZHpBRnpjNGJpVW9SU1cxSVR2SU5zQS0wVTV1MUtXUXZXUF9WcFRGSDF3eG85aGJHR0VtaTljdHQ3Zw?oc=5",
+      "source": "Scanx"
+     }
+    ]
    },
    "news_checked": true
   },
@@ -2257,6 +2430,13 @@
       "detail": "IPO Lock-in Expiry: NSE, SBI Funds, Shiprocket, Oravel among 149 cos set to unlock $100 bn firms by Mar 2027 | Full list",
       "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPaER1elpwQnp6YnVpdjlERjBXXzUxSWxRUGpsMHphWFAxT2FObzJVSGVjUFRKd25XXzZfYmV6akxCVzhtT3F4S0I3dnlfa3RKOHdIR3dZbnNMT2NQSWloajNRSzc0SnRqN1Nnb3J3XzBNRHl4blJ5MHBKdUp5eVVXRU1pREoydzRERXZOT2tsSi1qeU9HREJNaXJVb1lnSjREYmwxOGhTYUl5SW9CdkxkSnh4QmdqcEJBU0EwU0o0bncyaE0wMW9iNEpWbUlvcF9kdURVYmpwOTFaaGRIbkFfUzA5RGp6RWJLNWFPb3ZNb0ozRi1yN3dNbnFDbFUxZ9IBgwJBVV95cUxOal9xcjFQMUNJbGJlOV9XN1Fycm50clZxdHAwYjFoMV9HdlBCSEM1Y1NZMHNOOC1DNkhqOU81ay1sNG04NUREckhLSjc0a21xSUMtMDdGODNNaUFURU1LVFRRWGkwc2JrY0Q3Q29EdzhVZkZZSDFHOHZ2SmlvRnhONjBZZGk0N1lYZDFnaHp5RzFXS25xT0dPUnZLQWpST19yM0RydjhtWFVvb3J4SWJwM1pFYzFHNXl0X3pSWDJTYWdMMXVZSG9oVDBqWjYyN1NXcXJTWGlhWkhURWdnNjFtSG5Hc0JkQTYzdjRpTy02UnY0WWlYenZuWjFuUkZEUmdYTUVN?oc=5",
       "source": "Mint"
+     },
+     {
+      "tier": "news",
+      "kind": "results",
+      "detail": "Half Yearly Results, Half yearly Earnings for Shiprocket",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWmFDOEZRV3dUV21FVEdrWHlZQzR5VldLcURJZUJKeTZRNUNLcXI2akxwSExJYm9pZ0ZNTmZucjM3R1hiMzBaY2Y4dC01T2NKV3lsNjJjd0lnTG1aYnJ4T0lzelE3eUQzNnlBV2V0dGZrQ1ZpNnZtZWlWZWhTN0NrbnJXQzFUUVdGVmRjT0FVWQ?oc=5",
+      "source": "Economic Times"
      }
     ]
    },
@@ -2397,9 +2577,24 @@
    "raw_pct_change": 5.9,
    "corporate_action": null,
    "why": {
-    "headline": "No disclosed reason",
-    "confidence": "none",
-    "evidence": []
+    "headline": "Operations (Scanx)",
+    "confidence": "low",
+    "evidence": [
+     {
+      "tier": "news",
+      "kind": "operations",
+      "detail": "Bhageria Industries begins expanded H-Acid production at Boisar plant",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNeGlsZzhpZzAzRnYxU1Y1ejVkRUJ1ZWtPdjlHUWZqaWotanRlZkZDUW9rMDB6TTZIemlrdDNLdDNRZDF4anlHbTFZeVd4amxSVUpicllHR3hIN0pHT1Q2R0wtS3JNc3MzRGg3NlE2Ni1NOUowNXRLWVJwVE1MYVVPa3hKVDEtNVc2ZE1oOVVFTHprZzRBa1gydUg5QnNYV0trQV9zNFZiQWZtNDJWdG9tckg3eVR2Z3VtUW00WmlHNzg?oc=5",
+      "source": "Scanx"
+     },
+     {
+      "tier": "news",
+      "kind": "operations",
+      "detail": "Bhageria Industries Expands H-Acid Capacity from 400 MT/M to 500 MT/M at Boisar",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORlVSSzFOMkRfR2h4aGNBWFh4Q0hkZlhwY2YzYjNFbklBcmsxNUpNdkJCMFZMQUtRLWxMTlVSM3A0aFBXd25jWkxrYktaMFZvMzJPeGd6M3lmRnQ1UWZBV0ljMTdvSEU5QS1BSmxoaFpLNVdwcjl6bTBoSlZJcmNKYTNKTC1SclJIOUstbTNhRHdYenhVT0hBNkVseHdFMG9WdHpvaXFxNmQ?oc=5",
+      "source": "Sahi"
+     }
+    ]
    },
    "news_checked": true
   },
@@ -2905,8 +3100,8 @@
   },
   {
    "symbol": "WHBRADY",
-   "name": "W H BRADY & CO.",
-   "board_code": null,
+   "name": "W H Brady & Co",
+   "board_code": "WHBRADY",
    "series": "EQ",
    "direction": "UP",
    "pct_change": 5.27,
@@ -3407,7 +3602,7 @@
    "raw_pct_change": 5.0,
    "corporate_action": null,
    "why": {
-    "headline": "Agreement, reported by Sahi",
+    "headline": "Agreement, reported by Scanx",
     "confidence": "high",
     "evidence": [
      {
@@ -3416,6 +3611,13 @@
       "detail": "TechD Cybersecurity Limited has informed the Exchange about TechD One - Aether, - Autonomous Enterprise Threat Emulation & Red Teaming Framework launching on 1st Jan 2027",
       "url": "https://nsearchives.nseindia.in/corporate/TECHDEFENCE_30122026184936_TECHD_SEBI_LODR_TechD_Red_Teaming_Launch_with_Presentation-signed.pdf",
       "source": "30 Dec 18:54"
+     },
+     {
+      "tier": "news",
+      "kind": "order win",
+      "detail": "Techd Cybersecurity wins Rs 5.83 crore order for Security Services",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOV1pUTDZud3VxejVCWFNsc0Q4R2prS24tdjh4czZheGVyUXBOeEFydG9vVEt6aWxBdEdzbGZnOWt5MWozNlB4NkhKa3Y2WmkzLTBvc0x1MmFEdDhUc2RoWXBKc1YtOHJYejBwX3Z6Z1hCTk5aNTV6eFVaV1FJUnV4b0lOTnptZmgzQXRQUGxxcEhNZ1A1andQTHVnM0xIX1lfdlVjVE91SnVkMWNoVExUektrQ3hkV3VQRi1j?oc=5",
+      "source": "Scanx"
      },
      {
       "tier": "news",
@@ -3525,9 +3727,17 @@
    "raw_pct_change": 4.99,
    "corporate_action": null,
    "why": {
-    "headline": "No disclosed reason",
-    "confidence": "none",
-    "evidence": []
+    "headline": "Fundraise Or Deal (Economic Times)",
+    "confidence": "medium",
+    "evidence": [
+     {
+      "tier": "news",
+      "kind": "fundraise or deal",
+      "detail": "RFBL Flexi Pack - Up to 480% returns: 10 SME IPOs that delivered bumper wealth to investors in 2026",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQVHRXbHZmX1hyaVdtZ2hwYlpFMHJhQVhuMGZnc3RCYWJqYmVyNElpczdIZkxLQWNrN3plQm1GaE1sekJ3MzJPanBTT2VBWlBxR2o2YzdBOHlocHFEYmJmUE9EVmJXbzNSNlE4MVhMVEJlZE1UNkRnenlxcHlublJJSVNhNzlfYzZuQzBVbzYxdnZkTGR5ZnZpQ1E4V1Z2dklSd2JYX1pIZFVMUl9PemZ0RWRVLXA4dVp0cTFqcnpCYXhtZndtTW91cW44ZXZ4QUJRbzdxUzBwY3JLWlpLRFJZTDU0VGtWSWpnZmxaX3BxQkRncC1aYjE2ODdRWQ?oc=5",
+      "source": "Economic Times"
+     }
+    ]
    },
    "news_checked": true
   },
@@ -3582,9 +3792,17 @@
    "raw_pct_change": 4.99,
    "corporate_action": null,
    "why": {
-    "headline": "No disclosed reason",
-    "confidence": "none",
-    "evidence": []
+    "headline": "Order Win (Scanx)",
+    "confidence": "low",
+    "evidence": [
+     {
+      "tier": "news",
+      "kind": "order win",
+      "detail": "Deem Roll Tech wins Rs 8.08 crore work order from Indian Company for flat product rolls",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNHREQnc1RVNESGRIMDR2UFJNNmEwY196d3UtcVZuNzdaZUpfWG14NFBjQUdvQlF6d1BEc3BEUkl2c0Q1T3FQUkI4YWFDaXJlV2xwWWI0UEZZRHhXYzBjZV9ETE1HRDNjck5JQ29xSERlMkZvbWpIUHh1d2dDWTdnUGpjbDcyWmo5QWE2Ujc3WVVabUZRVWs0dXplZ3J5UlYtZ3c3RGNDZm5SUWFZVmszajV5c1JvR29GR1U1QzRR?oc=5",
+      "source": "Scanx"
+     }
+    ]
    },
    "news_checked": true
   },
@@ -3620,9 +3838,17 @@
    "raw_pct_change": 4.99,
    "corporate_action": null,
    "why": {
-    "headline": "No disclosed reason",
-    "confidence": "none",
-    "evidence": []
+    "headline": "M&A Or Stake (Hindu BusinessLine)",
+    "confidence": "medium",
+    "evidence": [
+     {
+      "tier": "news",
+      "kind": "M&A or stake",
+      "detail": "Institutional, foreign investors acquire 8% stake in TAC InfoSec",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVVVuQ0o2TEdoMjFvek1tbHgzRkt3bTB6V0hROEJDZ3JRUUswSWxFRldxX1kxSDQwRExoZEFTcW1nYnRWQnYzMlFnX3RRT1duV0I5VzV1SnZ2V1JIY0xkNkoxX3JXNTRPVmVseTNrNDFYTVc5V0pqSUk0WkpCcjlVQ1RCV2RpLU1SOFhiYlBURGlBUmUwZFpZbVZEVkthTzIzTG1MRlBsMFdKN0E0Y0J1eXFrYUpORkdDbWVRUTJmSm9nMnpzSEpTcdIBzwFBVV95cUxPSkU3YlRQd1pXWE4yaFBSdlRPSU85cFRLTW1sWkY3U29QZW90VjAwLUVTR2ljOG1tQXg4UTdXYUdIcVRUX2VaTGdES2l1SGlZeHdiR2xoVjJzSGNoN1E1WktpcnFjRlZ5TENDYUttamJoQXdJTHRnVV85SkNWYmx6SUZVTWs5dkJILVpaeG9vRmpoSXRVaGVwbEJ0ZmZHSzNfbF9sQ3lzNUxZclpuT29rVk1tU09RQXUycGJ1QWxRNnBqRDVZV2E4MUtvem1ZcVU?oc=5",
+      "source": "Hindu BusinessLine"
+     }
+    ]
    },
    "news_checked": true
   },
@@ -3658,9 +3884,24 @@
    "raw_pct_change": 4.98,
    "corporate_action": null,
    "why": {
-    "headline": "No disclosed reason",
-    "confidence": "none",
-    "evidence": []
+    "headline": "Bulk deal of Rs 5.4 crore",
+    "confidence": "medium",
+    "evidence": [
+     {
+      "tier": "deal",
+      "kind": "bulk deal",
+      "detail": "PRAJAL BHANDARI sell 2,411,067 shares (Rs 5.4 crore)",
+      "url": "",
+      "source": ""
+     },
+     {
+      "tier": "deal",
+      "kind": "bulk deal",
+      "detail": "RATHOD MANOJ CHHAGANLAL HUF sell 597,319 shares (Rs 1.3 crore)",
+      "url": "",
+      "source": ""
+     }
+    ]
    },
    "news_checked": true
   },
@@ -4038,17 +4279,9 @@
    "raw_pct_change": 4.87,
    "corporate_action": null,
    "why": {
-    "headline": "Results (Scanx)",
-    "confidence": "low",
-    "evidence": [
-     {
-      "tier": "news",
-      "kind": "results",
-      "detail": "Jamna Auto Q1FY27 profit rises 6%, EBITDA margin expands to 13.92%",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWGs5eVVnd2MyWnIzblRsalc3empieDhPNm9sY2VjRHo3NUFfaER6cmxZbndnZjExelNVeTc1X0Q0X0h6UTQxUTZOXzBfVTNSTVdUdVFKRmNKd0RHMnZaMjk4cERZUEhZMy1Qa08tYW4yNDFKMnNuVTB5YW84aFQ4eE1BVVFkYllXMnM2U2Y1QWMybi11YnR5NE5vMHllSHNuWW84VkxZMnRFaG5TTXNQUEhyT1lWdDF4NnFDQXFfSkhGUQ?oc=5",
-      "source": "Scanx"
-     }
-    ]
+    "headline": "No disclosed reason",
+    "confidence": "none",
+    "evidence": []
    },
    "news_checked": true
   },
@@ -4176,8 +4409,8 @@
   },
   {
    "symbol": "COCKERILL",
-   "name": "JOHN COCKERILL INDIA",
-   "board_code": null,
+   "name": "John Cockerill India",
+   "board_code": "COCKERILL",
    "series": "EQ",
    "direction": "UP",
    "pct_change": 4.84,
@@ -4465,9 +4698,17 @@
    "raw_pct_change": 4.74,
    "corporate_action": null,
    "why": {
-    "headline": "No disclosed reason",
-    "confidence": "none",
-    "evidence": []
+    "headline": "Results (Scanx)",
+    "confidence": "low",
+    "evidence": [
+     {
+      "tier": "news",
+      "kind": "results",
+      "detail": "CSL Finance Q3FY27 Results: Portfolio grows 15% YoY to ₹1,680 crore",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeVlCUzEyVDV2YnNFNlZXUVFzbFZwcXF2aXdFeFlsaUNCRXEwWlloWDZldDFQWUsyTjFoX0lrVW9ja0NQZWFoOWhLSEd0aHdSWUFYR3VtbDRjNTJQNWFLdm96bzZNdnJzTWtpM0xtZWhFOHY4YURPSlpKMHpPdGlxNVdBMkI3a0p1VnBVcnBVM2ZWQjJLOUFNeERnUUo2TF90VGZzQ0VhNVpUUnczQUFNQ2VUa2lZa1YtQVE?oc=5",
+      "source": "Scanx"
+     }
+    ]
    },
    "news_checked": true
   },
@@ -4670,9 +4911,17 @@
    "raw_pct_change": 4.67,
    "corporate_action": null,
    "why": {
-    "headline": "No disclosed reason",
-    "confidence": "none",
-    "evidence": []
+    "headline": "M&A Or Stake (Business Upturn)",
+    "confidence": "medium",
+    "evidence": [
+     {
+      "tier": "news",
+      "kind": "M&A or stake",
+      "detail": "Narayana Hrudayalaya announces effective date of merger with Meridian Medical Research and Hospital",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOd0tNVEpTNkVPTzFhVlpDcXlNY3MtYlVDQzkyeTJ0U2RydXd1ZnBEbVY2UjZtMjYzbUh1ZnZiS3VEMW9sQjEtbDdTcWo5bC1sLWtFVTFINDFqemt1UlRXeGtyM0NKOTZqdHI2Z2h6RW1lX0pyWDZoTWN1WXBTZVJVNUM2T1Y1REJVdkJiamd2S1FzYkJDN0ZKNVprclJtUW5tOEpzUHIzMmo0TmVHVTBhMm4yLWNLY3ZSNDRYVjR0SEV1aGpsLXR4NTNNZDlRSnRENUE?oc=5",
+      "source": "Business Upturn"
+     }
+    ]
    },
    "news_checked": true
   },
@@ -4689,9 +4938,17 @@
    "raw_pct_change": 4.67,
    "corporate_action": null,
    "why": {
-    "headline": "No disclosed reason",
-    "confidence": "none",
-    "evidence": []
+    "headline": "Results (Scanx)",
+    "confidence": "low",
+    "evidence": [
+     {
+      "tier": "news",
+      "kind": "results",
+      "detail": "RACL Geartech Q2FY27 Results: Net profit up 50% YoY to ₹18.0 crore",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOR2daV2Fvd2dVVWFaWDBleEJNLW1oeU9PNm9ubWhHcnRCNnJSbWwyQUdjcVlvRGlDYU5WRWRwSHFMV1psZ1RjcGd6Z1NXNkgyUDYxVmRPTUNDOXFxUnBaWG5SU2t2N3VjZHBGV3NZbWpvODVTaTNPbGNtR2ZKQm1TOGd5SjE0UGxVSmRjNGNXOEpVTWREVXZSTEQ0RWpzYl9fMGYtS2Z1QS1uSmt5MEE?oc=5",
+      "source": "Scanx"
+     }
+    ]
    },
    "news_checked": true
   },
@@ -4906,15 +5163,15 @@
    "raw_pct_change": 4.57,
    "corporate_action": null,
    "why": {
-    "headline": "Management Change (Business Upturn)",
-    "confidence": "medium",
+    "headline": "Management Change (Scanx)",
+    "confidence": "low",
     "evidence": [
      {
       "tier": "news",
       "kind": "management change",
-      "detail": "Arvind SmartSpaces appoints Vinayak Sanil as Chief Sales & Marketing Officer",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMFo3OW9zVHhyT1JMQVVBbDU2ZkV0ZFdNWVR3SXFuMlJqZHc0LWFaUm1CT1dUY2VwbWRCTHpBRWViUGtEYWZYWWZ2blR0c2ZWX3g1VmlJRnppMl8zc1BsRUVGTFJKcjZsVW9XTU0xSzE3SWQ3cWIxSHVTSnVYVFNDeHYzZ0lLeFNnQjUtOG5NV0VodEdQYTBWZ29fZEE4RWl3S2lBM2tHTjFJZUl2eGZHaQ?oc=5",
-      "source": "Business Upturn"
+      "detail": "Arvind SmartSpaces Head BD Ketul Patel resigns effective Dec 31, 2026",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVFdXeEwtWm5CaXFzY1ZfWl9KOXNqa3I2UkRHYnU5SVRMOTNaRS1wZ0F0MlhxYzUwcV8wdzhwUXgwdnB5cjBTWnlYZ1pQbUdhVmVtTVlaMjNhRExSbndIY1JsWlUxWkVBXzFzSk1PZ21xSnkxdEVXdkdEX256Y2VRTGRDTXZPd1ljZWtjMUJDYjViRlVrTjc4dlFQeHB6U2JWMGVfc3VSOHBTVlhDRW1tVzJQSDY2b1VRcTVOR2NvYVFCZTQ?oc=5",
+      "source": "Scanx"
      }
     ]
    },
@@ -5047,15 +5304,15 @@
    "raw_pct_change": 4.55,
    "corporate_action": null,
    "why": {
-    "headline": "Operations (Scanx)",
+    "headline": "Operations (Sahi)",
     "confidence": "low",
     "evidence": [
      {
       "tier": "news",
       "kind": "operations",
-      "detail": "Chemplast Sanmar's EDC Plant Shut by Puducherry Pollution Control Committee",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdUpyTVJhYjlsM0VUbm9ZQWZNOVR5M3dvYVJsVnpEamlHOGtmLWotOFg4VzFSNWUxUkptRFVCcnFMMjNLeUdGeThpd3hHZGM2eXpDeUVoY25TUWFVdXhZX0VqeVRYVWJMT1JuOEZiSjBudXBhc3pVNHRBQWRsLUNwUThsdWZMb3lzQzd1NEpWZDJpMW9HOFlrMUFBOS0weFdmLUJlR3JGdFRhWWRQeVkybFQ5bHA?oc=5",
-      "source": "Scanx"
+      "detail": "Chemplast Sanmar Starts R32 Refrigerant Gas Production At Mettur Plant",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNa05PNTUwOW1VTEVJSm9Ha2w0X1duR2JGQi1BZWVwdmJuYVJROTdONjFnYVhVNjlRVFo2ZlNGeDl6SHhzalkwUFAyakh4WTJUWUN6ODctdDh4aGdyNzJKZk9xVmN0dWZxa25TVVRYd1lrSmYyVTBoNU02NHlZcFBOa2VaUzRlWDFacHdoU3ZwWDNWUGVHWGQ1anNQblo?oc=5",
+      "source": "Sahi"
      }
     ]
    },
@@ -5185,17 +5442,9 @@
    "raw_pct_change": 4.48,
    "corporate_action": null,
    "why": {
-    "headline": "Results (Scanx)",
-    "confidence": "low",
-    "evidence": [
-     {
-      "tier": "news",
-      "kind": "results",
-      "detail": "A-One Steels Q1FY27 Results: Net profit up 60% YoY to ₹44.06 crore",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZ3JpaHRZTWRsUUhOZW9JYzhvbEdIcnR3Tzlkc0p5cllia3BUYkpMR2gtdmlvYWFqVGdmUEVPOXNfak1TTm1Pd05mYTFfVF9JNnhhQ25LTE1tOGczLVVKNGFlOENlZk9JVmlFMnNZNWwwaVczcXlJSEUxMmZEZGlFdEI2QVF6Z0plMTUyeWVJN0p2c1U1ZnU4X3VOcDJRTnJ6TDJ5Q0lWRGkxdFhZN01WR3prS0k?oc=5",
-      "source": "Scanx"
-     }
-    ]
+    "headline": "No disclosed reason",
+    "confidence": "none",
+    "evidence": []
    },
    "news_checked": true
   },
@@ -5212,9 +5461,17 @@
    "raw_pct_change": 4.48,
    "corporate_action": null,
    "why": {
-    "headline": "No disclosed reason",
-    "confidence": "none",
-    "evidence": []
+    "headline": "Results (Scanx)",
+    "confidence": "low",
+    "evidence": [
+     {
+      "tier": "news",
+      "kind": "results",
+      "detail": "SRIT India Q2FY27 results: Net profit up 38% YoY to ₹137.4 million",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY0tiNHlrTGVGNHVfbm92MUJfYzN0cC1FT3dTZlQ4UUY4NHpvOGt5U0l2eUxwY3RRSGNCRU5rWGg5eGR5eUpEZXJHc2ZsMlduM215eWVGWmRMV0hCaHB1ajZUOXJ2cHRPclFVZ28yTU9wdWtGRnRYaVdjazN5MXg2S2pTbi1xNUJDQXE3OWp5SEZCdGlaaGpCNDJzNVA4dkFfMjdVcHNQWWxTNjQ5SGpNVzdZNnR0S3BI?oc=5",
+      "source": "Scanx"
+     }
+    ]
    },
    "news_checked": true
   },
@@ -5420,9 +5677,9 @@
      {
       "tier": "news",
       "kind": "fundraise or deal",
-      "detail": "IPO Listings Today: Sagar Defence vs Krishna Buildspace vs Supreet Chemicals - Check gains, discount vs share price band",
-      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOSWFJMGp3S1ZERXJtSk1WT1pxSjZaLVU5bklETXdXV0FVSnRoYXlxOGVicW9uTTBheW1IQzRHVi1sS0ZRSFRjbHhGSnowZ0tFbEtmUXN0cjBXZXpXcWlPZEplMmR1aUNDRU13NWc2bDIwRXlpa1BKUDUwUnhqV2J0VjM0ejBhbmgxYUNmVU1TczY4cEFUV3V1VFNCcVRmcXlmRlJDN0VDRkdhYlBDRThzMHNxMTlja19sWnJRWWc1eXczS3ZMZ2lCc0VQT2k5cnFVTERSdVRNVTVEWk0yUExxY3VDeUZHcGptMndWeDJpSW14eTFfdXpWeGFxR1lub1dCelBSZ1VOMUFYNnMtMGtHMU5pVFHSAZoCQVVfeXFMUEFfZ1dzV3dVa0lnMThadHFKS3VXcW5XRjZzUzdtYVV2ZHdreVNJTDJGUnd1S2M3ODVYemtaZzFIcnlvMkxfcVdyX0VhaVR3SEViY2p6Z01ua1lhdmJYcUJMeFdoRmlCU1pnQVUzNmtycFRWUURDNnQyQzYyN1M4QVhETFh0NUtqQ2JXSWprM1lyeUtRdU1pUWNsRks0NTZZUlBRbkRqRXdibks3aDVJY2d4Zjc4Mi1yV1pLWTBKM1VhUFJZT0c1TmFvYWx2S3JWNHJ6bUJ4aF9UVHB5UERremU5SGNWMDl2eXk1NjRJanY2QXlUS2owN3pDY2d1QmpHNE1sd3RxRkZYZUdPRE1wMFJfenQ5Ynl5OWJR?oc=5",
-      "source": "Mint"
+      "detail": "Supreet Chemicals heads for listing after IPO sees over 100x subscription",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQQVgzaFZIR2gwYkxNaEpGM25JVklXbThjNkZNUWxWd0hNeFpneldnd1hmdC1CenVHd29oX3lSSFBlYU1qT2NNNDJDZEJEWGMxaGNvZDhEdUNWYlh1V0dkN1d0VlZxdkVicjN1dFlycEItQ3F4Vi16ZXhqUTJPZkpteEVsdnRaUkxSZ29GNEMtS2tPbEZnSUwxYkxuaDFHY0hYdDdsOERlOThHV2xuTTEzcDl3cHJITDF1WngxQXJQbWVWRDZ6b3BrU0dkYTBhbVA1SHVJWTBmNFFLcjZ4UTNLdNIB5gFBVV95cUxQMTh0bi1MX0FpWV9kZVpfY3RITlBaZm9OcWdtX3hodDM2MlBXb25EQkNJSFJlM2l3UWVmcEdEV1ZOSXQtN3R4WTlKT3RqR1dnTUE4azJveXlFQTRtSkFteTZNSXBFRjBnS1Q3MnA4b05kMUFNZk1HamliVzVpUkN4ekJ4YklvYU9hZC0xQy1FZ3N3YzZ3LXh1bkJxdnpZMDU5N0dwcGJzVFRGbHA4QUhDLWVvaGE0anE3al9zOFlCM0ZraWhlSGt0cFNWME1rYmlreUF1WHZ0aU9sY05BUDBjOWNqbGxQZw?oc=5",
+      "source": "Economic Times"
      }
     ]
    },
@@ -5517,17 +5774,9 @@
    "raw_pct_change": 4.4,
    "corporate_action": null,
    "why": {
-    "headline": "Results (Scanx)",
-    "confidence": "low",
-    "evidence": [
-     {
-      "tier": "news",
-      "kind": "results",
-      "detail": "Rays of Belief Q1FY27 Results: Net profit turns positive, revenue up 136%",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOc3Q3TjcyYlB5bUNTaVVVbW8xSkRRbjNfaTZBNkN6cnZhdW1XM0hmOHkzN1BocUxxM2Z1TWI5LTJURzhJbjlOb0dwMHlYWEh1WXA2enZXWTFwQlE3cWEwa1EyU2NDNnpxM1BpdElNRllPQjhjeU93Q0k4djYtRHE1MWl4N3ZFTVo3QWhMaWVablFpaWQ2SjFlV1Q5akNrdmhHWXdaODRiRlNCUEFzRFllUHRWUDdLeFU?oc=5",
-      "source": "Scanx"
-     }
-    ]
+    "headline": "No disclosed reason",
+    "confidence": "none",
+    "evidence": []
    },
    "news_checked": true
   },
@@ -5620,10 +5869,10 @@
      },
      {
       "tier": "news",
-      "kind": "operations",
-      "detail": "US has launched precision strike on Cuba: Donald Trump",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQV00zelBBQVZCZ1VSZEZ3YnNFbVBGc0RnSnJBcGUzeTBUMnRYd3UxRW1pSEpOcG9ET1NMR0o3V04zenE3eTV4N055N090blp2TjVodUt6aTNlQVZwakI4T3dnaFU0SXN4LVgtZEpGOXFEdjVpZ3dKaGlmb09wSXM5VUw4eUI0UXFZNWlqbFE5bXdmdGNteUFSVGp5NF9kUnROSkRTZlo1MVZvRWdOTlNhY2RXU0dEVEpzMEJCZU9BdThJY016cmNlME0wUXczNXBGRnBucVlrY09ZMi14ZmotNklYWFhvdV9rSDg3Qm9Taw?oc=5",
-      "source": "Fortune India"
+      "kind": "fundraise or deal",
+      "detail": "Poojaa Precision Engineering - Up to 480% returns: 10 SME IPOs that delivered bumper wealth to investors in 2026",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNQmxxal92SGx6LUMtS3Y1UmxFRjk0a1NFSWpDYnFPS3VHMWdaZ3RQYkE0eExqekhjWUhEZEFhQXRfOUc0TmZSelNKemtzRXhxVjA4VlE5YW1uQV9uekc2YnBRaV9hM0NWM3ZjYzVDREVodnUtZl9vWldJQTNYUVpBMGxXWnppbjZ6ODZuN3J0M3NSczJRUDZYUllVZkNYNldsUGthRlVleGxNRnJUU3phb0ZEVHJ5SHZmSGZTY3ZJYmFlWWI1WVEtdEdacXRqOXNGc0ZqcVVpcm90R3hfMnJWelU0UVZlWHZpcm1jNGQ2b3VlMFNoQXBNYmFQOHZVdVliZFRiZmNZaWMyN0pD?oc=5",
+      "source": "Economic Times"
      }
     ]
    },
@@ -5795,13 +6044,6 @@
       "detail": "Cemindia Projects Limited Files FY2025-26 Annual Report; Posts ₹598 Cr PAT, Record ₹14,821 Cr Order Inflows",
       "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxONklGRERPajlfLW4yVl85emJmZjlxaVpKX3FHQWVIZTJNc3J2YXFobDZ1VEViOEs4b2ZuaFNkT1gyZ3QtVXhCYk9ETVhPMnFIWjF0a3p5bE81WVMxbE1kTERFUnUzZXRvY3NxQlp3bTFabjFPYnpuNnFTN2cyc0pOSlRqa1NoaG1RUXVwUG1naW1HZ2pTOUJHMGVUeTJkSXVHOC1SQm01Rk9zRkFsOENoZU53UFByZFdnV2FtUXA4ZWlSc1h5RUNWaVdrVXE0NFAzZFRSVENtWm80R0FVMjFSQUpjcjd3TVNWVVRSdUx1UlJ6MGlsZ0RkWHdwVk9RSFdvMndFVDE3OVp6RXEydGc?oc=5",
       "source": "Scanx"
-     },
-     {
-      "tier": "news",
-      "kind": "fundraise or deal",
-      "detail": "Cemindia Projects seeks approval to raise ₹5,000 crore via QIP",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSks0MGRkcWU4ck9LXzczcWhreENXV1RPbDloLWw1bGZzRm9EWXBjN1NrYWl2aGVaTGFpX01OQ284cXRZdEdtMGFIN2VmLW5HdkN4dGRJSmpaVTliaDk4bmtKQjRVMDBlcHBHcVJLS0ozV2RwTXM4MjF6WnAwU1VCOGVfNXVialVEdm1UUTh6QTMySWcza2JLY2xjT3lJeEl5emxCakN4X0E4LTF4cnZ4bVVNTnR2WTNsRVl5WlJGM3ItUQ?oc=5",
-      "source": "Scanx"
      }
     ]
    },
@@ -5892,7 +6134,7 @@
    "raw_pct_change": 4.26,
    "corporate_action": null,
    "why": {
-    "headline": "Order Win, reported by Scanx",
+    "headline": "Order Win disclosed to the exchange",
     "confidence": "high",
     "evidence": [
      {
@@ -5908,20 +6150,6 @@
       "detail": "SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Security incidence.",
       "url": "https://nsearchives.nseindia.in/corporate/SUBEX123_31122026105829_Disclosure.pdf",
       "source": "31 Dec 11:04"
-     },
-     {
-      "tier": "news",
-      "kind": "order win",
-      "detail": "Subex wins Rs 1.02 lakh work order from African Fintech Platform for AI Analytics",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNHlUUlFKVC1Bd0dzaWhWVEZ6Q1pXV2M3aHphLUlEdTB0cGg5X2NYbl9NazZHRThvU1BWSUtudWFFdEJXQ3dlaks5U0ljVGxiRFEwSnhMN0R3emV1QThZcXc5c093TGxYLXgwN0huYW5Rb1dRcnNIQnJQRmIxdmZyakZHMFh5REtESVNQMTQwenh3NXFtVy1KWGJ6WUNzdF9Cc1M4U2tVcGhyaFRGZU1yQnU4UFRzUnFLMEw0?oc=5",
-      "source": "Scanx"
-     },
-     {
-      "tier": "news",
-      "kind": "order win",
-      "detail": "Subex Secures USD 1.02 Million Two-Year AI Analytics Contract",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObmR3R0J5bVBXOThfTnM0NHByMHlaR282eTk0UF9uQlcwLW9ncDhVNnRpQlZ6WTJUZ2NWcnp3bXFQSDFONF95TzIzWDNRdW9Vd0dPU2sycHJKcDhka0lSdGNyTjduSDlVWXFteW5Sb2NwbmFJZmJlZS1wQUZMcG56ZjRCOTBMVlg1ZXd4WnBEZGo?oc=5",
-      "source": "Sahi"
      }
     ]
    },
@@ -5997,9 +6225,17 @@
    "raw_pct_change": 4.25,
    "corporate_action": null,
    "why": {
-    "headline": "No disclosed reason",
-    "confidence": "none",
-    "evidence": []
+    "headline": "M&A Or Stake (NDTV Profit)",
+    "confidence": "medium",
+    "evidence": [
+     {
+      "tier": "news",
+      "kind": "M&A or stake",
+      "detail": "BASF India Demerger: Agricultural Solutions Business Becomes Separate Entity From January 1",
+      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPRjdHdDlOcUo1WmdidV9rN1dsYmR0X1k0UkttMF9DQ0VoRnhoVzQyb0RTY09oSUppTVR4SU1PYWlDeWNYQ0JCWER5UWtsdklwaThvcFZyVGJZd3VrWnBqWlBabU9sVG4yNHV5eDlIRFJLd0hjZGEwQk1PVGFTb0dyOEdEZkROZHpHT3F5aXZBZGxmT3FNSDFaS29yYkpJaldOSnNPQkdITUREZzI2b1FIek1FcjFHb1VFb1BqT2ttNUo3NUhyUVZxRTk2YWRKZnlhcTNsQ0hGbXlMLXZpaEZJUGtUcENDakRlUTFZY1Vnd0tVV0F3d0QySHNicFBQMm55Tnc2bUwzQUxsblA4Zm1RWUZ3Vm5LeVdO0gGgAkFVX3lxTE1vR3VVa2JwWmRscnQ3VFZkWWMyWHdjdklmYTA0V0JzVWJGU1Q4aFFkMnZWOTNLOTlHeU5qa1ZuX1dESEg1R1N4anhHUks3NFRYdXJjSnllcjZSVHJDWFhTYkgzU2k3Y2pFckJUcVAweFV0Ny1sQXB4bDU3UGNtSjk2elI2Nk1mTUpZWVRsZm9tN1ZqYWF5ZDQzTXRjdDk0YThZSEJ1ZVZTY3dBRzV5RElDY21aRmsyUlQ1eE1PS2ZMMWxmckxjWFU5anFONFlsNGZqQjhBVzVVMjdEaVJKNllZekJDcTJOcGxTYzc0a2wxSWdBektzRXlYZkVMUlp1cnRKOFlzWS16Mjlua1JQWHlEaXFLdHk0dkxaZ05tdldpYw?oc=5",
+      "source": "NDTV Profit"
+     }
+    ]
    },
    "news_checked": true
   },
@@ -6073,9 +6309,16 @@
    "raw_pct_change": 4.23,
    "corporate_action": null,
    "why": {
-    "headline": "Broker Action (NDTV Profit)",
+    "headline": "Broker Action (Business Standard)",
     "confidence": "medium",
     "evidence": [
+     {
+      "tier": "news",
+      "kind": "explainer",
+      "detail": "Bajaj Auto, TVS, Eicher: Here's why analyst is bullish on 2-wheeler stocks",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQTndMY0l6R254bkZ3dEczdzNDN2RsNENLUXRiX1hHeXBHYUM2NG9SbDlLNjlJYmpzcG01OFhzcnNtNkhPWlBLd09YWkhEb0hFZXh4NFJud3M4Z3hHVDhzNktCS1VNeEx3NkJDNjhtU2wyU3NodnZldFFSb0RGS0FCTVJRNTVIclJ1VWcyRUI4QTVNS1VKN2tuWmE5Q0VabWpub24wUkVkZ1p1dkloenNKN1g5dGNsYS1QaHc2RjRPbWdSbUlaTU5uZk5nd3J5LS14TEpyRNIB2gFBVV95cUxQSmlicDlkXzF4d3NEdERsUEtvSDNkWnU1bnlUZ1N4RmJjSzE2b0V3Ym82OUtXZ1hEU09mNnBjTE05WWxyZnMya2RoWlV3ZEtIN29RRWxaclNPTUhqdUxwa2pRc05MbTBTcUI0ZGFlTFNJSDNPc0JNVVZRMWcwNWlaVXl2YkpaZEVpWjQySHFNNjFnT3lxUGhTUmQ0dEJMcWxfdE1ldWx2ckxOLVJwVmh1RG51b0QtMElkc2Y5Zng3aUV4QmcydGU2MkcyNjlpZkRxbzdfNWtxLVVNUQ?oc=5",
+      "source": "Business Standard"
+     },
      {
       "tier": "news",
       "kind": "broker action",
@@ -6211,15 +6454,15 @@
      {
       "tier": "news",
       "kind": "order win",
-      "detail": "Tejas Networks shares gain 6% as company bags 4G telecom equipment agreement",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPM0k4allxV1U3THVrZjVvRVNjNzNaZWYyZFhZZWJ6MTJ5clFFNTZDUnVXMElXZEs1REVDNmJRdGhHT21kR21BNFNqV0xmd01XLUVNYndsMkFrRTlldkhUSjFGeUdTU2hpM09QZVc5TGRFcWFOZERjOWRyX3ZzSk56TWR4bVAtbnNDWDVzdF91aXNUYmsyU0ZXbmlsbW1INFhTWnNOZHN5MTlGUUJmQjRsNUpXSDVYa2pEUU93QldWeGFqaVQyUkxwSE9UWldKSHgzdUI4MjctSzJxelRFUVpBSXZPTXJBbVRENkHSAe8BQVVfeXFMUG41VkZLbk5iNl95STlnYjhJb1hPSDU1dXBuNnpaY0pTNGpObE9ISmxmUXVxbVhfc2M1SnlFQkY0VlpQa2hWdG9mem4ycTBTbkVCZnAzVjRmVUxCQ1RQTE1Lazg0V1NWZElpQ0pwSWttcnN5anhTVEx1UERxZ3JOWXpxcXhQbGtLVW55emxUVFhtenozTXlOMHR6eVRka19PUnJiVnIyS19jZzRPeG9Hc2VYTGJnbTZQSXFkNC1SOU1pQlBwOUdzMm85dGtoWWlpVElPSTU5YkhJOVhBSy1ZWlkxODZaN2VBNE1XY19HSTQ?oc=5",
-      "source": "Business Today"
+      "detail": "Down 37% in 6 months, up 1,147% in 5 years: Tejas Networks bags $77 million deal; can the stock bounce back?",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNLW81RDBWREdvWkpObXZKT2djZGlBNTVHNVRjMFdRc1BRZnVYQ2RiYlZneGRsMHRlZlVTb2dOTF9uUm9YMk5MbVYycE1iMlFKMmJTTmxlQTA4QVRsS2g3cWM5dHZELThSamk3ZWFLVi0zWVZyOFhqY2s5RG9ZdTdSblFxV3pEVlFBSVprWWZsdVNMaEpJYWtnZm9BSHBzWGE1Ymc4Ri1uS3lwbXdoQXNmSmpEWmgwWHZGZU9kRS1QbWNOV0wyeEg0RGhJRWY0alMzdTZDTWpFWWptcXZna3pFNUF4MTBwY1N4ck1hOHBSRUx5enJPdkJIc1duMjZ1b1ZOOU9fUtIBigJBVV95cUxPd241THM4UjJLNW1aV0I2TGRSZWJXV3ZLRkdmOERHalhod25sR1FHaVZncFp1eVVNZVJjb2VON0pPaWJKRm5KbTdnc3FSMHpoZXd1N1NJRGh3S2puMUkxWW5FWTRaa0pnN2FLN2dOb01YMFE5dVBid0ExNTNybXJwUnAwaXRKdWlSLXNIQzVZNTJmNk96UWo3dklodEx6bG14R2FXdTBnMG9vX2tTNHJsT0lCeVZRTngzekRYaU5sbE1uWk5RVE1ZMThCLXJkbVRDQWFGbk5JcU1leDJwVmhPYi1NbkVpc0RsRjZHa3NRNHZwYTdmZUV0MGhjZHJseVllRzBnRFVSMzNadw?oc=5",
+      "source": "Mint"
      },
      {
       "tier": "news",
-      "kind": "explainer",
-      "detail": "Tejas Networks shares jump 7% in fag-end trade; what's driving the upmove in Tata Group-backed stock?",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOeDhqb1JVMzBLUVBfZDIzZWtncHZ6RTk2cldyMHVTcDZTRUd1RmxTQ3Naa2tvYzc2bFNBZHJBdUZsYXo4X1o5MGRvU2pvd3FPNG5nZXFvQ1ZvRGNLYlB2SlZyaGlJUXFTWUZrUVJvcUZPLVl1WUROTDkwREJQeWhDb1JDWTJyLWdEMmFXUkxTMkhtZHlQN1lDRGxyYkxpOUhNZXd6TGUwNlZ4cEU3dFJQaDZzYnB3Q2lJOXcxX3JKWDRjeTl2SVM5SVg0TkJIc2JCRHBJYVAwLWlNS1RXRmxrSU5JQkhPZzdKMkhyMjZBdlpZRkVickZ3Y9IB_gFBVV95cUxNVWtUUG1rXzlReXRDZF9rOTFIRmRiSWo0R05ra2lfNEctdzFvaUdsUWF5ZkE1Y2VuVUxIUnpyY0lGTnAzb0dkX2R5azVwRldZYURiSUdLM2Y5T0R2U3pCMmpnS1NxQlJJbkdLbDQ0aUI3Y1NzbVQ0NU5JY3Q2ZFRPV0lrZ0NKU1FPZ1YxUkFGQ3Jna0t4dXhlOUpLNG9lRm8wanpiY05hQU02SzdaYmZ6RjZtYlFSa0RlUURDelZkT0JUdFNGVmxRWlhuSnU1ODE2VjdqQWkzRWVNZS1aRWRrVTQ4LXNoWFA5VUxLWkoxd21pODlMZkE4OXppTjFnQQ?oc=5",
+      "kind": "order win",
+      "detail": "Tejas Networks shares gain 6% as company bags 4G telecom equipment agreement",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPM0k4allxV1U3THVrZjVvRVNjNzNaZWYyZFhZZWJ6MTJ5clFFNTZDUnVXMElXZEs1REVDNmJRdGhHT21kR21BNFNqV0xmd01XLUVNYndsMkFrRTlldkhUSjFGeUdTU2hpM09QZVc5TGRFcWFOZERjOWRyX3ZzSk56TWR4bVAtbnNDWDVzdF91aXNUYmsyU0ZXbmlsbW1INFhTWnNOZHN5MTlGUUJmQjRsNUpXSDVYa2pEUU93QldWeGFqaVQyUkxwSE9UWldKSHgzdUI4MjctSzJxelRFUVpBSXZPTXJBbVRENkHSAe8BQVVfeXFMUG41VkZLbk5iNl95STlnYjhJb1hPSDU1dXBuNnpaY0pTNGpObE9ISmxmUXVxbVhfc2M1SnlFQkY0VlpQa2hWdG9mem4ycTBTbkVCZnAzVjRmVUxCQ1RQTE1Lazg0V1NWZElpQ0pwSWttcnN5anhTVEx1UERxZ3JOWXpxcXhQbGtLVW55emxUVFhtenozTXlOMHR6eVRka19PUnJiVnIyS19jZzRPeG9Hc2VYTGJnbTZQSXFkNC1SOU1pQlBwOUdzMm85dGtoWWlpVElPSTU5YkhJOVhBSy1ZWlkxODZaN2VBNE1XY19HSTQ?oc=5",
       "source": "Business Today"
      }
     ]
@@ -6554,17 +6797,9 @@
    "raw_pct_change": 4.06,
    "corporate_action": null,
    "why": {
-    "headline": "Results (Scanx)",
-    "confidence": "low",
-    "evidence": [
-     {
-      "tier": "news",
-      "kind": "results",
-      "detail": "Tanfac Industries Q2FY27 revenue up 37% to ₹230 crore; HFC-32 project nears completion",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOElSOGw1cWZaX0pZcWVBRjhSZ0ExbnE2NnpYZU9lZUV5VXFMTlBUcHU0b0JSZjVOSzhrNHNKa3RhQVJ3U2tvZmJKWjlhOTlIbXNGdHJsYkJ2b3FvMV9rbWdzLURqcVdHWGc0SU9fbFJySDItaE5Hd2NCLTJBMnY2NURranBJSDJzZGhjZzk2M2syc0NhRUVZb0t3b1cxZVhBeGZYQll6amQyUmg1cmpPRWNjSE9oenVY?oc=5",
-      "source": "Scanx"
-     }
-    ]
+    "headline": "No disclosed reason",
+    "confidence": "none",
+    "evidence": []
    },
    "news_checked": true
   },
@@ -6608,7 +6843,7 @@
    "raw_pct_change": 4.05,
    "corporate_action": null,
    "why": {
-    "headline": "Order Win, reported by CNBC TV18",
+    "headline": "Order Win, reported by Mint",
     "confidence": "high",
     "evidence": [
      {
@@ -6617,6 +6852,13 @@
       "detail": "Bharat Heavy Electricals Limited has informed the Exchange about Bagging/Receiving of orders/contracts",
       "url": "https://nsearchives.nseindia.in/corporate/BHEL_30122026172308_order_opgcl30122026.pdf",
       "source": "30 Dec 17:23"
+     },
+     {
+      "tier": "news",
+      "kind": "operations",
+      "detail": "Adani Power’s ₹2 trillion expansion sparks bonanza for L&T, Bhel, other vendors",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQM2gyT04waUtfZHozR252M1hLNWRCdVVzUFVtUldlcVVBclJUNVI4ZVN3Z1FXeXRvNk4wNmVNUjZENXFWVmV1T1F1ODI0eTZLN0RnUk9JOFdnMUFfR29YcVIxOVRxcVRPRERpMkdoa0U5dVdvbFBNNDI5bVpaeVpwWGlLWC1BLW9tVExBMTdIcm9WcmNFTGpWZ29FTlpyRU1CejEwd3FZR1ZhZFNOWEdBNnNlMkdoa3k3NUkwNVlJbnR6RE12Mk1kdE5RXzJoQdIB0wFBVV95cUxNYWNCc0RDN3FYOElxSEo0enBhUlAzWGt0aVFMSVBjRUZ6M01DbEJrRG9RU3Z5OXhBNk1sUm8yOVJSZ05ZTE9HeTJZZFpqTmdCM1ZUR3lQaDAwVmZ0VGpuMU1jWDVCdFRUcGVwVkNYYzQ5c2tVd3d4VDNNQ1dsb1dZc3pYa1JLVXl1Z1c0NnhuWmM1NXF2YTF2bHpjbmM1T2tUUEdNWnhqQ3RfS3RLZm55SXhFU2s5OW5Za1BDeU9JbGpNSmw3Vmxoc3owR1ZYcVU4RzhN?oc=5",
+      "source": "Mint"
      },
      {
       "tier": "news",
@@ -6630,13 +6872,6 @@
       "kind": "results",
       "detail": "Buy, Sell Or Hold: Tata Chemicals, Hindustan Copper, BHEL, Indian Hotels And Kaynes Tech — Ask Profit",
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbUlqS1ZLUWJ3UWZpY2Z5aGF5b3EtWFRzc3htR1ZvV1lqeU1FQWp3eWlMcERkYjhfV1Z6U3Y1T1R6WHJ0M2dGSlczUEpSdDVLX2dwV0xTTnBQbkpEbWszVkcwOURHekQzeDJNb0V5ckp0emx4YzZKWW5fQk56RlFhTlg1RTN1MTN2Z2x5R2hXUHctUmNGQjZyd3hqRGZuS3U4MldfMmJrRnQxaklhTTgxM0RGR1FWUXFyaFFlOVFseENmWV9Ea3gzM2s5YmR5TkRfWHlDd9IB3AFBVV95cUxQOFJLemlWYlc4UGY3ellvSVVrMVZsa0dBc3FIYmZ0eDB1NF9zZGhJUi1PcDJQOHpfbUdQNDJRUktrQkxNbG9vRG9yMTV2UUQtVnZYbzZIbjhfSnd6X1ZIbzFJa2l0Q09RT1F3ZzFJUGpfNWhLLWZIZlRGMG1YQzhIZ1ZVZXhWNUtNcVJ1UHlkZGtwNU05MDVqTkV4VHFub2w2Z1hRdmRLSFRrZnpLZFMzX0NOeUxvSmNUdDE3NU00OWI1amgzUHhZWnJ1bloxSWMxVXc3M1BIUXlFRHV4?oc=5",
-      "source": "NDTV Profit"
-     },
-     {
-      "tier": "news",
-      "kind": "results",
-      "detail": "BHEL Shares Tank 13% On Weak March Quarter Earnings",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZk1IOFZHeXV3VzJZcVJHa0YwMlp4OTdyc0p1N1A4MTlZVmhIOG84TlJXMUZQOFpZc3BYSkNLWFF2cmtwV3dReks0YTlWUDNkM09EVFFjSklJdGZNRGY1RjZiVC1ySl8yTFptYUExTlVTVk01aVF1QWowVG14NDRrc2tDbW1SS3NKTi1naDNPTjZuZE1kN29vY25zVmQtOXhaaHhmX053?oc=5",
       "source": "NDTV Profit"
      }
     ]
@@ -6656,9 +6891,16 @@
    "raw_pct_change": 4.03,
    "corporate_action": null,
    "why": {
-    "headline": "Order Win (Sahi)",
+    "headline": "Regulatory Or Legal (Scanx)",
     "confidence": "low",
     "evidence": [
+     {
+      "tier": "news",
+      "kind": "regulatory or legal",
+      "detail": "BGR Energy Gets NCLAT Stay on Insolvency Proceedings Following Settlement Talks",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQTUY2NWJxUDczaC1hTzMxUmhXdjJ5VmE0T2hxcmozYTkzOThleUgxQWhpREszVVhVWHJfY2N1NEliU29WaURVQUJjR3lsem42THZoVGJ3VC1VbHo2M1pqZHJqLVFFczhjeFd5ZXgyaE1LZDBnZnZ2SWw3VG9OaFJyMjY3dzZ5R1R0Q3N5Q1M4d3owUTU2V3BrRGNjeXBFWDN6NlkxTm40a21kWXl2TGJjNGtOWVdRalRnd0VrWk9KaU5LM1BMNHd0VmotMXpyZmEwSm5rYg?oc=5",
+      "source": "Scanx"
+     },
      {
       "tier": "news",
       "kind": "order win",
@@ -6813,7 +7055,7 @@
   },
   {
    "symbol": "ANSALBU",
-   "name": "ANSALBU",
+   "name": "ANSAL BUILDWELL",
    "board_code": null,
    "series": "EQ",
    "direction": "DOWN",
@@ -6900,17 +7142,9 @@
    "raw_pct_change": -4.08,
    "corporate_action": null,
    "why": {
-    "headline": "Results (Scanx)",
-    "confidence": "low",
-    "evidence": [
-     {
-      "tier": "news",
-      "kind": "results",
-      "detail": "Dhoot Transmission Q2FY27 Results: Revenue surges 61% YoY to ₹1,827 crore",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZmlVYlZ2aEdkQ3JRY01EcWtQMWVzN1Bfd0xjYm16QlJPZ2RRam0yS1ZUMTJuTHVOTVJYMDg0TGRILWRyLXJIZFZ6Z1R4LTJUU2p2dGZmQXRkLXpYeHFVZEYyNmZIdmRwMTlqUnVUeUtQSGdkQV8tRFZ0eDVtNzBpSkpHYnZfTGVVTVhJNUNnaU51VFVzOXJJX21RVnUxT05Ia0lab0FrZWdsZnluZDZVTzVTY3lRMzYwRDZDalZuMVo?oc=5",
-      "source": "Scanx"
-     }
-    ]
+    "headline": "No disclosed reason",
+    "confidence": "none",
+    "evidence": []
    },
    "news_checked": true
   },
@@ -7289,17 +7523,9 @@
    "raw_pct_change": -4.34,
    "corporate_action": null,
    "why": {
-    "headline": "Operations (Investing.com)",
-    "confidence": "medium",
-    "evidence": [
-     {
-      "tier": "news",
-      "kind": "operations",
-      "detail": "H.C. Wainwright reiterates Buy on Alpha Tau stock after Israel pancreatic cancer approval",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOOFVlRmdPQ2pRWlVscDJoeFFRUEtlUFhJcmhQc3NkNEttSWk2dlo3Mm5QRGppTHQ2dEdrWHJYMEZrTjgwMVhuXzItTDdIMWRQeThtaTVoLTRvaFR6VG9MTm8wdmZzS1VuNWpqbnJaek5IdHU0ZVJacW0wVEk0eEFhNjZORldoVUg2ZHpBdWotYmF1c0RjUlYteGh1U016TDQwMVNDWDhvLXM0eGg2b2g3TU5SdF9GZlJaNWNZTWR1QUhPQTZFYi1zclA0MkhORWlpVmExUnktVDBLRmduYVhUb3h3?oc=5",
-      "source": "Investing.com"
-     }
-    ]
+    "headline": "No disclosed reason",
+    "confidence": "none",
+    "evidence": []
    },
    "news_checked": true
   },
@@ -7316,15 +7542,22 @@
    "raw_pct_change": -4.37,
    "corporate_action": null,
    "why": {
-    "headline": "Sector Pricing (Business Upturn)",
-    "confidence": "medium",
+    "headline": "Results (Scanx)",
+    "confidence": "low",
     "evidence": [
      {
       "tier": "news",
-      "kind": "sector pricing",
-      "detail": "NR Agarwal share price jumps 15% on ₹1,000 per tonne price hike",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPY21LZk1Oa0pFWGg5VWFXc2dYVFI2ZFVISUpfZjI0T2UyclVjcEY1TUZwRFhlQnZQeUJSNzJ0S0l0TnFGNnFTOXdKbGplZGpOdWZjamFFOUFGeG1KWFE1cDFXMUVDQnF6VmJlQmNaQV9DcjRXZmVabGU5SjNhb2dZYk1MdHd5cm1fOWdFMW1nWjVfTW81Qk1XRHNwMENkSnk4bmxtb1RGcl95X0wxd2tLcFQ0RDRnbFR0LTIxUFVhZjA3S2VzUnhNWkRLNU53b2ZRcTczci1IUFhpUXNs?oc=5",
-      "source": "Business Upturn"
+      "kind": "results",
+      "detail": "N R Agarwal Industries Q2FY27 Results: Net profit turns positive, revenue up 27%",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQY2ZOVDdGRElPYnB4dHhpUnZwUUh6elhfSzJ3blFvR1JNU0tpNHBRdUE4bnppbjF1LVN1TkN3S3ZmTHFvNE51WnMzV2hLOFlmNFF4ejRORl96ZUZhLWNWcmhXS3VkTmowYm1BVEZ0QTJGaWVnU011dkx5ZERkVGxUQXlPWUNOdl9DNGM3Rkp2S1V6VGtlWDZxSWJTVjgzQmlBUWhRMTNMMjhIMGlh?oc=5",
+      "source": "Scanx"
+     },
+     {
+      "tier": "news",
+      "kind": "M&A or stake",
+      "detail": "N R Agarwal Industries promoter group stake rises to 74.50% after open market buy",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMUFxSENPaXpDSEU5RGJmcFRFN2RWeEFGTXNRczQtYVMtQVlNYVk4SnNweDFhS3RreVdYYTV3bDF5aldpY212NkVPV2Z0N2tIdk1vOG1RdlRBazJLcnNxZmlfSERkd2hjaV9mUGxIbkdrSXVGRnZfdlJ1VEhMVDdYR09nemxkQ05KUjZ0Sm5WRko3YURsRzZXZDQ1QmVZTjY0Y2FHS3ZteXhXQ01qbFl0X1ZCUmthZF93OU9abWFwX3BjQQ?oc=5",
+      "source": "Scanx"
      }
     ]
    },
@@ -7630,9 +7863,17 @@
    "raw_pct_change": -4.75,
    "corporate_action": null,
    "why": {
-    "headline": "No disclosed reason",
-    "confidence": "none",
-    "evidence": []
+    "headline": "M&A Or Stake (Scanx)",
+    "confidence": "low",
+    "evidence": [
+     {
+      "tier": "news",
+      "kind": "M&A or stake",
+      "detail": "Bhagyanagar India fixes October 8 record date for merger share allotment",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVUFhTXdXeFlHN0s3RURvbmlEM2JTLXowc1pmWXR6aUtHY0xja3k2ZEVBNDNRVVlaN2hjVmpQY3ZCWl9hUU03MEdsSUtNUEdUMXBzWXd2VEN5X0JSMGdkdlZvcnRmaWktNmVOS1Jrcmlnb0NKNjJVRkRUSFBodGpzRUdXTVZNVUhYNHJzZU53aDJyZktWb1VGbERaMGxUb0VWSjVwVEhnOFZyVVZLNU5xTk5ITExBME9zVVE1Wk1JNWdqZGc?oc=5",
+      "source": "Scanx"
+     }
+    ]
    },
    "news_checked": true
   },
@@ -7760,7 +8001,7 @@
   },
   {
    "symbol": "ARMOUR",
-   "name": "ARMOUR",
+   "name": "ARMOUR SECURITY (INDIA) L",
    "board_code": null,
    "series": "SM",
    "direction": "DOWN",
@@ -8388,9 +8629,17 @@
    "raw_pct_change": -4.97,
    "corporate_action": null,
    "why": {
-    "headline": "No disclosed reason",
-    "confidence": "none",
-    "evidence": []
+    "headline": "Bulk deal of Rs 1.5 crore",
+    "confidence": "medium",
+    "evidence": [
+     {
+      "tier": "deal",
+      "kind": "bulk deal",
+      "detail": "SARABPREET KAUR sell 131,400 shares (Rs 1.5 crore)",
+      "url": "",
+      "source": ""
+     }
+    ]
    },
    "news_checked": true
   },
@@ -8563,9 +8812,17 @@
    "raw_pct_change": -4.98,
    "corporate_action": null,
    "why": {
-    "headline": "No disclosed reason",
-    "confidence": "none",
-    "evidence": []
+    "headline": "Operations (Scanx)",
+    "confidence": "low",
+    "evidence": [
+     {
+      "tier": "news",
+      "kind": "operations",
+      "detail": "SGL Resources to seek shareholder approval for two independent directors",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYm52TU9ZMjcwZnVJYTRaX1ROUzRxd3c3WDRaQVJFakdVTVFNWTI4QXN3V041Q2dUS1V6QTZXS1M5MWZpc1gzR043RVdTYTFBR08zWlRHU0dmSV9WcU9lN2pjRzVNSzhsRUUzS1Nzb05LVExlV1hOaFU4WEk3X0oxNVBSRkFoZ3BrbWtfdFU5akpGZ3ZiUzlTVzg5eXpuYzZOTUw1TVRRZGVfTnJ4cGZsZm1leGRUcjNjczIwZWpXcw?oc=5",
+      "source": "Scanx"
+     }
+    ]
    },
    "news_checked": true
   },
@@ -8701,8 +8958,8 @@
   },
   {
    "symbol": "MANAKSIA",
-   "name": "MANAKSIA",
-   "board_code": null,
+   "name": "Manaksia",
+   "board_code": "MANAKSIA",
    "series": "BE",
    "direction": "DOWN",
    "pct_change": -4.99,
@@ -8712,15 +8969,15 @@
    "raw_pct_change": -4.99,
    "corporate_action": null,
    "why": {
-    "headline": "Operations (Business Upturn)",
-    "confidence": "medium",
+    "headline": "Operations (Sahi)",
+    "confidence": "low",
     "evidence": [
      {
       "tier": "news",
       "kind": "operations",
-      "detail": "Manaksia Coated Metals commences commercial production at second colour coating line, expands capacity by 174%",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPV1JHTzFON3dycEMwUURTLXhGaGROSDFYQl9Ta0QzVEJMbGRFTkM3OFNfZ0hsY1hqUDdqT0UwZld6MEtuX0xDUEV1bWxLRVkzT25RMjFmSTgybzZoRjBNQk9ZTXYtY1NzeXJuYW1iOFlvOXNJQkhqZG1yNV83RVctX0locWdhTXlLNk5EaUVZVXpuTWczT1dldFFHQ3lsQzRnSXgwa2FGbEREOXlhQWhQZXYtRl83SjgyeExLLWlRU0hIc0VFQXFaTU96OFdiWEFsVkloYWNFNHU2dUVBaXc?oc=5",
-      "source": "Business Upturn"
+      "detail": "Manaksia Coated Metals Starts Production On Second Colour Coating Line Increasing Capacity To 2,36,000 MTPA",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZ3Rub2lZT0hhN2ZyM1ZwLWxIRDR3UFlYZGU3ZVdsQUJ4bzRNdTA0LUFodkZwSFlKNWtDRTd5ZkxsVkZ3SmtPal9SSWlkNlZIRE1yMFl2aVk3NU9NZDkxODJLdkpjLUlUTHFCM1BOdE1RS1NFTk9kS1E3S09FTm5fODlSc2RnSTFmOWl0SzloVHI4RTNyZ1EtSHc2aWQ2QUU3YnEwRzA1UlZSQ0NEMy1xS3JVQU9pVzV5OGotX29la3lIWG1DaWlHN1VaX1Q5UQ?oc=5",
+      "source": "Sahi"
      }
     ]
    },
@@ -8862,6 +9119,13 @@
       "detail": "Hubtown stock tanks 51% in four days, nears 52-week low; here's why",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxObHNZT1FWQ3ZTeUVicmxXRk5Tc1NBME5KX2phNUVFVUstQjZXR0xGWDVYaXllZVdfNll3eFNzVFREeFp1emVDN2RNd0I3MFlWbnJnaVZHeG1JSkdVc3lBb1B6SXlHMnZPajl1S2hBSFlyc2toR0dmdzdVdFVISFZReW5lZEVEZHdXYVdBTzJKUWs0dU53cHJGeXZOaEFnXzRzMGlMOWg0b3FDajFUd3kzUkpMRWVoWkNYMFVWLXItNkdWOHRLeDVqV0ZqVdIB0AFBVV95cUxPamtxd3ZwOUY5RTBBV2c3bUV4OEZiZVlBOWJObm5PYUdxcnJjbF81MnJBWWQzbUZfTmVyRWVINmVLUnl5X18tTm11VEZKbE5WZTlKNmFjaTdzMmV6LXhHRHdQcDBNZWpfY1QtdTZ0cTFIZndWYWZCeFd1RUN4dTI0a0FhVkJYeGdESFFjMFl5eGlUM3RaZWF2VGlNZUUtcW1QcmViSXk3TGtMOUNvSGRvZm4xRnRBU2ZwZTVqbmlkUXV4bDRzeXp3MGpNdUFzX3JD?oc=5",
       "source": "Business Standard"
+     },
+     {
+      "tier": "deal",
+      "kind": "bulk deal",
+      "detail": "SETU SECURITIES PVT LTD sell 894,050 shares (Rs 10.8 crore)",
+      "url": "",
+      "source": ""
      }
     ]
    },
@@ -8945,8 +9209,8 @@
   },
   {
    "symbol": "AEROPLANE",
-   "name": "AMIR CHAND JAG KUM (E) L",
-   "board_code": null,
+   "name": "Amir Chand Jagdish Kumar (Exports)",
+   "board_code": "AEROPLANE",
    "series": "EQ",
    "direction": "DOWN",
    "pct_change": -5.0,
@@ -8956,9 +9220,17 @@
    "raw_pct_change": -5.0,
    "corporate_action": null,
    "why": {
-    "headline": "No disclosed reason",
-    "confidence": "none",
-    "evidence": []
+    "headline": "Bulk deal of Rs 30.7 crore",
+    "confidence": "medium",
+    "evidence": [
+     {
+      "tier": "deal",
+      "kind": "bulk deal",
+      "detail": "SSPL SECURITIES PRIVATE LIMITED buy 1,600,000 shares (Rs 30.7 crore)",
+      "url": "",
+      "source": ""
+     }
+    ]
    },
    "news_checked": true
   },
@@ -9450,17 +9722,9 @@
    "raw_pct_change": -6.25,
    "corporate_action": null,
    "why": {
-    "headline": "Operations (Scanx)",
-    "confidence": "low",
-    "evidence": [
-     {
-      "tier": "news",
-      "kind": "operations",
-      "detail": "Filatex Fashions Completes EGM Notice Publication Following Board Approvals",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOTFIwLUI4UHRfaXVRSkgwblcxYTNtSjVJeU1PUlpjYnB3TXFIVVY3QkVXb2ZkZ3dzN1NyLTZCd2dBRDdnRWhYR2ZpbTU2X0ZURjl1bkhzMGQtU0tYajRtS1loN3YzOGk0TUNzcjhrRldoQ2tyenppWFUwZC10U24yOS1iRzNNNEZvUzVqOG8xZ0VUSk1RMFRINGphaF9ma1VYZ3V0aktkVnp1azJjZ2hMUG9oWG42dGlpYlotYlRDZHZfWkNHbGRYMTIzVHRrbGc0ZERERjhzc2g2ckE?oc=5",
-      "source": "Scanx"
-     }
-    ]
+    "headline": "No disclosed reason",
+    "confidence": "none",
+    "evidence": []
    },
    "news_checked": true
   },
@@ -9513,6 +9777,20 @@
       "detail": "Ujin Pharma Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
       "url": "https://nsearchives.nseindia.in/corporate/UJINPHARMA_30122026172103_BM_Outcome.pdf",
       "source": "30 Dec 17:22"
+     },
+     {
+      "tier": "deal",
+      "kind": "bulk deal",
+      "detail": "MICROCURVES TRADING PRIVATE LIMITED sell 1,273,916 shares (Rs 24.2 crore)",
+      "url": "",
+      "source": ""
+     },
+     {
+      "tier": "deal",
+      "kind": "bulk deal",
+      "detail": "MICROCURVES TRADING PRIVATE LIMITED buy 1,273,916 shares (Rs 24.1 crore)",
+      "url": "",
+      "source": ""
      }
     ]
    },
@@ -9946,9 +10224,24 @@
    "raw_pct_change": -9.77,
    "corporate_action": null,
    "why": {
-    "headline": "No disclosed reason",
-    "confidence": "none",
-    "evidence": []
+    "headline": "Bulk deal of Rs 16.5 crore",
+    "confidence": "medium",
+    "evidence": [
+     {
+      "tier": "deal",
+      "kind": "bulk deal",
+      "detail": "HRTI PRIVATE LIMITED buy 2,665,854 shares (Rs 16.5 crore)",
+      "url": "",
+      "source": ""
+     },
+     {
+      "tier": "deal",
+      "kind": "bulk deal",
+      "detail": "HRTI PRIVATE LIMITED sell 2,269,875 shares (Rs 14.2 crore)",
+      "url": "",
+      "source": ""
+     }
+    ]
    },
    "news_checked": true
   },
@@ -10060,14 +10353,21 @@
    "raw_pct_change": -9.99,
    "corporate_action": null,
    "why": {
-    "headline": "M&A Or Stake (Moneycontrol)",
+    "headline": "Fundraise Or Deal (Economic Times)",
     "confidence": "medium",
     "evidence": [
      {
       "tier": "news",
+      "kind": "fundraise or deal",
+      "detail": "Rekha Jhunjhunwala-backed Baazar Style shares hit 5% lower circuit ahead of board meet on fundraising, 1:5",
+      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPT0tKVllLR09jWWpCMWx6b3loZk03NUZSelYtN0YyNDdBTHBfbDljVFY4bElXZEZiajhRLUN6OUJteGZoV25XQVN4dFRrV1o1WFo4aWhrWlFLNFNxTjdrVDFBUEJSNmFIRTAwdXV5d0tSWE1pMThWeHB4dEx5bE9VOHVFeFdvRWxnODVvWmNvX1RjaVcxZTRLZXVPZXg4aFlsX0Z2dVA3MHFFeGlsZVdZM09Ec0g5bEp5WnA5T3hnRDZqLUdvQl9hakNPaFg1OXVpNnlRd1VqbUd4MGxhZFQxN1h5UnNVWTcwZXprVk1jdnd2TWpZQzlLTnR4ZXFmQkhkWVBnMzhmWmNpVFZTSzR0eWQ5X0JZUHo00gGeAkFVX3lxTFA1REV1R0ZueWJtbXRwcy1JUWZjY2NIdDg0bmlOTUJxN2lQQl9EaFB0RjJSek1TTmRsRV9nbXlvblJuT1lMVm1Hd1dXQ3R0UkpOem9qRGJ5ZG1hWWxWaVJYX3hneGdNODJLS3NZalZ0R3Z4RDBBazNWVGE4cnk0TkY5aGFzS1FUTjZGbWJOeWoyRE5DcnRsQlhJaXBVU3BYbHVhNzFjNzZGT1dHTmZnTU1sYjVVcjVtX0pvS25zbWZxSERra2xWQ3IxRl9yNzZwSUE0TzFGVml4Tzl5Qk0yajZ1Y1hMemVyeHBseEJPWnIxRkFTTHZFLXBYMExEQkxHUDBZS2h1VlY4QWtPMS1hQ3c2WGRWU0tXZ1RCUUFQTWc?oc=5",
+      "source": "Economic Times"
+     },
+     {
+      "tier": "news",
       "kind": "M&A or stake",
-      "detail": "Race for Baazar Kolkata’s parent: TPG Capital enters exclusive talks for majority stake buy at Rs...",
-      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOcHJnNGlLVlFDemdoWWY0TzI0QUFZeENKd2VDallrVXNSUlRoY004akVickp2T1JzX1ltVlMyQkIwdnJva3dTLVBHN0ZmVFg1TXdKVFF6LWhHNnpQU1VHR3pNWHRGTmd3QVVHUkNsYW53aUhFMGY0ZGhBUVJjUnZuT3IzZWpPYkFDVGlTQXo2ajB2YzkxamRVVUY0TTBQMlpFeFBQZlNEbm9oOWVVMVhqUGExRk01LTZSTkFVdFhzU1NPM2hEdnVpeXYxaHk4Y2NkRXVRQTd1Y2JUWFRZa3RibW4tcG1ocTV3NEFlekZzTkFVRGNTdUE0ZDZvQWk2RFZwQS1tTU41ME1RbDDSAZACQVVfeXFMTktKRzJIMXFHVi1aRDFrOW9kaHpUSmdHMm5NZjE1SFlyZlkyek5LS3VCSXBjZnA4UUpHMTE0LWoyTzNhekZldkdxcWJWMzJ6eVBpTEdEOXRSMGZLcHFOVVM0cjBmM1JlWE1VUGJqc0psZjJsVUlVRlBqUk8xbWY1VHRiT01NV3V3SVBiSXdBSnVyS1doSzhGT2N6VkR0VnB6Y3F2YnI0NlVuYkd0TEZYYW5Yb3czbjI1aE9mUzZra2k0T3Z3YXEwMHdrbFFBY0M4REloVXJzNXZ1Ml82Q1plLUhSbjVfSFpiZWZ2d2VMSFhHVTBiOHgydzlEbE11bm9LSlU2LWpzQS16NjRyRi1CMl8?oc=5",
+      "detail": "Race for Baazar Kolkata’s parent: TPG Capital enters exclusive talks for majority stake buy at Rs 4,700-crore valuation",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOcHJnNGlLVlFDemdoWWY0TzI0QUFZeENKd2VDallrVXNSUlRoY004akVickp2T1JzX1ltVlMyQkIwdnJva3dTLVBHN0ZmVFg1TXdKVFF6LWhHNnpQU1VHR3pNWHRGTmd3QVVHUkNsYW53aUhFMGY0ZGhBUVJjUnZuT3IzZWpPYkFDVGlTQXo2ajB2YzkxamRVVUY0TTBQMlpFeFBQZlNEbm9oOWVVMVhqUGExRk01LTZSTkFVdFhzU1NPM2hEdnVpeXYxaHk4Y2NkRXVRQTd1Y2JUWFRZa3RibW4tcG1ocTV3NEFlekZzTkFVRGNTdUE0ZDZvQWk2RFZwQS1tTU41ME1RbDA?oc=5",
       "source": "Moneycontrol"
      }
     ]
@@ -10133,7 +10433,7 @@
   },
   {
    "symbol": "INFOMEDIA",
-   "name": "INFOMEDIA",
+   "name": "INFOMEDIA PRESS",
    "board_code": null,
    "series": "EQ",
    "direction": "DOWN",
@@ -10254,9 +10554,17 @@
    "raw_pct_change": -20.0,
    "corporate_action": null,
    "why": {
-    "headline": "No disclosed reason",
-    "confidence": "none",
-    "evidence": []
+    "headline": "Bulk deal of Rs 34.7 crore",
+    "confidence": "medium",
+    "evidence": [
+     {
+      "tier": "deal",
+      "kind": "bulk deal",
+      "detail": "MULTIPLIER SHARE AND STOCK ADVISORS PRIVATE LIMITED buy 2,863,382 shares (Rs 34.7 crore)",
+      "url": "",
+      "source": ""
+     }
+    ]
    },
    "news_checked": true
   },
@@ -10273,29 +10581,29 @@
    "raw_pct_change": -32.15,
    "corporate_action": null,
    "why": {
-    "headline": "M&A Or Stake (CNBC TV18)",
+    "headline": "Results (Business Standard)",
     "confidence": "medium",
     "evidence": [
      {
       "tier": "news",
-      "kind": "M&A or stake",
-      "detail": "Aditya Halwasiya's individual stake in Cupid now worth less than ₹10,000 crore after stock crash",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPRER4YVJGY3Nwc3hMem1LNHpLWlZReVJmNzQ5WWxBYWgzend2MW51RmlhT3Z2cDd1RGkya0ZEVURSaUNxaDBkckhFWHNIVnF1dW5CUVBOemdoZW5jb0d0Mi1adi02eVlXdHBfT3h6c1NiWXd0RVdDNnAxV3dNbnBTendHM2lwRjFLRk1DLVZyZTR6dTRETzFMS2lIWHc3WGYyeDhKMEdURkxxbFNVTXpkZmNhektaNWdMQVJPc2t2VldfU185Y3BlSGljWEp2T256TjItbmE4SXBjTm1oejBocE44UWN0ZHpodGNkQ3RzZ2s3ZDlxa3fSAfsBQVVfeXFMTjZFT1ZFalNvRUFtYzNsNHBId1AxM21hTDg3aXVBaFd1Q2tpY2xOTHY1cWEtZzF2UnZjdHYxdVpTZVlZY0F0eTJBNExaVG1GdWFtOUxnQm80dTB0akc0UmtrNzgyYmJTUldqNGdzOERaWFFtanVRNzdxOHE2MWQ4RUdoT3gyckd0OE9GakE0UVV3T0NhOWNXeUxQZmF6aEZ4VG9NZGlkOVlRTVVFQ0RTdm45OWVKTGk2RC1RNURxUnBtT25HbnlHVjhHVUIxQU55akhTVHN4WlJna1NwNUQweE5FNzFoQ0dtYWhRM1ktLVB5bDFNXy1ZaGVPT1k?oc=5",
-      "source": "CNBC TV18"
+      "kind": "results",
+      "detail": "Cupid in limelight again; stock up 29% from day's low on upbeat Q3 forecast",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRWtVa0FpdTVwS2Nsb1gwVGRNb09zYVNsbzdHSmJCaXd1aGdseS10MUxhNTdFa3FOVXZqb2NBZU1DYVE5TTh4WU9EWU93SWxnc205dk5TQVdFRlpxUldGSmJpWW9ZbTVraG0yUTFwaG9fR2pGN1RvT091S3VadXFXS0UtT25uZmxhN1NVSEVSZHlUTmV5eDNsVkprcTdIS3dCWUw3djVIWWxjSGJOQ1N4RFc3ZmFCaFVIeUdjMm1HOHh6R1I1TkxoYkFDNW1xNkZkUWRBXzVkVdIB3AFBVV95cUxNdnJWd3NnVnB2TXRBRWtnRXNUUnd3VktyaEpGRUFYemV5T2xES3lsUzE5UGt6LURFU09RSmNKMXNPSElrS3ZpX3ZsTFVlWGVoYnZyd3FuaUYtaWxYYU5VY1FKcE5JaWpTR1pZVjZrUVE0Vkg0WFpwSWNGcU92c2luVURKTTBTVVpPWG9aYjJ6M05LYWUxUUN3YjRJSW0zUDk5WUkxQ29qYjdCUWQ0cVVhNWJaT2JfcjBnbUFIdDlMVmRIV2R1dFU1aldyZ3BjLTlfMm8zMWZtOWdhSmI0?oc=5",
+      "source": "Business Standard"
      },
      {
       "tier": "news",
       "kind": "results",
-      "detail": "'All false profits. Market play' - RPG Enterprises Chairman Harsh Goenka tweets on Cupid's stock crash",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQTDJLeVBRQ1N3RU5KUEpyUk9fUC1Nak93dGFLalBCN1p3a2RxUFRWQ2REaFFBenBGVFVXUVBTZFhndnRVc3J6ZF83MmVUYVFtNF9kWTJGLUQ5dVEySWZZZzVqYThHbU5VTmpnUWdYSGZXekhKcXBNWG1haTRTR2FKNmQ4cUNBV2pQQmJJNEpMalNWWXQyaXlWaTdYRk1JYVY4WUd3MGh4Vlh6V3ppeG5ZZ0ZfTGM2UlpTVElzS3NEcVF4T2hmOHc5SmZTQS1wWFUzcE1VQTNhNkNHWEI5NFHSAeMBQVVfeXFMTlRPZS1wcnFEMHJvcXpFWVlTMGo5aVpIemo2ZXlmLXBqRDk0NzhHSHd5Qnp3SXVFR3hyc0N2NlR1OVU5eWFaVTR2ZUtiXzRNTV9BTUpGUjFfRkpTaFFHRkNEc2NJLUkxVTlXN2xfYTdZWW96UHlzcktHVkNiX19hdk5mVG9FZmF3Zk42N093YnJjell0TFhmak9IWlVjMjdQc25ORE9fR1UtNU0xRE5sYXVudzJDbWRQWVRPUFdabTZoSFhyWVRCaFhoS3FsQnRrMzVVQmppa3Fzdk95V3k2all3Wkk?oc=5",
-      "source": "CNBC TV18"
+      "detail": "Cupid expects Q3 revenue to cross Rs 281 crore, sees FY27 guidance comfortably exceeded",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNN1V5QXBGdUdINHBOQ3NPcHItTEwzSUlGdVdRRTVsRGdyd1RCcjhpUDh3MW51cHhPRjllcnFPZmpVVjdYRkd2STJMdkdLcVZjQ3hWSzdEdkZORXBNckJJQk1sOXZQMm12NHhKSDRGMTk5cVRjZmZmXzRoQVMxeGRvaGhzckV5R0IzUFNucGxMd2h0blN5SlhxdzlvUGlYQlNSYTZuTjBuYnlyR3ZEMVNySWZlQ1hIaXBmMjNrd3YwN2kzXzhQeHBpVG5YZjN3dS04YzRMdHBnT0lseTlJX3NXd0RhWmpQblZ4Uy1DTzJRNmNCZ9IB9wFBVV95cUxNZUtoNzVVMEZVT2Zpd1UzMG1IeUMwdXVfLUhpbmFQa3NpbGFINWxlUFIxd1QyYlhwT3Z5NjdwVW5kRzg2b0d2OU1OZWxkYTB4bWpqV1NuWmhpZXd3X0lrbmVWY2ZMT25tdGM5b0dNVlRpbmdYUFlVN1NlcUR2eFgwdkk4bG90aERYbkpiUHB0dndndF9JRDByMWVfWURnUkdRaTVKSmNLY3pwT3FmMGxsdGE5aDN1bXcxclExYXdXeUE5TVZYTFAwZkNkckluZkpBaHVNM2Vockw0Y2ZlbVA1QlVudDF0SThrQW9xbEZLUEZycUxQTlU0?oc=5",
+      "source": "Economic Times"
      },
      {
       "tier": "news",
-      "kind": "capital action",
-      "detail": "F&O debut, buyback limbo drag Cupid, Patanjali Foods shares down 23%",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSnNjZ2hpRnpzRndiQXFrZ19MYnctUWdvc1JXbzVJTUxhbm9GUEdxRjJMaHZ6NkpDbkhrRUY4ekFXM3Jnc1FVZ05sM0FLNmp2b2lSN2JWLW5YeVhkandlNU9ReVJmMUdMSlozV0ltTWJWS3FWY1J3UXBsUFlrSHlzeWpudnRUNkJRbDMxUHhjbndETndqbTUxaWdEV1UyVWg1cGc2SjA4OFJzcmpfM1JpZWlSZlZ2azAxZkowa3V3eXlJOUctbEppOWFMN03SAdIBQVVfeXFMUE1tclRYZGJtcVVhWFRBTHdBU0laTFJmbi1zdGpqQUptZmRUdm9kaENRRjItNDJJZ0tNNldlQjJNSV9lajNuY2VFUkFVVTdvVGtuUV9NVG1JVUswVnRRVGRkaFRHZFNXVVN1VmJDUGFKVGEteHdrbHBUeWpqbERKdThDVE1uWUZXYmpzRk85SDRTWnI5YThzZTdKTDdrMVh2LXE3dGIxbkhBR0g5RTU2QXUwWHcxVVEtajFDSm1BWkQ2N0hjX1YyNmhDOU01N1lNNDl3?oc=5",
-      "source": "Business Standard"
+      "kind": "results",
+      "detail": "Cupid shares to remain in focus on Friday after company announces Q3 business updates",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQSDVOMUxTUElXVWR1d0gtU3NBQXppRDNoaU91X0dIWmJORm41OHpIRGZ5NlVZbkwxTExxRVJVS2JlUkN6dk1WR0p4dXlmWk9vZzE0aTZILUtyTGNqQnRFQmFIR09vd0N0c1JYLTJ0SjB4cWk3X0hnN1pTamdYU0V0NUZBbGZRMDFhNW9uOWZwWEYxS1pmSGJwY2RvWXNMRmg3NXJnOTljNEtxUGVkQndjYm9mcXlEamNfZDM1SjFxQW9LdkpQMkJqazVoNUc4MGV5dF9CTV9BZTF0dnFnR2NOVC0xcmnSAeoBQVVfeXFMUDRLMU4wSHVNOUIzRTZZQkYzbmo1aWZVZEU0VTZpdlJEZVBlZmF6dUVUT3BqRDZDTGVSdFRVVFNMNW8tUFJ2NlhTUlFyeEZxNG93T29OYTluQTdoRmdRS1FSQmh3VG5mWXBJNVMwb0pEbmt5MHVlRGhHeGFNbF92b1RERE0wcWVHOUpRdml1S2ZuX0NsLU1XVUZVWERLeE1BSnMwSVFwTXU5VzdwWU5LcFdCZ3VLVmU5QTN0LWcyUWprNmdzSGpISWk5YWt6WmNEaDhoVVZnY0QwVWVFcUZUeHVla3VvODlkUU93?oc=5",
+      "source": "Moneycontrol"
      }
     ]
    },
