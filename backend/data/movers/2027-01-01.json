@@ -1,7 +1,7 @@
 {
  "trade_date": "2027-01-01",
  "threshold_percent": 4.0,
- "generated_at": "2027-01-01T18:50:04+05:30",
+ "generated_at": "2027-01-02T13:56:26+05:30",
  "stats": {
   "scanned": 3468,
   "flagged": 472,
@@ -439,7 +439,7 @@
    "raw_pct_change": 11.18,
    "corporate_action": null,
    "why": {
-    "headline": "Order Win, reported by CNBC TV18",
+    "headline": "Order Win, reported by Business Standard",
     "confidence": "high",
     "evidence": [
      {
@@ -459,13 +459,6 @@
      {
       "tier": "news",
       "kind": "order win",
-      "detail": "Bajel Projects adds ₹350 crore-plus Power Grid contract to record order book",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxON2I1dUlIMjZTdnRnNUVQenJZZ2pMVlVfSnZQZ1JVbVNVLUNaSHZsYmJBeHU3WDBKRlpyWnRMeXFuSDJMUUlaWjA4eS1DcHVWWW0xOXZyNGQya18zQXk4YTdFNzd1RU9qWm9JdWZmaTVKTHVHYkZqY09iMVJJRkxXQnZTMkhSVnA3bENjRTlBRTc0QmF5Wjc4Z1RaMVExeXhVVlg0c1JtY2dyLTBNNzdVU19ONmk4UmtxbnoxTmpUbV_SAcYBQVVfeXFMTXBQdFQyclRHUDU5Uk5HVDB6MG9wZ18xRm1vNmEtNWVIQzhpWWcxMTZRSV94N2NkTzRDaFBoSDRxaG1abUlmZ09PY0N6dFJ0dU1UdkU1RGtudHRVd0Y2NTIzekFXQzRyRzJnMmNXY09sYUI4NklvQkx0WFpwN1lVTHdKSkNWYmFWblZYVlB4X0lEZ25wTzJPRGNlVTgzSkNvOW1WSGJ5dFhOZlB6VmtmRmZOdXJBTV96ZXlnejg2eXd1QVBsTFhB?oc=5",
-      "source": "CNBC TV18"
-     },
-     {
-      "tier": "news",
-      "kind": "order win",
       "detail": "Bajel Projects shares jump over 15% on ₹350 crore Karnataka order",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWHBNQVVDVnoxZlFldUxKenR3UlppUzNib0VQSGlDSU5GVU9PM0I0bldSN2c5MFpaNkVLWGVROEhYT2N6eHdwZ0VxalNHSU1zVi1CYWR5OEZ2MkxLZ1VOMHFlTW9GQ1dMQkVBM01SM2VyMzdRa0ZfQUMxZVBBOW5KbWdJYld4bUVJT2NOa2M5dnJFcjlrMktkUnQ0TldTQmVvbEdlQjdacGdXM21KUG42Nkk1dkJ0ZmJIZzZqSXU0cm5ZRHYwNmpDZjJB0gHPAUFVX3lxTFBiblg1VEpzcmU4akZ3dXNjeVZKVEpzNVhnWXIwUmQ1djRTRUM0cjhwWEphWmE4WUxlSDRNVjNta0VpZDcwcDI5Mlc4dmNPSEZMWVZmVE9WUmNHSVhYQk9NcExoRUc0SHFsT3U1MWc5Q1RLUjI5aU9zWnBmRHFPZDlOcnFQVWRCYUpsN1pScnlZU05Bd005dWowcHBoZXFLbWIzWUs4TnNNZGJxX1c1aWlteW5JRmZKU3NsRGhoS3NpbGFGSXMxSGRLWFlPWldmVQ?oc=5",
       "source": "Business Standard"
@@ -476,6 +469,13 @@
       "detail": "Small-cap stock under ₹150: Bajel Projects skyrockets 14% on new order worth ₹350 crore | Should you buy sell or hold?",
       "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOMVUyYnhleWV0SUhBemFOR0FGcFFNbjkwa3RDRGNaME5XaGgwZ3BZa0I5WVhZUHEzYjZfUzZwYnluVG01NVlkLWFDSm9NRWZSd0pTa0F1QXRBYUlycjlIUWl1QU03S2NuZVkxUkVUS0FveEhpeUJwUTlNelFkV19ITXR3blFoZ2t4WmUwY0x4Rm0tZGE0eE9TSWRPYU5BZ2FuZUF0Q19iT3BrS1YxZnZwQjF4ODZWakN3ZDhTRzE5eGpmY3lWdG5NMUdxS1UwQ1lCVG44T1hFVHZYWnFfVjBPbzVYblNNQkMtUjZfaFEtaXBHcWJTRTBRY2g4cnd5TmY4UnE1ejc4S2pmM3Zz0gGSAkFVX3lxTE5mQjF4WmJDOHpUakFYaU53MHJWN01UbHZKczFPTXUweTJZdGpUZXVrdXlUZnJPSS1VbUlSWU1MOEpJZGVaZG5YUWlFSExNRHhQc2I5b1E1YnhzRDlmTXpBamtVcnV5RmxTdHZFUHFkUlZQYWp5VnlVazUxOVRIMzAwOEpSc0NCYXhTWkZrQXI5Ti1MRmJsVU54SERYRmxrRzlqaEV6ZzYySjlIa3I4SEJEakJPTllRdFJrV3NBYkI4NFVKSzRzUzNROFJUY3B0aUkwdTBSZnAtV0RIQngtbml0eC1ja0FZczdJVThaY1BiZ1JLX3lBc0Y1NEV6bG9zVVB2ckpRMGc1NE9LSE9qRkYtWFE?oc=5",
       "source": "Mint"
+     },
+     {
+      "tier": "news",
+      "kind": "order win",
+      "detail": "Bajel Projects adds ₹350 crore-plus Power Grid contract to record order book",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxON2I1dUlIMjZTdnRnNUVQenJZZ2pMVlVfSnZQZ1JVbVNVLUNaSHZsYmJBeHU3WDBKRlpyWnRMeXFuSDJMUUlaWjA4eS1DcHVWWW0xOXZyNGQya18zQXk4YTdFNzd1RU9qWm9JdWZmaTVKTHVHYkZqY09iMVJJRkxXQnZTMkhSVnA3bENjRTlBRTc0QmF5Wjc4Z1RaMVExeXhVVlg0c1JtY2dyLTBNNzdVU19ONmk4UmtxbnoxTmpUbV_SAcYBQVVfeXFMTXBQdFQyclRHUDU5Uk5HVDB6MG9wZ18xRm1vNmEtNWVIQzhpWWcxMTZRSV94N2NkTzRDaFBoSDRxaG1abUlmZ09PY0N6dFJ0dU1UdkU1RGtudHRVd0Y2NTIzekFXQzRyRzJnMmNXY09sYUI4NklvQkx0WFpwN1lVTHdKSkNWYmFWblZYVlB4X0lEZ25wTzJPRGNlVTgzSkNvOW1WSGJ5dFhOZlB6VmtmRmZOdXJBTV96ZXlnejg2eXd1QVBsTFhB?oc=5",
+      "source": "CNBC TV18"
      },
      {
       "tier": "deal",
@@ -657,9 +657,17 @@
    "raw_pct_change": 9.98,
    "corporate_action": null,
    "why": {
-    "headline": "No disclosed reason",
-    "confidence": "none",
-    "evidence": []
+    "headline": "M&A Or Stake (Scanx)",
+    "confidence": "low",
+    "evidence": [
+     {
+      "tier": "news",
+      "kind": "M&A or stake",
+      "detail": "Kamineni Life Sciences completes acquisition of 2.36% stake in Oil Country Tubular",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZ2c5YW1WbWJMaGxmV0U0RjBmNFB1eENmR2hXTVdZT2ZVa0V6YkUxY2pCMzZlSDhzWG5ueWZLQkVkWDltUkJSTjhJdTJRWFh2RnN0ZFBkTFRHU2tNdmpxQUM2S21uUnF3YUFtZERvQ2dmQ1ZlakV3MGFXUzlUNzNhb3hTR0l3Nll4eERzbUpuX1BPNWw1ZTdEU0l5ejJON3BxMENmMmtPQ0hzaVRrU0hNRzk5OWZxZkdibUJPTERpOA?oc=5",
+      "source": "Scanx"
+     }
+    ]
    },
    "news_checked": true
   },
@@ -1354,22 +1362,22 @@
    "raw_pct_change": 8.49,
    "corporate_action": null,
    "why": {
-    "headline": "Management Change (Mint)",
+    "headline": "Management Change (Business Standard)",
     "confidence": "medium",
     "evidence": [
-     {
-      "tier": "news",
-      "kind": "management change",
-      "detail": "Chief Financial Officer of Vedanta Oil and Gas steps down - Who is Arpit Mundra and why did he resign?",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOb29PVUU4QTkzRGxvMzVQSFlGellhNEh1NEdHQ2dnWjJHamVsd21DY2hjdFpJaENMWjI2UzJURVBHdmp3anBjS2UyeDNCbGxrN0RJQmI4QmszTnBvamZYdmV6TUdKeVgtRWlBZTdKMHcxS1FTdU5JVS04SVdkMW9UbzJybUl5aFh5Q3N6cDB4N2J0cmlhMXNXRmtjZ282cEM5WjFSNWF2bU1EUldpRWRrdjBlSFlHQW84enpkaUZ3Y0IwYXU2RGtUUUJEMnJYcWw2cmJoMlZQaTZKNEp0VERiU0ZMUDNfS0wtSGdBb3BrbEJTZ2_SAfgBQVVfeXFMTVhxYUJoUmZ1WDN5QUJ2TzYzU2ZRdU9BZG5jTE93Z0FGSEljRGRNZU9sTXRTdTZaMk9UaGNUc3JWOEhnY2t4WDB6cGNsUWJtd1p6UzM0Qk9BeXVuZC1HZUY3T0pVRk1aVWw5TGl5cVRNek9nTllRVE44VUo5am9ZYkgwMG8tZGFleDF2NmJ6b1ZWM2NZMlR4S0lyMzhqOGJkWHpYdUdKejlvcTRJMDFXaGlHSVBWcVhhcTZmYWozbU5lRThoZWxUekFrQWo0cnQtS3BFRDhkLXNYUWhqR0hTaEQtc05aLWN4VG53MmI0QTN4VXF5Qnl5RmI?oc=5",
-      "source": "Mint"
-     },
      {
       "tier": "news",
       "kind": "management change",
       "detail": "CFOs of Vedanta Oil and Gas, Aluminium Metal resign from their positions",
       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPYVNUaFI4U19wUHVHU2hMUkVHRUNRZ016SXVvZG9XczVkd2FnYUYyTFJoNk8yVVZBOHFzQ2VUNUNIdzNaTjZycWEyUGc0U1VEMDM4d2cxcVA1X0hOcmxxUUZHaVdvV0ZvOURrXzNPV0JzLW4tcU1zOW93YXE4WEt1b1BQVEdQY2NqNFUwMXlEN1Y5N0VMWmtqVVNSUEEtazViU1lwOVhEQTl0MHlNMDY1bzZwZk1ra0hsZ21pY2hqNHFFZng3MnFzYk4xTmtGb1BWWUpJempISTg5MTYwaTJMbVlFdjjSAeoBQVVfeXFMUGwyZ1ZrVXJCUkIzdnZLcERmcFdyd09aLW1MbnJqQUc5YUxyR1ladjdjYXc5YzI0cEJPU1NZWWpqVjlLa3NRWjVENnhFaFFFeDF5ck4zOHExb085TThwdVhpS3d6WEVaa2UtcmxncUowY0dkM1Nfb1g3b1Zvd2otd1AyVFhqQW9Pand6NEZBYU9aVWhJeEJveXNlS3RuNVJwMVpFNTJEbExiZm5DVGY1T3dSdnlzaVFlY1dIMmVfS3lDMWx2cG1GT3RtV0U3NkZQWEFKQVRPRWhtdU1ZMGxsMkF5ZmdLU0hKcER3?oc=5",
       "source": "Business Standard"
+     },
+     {
+      "tier": "news",
+      "kind": "management change",
+      "detail": "Chief Financial Officer of Vedanta Oil and Gas steps down - Who is Arpit Mundra and why did he resign?",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOb29PVUU4QTkzRGxvMzVQSFlGellhNEh1NEdHQ2dnWjJHamVsd21DY2hjdFpJaENMWjI2UzJURVBHdmp3anBjS2UyeDNCbGxrN0RJQmI4QmszTnBvamZYdmV6TUdKeVgtRWlBZTdKMHcxS1FTdU5JVS04SVdkMW9UbzJybUl5aFh5Q3N6cDB4N2J0cmlhMXNXRmtjZ282cEM5WjFSNWF2bU1EUldpRWRrdjBlSFlHQW84enpkaUZ3Y0IwYXU2RGtUUUJEMnJYcWw2cmJoMlZQaTZKNEp0VERiU0ZMUDNfS0wtSGdBb3BrbEJTZ2_SAfgBQVVfeXFMTVhxYUJoUmZ1WDN5QUJ2TzYzU2ZRdU9BZG5jTE93Z0FGSEljRGRNZU9sTXRTdTZaMk9UaGNUc3JWOEhnY2t4WDB6cGNsUWJtd1p6UzM0Qk9BeXVuZC1HZUY3T0pVRk1aVWw5TGl5cVRNek9nTllRVE44VUo5am9ZYkgwMG8tZGFleDF2NmJ6b1ZWM2NZMlR4S0lyMzhqOGJkWHpYdUdKejlvcTRJMDFXaGlHSVBWcVhhcTZmYWozbU5lRThoZWxUekFrQWo0cnQtS3BFRDhkLXNYUWhqR0hTaEQtc05aLWN4VG53MmI0QTN4VXF5Qnl5RmI?oc=5",
+      "source": "Mint"
      },
      {
       "tier": "news",
@@ -2580,17 +2588,9 @@
    "raw_pct_change": 6.13,
    "corporate_action": null,
    "why": {
-    "headline": "Results (Economic Times)",
-    "confidence": "medium",
-    "evidence": [
-     {
-      "tier": "news",
-      "kind": "results",
-      "detail": "Marc Technocrats Profit and Loss Reports",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbW5salFPVV9UN3FBRkh2REx6QW9MelFUVF9KU3VpRGNWeDZmMHczMjFVVV9lM1RWM2RxREM3aGlVUFI3TEdqNFRtS1lFZEx5eEo0X3dzaTBfaFNTcmpXcVFnRWtaZFBsdzFZVGJyVjAzeWJsOUxJTVozdGZhc0Zkel81eWVBUU53bzNXd05zSlZMNFdfc2ZCem9HMA?oc=5",
-      "source": "Economic Times"
-     }
-    ]
+    "headline": "No disclosed reason",
+    "confidence": "none",
+    "evidence": []
    },
    "news_checked": true
   },
@@ -3251,9 +3251,17 @@
    "raw_pct_change": 5.47,
    "corporate_action": null,
    "why": {
-    "headline": "No disclosed reason",
-    "confidence": "none",
-    "evidence": []
+    "headline": "Results (Economic Times)",
+    "confidence": "medium",
+    "evidence": [
+     {
+      "tier": "news",
+      "kind": "results",
+      "detail": "Akme Fintrade (India Nine Monthly results",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYjM3aVl0cWlsdlNHOEtFQmpQTVdkX1UxX1l6cHZnTWFMdnppWm9JaVNod2NJYS0yV25ZV1JEVURfRXR2UkViTmd2anBmZnNyMWlsSGNvT0hiWHRSWmw1b2ZIeS0xSFc0UURMcTBOUjhia2FYOHpWY1JKMFNFbEhYYm1DbW1VRXh1RFY2Wkc2WE1aR0k3bWdoODZR?oc=5",
+      "source": "Economic Times"
+     }
+    ]
    },
    "news_checked": true
   },
@@ -3578,16 +3586,9 @@
    "raw_pct_change": 5.26,
    "corporate_action": null,
    "why": {
-    "headline": "Results (Scanx)",
+    "headline": "Order Win (Scanx)",
     "confidence": "low",
     "evidence": [
-     {
-      "tier": "news",
-      "kind": "results",
-      "detail": "Time Technoplast hosts Q1FY27 earnings call on Aug 6",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVmFXanNpU01MUWVPUnd1U1IxZk8tc0p5dWZQb05Gc3E1aV93QkhFRU9GdTk3dW9EYmdDdEoybXBjTFBnRlNJWFNTallkOC1EQ01sQWdiLWV5Vk1OTTloMGU1aV9WaUpDSDJGWnhLVW96RlV5c0FqbFdnM3cycUYyRFN2eGYtSzVsSkFLWkpkcTRQOWJ4OUhieTFIb0JMMmlUTnZncm5MUWtJQ1dhNkE?oc=5",
-      "source": "Scanx"
-     },
      {
       "tier": "news",
       "kind": "order win",
@@ -4169,8 +4170,8 @@
   },
   {
    "symbol": "MOMSBELIEF",
-   "name": "RAYS OF BELIEF",
-   "board_code": null,
+   "name": "Rays of Belief",
+   "board_code": "MOMSBELIEF",
    "series": "EQ",
    "direction": "UP",
    "pct_change": 4.99,
@@ -5005,7 +5006,7 @@
    "raw_pct_change": 4.84,
    "corporate_action": null,
    "why": {
-    "headline": "Rating Change disclosed to the exchange",
+    "headline": "Rating Change, reported by Economic Times",
     "confidence": "high",
     "evidence": [
      {
@@ -5014,6 +5015,13 @@
       "detail": "Capital India Finance Limited has informed the Exchange about Credit Rating",
       "url": "https://nsearchives.nseindia.in/corporate/CIFL_01012027140838_SE.pdf",
       "source": "01 Jan 14:09"
+     },
+     {
+      "tier": "news",
+      "kind": "results",
+      "detail": "Capital India Fin Nine Monthly Results, Nine Monthly Earnings for Capital India Fin",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOa3R6WFhTdVcxVnZ4RGdOZWp4a1hXWFZzR0ZBajBFOEZaR0JBYjJ3bHVkTEZFemJPcVB4b2xYbExQNldyS2JBSVBycjRlNGpDV0hpU0E1UndnUVRtOU5Lb2x3M05uUlhBRlFoVE0yX2pRN1Z3NjI1UVVPZl9yWHVKTGU5dzhSY0h1STZnM09hLVdFQTNxSDNZOXdFaw?oc=5",
+      "source": "Economic Times"
      }
     ]
    },
@@ -5541,9 +5549,17 @@
    "raw_pct_change": 4.63,
    "corporate_action": null,
    "why": {
-    "headline": "No disclosed reason",
-    "confidence": "none",
-    "evidence": []
+    "headline": "Operations (PTI)",
+    "confidence": "medium",
+    "evidence": [
+     {
+      "tier": "news",
+      "kind": "operations",
+      "detail": "Runwal City Centre residents plant 500 saplings in Kanjurmarg; developer announces Madison Park, a new 1.5-acre green gift to the township residents",
+      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOZkdCLTZLSEh3Y25YSWNzSU1ZaFpVRTlfR1dzVk9DeGRNUnExbUd0WVJrMmVkVzVYclR4US1TaTFNQjRCQWhYdDhGTGlnZGNESnZSYkhwOVctVnlMbGk2eVk5b1lzVXVrdjM1cEY1VXVvclZrSGdscGR5UmpfdkpvRmZ4MWZIWUFZTWpqZFVSVTMzbklKWk9Ja1laSV9kUlJkeDNncDhObEJZWjFmSWhpVjd2bGtiWmJwVk1kQzhwSmdPdGVvMF80bnJ4UUhLT1FMNGJmOHNkX2dWdmM1Y2JkN1EwZVFIQVFzRGxhejdOUjZpUnFWN2pqT053UlBwOXVsLVNwdE9YSUpOWmE4REFtVEd3MWwwZ0RlaGVQUWJHRnA?oc=5",
+      "source": "PTI"
+     }
+    ]
    },
    "news_checked": true
   },
@@ -6188,9 +6204,17 @@
    "raw_pct_change": 4.4,
    "corporate_action": null,
    "why": {
-    "headline": "No disclosed reason",
-    "confidence": "none",
-    "evidence": []
+    "headline": "Results (Scanx)",
+    "confidence": "low",
+    "evidence": [
+     {
+      "tier": "news",
+      "kind": "results",
+      "detail": "Shankara Buildpro Q3FY27 Results: Steel volumes up 6% YoY to 2.76 lakh tonnes",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNOFNiVDRMVXBic0lsbW1uNjFDZ1NpTkFiLUdLaTFpeGZVcjJRVFBWeFMteHNLaWZJS3ZMNmIydnREbWlhMk50VlFDUjRiYjZjMExsYzZCY2xoc0dYWVppOWNET1B6bE9raGxqRnhVNzJDRjdQTEpzdGxjbGhqcVlqTjZXZTNFVGV2Y0l5d0NueGZsYVBIR0RiNlZyZmdEWTExUHBDNTJ4VUVzRjI1OWxsSW5QQl9rVC0taTVXeG12aw?oc=5",
+      "source": "Scanx"
+     }
+    ]
    },
    "news_checked": true
   },
@@ -6618,16 +6642,16 @@
      {
       "tier": "news",
       "kind": "broker action",
-      "detail": "M&M, Eicher Motors, Tata Motors CV: HSBC Warns Auto Stocks May Lag Market In FY28, Upgrades Hero MotoCorp To 'Buy'",
-      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQc0F4Q2JoNm5DZmRYUGppdXVMTnBONVVJYmozNktwMlFRcFZCY3dYQnQtMm5hR2Z3X2RKWlA1VWxuWnM4c01fWXgtZ0tTZ080Ml84QzItdDZoZHBTVDlkQnBMdkxibnZUTWEwT0c5cWFINDYtbk14cENrY25XcHFGanpSeWdzS2c1UWVMV3ZiOHFaNmFvbmhZLWlDX0VvTDBYNFc3SW5fMFBCNE5POTR2eGVmVERQU0pIaFhBY1pDZEpwczhIOUFmU3Ztd2Jxajc4V3JjQnYwV2VSQzBTTlJwcVlNVzdzT3V1TzBoM2VCN21BazQ1S3BzaU9aN05QOTBVX05HZzdlNGphWGZwLTFZSUVFRE1GemphTlRwTmVSMNIBpwJBVV95cUxNRHJGQlNvbGdfRF9idzZLOGdJT1ZLNW1rLVlBQ3VGb0taM3ZaY2NRS253VzZOQ2ZsMmNKQllZdEwwRE14dm1OeWlwU1FXazVjREcwOHNuQ25MTlN4UmJUM3NuNUI0SnJBeEhzMDh1bGhVT0RuaERLUnhkZFNrSVpBNWxWQzRuSDBrZmZ0VmRRWVZ2eEQ2VVlPeWZKTWRRekZqR2prZHhSZWlmTWh2emxCa0twd1ZsNHpSWVk2R0FhWjJwN2pZeWw1bVAySHBSWTZuOGJpV294Rmg0TkZwaU1JRk14cnZaWUNHNWg2NWd5SUYwWVBBU2FGNnpraUhoelZmTVI5S3BuRUhINmV5cWFoLXMtTFlja2NYdVhMZTlnWjJJUlZQbGxJ?oc=5",
-      "source": "NDTV Profit"
+      "detail": "Eicher Motors shares gain 5% as Kotak retains 'Add' rating, raises fair value",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQLUk2MTJNbkN1elg1LXF3bU5NdXVYcDJUZVduX3ByTEJnUktpdXJ0UENQYjdJN0UtQkxDaWplSUhqTFc1cElQSW1MdHIyRFUxaDBodXVheENlTmZLa3BTT0N0TkNsTUg5elNzbHp2bE9LSHMyaV9OZ0ZucFZreEFUWlZCMW81b2hkcUVjSzhMeUZJbmJoSWdDQ1hGSDlidHpQOUQxM0ViOWdZM2lLcF9YcTViZldTY19CYVZOSl9zRFFtSnE4dzV2aE0ydzlyRUlZQ3BldmtlVTLSAd4BQVVfeXFMT1BmM1dpYzNiMkdwbVBkckxCci1FUmE3eTRkWUpfbFQtYUQxeWVwM0xhQlJvWTF1UmtNUnJwNDMyNVdmd18xT1RnaUV5LXVfNVh6UldLZ25PMDczR3g5VlEyb2U4eFp0Z3E4c25GeHVEeDNEMFYzaGQyRmNQSVA2Z084a1ZUU3dENV9lTFh5TW8wNVYzOWJhTkJtTVd2Q0N2OTJVX3dHdUN2cm83VjJsNEh5eG1tQlQ3N2lkQ0RFMG9xUzNvczRObWtjaTVnVUJjZVdNYm1ScGoxeWlFdHZ3?oc=5",
+      "source": "Business Today"
      },
      {
       "tier": "news",
       "kind": "broker action",
-      "detail": "Eicher Motors shares gain 5% as Kotak retains 'Add' rating, raises fair value",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQLUk2MTJNbkN1elg1LXF3bU5NdXVYcDJUZVduX3ByTEJnUktpdXJ0UENQYjdJN0UtQkxDaWplSUhqTFc1cElQSW1MdHIyRFUxaDBodXVheENlTmZLa3BTT0N0TkNsTUg5elNzbHp2bE9LSHMyaV9OZ0ZucFZreEFUWlZCMW81b2hkcUVjSzhMeUZJbmJoSWdDQ1hGSDlidHpQOUQxM0ViOWdZM2lLcF9YcTViZldTY19CYVZOSl9zRFFtSnE4dzV2aE0ydzlyRUlZQ3BldmtlVTLSAd4BQVVfeXFMT1BmM1dpYzNiMkdwbVBkckxCci1FUmE3eTRkWUpfbFQtYUQxeWVwM0xhQlJvWTF1UmtNUnJwNDMyNVdmd18xT1RnaUV5LXVfNVh6UldLZ25PMDczR3g5VlEyb2U4eFp0Z3E4c25GeHVEeDNEMFYzaGQyRmNQSVA2Z084a1ZUU3dENV9lTFh5TW8wNVYzOWJhTkJtTVd2Q0N2OTJVX3dHdUN2cm83VjJsNEh5eG1tQlQ3N2lkQ0RFMG9xUzNvczRObWtjaTVnVUJjZVdNYm1ScGoxeWlFdHZ3?oc=5",
-      "source": "Business Today"
+      "detail": "M&M, Eicher Motors, Tata Motors CV: HSBC Warns Auto Stocks May Lag Market In FY28, Upgrades Hero MotoCorp To 'Buy'",
+      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQc0F4Q2JoNm5DZmRYUGppdXVMTnBONVVJYmozNktwMlFRcFZCY3dYQnQtMm5hR2Z3X2RKWlA1VWxuWnM4c01fWXgtZ0tTZ080Ml84QzItdDZoZHBTVDlkQnBMdkxibnZUTWEwT0c5cWFINDYtbk14cENrY25XcHFGanpSeWdzS2c1UWVMV3ZiOHFaNmFvbmhZLWlDX0VvTDBYNFc3SW5fMFBCNE5POTR2eGVmVERQU0pIaFhBY1pDZEpwczhIOUFmU3Ztd2Jxajc4V3JjQnYwV2VSQzBTTlJwcVlNVzdzT3V1TzBoM2VCN21BazQ1S3BzaU9aN05QOTBVX05HZzdlNGphWGZwLTFZSUVFRE1GemphTlRwTmVSMNIBpwJBVV95cUxNRHJGQlNvbGdfRF9idzZLOGdJT1ZLNW1rLVlBQ3VGb0taM3ZaY2NRS253VzZOQ2ZsMmNKQllZdEwwRE14dm1OeWlwU1FXazVjREcwOHNuQ25MTlN4UmJUM3NuNUI0SnJBeEhzMDh1bGhVT0RuaERLUnhkZFNrSVpBNWxWQzRuSDBrZmZ0VmRRWVZ2eEQ2VVlPeWZKTWRRekZqR2prZHhSZWlmTWh2emxCa0twd1ZsNHpSWVk2R0FhWjJwN2pZeWw1bVAySHBSWTZuOGJpV294Rmg0TkZwaU1JRk14cnZaWUNHNWg2NWd5SUYwWVBBU2FGNnpraUhoelZmTVI5S3BuRUhINmV5cWFoLXMtTFlja2NYdVhMZTlnWjJJUlZQbGxJ?oc=5",
+      "source": "NDTV Profit"
      }
     ]
    },
@@ -7780,9 +7804,16 @@
    "raw_pct_change": -4.52,
    "corporate_action": null,
    "why": {
-    "headline": "Bulk deal of Rs 5.8 crore",
-    "confidence": "medium",
+    "headline": "Order Win (Scanx)",
+    "confidence": "low",
     "evidence": [
+     {
+      "tier": "news",
+      "kind": "order win",
+      "detail": "Magellanic Cloud wins Rs 110 crore work order from Bank of Maharashtra for E-Surveillance",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTjIyQURRdjFnbHo3MkgzUzNXMFlnZWtxMUhJSnpUWWUwa0tiaTF4RmhzcTRvNElNQlptbG52ZDNuTGc0UERGNTFsV2VSeGpqVzBCdlJkbzd5eFpiYS00Tk9XSUF5bldaWXFINTBYWUFBb2V3SWUzTlJtVElzWm9jODJSMVZOWUJiaTdKSm8wdHE0VWVUS0twWlpCblJQc2JRWUd3bnZDNE91UTZ0N0NtSUFyME5OcW53T0hVT1d3?oc=5",
+      "source": "Scanx"
+     },
      {
       "tier": "deal",
       "kind": "bulk deal",
@@ -7883,17 +7914,9 @@
    "raw_pct_change": -4.59,
    "corporate_action": null,
    "why": {
-    "headline": "Results (Economic Times)",
-    "confidence": "medium",
-    "evidence": [
-     {
-      "tier": "news",
-      "kind": "results",
-      "detail": "Munish Forge Yearly results, Financial Summary",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcnFTYmNTWFItNG8tOVhITC02QXJ2b3FFaHZHMnpnR1hnZFdGNlUydnZmNmdpQ3JfOFdfX0wyR1p1d0dUQnB4OWt1X3lyT2VYalh3cndEVFlmbUVMNUJzN1BkeERqeU9WaURCUzY1YUZwdlVYVkktRWFkQkRFcGVQb0IxVUliM0ZsZ2c?oc=5",
-      "source": "Economic Times"
-     }
-    ]
+    "headline": "No disclosed reason",
+    "confidence": "none",
+    "evidence": []
    },
    "news_checked": true
   },
@@ -8351,9 +8374,17 @@
    "raw_pct_change": -4.87,
    "corporate_action": null,
    "why": {
-    "headline": "No disclosed reason",
-    "confidence": "none",
-    "evidence": []
+    "headline": "Operations (Scanx)",
+    "confidence": "low",
+    "evidence": [
+     {
+      "tier": "news",
+      "kind": "operations",
+      "detail": "SGL Resources to seek shareholder approval for two independent directors",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYm52TU9ZMjcwZnVJYTRaX1ROUzRxd3c3WDRaQVJFakdVTVFNWTI4QXN3V041Q2dUS1V6QTZXS1M5MWZpc1gzR043RVdTYTFBR08zWlRHU0dmSV9WcU9lN2pjRzVNSzhsRUUzS1Nzb05LVExlV1hOaFU4WEk3X0oxNVBSRkFoZ3BrbWtfdFU5akpGZ3ZiUzlTVzg5eXpuYzZOTUw1TVRRZGVfTnJ4cGZsZm1leGRUcjNjczIwZWpXcw?oc=5",
+      "source": "Scanx"
+     }
+    ]
    },
    "news_checked": true
   },
@@ -8389,17 +8420,9 @@
    "raw_pct_change": -4.88,
    "corporate_action": null,
    "why": {
-    "headline": "Results (Economic Times)",
-    "confidence": "medium",
-    "evidence": [
-     {
-      "tier": "news",
-      "kind": "results",
-      "detail": "Half Yearly Results, Half yearly Earnings for Papadmalji Agro Food",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWkRuRVphVWRSaVcyT2NNU0VvZG9Pc3JpbEh6V0lTQUJ0RGVxX0gwVTA4MmVHUzFoMTlsRTR0RjVzeW44bTN4SUZJSjU0TkhGNkpOWkxQbWlZbkxSTW1xdWtrZHEybV81Y2cwNEQ0YnBYSGlqdGJLR0N3OWRFVGw0aGIwY29ScFotMDFGUTVzVQ?oc=5",
-      "source": "Economic Times"
-     }
-    ]
+    "headline": "No disclosed reason",
+    "confidence": "none",
+    "evidence": []
    },
    "news_checked": true
   },
@@ -8740,9 +8763,17 @@
    "raw_pct_change": -4.99,
    "corporate_action": null,
    "why": {
-    "headline": "No disclosed reason",
-    "confidence": "none",
-    "evidence": []
+    "headline": "M&A Or Stake (Scanx)",
+    "confidence": "low",
+    "evidence": [
+     {
+      "tier": "news",
+      "kind": "M&A or stake",
+      "detail": "Bhagyanagar India fixes October 8 record date for merger share allotment",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVUFhTXdXeFlHN0s3RURvbmlEM2JTLXowc1pmWXR6aUtHY0xja3k2ZEVBNDNRVVlaN2hjVmpQY3ZCWl9hUU03MEdsSUtNUEdUMXBzWXd2VEN5X0JSMGdkdlZvcnRmaWktNmVOS1Jrcmlnb0NKNjJVRkRUSFBodGpzRUdXTVZNVUhYNHJzZU53aDJyZktWb1VGbERaMGxUb0VWSjVwVEhnOFZyVVZLNU5xTk5ITExBME9zVVE1Wk1JNWdqZGc?oc=5",
+      "source": "Scanx"
+     }
+    ]
    },
    "news_checked": true
   },
@@ -8821,6 +8852,20 @@
       "detail": "Rekha Jhunjhunwala-backed Baazar Style shares hit 5% lower circuit ahead of board meet on fundraising, 1:5",
       "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPT0tKVllLR09jWWpCMWx6b3loZk03NUZSelYtN0YyNDdBTHBfbDljVFY4bElXZEZiajhRLUN6OUJteGZoV25XQVN4dFRrV1o1WFo4aWhrWlFLNFNxTjdrVDFBUEJSNmFIRTAwdXV5d0tSWE1pMThWeHB4dEx5bE9VOHVFeFdvRWxnODVvWmNvX1RjaVcxZTRLZXVPZXg4aFlsX0Z2dVA3MHFFeGlsZVdZM09Ec0g5bEp5WnA5T3hnRDZqLUdvQl9hakNPaFg1OXVpNnlRd1VqbUd4MGxhZFQxN1h5UnNVWTcwZXprVk1jdnd2TWpZQzlLTnR4ZXFmQkhkWVBnMzhmWmNpVFZTSzR0eWQ5X0JZUHo00gGeAkFVX3lxTFA1REV1R0ZueWJtbXRwcy1JUWZjY2NIdDg0bmlOTUJxN2lQQl9EaFB0RjJSek1TTmRsRV9nbXlvblJuT1lMVm1Hd1dXQ3R0UkpOem9qRGJ5ZG1hWWxWaVJYX3hneGdNODJLS3NZalZ0R3Z4RDBBazNWVGE4cnk0TkY5aGFzS1FUTjZGbWJOeWoyRE5DcnRsQlhJaXBVU3BYbHVhNzFjNzZGT1dHTmZnTU1sYjVVcjVtX0pvS25zbWZxSERra2xWQ3IxRl9yNzZwSUE0TzFGVml4Tzl5Qk0yajZ1Y1hMemVyeHBseEJPWnIxRkFTTHZFLXBYMExEQkxHUDBZS2h1VlY4QWtPMS1hQ3c2WGRWU0tXZ1RCUUFQTWc?oc=5",
       "source": "Economic Times"
+     },
+     {
+      "tier": "news",
+      "kind": "M&A or stake",
+      "detail": "Baazar Style Retail announces ₹400 crore acquisition of High Spirit Commercial Ventures",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdWlOVDFTSmNXMXJFU1FVUlZjQXNtRGFTYmgyRnJBRU5jQnJqM1RFQ2tlNG9CZ3lsdFRRV3Y1WnpDSGtuc3NUSHpFRHZneFpuWE1IWVhHQkp3OEhHVGhPVmgwQjAwMmNCakRnX2Q0ZW5OWXlDYzF6SXJKRGtmRU51Tlo2djJvLUY3Xzd1MEpNdUVyRU8ybjlNZUVnOUVCUGZCbE1mSjZZYlFrNDNrQ0YtU3BTNWg4cWRueTVmM1R3eUtBUWM?oc=5",
+      "source": "Business Upturn"
+     },
+     {
+      "tier": "news",
+      "kind": "M&A or stake",
+      "detail": "Baazar Style Retail announces acquisition of High Spirit Commercial Ventures for ₹400 crore",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVmQzdVQtR2ZlaEFRSm15Ti1HTzVwcWZ5aGNiQUw0ZGJyOEcwVmV6UDg4VGpnZFpZT0hMR0puZU4taFdscDR4WDFfVWhvRjdXeWFQX1dOd0pIdEZBRGJjUjFrc1oyS2k2LVp2Qi1MZ01USkt1Mm5pLW9zZUJISlJMWnBfckxRZkRIcUsyRzBvY0VDSXJST0duVnRvYWVVc3pIejFXTEUydnJkV3BaSWN2X1FCTWk4Y0d3aHJwU0NJOVdpM1FOb19ocg?oc=5",
+      "source": "Business Upturn"
      },
      {
       "tier": "deal",
@@ -9562,9 +9607,16 @@
    "raw_pct_change": -5.9,
    "corporate_action": null,
    "why": {
-    "headline": "Regulatory Or Legal (India Today)",
+    "headline": "Regulatory Or Legal (Indian Express)",
     "confidence": "medium",
     "evidence": [
+     {
+      "tier": "news",
+      "kind": "regulatory or legal",
+      "detail": "UP teacher exam row: After 8 days of protests, Yogi orders probe into AI claims",
+      "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxOeGh4SjYtTUN2Tjc4bmdFdkNFekRzTXp1dmF1ODI5Tng1NnlnWDFMbEx3MmU1SlFaem4yZ0dSY1JGOHZENUQ2M0xzN1lOUE55YnprZ2JSeGkwQTc4LTBfM0VyeExqU242RXpUOWUtZnNOZmxnek16TmNlQ3FYVXB6NnVXUVZzVjJDV25tYkdtU1ZVckw2OXNmSVVobHRvSGdHRElzVml5ci1jZy1PX2tvbG9FZW1NS2JhQlVYTEpGZ0V4V0I5YnNZZzFLc0x6Ym14b0stRmVUM2IyajRGeGthOHBRU2piRHRPMHU0TXlGRVpQR3Z6MzNRS05VZWZTN2tNRXNKOE9UT2N6cVJqdlF4NmQ2Zk4ycExuNHNYa0d1Q09yQjhxV0dMeW0wR2c5SFVwS2VtY3dpQXBYRTFiRXFBU0Nn0gHIAkFVX3lxTE1ZVkxlVk9LWGxpSTJBWFZmWXk4eWtUQmo4Y2o3X19oOHFuV3I4UmdIb2xLWWQ5WGhKNnJQd3F3anN3VHJhV3RwNjJjQ0YzVnBEVVZJY08tSVJwMmFyYmtlSVFvT3hLMWVlMkZtempkOXFCR3cySmlTTUxqR1RDTTFuckg4TXlQd3VNNWxvY1llSThpZElWVk9RR194bktEWGxUVWxoRDBTVmNieDUzLWdtbnRaaXdzRFhTb2luTnpFa3BNbktQTFBXZUtVZFE4Rk1uRVRNdDZmMUoyOEkwbzM5RTh2OWo3MVphcHQ3OFE0VFQyZ0kxd3pGS2NDcVJBel9NaFB6b01pLTctNkkyVzFxWXVoVEEtUkVKTkJSNHJwZHFTcXp5cXYxdnJXUGY2dC1pY2ZoOEh6cUtFeDVuX2Uya3Itb0JGS28?oc=5",
+      "source": "Indian Express"
+     },
      {
       "tier": "news",
       "kind": "regulatory or legal",
@@ -9654,9 +9706,17 @@
    "raw_pct_change": -6.29,
    "corporate_action": null,
    "why": {
-    "headline": "No disclosed reason",
-    "confidence": "none",
-    "evidence": []
+    "headline": "Order Win (Scanx)",
+    "confidence": "low",
+    "evidence": [
+     {
+      "tier": "news",
+      "kind": "order win",
+      "detail": "Rulka Electricals wins Rs 106.15 crore work order from various clients for infra projects",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTDVkMUQzSVdPcHZXWkdISl9BSTNtYnA3TlE0cmtJR0taU0ZreF9DdFI4ZDAwWUFPLW5OdXdZbThET1AxSHBtdENpYmRLTURCd2pqWm5KR2J0emdTZ0VqOEpxT25iLXNzaXNfMndTMl9BQ0RwM2RzTzFUV3M2MVVnUlFjbGpyZ2JDQUpwR1hFX1hvSy0wSmVqUWFzaHc1OFdVUEh1RnpVY1VrYThnbXgybUlNVlFDc0hVU0Q4VGNONA?oc=5",
+      "source": "Scanx"
+     }
+    ]
    },
    "news_checked": true
   },
@@ -10047,9 +10107,16 @@
    "raw_pct_change": -7.87,
    "corporate_action": null,
    "why": {
-    "headline": "Order Win (Sahi)",
+    "headline": "Order Win (Scanx)",
     "confidence": "low",
     "evidence": [
+     {
+      "tier": "news",
+      "kind": "order win",
+      "detail": "Bajaj Steel Industries wins Rs 9.75 crore work order from Domestic Client for Coal Shed project",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZXBuYVVBeHJjUGNBdlBhSHBXRmxxR25MOXh6MDI3YmNEQXFjVjVJMk1CN0xlaF83OGdSREZHdEdPWGpaR1BMb1k5aHdiZFB4Y1c5M3JIU25tQVE2U3c4X3paSWs0X1h6czFlX0ZpZVZNZVg2dlQ3cE01S2JWTVFwbWpGRnVzRjRMRFE4Ynl2TGxjdFhRbnhRMTMxc3pmb2tWNGF4Nmt4RkZaUklMaHF4SHlFVzdpN3NzX1VEN3czaDJLUXc?oc=5",
+      "source": "Scanx"
+     },
      {
       "tier": "news",
       "kind": "order win",
