@@ -1,48 +1,106 @@
 {
- "updated": "2027-01-01T07:12+05:30",
+ "updated": "2027-01-02T07:29+05:30",
  "figures": [
   {
-   "label": "ACE share price",
-   "value": "Rs 1,359",
-   "as_of": "2026-12-31",
-   "note": "+3.10% on the day (close)",
-   "source": {
-    "publisher": "Screener",
-    "url": "https://www.screener.in/company/ACE/consolidated/"
-   }
-  },
-  {
    "label": "BEML share price",
-   "value": "Rs 2,382",
-   "as_of": "2026-12-31",
-   "note": "-0.57% on the day (close)",
+   "value": "Rs 2,528",
+   "as_of": "2027-01-01",
+   "note": "+6.15% on the day (close)",
    "source": {
     "publisher": "Screener",
     "url": "https://www.screener.in/company/BEML/consolidated/"
    }
   },
   {
-   "label": "Escorts Kubota share price",
-   "value": "Rs 2,481",
-   "as_of": "2026-12-31",
-   "note": "+1.66% on the day (close)",
+   "label": "ACE share price",
+   "value": "Rs 1,335",
+   "as_of": "2027-01-01",
+   "note": "-1.76% on the day (close)",
    "source": {
     "publisher": "Screener",
-    "url": "https://www.screener.in/company/ESCORTS/consolidated/"
+    "url": "https://www.screener.in/company/ACE/consolidated/"
    }
   },
   {
-   "label": "Larsen & Toubro share price",
-   "value": "Rs 4,200",
+   "label": "Centre capex, Apr-Nov FY27",
+   "value": "Rs 7.54 lakh crore",
    "as_of": "2026-12-31",
-   "note": "+0.30% on the day (close)",
+   "note": "+14.6% YoY; 61.8% of budget estimate",
    "source": {
-    "publisher": "Screener",
-    "url": "https://www.screener.in/company/LT/consolidated/"
+    "publisher": "Webindia123",
+    "url": "https://news.webindia123.com/news/Articles/Business/20261231/4538992.html"
+   }
+  },
+  {
+   "label": "Escorts Kubota CE sales, Dec 2026",
+   "value": "784 units",
+   "as_of": "2027-01-01",
+   "note": "812 units in Dec 2025",
+   "source": {
+    "publisher": "Business Upturn",
+    "url": "https://businessupturn.com/business/escorts-kubota-reports-sales-figures-for-december-2026/"
    }
   }
  ],
  "items": [
+  {
+   "date": "2027-01-01",
+   "title": "Escorts Kubota December construction equipment sales dip to 784 units from 812",
+   "text": "Escorts Kubota sold 784 construction equipment machines in December 2026, down from 812 a year earlier. October-December sales were still higher at 2,032 units against 1,716. The company said the industry saw moderation against a high base, while underlying demand remained stable on infrastructure spending and better project execution.",
+   "tone": "watch",
+   "companies": [
+    "ESCORTS"
+   ],
+   "sources": [
+    {
+     "publisher": "Business Upturn",
+     "title": "Escorts Kubota reports sales figures for December 2026",
+     "url": "https://businessupturn.com/business/escorts-kubota-reports-sales-figures-for-december-2026/",
+     "date": "2027-01-01"
+    },
+    {
+     "publisher": "Sahi",
+     "title": "Escorts Kubota December Sales Drop to 6,324 Units from 7,577 YoY",
+     "url": "https://www.sahi.com/news/escorts-kubota-december-sales-drop-to-6-324-units-from-7-577-yoy",
+     "date": "2027-01-01"
+    }
+   ],
+   "added": "2027-01-02"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "BEML shares rise 6.15% to close at Rs 2,528 on 1 January",
+   "text": "BEML closed at Rs 2,528, up 6.15%, on 1 January, according to Screener. Our searches found no company announcement or news report that explains the move, so it should not be read as a response to the CIE scheme. BEML is one of the listed companies on this page with a tunnel boring machine entry plan.",
+   "tone": "info",
+   "companies": [
+    "BEML"
+   ],
+   "sources": [
+    {
+     "publisher": "Screener",
+     "title": "BEML Ltd share price",
+     "url": "https://www.screener.in/company/BEML/consolidated/",
+     "date": "2027-01-01"
+    }
+   ],
+   "added": "2027-01-02"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Centre's Apr-Nov capex up 14.6% to Rs 7.54 lakh crore, 61.8% of the FY27 budget estimate",
+   "text": "Capital expenditure for April-November FY27 rose 14.6% to Rs 7.54 lakh crore from Rs 6.58 lakh crore a year earlier, according to data reported on 31 December. It reached 61.8% of the annual budget estimate, against 58.7% at the same point last year. Public capex is a key demand driver for construction equipment, though this headline figure covers all central capital spending, not only infrastructure works.",
+   "tone": "good",
+   "companies": [],
+   "sources": [
+    {
+     "publisher": "Webindia123",
+     "title": "India's fiscal deficit reaches 63.2% of annual target in April-November, up from 62.3% last year",
+     "url": "https://news.webindia123.com/news/Articles/Business/20261231/4538992.html",
+     "date": "2026-12-31"
+    }
+   ],
+   "added": "2027-01-02"
+  },
   {
    "date": "2026-12-31",
    "title": "ACE's ESG rating from NSE Sustainability rises to 64 (Adequate) from 55",

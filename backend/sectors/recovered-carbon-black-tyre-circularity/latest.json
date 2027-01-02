@@ -1,38 +1,64 @@
 {
- "updated": "2027-01-01T07:38+05:30",
+ "updated": "2027-01-02T07:58+05:30",
  "figures": [
   {
    "label": "Brent crude (March contract)",
    "value": "$90.33/bbl",
    "as_of": "2026-12-31",
-   "note": "+7.1% on the day",
+   "note": "+7.1% on the day; about +48% in 2026. No ICE trading on 1 January",
    "source": {
-    "publisher": "Global Oil Shock",
-    "url": "https://globaloilshock.com/en/news/brent-crude-price-trump-iran-strikes-red-sea-mines-31-december-2026/"
+    "publisher": "The National",
+    "url": "https://www.thenationalnews.com/business/energy/2027/01/01/brent-posts-biggest-annual-gain-in-five-years-as-iran-looms-over-2027/"
+   }
+  },
+  {
+   "label": "WTI crude (February contract)",
+   "value": "$80.87/bbl",
+   "as_of": "2026-12-31",
+   "note": "+5.91% on the day",
+   "source": {
+    "publisher": "The Circuitry",
+    "url": "https://thecircuitry.to/article/brent-settles-at-9033-and-wti-at-8087-as-iran-strike-fears-lift-oil-myc2yiuo"
    }
   },
   {
    "label": "Natural rubber RSS4, Kottayam",
-   "value": "Rs 29,000/100 kg",
-   "as_of": "2026-12-31",
-   "note": "Rubber Board reference price, excl. GST",
+   "value": "Rs 29,000 per 100 kg",
+   "as_of": "2027-01-01",
+   "note": "Unchanged from 31 December (Rubber Board price)",
    "source": {
-    "publisher": "Rubber Board, India",
-    "url": "https://rubberboard.gov.in/public"
-   }
-  },
-  {
-   "label": "2027 Brent forecast (Reuters poll)",
-   "value": "$82.33/bbl",
-   "as_of": "2026-12-31",
-   "note": "Down from $84.05 in November's poll",
-   "source": {
-    "publisher": "Reuters (via Duke FM)",
-    "url": "https://duke.fm/2026/12/31/oil-prices-seen-easing-in-2027-as-supply-set-to-grow-reuters-poll-2/"
+    "publisher": "The Canara Post",
+    "url": "https://thecanarapost.com/todays-rubber-prices-kottayam-and-international-market/"
    }
   }
  ],
  "items": [
+  {
+   "date": "2027-01-01",
+   "title": "December vehicle sales: Tata Motors CVs up 18%, Tata PVs up 20%, M&M up 29%",
+   "text": "Tata Motors reported 50,154 commercial vehicles for December 2026 (up 18% year on year) and Tata Motors Passenger Vehicles 60,711 units (up 20%), while Mahindra & Mahindra reported 1,10,940 vehicles including exports (up 29%). These are three manufacturers rather than the whole industry, but stronger vehicle output supports original-equipment tyre demand. The link to recovered carbon black is indirect: the figures say nothing about tyre makers' use of it.",
+   "tone": "good",
+   "companies": [
+    "APOLLOTYRE",
+    "CEATLTD",
+    "JKTYRE"
+   ],
+   "sources": [
+    {
+     "publisher": "Upstox",
+     "title": "December Auto Sales 2026 Live Updates",
+     "url": "https://upstox.com/news/market-news/stocks/december-auto-sales-2026-live-updates-tata-motors-pv-maruti-suzuki-mahindra-and-mahindra-bajaj-auto-hyundai-eicher-tvs-hero-motocorp-force-share-price/liveblog-205919/",
+     "date": "2027-01-01"
+    },
+    {
+     "publisher": "SocialNews.XYZ",
+     "title": "India's auto sector closes 2026 on strong note as SUV demand drives robust sales across automakers",
+     "url": "https://www.socialnews.xyz/2027/01/01/indias-auto-sector-closes-2026-on-strong-note-as-suv-demand-drives-robust-sales-across-automakers/",
+     "date": "2027-01-01"
+    }
+   ],
+   "added": "2027-01-02"
+  },
   {
    "date": "2026-12-31",
    "title": "Brent March contract jumps 7.1% to $90.33 as US weighs new Iran strikes",

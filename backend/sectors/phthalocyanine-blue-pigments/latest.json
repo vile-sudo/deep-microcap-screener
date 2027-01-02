@@ -1,48 +1,109 @@
 {
- "updated": "2027-01-01T07:36+05:30",
+ "updated": "2027-01-02T07:56+05:30",
  "figures": [
   {
-   "label": "LME copper (3-month)",
-   "value": "$12,972/t",
-   "as_of": "2026-12-31",
-   "note": "+8.05%, intraday after US tariff news; not a closing price",
-   "source": {
-    "publisher": "IBTimes UK",
-    "url": "https://www.ibtimes.co.uk/ftse-100-copper-miners-us-tariff-sixth-gain-1842113"
-   }
-  },
-  {
-   "label": "Brent crude (March)",
+   "label": "Brent crude",
    "value": "$90.33/bbl",
    "as_of": "2026-12-31",
-   "note": "Settlement; +7.13% on the same contract",
+   "note": "+7.13% on the day; before the 1 January strikes",
    "source": {
-    "publisher": "The Circuitry",
-    "url": "https://thecircuitry.to/article/brent-settles-at-9033-and-wti-at-8087-as-iran-strike-fears-lift-oil-myc2yiuo"
+    "publisher": "ETV Bharat",
+    "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchnage-rate-on-january-1-2027-enn27010101067"
    }
   },
   {
-   "label": "USD/INR",
-   "value": "Rs 93.45",
+   "label": "LME copper, 3-month official",
+   "value": "$12,100/t",
    "as_of": "2026-12-31",
-   "note": "Provisional close; rupee up 26 paise on the day",
+   "note": "Up from $12,016.50 on 30 December",
    "source": {
-    "publisher": "The Hans India",
-    "url": "https://www.thehansindia.com/business/rupee-ends-2026-at-9345us-dollar-registers-ninth-annual-drop-1157961"
+    "publisher": "Westmetall",
+    "url": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Cu_cash&year=2026"
    }
   },
   {
-   "label": "China manufacturing PMI",
-   "value": "49.5",
-   "as_of": "2026-12-31",
-   "note": "December reading; 49.4 in November",
+   "label": "Rupee per US dollar",
+   "value": "93.56",
+   "as_of": "2027-01-01",
+   "note": "Provisional close, 10 paise weaker",
    "source": {
-    "publisher": "StockAnalysis",
-    "url": "https://stockanalysis.com/news/china-official-manufacturing-pmi-december-2026/"
+    "publisher": "ETV Bharat",
+    "url": "https://www.etvbharat.com/en/business/rupee-vs-us-dollar-exchnage-rate-on-january-1-2027-enn27010101067"
    }
   }
  ],
  "items": [
+  {
+   "date": "2027-01-01",
+   "title": "US and Israel resume strikes on Iran; Iran answers with missiles",
+   "text": "US and Israeli forces struck targets in Iran on Friday, and Iran said it had fired missiles at Israel. Reuters reports that Iran still targets oil tankers in the Strait of Hormuz, and that a wider Gulf conflict could push energy prices back up. Brent's last settlement, $90.33 on 31 December, came before these strikes; for Indian pigment makers the risk is costlier energy and petrochemical-linked inputs such as phthalic anhydride.",
+   "tone": "bad",
+   "companies": [],
+   "sources": [
+    {
+     "publisher": "Military Times (Reuters)",
+     "title": "US, Israel launch new airstrikes against Iran after months-long lull in fighting",
+     "url": "https://www.militarytimes.com/news/your-military/2027/01/01/us-israel-launch-new-airstrikes-against-iran-after-months-long-lull-in-fighting/",
+     "date": "2027-01-01"
+    },
+    {
+     "publisher": "WUFT (NPR)",
+     "title": "The U.S. and Israel have launched new strikes against Iran",
+     "url": "https://www.wuft.org/2027-01-01/the-u-s-and-israel-have-launched-new-strikes-against-iran",
+     "date": "2027-01-01"
+    }
+   ],
+   "added": "2027-01-02"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Sudarshan Chemical completes purchase of Clariant's Muttenz aluminium dyes assets",
+   "text": "Sudarshan's step-down subsidiary Sudarshan Switzerland SLO AG completed the purchase of aluminium dyes and chemicals manufacturing assets in Muttenz, Switzerland, from Clariant Additives on 1 January. The price is CHF 7 million plus inventory at book value. The assets make aluminium dyes, so the deal is not an addition to phthalocyanine or electronics-grade pigment capacity.",
+   "tone": "info",
+   "companies": [
+    "SUDARSCHEM"
+   ],
+   "sources": [
+    {
+     "publisher": "Sahi",
+     "title": "Sudarshan Chemical Industries Finalizes Acquisition Of Clariant Additives Manufacturing Assets In Switzerland",
+     "url": "https://sahi.com/news/sudarshan-chemical-industries-finalizes-acquisition-of-clariant-additives-manufacturing-assets-in-switzerland",
+     "date": "2027-01-01"
+    },
+    {
+     "publisher": "Multibagg AI",
+     "title": "Sudarshan Chemical Industries Completes Muttenz Asset Purchase",
+     "url": "https://multibagg.ai/market-pulse/articles/sudarshan-muettenz-assets-completed",
+     "date": "2027-01-01"
+    }
+   ],
+   "added": "2027-01-02"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "LME official copper ends 2026 at $12,100, well below the day's intraday spike",
+   "text": "The LME official three-month copper price was $12,100 a tonne on 31 December (cash $12,280), against $12,016.50 a day earlier, although intraday reports had it near $13,000 after the US tariff news. The 15% US duty on refined copper applies from 1 January 2027 and rises to 30% in 2028. Copper is a key input for copper phthalocyanine, so a sustained rise would pressure Indian CPC blue makers' costs.",
+   "tone": "watch",
+   "companies": [
+    "MOL",
+    "ASAHISONG"
+   ],
+   "sources": [
+    {
+     "publisher": "Westmetall",
+     "title": "LME Copper Cash-Settlement, 3-month and stock, 2026",
+     "url": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Cu_cash&year=2026",
+     "date": "2026-12-31"
+    },
+    {
+     "publisher": "Casco Mining",
+     "title": "Mining & Metals Brief, 31 December 2026: US refined-copper tariff lifts copper about 8%",
+     "url": "https://www.cascomining.com/en/daily-brief/brief-2026-12-31",
+     "date": "2026-12-31"
+    }
+   ],
+   "added": "2027-01-02"
+  },
   {
    "date": "2026-12-31",
    "title": "Brent settles at $90.33 as reports of possible US strikes on Iran lift oil",

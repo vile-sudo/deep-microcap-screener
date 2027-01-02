@@ -1,48 +1,118 @@
 {
- "updated": "2027-01-01T07:50+05:30",
+ "updated": "2027-01-02T08:07+05:30",
  "figures": [
   {
-   "label": "China industrial-grade gallium",
-   "value": "1,765 yuan/kg",
-   "as_of": "2026-12-28",
-   "note": "Unchanged on 28 Dec after a 10 yuan fall on 25 Dec; 6N/7N high-purity flat at 2,",
-   "source": {
-    "publisher": "Shanghai Metals Market (SMM)",
-    "url": "https://news.metal.com/newscontent/POXBH4CPPQPOYUYII3JOQRTLA2KTIJIDKSHU5II-gallium-market-lacks-trading-enthusiasm-at-the-end-of-the-year-with-suppliers-stepping-up-selling-efforts-causing-a-divergent-pattern-smm-gallium-spot-weekly-review"
-   }
-  },
-  {
-   "label": "Gallium FOB China",
-   "value": "$440/kg",
-   "as_of": "2026-12-28",
-   "note": "Unchanged through the week of 21-28 Dec",
-   "source": {
-    "publisher": "Shanghai Metals Market (SMM)",
-    "url": "https://news.metal.com/newscontent/POXBH4CPPQPOYUYII3JOQRTLA2KTIJIDKSHU5II-gallium-market-lacks-trading-enthusiasm-at-the-end-of-the-year-with-suppliers-stepping-up-selling-efforts-causing-a-divergent-pattern-smm-gallium-spot-weekly-review"
-   }
-  },
-  {
-   "label": "China germanium ingot (average)",
-   "value": "32,100 yuan/kg",
-   "as_of": "2026-12-28",
-   "note": "Range 31,600-32,600; unchanged on the day; third-party page reproducing the Chin",
-   "source": {
-    "publisher": "Shanghai Huatong Silver (ex-silver.com)",
-    "url": "https://www.ex-silver.com/news/137178.shtml"
-   }
-  },
-  {
-   "label": "Nifty Metal index",
-   "value": "+2.15%",
+   "label": "China gallium 99.99%",
+   "value": "1,760 yuan/kg",
    "as_of": "2026-12-31",
-   "note": "Best sector index on the day; Nifty 50 closed at 25,309.90 (+0.92%)",
+   "note": "mid of 1,740-1,780; unchanged on the day",
    "source": {
-    "publisher": "DSIJ",
-    "url": "https://insights.dsij.in/dsijarticledetail/closing-bell-nifty-50-sensex-gains-nearly-1-metal-realty-and-auto-stocks-lead-rally-61311"
+    "publisher": "China Nonferrous Metals News",
+    "url": "https://www.cnmn.com.cn/ShowNews1.aspx?id=476270"
+   }
+  },
+  {
+   "label": "China germanium ingot",
+   "value": "31,250 yuan/kg",
+   "as_of": "2026-12-31",
+   "note": "mid of 31,000-31,500; unchanged on the day",
+   "source": {
+    "publisher": "China Nonferrous Metals News",
+    "url": "https://www.cnmn.com.cn/ShowNews1.aspx?id=476270"
+   }
+  },
+  {
+   "label": "LME zinc (cash)",
+   "value": "$3,679/t",
+   "as_of": "2026-12-31",
+   "note": "+0.5% on the day",
+   "source": {
+    "publisher": "Westmetall",
+    "url": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Zn_cash&year=2026"
+   }
+  },
+  {
+   "label": "LME aluminium (cash)",
+   "value": "$2,485/t",
+   "as_of": "2026-12-31",
+   "note": "-2.1% on the day",
+   "source": {
+    "publisher": "Westmetall",
+    "url": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Al_cash&year=2026"
    }
   }
  ],
  "items": [
+  {
+   "date": "2026-12-31",
+   "title": "China gallium and germanium quotes end 2026 flat; SMM shows ex-China germanium up on the day",
+   "text": "China Nonferrous Metals News quoted gallium (99.99%) at 1,740-1,780 yuan/kg and germanium ingot at 31,000-31,500 yuan/kg on 31 December, both unchanged on the day. SMM's table for the same date showed germanium 99.99% in US and European warehouses up $50/kg. These prices frame the value of any future Indian recovery, but neither Hindustan Zinc's germanium plan nor NALCO's gallium pilot is a near-term earnings driver.",
+   "tone": "watch",
+   "companies": [
+    "HINDZINC",
+    "NATIONALUM"
+   ],
+   "sources": [
+    {
+     "publisher": "China Nonferrous Metals News (cnmn.com.cn)",
+     "title": "2026年12月31日上海金属现货报价（小金属）",
+     "url": "https://www.cnmn.com.cn/ShowNews1.aspx?id=476270",
+     "date": "2026-12-31"
+    },
+    {
+     "publisher": "Shanghai Metals Market",
+     "title": "Indium, germanium and gallium prices",
+     "url": "https://www.metal.com/indium-germanium-gallium",
+     "date": "2026-12-31"
+    }
+   ],
+   "added": "2027-01-02"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "LME year-end: aluminium cash falls to $2,485/t, zinc ends 2026 at $3,679/t",
+   "text": "LME cash aluminium settled at $2,485/t on 31 December, down from $2,538 a day earlier and $2,986 on 2 January 2026. Cash zinc settled at $3,679/t, against $3,660 a day earlier and $3,106 on 2 January 2026. Core metals rather than gallium or germanium drive earnings, so this is a softer backdrop for aluminium producers such as NALCO and a firmer one for Hindustan Zinc.",
+   "tone": "watch",
+   "companies": [
+    "NATIONALUM",
+    "HINDZINC",
+    "HINDALCO",
+    "VEDL"
+   ],
+   "sources": [
+    {
+     "publisher": "Westmetall",
+     "title": "LME Aluminium cash-settlement, 3-month and stock, 2026",
+     "url": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Al_cash&year=2026",
+     "date": "2026-12-31"
+    },
+    {
+     "publisher": "Westmetall",
+     "title": "LME Zinc cash-settlement, 3-month and stock, 2026",
+     "url": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Zn_cash&year=2026",
+     "date": "2026-12-31"
+    }
+   ],
+   "added": "2027-01-02"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "NALCO seeks nearly 2,000 acres in Andhra Pradesh for a proposed aluminium smelter",
+   "text": "The Vizianagaram District Collector disclosed on 31 December that NALCO has asked for nearly 2,000 acres at Ramabhadrapuram for a proposed aluminium plant, reported as a 0.5 MTPA smelter. As of 1 January NALCO had made no official announcement or BSE filing, and a final decision depends on further talks with the state. It is a core-aluminium project, not a gallium or scandium one, but it bears on where NALCO's capital may go.",
+   "tone": "info",
+   "companies": [
+    "NATIONALUM"
+   ],
+   "sources": [
+    {
+     "publisher": "Indian Masterminds",
+     "title": "NALCO Seeks Nearly 2,000 Acres of Land in Andhra Pradesh for Proposed Aluminium Plant in Vizianagaram",
+     "url": "https://indianmasterminds.com/news/nalco-seeks-2000-acres-land-aluminium-plant-andhra-pradesh-263185/",
+     "date": "2027-01-01"
+    }
+   ],
+   "added": "2027-01-02"
+  },
   {
    "date": "2026-12-31",
    "title": "China's 2027 dual-use licence catalogue keeps gallium and germanium items under export licensing",

@@ -1,38 +1,156 @@
 {
- "updated": "2027-01-01T07:08+05:30",
+ "updated": "2027-01-02T07:25+05:30",
  "figures": [
   {
-   "label": "Brent crude (March)",
+   "label": "Brent crude",
    "value": "$90.33/bbl",
    "as_of": "2026-12-31",
-   "note": "+7.1% on the day",
+   "note": "+7.13% on the day",
    "source": {
-    "publisher": "Global Oil Shock",
-    "url": "https://globaloilshock.com/en/news/brent-crude-price-trump-iran-strikes-red-sea-mines-31-december-2026/"
+    "publisher": "Free Press Journal",
+    "url": "https://www.freepressjournal.in/business/brent-surges-over-7-as-trump-weighs-fresh-military-strikes-on-iran"
    }
   },
   {
-   "label": "Asian LNG (JKM)",
-   "value": "$20.30/MMBtu",
-   "as_of": "2026-12-30",
-   "note": "-0.76% on the day",
-   "source": {
-    "publisher": "Trading Economics",
-    "url": "https://tradingeconomics.com/commodity/liquefied-natural-gas-japan-korea"
-   }
-  },
-  {
-   "label": "India gas consumption (November)",
-   "value": "173 mmscmd",
+   "label": "India domestic gas price",
+   "value": "$9.18/MMBTU",
    "as_of": "2026-12-31",
-   "note": "-11% year on year; date is the report's publication",
+   "note": "For January 2027; ONGC/OIL nomination gas capped at $7.00",
    "source": {
-    "publisher": "ANI (via Webindia123)",
-    "url": "https://news.webindia123.com/news/Articles/Business/20261231/4538855.html"
+    "publisher": "PPAC",
+    "url": "https://ppac.gov.in/download.php?file=whatsnew/1798716163_Dom_Natural_Gas_Price_January_2027.pdf"
+   }
+  },
+  {
+   "label": "Coal India monthly output",
+   "value": "82.2 Mt",
+   "as_of": "2026-12-31",
+   "note": "December 2026, +8.6% y-o-y (provisional)",
+   "source": {
+    "publisher": "BigMint",
+    "url": "https://www.bigmint.co/insights/detail/coal-indias-dec26-offtake-rises-16-y-o-y-outpaces-production-growth-823619"
+   }
+  },
+  {
+   "label": "Brent 2027 consensus",
+   "value": "$82.33/bbl",
+   "as_of": "2026-12-31",
+   "note": "Reuters poll; November poll was $84.05",
+   "source": {
+    "publisher": "Reuters via Yahoo Finance",
+    "url": "https://finance.yahoo.com/energy/articles/oil-prices-seen-easing-2027-111446632.html"
    }
   }
  ],
  "items": [
+  {
+   "date": "2027-01-01",
+   "title": "Coal India December output up 8.6% to 82.2 Mt; offtake up 16.1% to 76.6 Mt",
+   "text": "Coal India's provisional December output was 82.2 Mt against 75.7 Mt a year earlier, and offtake was 76.6 Mt against 66 Mt. April-December output was 541.6 Mt (up 2.4%) and offtake 600.9 Mt (up 10.1%). This matters for gasification because coal is its main feedstock and Coal India is the majority partner in the BCGCL Lakhanpur project.",
+   "tone": "good",
+   "companies": [
+    "COALINDIA"
+   ],
+   "sources": [
+    {
+     "publisher": "BigMint",
+     "title": "Coal India's Dec'26 offtake rises 16% y-o-y, outpaces production growth",
+     "url": "https://www.bigmint.co/insights/detail/coal-indias-dec26-offtake-rises-16-y-o-y-outpaces-production-growth-823619",
+     "date": "2027-01-01"
+    },
+    {
+     "publisher": "Free Press Journal (PTI)",
+     "title": "Coal India records 8.6% growth in December coal output to 82.2 MT as offtake jumps 16.1%",
+     "url": "https://www.freepressjournal.in/business/coal-india-records-86-growth-in-december-coal-output-to-822-mt-as-offtake-jumps-161",
+     "date": "2027-01-01"
+    }
+   ],
+   "added": "2027-01-02"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Iran claims more tanker fires near Hormuz; VLCC struck off Oman",
+   "text": "The Maritime Executive reports that Iranian officials claimed seven tankers caught fire on 31 December and blamed mines; most attacks remain unconfirmed. A VLCC, Al Faya, was reported struck off Sohar, with India's shipping minister saying three crew, including two Indians, were missing. Continued disruption keeps India's imported energy exposed, which supports the case for domestic coal-to-gas and coal-to-chemicals.",
+   "tone": "watch",
+   "companies": [],
+   "sources": [
+    {
+     "publisher": "The Maritime Executive",
+     "title": "Iran ends 2026 with spate of claims of attacks on tankers",
+     "url": "https://maritime-executive.com/article/iran-ends-2026-with-spate-of-claims-of-attacks-on-tankers",
+     "date": "2027-01-01"
+    }
+   ],
+   "added": "2027-01-02"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "ICICI Direct names BHEL among January top picks with Rs 605 target",
+   "text": "ICICI Direct Research included BHEL in its 17 top picks for January 2027 with a target price of Rs 605, Business Today reports. The article ties the picks broadly to a recovery in domestic capital spending and demand visibility, and does not mention gasification.",
+   "tone": "good",
+   "companies": [
+    "BHEL"
+   ],
+   "sources": [
+    {
+     "publisher": "Business Today",
+     "title": "BHEL, Lenskart, LG India, BEML, Adani Power, NAM India, PGEL among top picks for up to 47% upside",
+     "url": "https://www.businesstoday.in/markets/trending-stocks/story/bhel-lenskart-lg-india-beml-adani-power-nam-india-pgel-among-top-picks-for-up-to-47-upside-576753-2027-01-01",
+     "date": "2027-01-01"
+    }
+   ],
+   "added": "2027-01-02"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Gallantt was due to take up its gasification award letter on 31 December",
+   "text": "BigMint reports that Gallantt Ispat was invited to execute its letter of award on 31 December, following a Ministry of Coal selection notice dated 28 December. The report says this sets the scheduled award step and does not confirm it was completed, so watch for a company or ministry confirmation.",
+   "tone": "watch",
+   "companies": [
+    "GALLANTT"
+   ],
+   "sources": [
+    {
+     "publisher": "BigMint",
+     "title": "India clears 15 coal gasification projects; financing and construction remain key",
+     "url": "https://www.bigmint.co/insights/detail/india-clears-15-coal-gasification-projects-financing-and-construction-remain-key-823332",
+     "date": "2026-12-31"
+    }
+   ],
+   "added": "2027-01-02"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Domestic gas price set at $9.18/MMBtu for January; ONGC/OIL nomination gas capped at $7",
+   "text": "PPAC notified the domestic natural gas price at US$9.18/MMBTU (gross calorific value basis) for 1-31 January 2027. Gas from ONGC and Oil India nomination fields remains subject to a US$7.00/MMBTU ceiling. Gas prices are a key benchmark for judging whether coal-based syngas, SNG and urea can compete.",
+   "tone": "info",
+   "companies": [],
+   "sources": [
+    {
+     "publisher": "PPAC, Ministry of Petroleum & Natural Gas",
+     "title": "Domestic Natural Gas Price for the period 1st January 2027 to 31st January 2027",
+     "url": "https://ppac.gov.in/download.php?file=whatsnew/1798716163_Dom_Natural_Gas_Price_January_2027.pdf",
+     "date": "2026-12-31"
+    }
+   ],
+   "added": "2027-01-02"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Reuters poll sees Brent averaging $82.33 in 2027 as supply recovers",
+   "text": "A Reuters poll of 29 economists and analysts put 2027 Brent at $82.33 a barrel, down from $84.05 in November's poll, on recovering Gulf exports and an expected surplus of about 2.5 million barrels a day. Geopolitical disruption remains the main upside risk. Cheaper oil would tend to weaken the import-substitution economics of gasification.",
+   "tone": "watch",
+   "companies": [],
+   "sources": [
+    {
+     "publisher": "Reuters via Yahoo Finance",
+     "title": "Oil prices seen easing in 2027 as supply set to grow: Reuters poll",
+     "url": "https://finance.yahoo.com/energy/articles/oil-prices-seen-easing-2027-111446632.html",
+     "date": "2026-12-31"
+    }
+   ],
+   "added": "2027-01-02"
+  },
   {
    "date": "2026-12-31",
    "title": "Petronet LNG serves fresh force majeure notices on GAIL, IOC and BPCL over Qatar supply",

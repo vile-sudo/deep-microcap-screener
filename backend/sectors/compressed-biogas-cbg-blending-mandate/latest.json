@@ -1,38 +1,105 @@
 {
- "updated": "2027-01-01T07:10+05:30",
+ "updated": "2027-01-02T07:27+05:30",
  "figures": [
   {
    "label": "Brent crude",
-   "value": "$90.26/bbl",
+   "value": "$90.33/bbl",
    "as_of": "2026-12-31",
-   "note": "+7.04% on the day; aggregator quote, not an exchange settlement",
+   "note": "+7.1% on the day; up about 48% in 2026",
    "source": {
-    "publisher": "Trading Economics",
-    "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
+    "publisher": "Nation Thailand",
+    "url": "https://www.nationthailand.com/news/world/40075289"
    }
   },
   {
-   "label": "Asian LNG (JKM front-month futures)",
-   "value": "$20.59/MMBtu",
-   "as_of": "2027-01-01",
-   "note": "Futures quote, not a spot assessment",
+   "label": "WTI crude",
+   "value": "$80.87/bbl",
+   "as_of": "2026-12-31",
+   "note": "+5.9% on the day",
    "source": {
-    "publisher": "OilPriceAPI",
-    "url": "https://www.oilpriceapi.com/live/jkm-lng-price"
+    "publisher": "Nation Thailand",
+    "url": "https://www.nationthailand.com/news/world/40075289"
    }
   },
   {
-   "label": "India domestic gas price (January)",
+   "label": "India domestic gas price (January 2027)",
    "value": "$9.18/MMBtu",
    "as_of": "2026-12-31",
-   "note": "vs $9.90 in December; ONGC/OIL nomination gas capped at $7.00",
+   "note": "GCV basis; ONGC/Oil India nomination-field gas capped at $7.00",
    "source": {
     "publisher": "PPAC",
-    "url": "https://ppac.gov.in/download.php?file=whatsnew/1798716163_Dom_Natural_Gas_Price_January_2027.pdf"
+    "url": "https://ppac.gov.in/download.php?file=gasprice/1798716163_Dom_Natural_Gas_Price_January_2027.pdf"
    }
   }
  ],
  "items": [
+  {
+   "date": "2026-12-31",
+   "title": "City gas firms face Rs 750 penalty for each household PNG connection missed against target",
+   "text": "The Natural Gas Distribution (Review and Remedial Action) Order, 2026, issued on 31 December, sets a Rs 750 penalty for every domestic PNG connection a city gas company falls short of its target. PNGRB will assess shortfalls over six-month periods starting 1 February 2027, and unmet numbers carry forward. It is not a CBG rule, but it adds a compliance cost risk for city gas firms, and because the CBG obligation covers CNG and domestic PNG, faster PNG growth would also raise the CBG volume they need.",
+   "tone": "watch",
+   "companies": [
+    "IGL",
+    "MGL",
+    "GUJENERGY",
+    "GAIL"
+   ],
+   "sources": [
+    {
+     "publisher": "ThePrint",
+     "title": "City gas firms face six-month reviews, Rs 750 penalty for every missing PNG connection target",
+     "url": "https://theprint.in/economy/city-gas-firms-face-six-month-reviews-rs-750-penalty-for-every-missing-png-connection-target/3141755/",
+     "date": "2027-01-01"
+    },
+    {
+     "publisher": "Angel One",
+     "title": "Government Sets ₹750 Fine for Every Shortfall in PNG Connections by Gas Companies",
+     "url": "https://www.angelone.in/news/economy/government-sets-750-fine-for-every-shortfall-in-png-connections-by-gas-companies",
+     "date": "2027-01-01"
+    }
+   ],
+   "added": "2027-01-02"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Reuters poll trims 2027 Brent forecast to $82.33 a barrel",
+   "text": "A Reuters poll of 29 economists and analysts sees Brent averaging $82.33 a barrel in 2027, down from $84.05 in the November poll, with WTI at $76.90 against $78.54. It points to a 2027 surplus of about 2.5 million barrels a day. For India, softer oil would ease import costs but could weaken the relative economics of CBG, whose price is fixed at Rs 2,110/MMBtu.",
+   "tone": "info",
+   "companies": [],
+   "sources": [
+    {
+     "publisher": "Nation Thailand",
+     "title": "Oil prices jump 7% as Trump considers fresh strikes on Iran",
+     "url": "https://www.nationthailand.com/news/world/40075289",
+     "date": "2027-01-01"
+    }
+   ],
+   "added": "2027-01-02"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Oriana Power receives second tranche for sale of stakes in two solar-plus-storage units",
+   "text": "Oriana Power disclosed on 31 December that it had received the second tranche of consideration for divesting two battery-storage-linked solar subsidiaries; the tranche amount was not disclosed. The units hold 110 MWp of solar and 50 MWh of storage. This is not a CBG development, but it is a cash inflow for a listed company with CBG projects in its pipeline.",
+   "tone": "info",
+   "companies": [
+    "ORIANA"
+   ],
+   "sources": [
+    {
+     "publisher": "Multibagg AI",
+     "title": "Oriana Power Receives Second Tranche for 74% Subsidiary Sale",
+     "url": "https://www.multibagg.ai/market-pulse/articles/oriana-power-second-divestment-tranche",
+     "date": "2026-12-31"
+    },
+    {
+     "publisher": "Screener",
+     "title": "Oriana Power Ltd share price and announcements",
+     "url": "https://www.screener.in/company/ORIANA/consolidated/",
+     "date": "2026-12-31"
+    }
+   ],
+   "added": "2027-01-02"
+  },
   {
    "date": "2026-12-31",
    "title": "City gas use up 9% y/y in November even as India's total gas consumption fell 11%",

@@ -1,18 +1,88 @@
 {
- "updated": "2027-01-01T07:21+05:30",
+ "updated": "2027-01-02T07:37+05:30",
  "figures": [
   {
-   "label": "Brent crude (ICE, March)",
+   "label": "Brent crude (March contract)",
    "value": "$90.33/bbl",
    "as_of": "2026-12-31",
-   "note": "+7.13% on the day; about +3.8% vs expired February contract",
+   "note": "+7.1% on the day; settled before the 1 January strikes",
    "source": {
-    "publisher": "The Circuitry",
-    "url": "https://thecircuitry.to/article/brent-settles-at-9033-and-wti-at-8087-as-iran-strike-fears-lift-oil-myc2yiuo"
+    "publisher": "Global Oil Shock",
+    "url": "https://globaloilshock.com/en/news/brent-crude-price-trump-iran-strikes-red-sea-mines-31-december-2026/"
+   }
+  },
+  {
+   "label": "Grasim share price",
+   "value": "Rs 3,132",
+   "as_of": "2027-01-01",
+   "note": "+0.38% on the day",
+   "source": {
+    "publisher": "Screener",
+    "url": "https://www.screener.in/company/GRASIM/consolidated/"
+   }
+  },
+  {
+   "label": "Atul share price",
+   "value": "Rs 4,816",
+   "as_of": "2027-01-01",
+   "note": "+1.51% on the day",
+   "source": {
+    "publisher": "Screener",
+    "url": "https://www.screener.in/company/ATUL/consolidated/"
+   }
+  },
+  {
+   "label": "Epigral share price",
+   "value": "Rs 944",
+   "as_of": "2027-01-01",
+   "note": "+0.70% on the day",
+   "source": {
+    "publisher": "Screener",
+    "url": "https://www.screener.in/company/EPIGRAL/consolidated/"
    }
   }
  ],
  "items": [
+  {
+   "date": "2027-01-01",
+   "title": "US and Israel resume strikes on Iran; Trump warns over attacks on regional energy",
+   "text": "The US and Israel struck targets in Iran on 1 January after months of deadlocked talks over the Strait of Hormuz and Iran's nuclear programme, and Trump warned Iran against attacking regional energy. Oil contracts did not trade that day, so the strikes are not reflected in Brent's 31 December close of $90.33. For India's epoxy chain, the thing to watch is whether further escalation lifts crude-linked feedstock, energy and freight costs.",
+   "tone": "watch",
+   "companies": [],
+   "sources": [
+    {
+     "publisher": "Military Times (Reuters)",
+     "title": "US, Israel launch new airstrikes against Iran after months-long lull in fighting",
+     "url": "https://www.militarytimes.com/news/your-military/2027/01/01/us-israel-launch-new-airstrikes-against-iran-after-months-long-lull-in-fighting/",
+     "date": "2027-01-01"
+    },
+    {
+     "publisher": "El Fondo",
+     "title": "Oil ends year up 48% as US and Israel launch strikes on Iran",
+     "url": "https://www.el-fondo.com/en/news/oil-ends-year-up-48-as-us-and-israel-launch-strikes-on-iran",
+     "date": "2027-01-02"
+    }
+   ],
+   "added": "2027-01-02"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Atul files post-buyback notice: 1,77,300 shares bought for Rs 89.98 crore",
+   "text": "Atul filed its post buy-back public announcement on 31 December, after the buyback closed on 29 December. It bought 1,77,300 shares at an average of Rs 5,074.86, for Rs 89.98 crore. This is a capital-return event and does not itself change the company's epoxy capacity.",
+   "tone": "info",
+   "companies": [
+    "ATUL"
+   ],
+   "sources": [
+    {
+     "publisher": "Screener (exchange filings list)",
+     "title": "Atul Ltd: announcements",
+     "url": "https://www.screener.in/company/ATUL/consolidated/",
+     "date": "2026-12-31"
+    }
+   ],
+   "added": "2027-01-02"
+  },
   {
    "date": "2026-12-31",
    "title": "Adani Wind's 5 MW turbine, with a 91.2 m blade, gets MNRE ALMM-Wind listing",

@@ -1,28 +1,111 @@
 {
- "updated": "2027-01-01T08:03+05:30",
+ "updated": "2027-01-02T08:20+05:30",
  "figures": [
   {
-   "label": "Brent crude (March contract)",
+   "label": "Brent crude",
    "value": "$90.33/bbl",
    "as_of": "2026-12-31",
-   "note": "+7.1% on the day",
+   "note": "Last settlement, +7.1% on the day; no 1 January settlement",
    "source": {
-    "publisher": "Global Oil Shock",
-    "url": "https://globaloilshock.com/en/news/brent-crude-price-trump-iran-strikes-red-sea-mines-31-december-2026/"
+    "publisher": "Energy News Beat",
+    "url": "https://energynewsbeat.co/crude-oil/reuters-poll-sees-brent-averaging-82-33-in-2027-but-oil-closed-2026-at-90-33/"
    }
   },
   {
-   "label": "China TiO2 spot (SunSirs)",
-   "value": "13,260",
+   "label": "Rupee per US dollar",
+   "value": "93.45",
    "as_of": "2026-12-31",
-   "note": "Flat on the day; 13,320 on 29 Dec. Page states no unit or grade (SunSirs normall",
+   "note": "Provisional close, up 26 paise on the day; down 3.90% in 2026",
    "source": {
-    "publisher": "SunSirs",
-    "url": "https://www.sunsirs.com/uk/prodetail-645.html"
+    "publisher": "Metro Vaartha",
+    "url": "https://english.metrovaartha.com/economy/market/rupee-ends-2026-at-9345us-dollar-registers-ninth-annual-drop"
+   }
+  },
+  {
+   "label": "China manufacturing PMI (official)",
+   "value": "49.5",
+   "as_of": "2026-12-31",
+   "note": "December reading; 49.4 in November",
+   "source": {
+    "publisher": "StockAnalysis",
+    "url": "https://stockanalysis.com/news/china-official-manufacturing-pmi-december-2026/"
    }
   }
  ],
  "items": [
+  {
+   "date": "2027-01-01",
+   "title": "UK pulls Iran embassy staff; tanker incidents reported off Oman",
+   "text": "Britain temporarily withdrew its embassy staff from Iran on 1 January, and UKMTO reported a tanker explosion from an unknown projectile about 9 nautical miles north of Sohar, Oman, on 31 December, and another projectile landing in the sea near a second tanker. The Sensex began 2027 with a 95.10-point fall to 82,154.09 as crude stayed in focus. A wider disruption could raise paint makers' crude-linked input costs and tighten sulphur supply, a risk for Meghmani, whose TiO2 plant has been shut amid costly sulphuric acid.",
+   "tone": "bad",
+   "companies": [
+    "MOL",
+    "ASIANPAINT",
+    "BERGEPAINT",
+    "KANSAINER",
+    "INDIGOPNTS"
+   ],
+   "sources": [
+    {
+     "publisher": "Gulf News",
+     "title": "Middle East war: Trump says Iran misbehaving; tanker explosion off Oman",
+     "url": "https://gulfnews.com/world/mena/middle-east-war-trump-says-iran-misbehaving-as-tehran-turns-locked-and-loaded-threat-on-us-tanker-explosion-off-oman-1.500802199",
+     "date": "2027-01-01"
+    },
+    {
+     "publisher": "CNBC",
+     "title": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
+     "url": "https://cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html",
+     "date": "2027-01-01"
+    },
+    {
+     "publisher": "Outlook Money",
+     "title": "Nifty closes in red on January 1, Sensex falls 95 points as crude oil rally weighs on sentiment",
+     "url": "https://www.outlookmoney.com/invest/stock-market-today-nifty-closes-in-red-on-january-1-sensex-falls-95-points-as-crude-oil-rally-weighs-on-sentiment",
+     "date": "2027-01-01"
+    }
+   ],
+   "added": "2027-01-02"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Reuters poll trims 2027 Brent forecast to $82.33 as supply recovers",
+   "text": "A December Reuters poll of 29 economists and analysts put average 2027 Brent at $82.33 a barrel, down from $84.05 in November, with a surplus of about 2.5 million barrels a day expected. Geopolitical disruption remains the main upside risk. If the easing materialises, it would relieve crude-linked input costs for Indian paint makers, the largest users of TiO2.",
+   "tone": "info",
+   "companies": [
+    "ASIANPAINT",
+    "BERGEPAINT",
+    "KANSAINER",
+    "INDIGOPNTS"
+   ],
+   "sources": [
+    {
+     "publisher": "Reuters via Yahoo Finance",
+     "title": "Oil prices seen easing in 2027 as supply set to grow: Reuters poll",
+     "url": "https://finance.yahoo.com/energy/articles/oil-prices-seen-easing-2027-111446632.html",
+     "date": "2026-12-31"
+    }
+   ],
+   "added": "2027-01-02"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "China factory PMI at 49.5 in December, a third month of contraction",
+   "text": "China's official manufacturing PMI was 49.5 in December against 49.4 in November, the third straight month below 50; the non-manufacturing index was 50.0. China is the main source of India's TiO2 imports, so soft factory activity there is worth watching for its effect on Chinese supply and export pricing.",
+   "tone": "watch",
+   "companies": [
+    "MOL"
+   ],
+   "sources": [
+    {
+     "publisher": "StockAnalysis",
+     "title": "China's official manufacturing PMI rises slightly from 49.4 to 49.5 in December",
+     "url": "https://stockanalysis.com/news/china-official-manufacturing-pmi-december-2026/",
+     "date": "2026-12-31"
+    }
+   ],
+   "added": "2027-01-02"
+  },
   {
    "date": "2026-12-31",
    "title": "Brent settles up 7% at $90.33 on reports US may resume Iran strikes",

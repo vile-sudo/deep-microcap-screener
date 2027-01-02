@@ -1,48 +1,87 @@
 {
- "updated": "2027-01-01T07:04+05:30",
+ "updated": "2027-01-02T07:21+05:30",
  "figures": [
   {
-   "label": "Brent crude (March contract)",
+   "label": "Brent crude",
    "value": "$90.33/bbl",
    "as_of": "2026-12-31",
-   "note": "+7.13% on the day (settlement)",
+   "note": "+7.13% on the day; latest close",
    "source": {
-    "publisher": "Xinhua",
-    "url": "https://english.news.cn/northamerica/20270101/e8d3598cc4fe4cb298604faec8c6e9ec/c.html"
+    "publisher": "GlobalEye24",
+    "url": "https://globaleye24.com/news/oil-jumps-more-than-5-pct-to-close-2026-near-annual-highs-7822"
    }
   },
   {
-   "label": "Xpro India share price",
-   "value": "Rs 1,251",
-   "as_of": "2026-12-31",
-   "note": "-0.92%, close",
+   "label": "Reliance PP film-grade list price change",
+   "value": "-Rs 7/kg",
+   "as_of": "2027-01-01",
+   "note": "Domestic; commodity film grades",
    "source": {
-    "publisher": "Screener",
-    "url": "https://www.screener.in/company/XPROINDIA/consolidated/"
+    "publisher": "BigMint",
+    "url": "https://www.bigmint.co/insights/detail/india-rils-january-cuts-narrow-list-spot-gap-in-polyolefins-823668"
    }
   },
   {
-   "label": "Cosmo First share price",
-   "value": "Rs 730",
+   "label": "Brent 2027 average forecast",
+   "value": "$82.33/bbl",
    "as_of": "2026-12-31",
-   "note": "+0.13%, close",
+   "note": "Reuters poll; was $84.05 in November",
    "source": {
-    "publisher": "Screener",
-    "url": "https://www.screener.in/company/COSMOFIRST/consolidated/"
-   }
-  },
-  {
-   "label": "Jindal Poly Films share price",
-   "value": "Rs 621",
-   "as_of": "2026-12-31",
-   "note": "+0.21%, close",
-   "source": {
-    "publisher": "Screener",
-    "url": "https://www.screener.in/company/JINDALPOLY/consolidated/"
+    "publisher": "Energy News Beat",
+    "url": "https://energynewsbeat.co/crude-oil/reuters-poll-sees-brent-averaging-82-33-in-2027-but-oil-closed-2026-at-90-33/"
    }
   }
  ],
  "items": [
+  {
+   "date": "2027-01-01",
+   "title": "Reliance cuts PP film-grade list price by Rs 7/kg; other producers also announce cuts",
+   "text": "Reliance cut domestic polypropylene list prices from 1 January: Rs 7/kg for film, impact copolymer and fibre grades, Rs 15/kg for random copolymer and Rs 5/kg for other grades, and withdrew price protection. IndianOil, Haldia Petrochemicals and MRPL also announced PP cuts on 1 January, per Polymerupdate headlines that give no amounts. PP is the base resin for BOPP film, but these sources do not say how capacitor-grade resin is priced, so any margin effect on dielectric film is unconfirmed.",
+   "tone": "watch",
+   "companies": [
+    "XPROINDIA",
+    "COSMOFIRST",
+    "JINDALPOLY",
+    "SRF"
+   ],
+   "sources": [
+    {
+     "publisher": "BigMint",
+     "title": "India: RIL's January cuts narrow list-spot gap in polyolefins",
+     "url": "https://www.bigmint.co/insights/detail/india-rils-january-cuts-narrow-list-spot-gap-in-polyolefins-823668",
+     "date": "2027-01-01"
+    },
+    {
+     "publisher": "Plastemart",
+     "title": "Home page price update: PP price cut effective 1 January 2027",
+     "url": "https://www.plastemart.com/",
+     "date": "2027-01-01"
+    },
+    {
+     "publisher": "Polymerupdate",
+     "title": "Home page headlines: Indian producers' PP price revisions",
+     "url": "https://www.polymerupdate.com/",
+     "date": "2027-01-01"
+    }
+   ],
+   "added": "2027-01-02"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Reuters poll trims 2027 Brent forecast to $82.33 from $84.05",
+   "text": "A Reuters poll of 29 economists and analysts, published on 31 December, sees Brent averaging $82.33 a barrel in 2027, down from $84.05 in November's poll. That is below the $90.33 close on 31 December. For Indian film makers, crude matters only indirectly, as one influence on polymer costs.",
+   "tone": "info",
+   "companies": [],
+   "sources": [
+    {
+     "publisher": "Energy News Beat",
+     "title": "Reuters Poll Sees Brent Averaging $82.33 in 2027, but Oil Closed 2026 at $90.33",
+     "url": "https://energynewsbeat.co/crude-oil/reuters-poll-sees-brent-averaging-82-33-in-2027-but-oil-closed-2026-at-90-33/",
+     "date": "2027-01-01"
+    }
+   ],
+   "added": "2027-01-02"
+  },
   {
    "date": "2026-12-31",
    "title": "Brent settles at $90.33 as reports of possible new US strikes on Iran lift oil",

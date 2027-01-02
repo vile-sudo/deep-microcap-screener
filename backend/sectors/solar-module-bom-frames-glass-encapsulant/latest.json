@@ -1,38 +1,116 @@
 {
- "updated": "2027-01-01T07:53+05:30",
+ "updated": "2027-01-02T08:12+05:30",
  "figures": [
   {
-   "label": "Aluminium (frame input)",
-   "value": "$2,491.20/t",
+   "label": "LME aluminium (cash bid)",
+   "value": "$2,483/t",
    "as_of": "2026-12-31",
-   "note": "Flat on the day; -12.03% over the month, -17.59% over a year (Trading Economics ",
+   "note": "-2.13% from $2,537",
    "source": {
-    "publisher": "Trading Economics",
-    "url": "https://tradingeconomics.com/commodity/aluminum"
+    "publisher": "AlCircle",
+    "url": "https://www.alcircle.com/news/lme-closes-2026-with-over-2-drop-in-aluminium-price-inventory-dips-to-221-975t-122601"
    }
   },
   {
-   "label": "Borosil Renewables close",
-   "value": "Rs 333.25",
+   "label": "China PV glass, 2.0mm single-coated",
+   "value": "10.6-11.1 yuan/m2",
    "as_of": "2026-12-31",
-   "note": "-38.6% over one year",
+   "note": "Quotes unchanged; December orders expected at 10.2-10.5",
    "source": {
-    "publisher": "Tickerstat",
-    "url": "https://tickerstat.com/BORORENEW-NSE"
+    "publisher": "Shanghai Metals Market via Now.Solar",
+    "url": "https://now.solar/2027/01/01/export-demand-cuts-solar-cell-inventory-film-production-schedule-dips-in-january-shanghai-metals-market/"
    }
   },
   {
-   "label": "Waaree Energies close",
-   "value": "Rs 1,826",
+   "label": "China EPE film, 390g",
+   "value": "5.44-5.48 yuan/m2",
    "as_of": "2026-12-31",
-   "note": "-38.5% in 2026",
+   "note": "Next monthly price talks expected to conclude this week",
    "source": {
-    "publisher": "Univest",
-    "url": "https://univest.in/blogs/waaree-energies-stock-performance-review-and-outlook"
+    "publisher": "Shanghai Metals Market via Now.Solar",
+    "url": "https://now.solar/2027/01/01/export-demand-cuts-solar-cell-inventory-film-production-schedule-dips-in-january-shanghai-metals-market/"
+   }
+  },
+  {
+   "label": "China PV-grade EVA resin",
+   "value": "10,100-10,250 yuan/t",
+   "as_of": "2026-12-31",
+   "note": "Seasonal, moderate weakening",
+   "source": {
+    "publisher": "Shanghai Metals Market via Now.Solar",
+    "url": "https://now.solar/2027/01/01/export-demand-cuts-solar-cell-inventory-film-production-schedule-dips-in-january-shanghai-metals-market/"
    }
   }
  ],
  "items": [
+  {
+   "date": "2026-12-31",
+   "title": "MNRE issues PM Surya Sarovar guidelines for 5,000 MW of floating solar with storage",
+   "text": "The guidelines cover 5,000 MW of floating solar with at least two hours of storage, a Rs 5,070 crore outlay and central support of Rs 1 crore per MW, and require adherence to ALMM norms. Waaree, Premier Energies and Vikram Solar shares rallied up to 4% on 1 January. Any pull-through for glass, frames and encapsulant is likely to be gradual, as commissioning is allowed 18-24 months after a power purchase agreement is signed.",
+   "tone": "good",
+   "companies": [
+    "WAAREEENER",
+    "PREMIERENE"
+   ],
+   "sources": [
+    {
+     "publisher": "Daily Excelsior",
+     "title": "SECI to be implementation agency for Rs 5,000 cr PM Surya Sarovar Yojana",
+     "url": "https://www.dailyexcelsior.com/seci-to-be-implementation-agency-for-rs-5000-cr-pm-surya-sarovar-yojana/amp/",
+     "date": "2027-01-01"
+    },
+    {
+     "publisher": "CNBC-TV18 via Now.Solar",
+     "title": "Rs 5,070 crore floating solar push: Inside India's PM-SSY blueprint for 5,000 MW storage-backed clean power",
+     "url": "https://now.solar/2027/01/01/%E2%82%B95070-crore-floating-solar-push-inside-indias-pm-ssy-blueprint-for-5000-mw-storage-backed-clean-power-cnbc-tv18/",
+     "date": "2027-01-01"
+    },
+    {
+     "publisher": "The Reader",
+     "title": "Waaree Energies, Premier Energies and other solar stocks jump up to 4%. What's driving the surge?",
+     "url": "https://thereader.ai/news/business/waaree-energies-premier-energies-and-other-solar-stocks-jump-up-to-4-whats-driving-the-surge-6b374927c9431ca119adbccd",
+     "date": "2027-01-01"
+    }
+   ],
+   "added": "2027-01-02"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "China solar glass inventory rises before year-end as kiln shutdowns accelerate",
+   "text": "SMM reports that Chinese PV glass inventory increased before the year-end, while production cuts progressed and kiln shutdowns accelerated. 2.0mm single-layer coated glass was quoted at 10.6-11.1 yuan/m2, with December orders expected to pull back to 10.2-10.5 yuan/m2. Softer Chinese prices are worth monitoring for Borosil Renewables and other Indian glass makers, although India has anti-dumping duty on Chinese and Vietnamese glass.",
+   "tone": "watch",
+   "companies": [
+    "BORORENEW"
+   ],
+   "sources": [
+    {
+     "publisher": "Shanghai Metals Market via Now.Solar",
+     "title": "Export demand cuts solar cell inventory; film production schedule dips in January.",
+     "url": "https://now.solar/2027/01/01/export-demand-cuts-solar-cell-inventory-film-production-schedule-dips-in-january-shanghai-metals-market/",
+     "date": "2027-01-01"
+    }
+   ],
+   "added": "2027-01-02"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "LME aluminium ends 2026 on a weak session, cash bid at $2,483 a tonne",
+   "text": "AlCircle reports the LME cash bid down 2.13% to $2,483 a tonne for the 31 December session, and the three-month Asian Reference Price down 0.42% to $2,495.5. Both are well below the June 2026 peak of $3,789.5 that it cites. Aluminium is the main material in module frames, so the level matters for input costs and selling prices at the frame plants of Insolation and the Premier joint venture.",
+   "tone": "watch",
+   "companies": [
+    "INA",
+    "PREMIERENE"
+   ],
+   "sources": [
+    {
+     "publisher": "AlCircle",
+     "title": "LME closes 2026 with over 2% drop in aluminium price, inventory dips to 221,975t",
+     "url": "https://www.alcircle.com/news/lme-closes-2026-with-over-2-drop-in-aluminium-price-inventory-dips-to-221-975t-122601",
+     "date": "2026-12-31"
+    }
+   ],
+   "added": "2027-01-02"
+  },
   {
    "date": "2026-12-31",
    "title": "ALMM List-II cell exemption cutoff passes; delayed projects have until 15 January to file claims",

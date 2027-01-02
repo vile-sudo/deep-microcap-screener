@@ -1,48 +1,86 @@
 {
- "updated": "2027-01-01T08:08+05:30",
+ "updated": "2027-01-02T08:26+05:30",
  "figures": [
   {
-   "label": "Brent crude (March contract)",
+   "label": "Brent crude (settlement)",
    "value": "$90.33/bbl",
    "as_of": "2026-12-31",
-   "note": "+7.1% on the day, settlement",
+   "note": "+7.1% on the day; markets shut 1 January",
    "source": {
-    "publisher": "Global Oil Shock",
-    "url": "https://globaloilshock.com/en/news/brent-crude-price-trump-iran-strikes-red-sea-mines-31-december-2026/"
+    "publisher": "VuFine",
+    "url": "https://vufine.com/oil-price-today-january-1-2027/"
    }
   },
   {
-   "label": "APM gas price ceiling (ONGC/OIL)",
-   "value": "$7.00/MMBtu",
+   "label": "WTI crude (settlement)",
+   "value": "$80.87/bbl",
    "as_of": "2026-12-31",
-   "note": "For January 2027; notified price $9.18",
+   "note": "+5.9% on the day",
    "source": {
-    "publisher": "PPAC",
-    "url": "https://ppac.gov.in/download.php?file=whatsnew/1798716163_Dom_Natural_Gas_Price_January_2027.pdf"
+    "publisher": "VuFine",
+    "url": "https://vufine.com/oil-price-today-january-1-2027/"
    }
   },
   {
-   "label": "Asia LNG (JKM)",
-   "value": "$20.30/MMBtu",
-   "as_of": "2026-12-30",
-   "note": "-0.76% on the day; CFD-based, not an official benchmark",
+   "label": "Brent 2027 consensus (Reuters poll)",
+   "value": "$82.33/bbl",
+   "as_of": "2026-12-31",
+   "note": "Down from $84.05 in November's poll",
    "source": {
-    "publisher": "Trading Economics",
-    "url": "https://tradingeconomics.com/commodity/liquefied-natural-gas-japan-korea"
+    "publisher": "Reuters via Investing.com",
+    "url": "https://www.investing.com/news/commodities-news/oil-prices-seen-easing-in-2027-as-supply-set-to-grow--reuters-poll-5108631"
    }
   },
   {
-   "label": "CNG retail price, Mumbai (MGL)",
-   "value": "Rs 91.50/kg",
-   "as_of": "2026-11-15",
-   "note": "Up Rs 1.50; latest revision found",
+   "label": "ATF, New Delhi",
+   "value": "Rs 95.327/litre",
+   "as_of": "2027-01-01",
+   "note": "Cut by Rs 19.68 per litre",
    "source": {
-    "publisher": "Infralog",
-    "url": "https://www.infralog.in/mgl-hikes-cng-price-by-%E2%82%B91-50-to-%E2%82%B991-50-kg-eighth-increase-this-year-indian-psu/"
+    "publisher": "Hindusthan Samachar",
+    "url": "https://english.hindusthansamachar.in/Encyc/2027/1/1/Aviation-fuel-price-cut-Rs-196.php"
    }
   }
  ],
  "items": [
+  {
+   "date": "2027-01-01",
+   "title": "Maruti and Tata report large 2026 CNG car volumes; Maruti's up 28% to 8.84 lakh",
+   "text": "Maruti Suzuki sold 8.84 lakh CNG vehicles in calendar 2026, up 28% year on year, while Tata Motors Passenger Vehicles reported its highest annual CNG sales at 2.1 lakh units. A larger CNG fleet supports demand for on-board cylinders and, indirectly, for station supply including mobile cascades. Neither report says that any of these cars use Type IV cylinders, so this is not evidence of Type IV orders.",
+   "tone": "good",
+   "companies": [],
+   "sources": [
+    {
+     "publisher": "Autocar Professional",
+     "title": "CNG, Hybrids Account for 43% of Maruti Suzuki's Sales as Alternative Powertrains Gain Ground",
+     "url": "https://www.autocarpro.in/news/cng-hybrids-account-for-43-percent-of-maruti-suzukis-sales-as-alternative-powertrains-gain-ground-136956",
+     "date": "2027-01-01"
+    },
+    {
+     "publisher": "Autocar Professional",
+     "title": "Tata Motors Passenger Vehicles sales rise 34% in 2026",
+     "url": "https://www.autocarpro.in/news/tata-motors-passenger-vehicles-sales-rise-34-percent-in-2026-136952",
+     "date": "2027-01-01"
+    }
+   ],
+   "added": "2027-01-02"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Reuters poll cuts 2027 Brent forecast to $82.33 from $84.05",
+   "text": "A December poll of 29 economists and analysts put average 2027 Brent at $82.33 a barrel (November: $84.05) and WTI at $76.90, with a surplus of about 2.5 million barrels a day expected as Gulf exports recover. Geopolitical disruption remains the main upside risk. For this sector, cheaper oil, if it reaches pump prices, could narrow CNG's running-cost advantage over petrol and diesel; that link is our inference, not part of the poll.",
+   "tone": "watch",
+   "companies": [],
+   "sources": [
+    {
+     "publisher": "Reuters via Investing.com",
+     "title": "Oil prices seen easing in 2027 as supply set to grow: Reuters poll",
+     "url": "https://www.investing.com/news/commodities-news/oil-prices-seen-easing-in-2027-as-supply-set-to-grow--reuters-poll-5108631",
+     "date": "2026-12-31"
+    }
+   ],
+   "added": "2027-01-02"
+  },
   {
    "date": "2026-12-31",
    "title": "Petronet LNG renews force majeure to GAIL, IOC and BPCL over Hormuz blockage",

@@ -1,48 +1,112 @@
 {
- "updated": "2027-01-01T07:44+05:30",
+ "updated": "2027-01-02T08:03+05:30",
  "figures": [
   {
-   "label": "RIR Power share price",
-   "value": "Rs 126.51",
-   "as_of": "2026-12-31",
-   "note": "-1.52% on the day",
+   "label": "RIR Power Electronics",
+   "value": "Rs 127",
+   "as_of": "2027-01-01",
+   "note": "+0.34% on the day; market cap Rs 1,010 crore",
    "source": {
-    "publisher": "ICICI Direct",
-    "url": "https://www.icicidirect.com/stocks/rir-power-electronics-ltd-share-price"
+    "publisher": "Screener",
+    "url": "https://www.screener.in/company/RIR/"
    }
   },
   {
-   "label": "RIR Power market cap",
-   "value": "Rs 1,006.67 cr",
-   "as_of": "2026-12-31",
-   "note": "Rs 1,465 cr on 1 Oct 2026 in the weekly edition",
-   "source": {
-    "publisher": "ICICI Direct",
-    "url": "https://www.icicidirect.com/stocks/rir-power-electronics-ltd-share-price"
-   }
-  },
-  {
-   "label": "Kaynes Technology share price",
-   "value": "Rs 2,311",
-   "as_of": "2026-12-31",
-   "note": "-0.73% on the day; -42.4% in 2026",
+   "label": "Kaynes Technology",
+   "value": "Rs 2,363",
+   "as_of": "2027-01-01",
+   "note": "+2.25% on the day",
    "source": {
     "publisher": "Screener",
     "url": "https://www.screener.in/company/KAYNES/consolidated/"
    }
   },
   {
-   "label": "Larsen & Toubro share price",
-   "value": "Rs 4,200.00",
-   "as_of": "2026-12-31",
-   "note": "+0.30% on the day",
+   "label": "Carborundum Universal",
+   "value": "Rs 1,062",
+   "as_of": "2027-01-01",
+   "note": "+2.04% on the day",
    "source": {
-    "publisher": "ICICI Direct",
-    "url": "https://www.icicidirect.com/stocks/larsen-and-toubro-ltd-share-price"
+    "publisher": "Screener",
+    "url": "https://www.screener.in/company/CARBORUNIV/consolidated/"
+   }
+  },
+  {
+   "label": "Larsen & Toubro",
+   "value": "Rs 4,194",
+   "as_of": "2027-01-01",
+   "note": "-0.15% on the day",
+   "source": {
+    "publisher": "Screener",
+    "url": "https://www.screener.in/company/LT/consolidated/"
    }
   }
  ],
  "items": [
+  {
+   "date": "2027-01-01",
+   "title": "Tata Motors reports December EV sales up 128% to 15,764 units",
+   "text": "Tata Motors sold 15,764 electric vehicles in December 2026, up from 6,906 a year earlier, and 156,448 in calendar 2026, up 93%. EV demand is a key driver for SiC power devices, so this is a useful domestic demand signal. The sales figures do not show how much SiC these vehicles use or whether any of it is sourced in India.",
+   "tone": "info",
+   "companies": [],
+   "sources": [
+    {
+     "publisher": "Free Press Journal",
+     "title": "Tata Motors Hits Top Gear In 2026 With Record 7.84 Lakh Passenger Vehicle Sales, EV Sales Surge 93%",
+     "url": "https://www.freepressjournal.in/business/tata-motors-hits-top-gear-in-2026-with-record-784-lakh-passenger-vehicle-sales-ev-sales-surge-93",
+     "date": "2027-01-01"
+    },
+    {
+     "publisher": "Auto India Daily",
+     "title": "Tata Motors December 2026 Sales Rise 17%, EV Sales Jump 128%",
+     "url": "https://autoindiadaily.in/car-news/tata-motors-december-2026-sales/",
+     "date": "2027-01-02"
+    }
+   ],
+   "added": "2027-01-02"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Master Capital flags Sona Comstar as a short-term technical buy",
+   "text": "Vishnu Kant Upadhyay of Master Capital Services suggested buying Sona Comstar for short-term gains, with a target of Rs 1,100-1,150 and a stop loss of Rs 1,057. The rationale given is chart-based (trend, RSI and MACD), not SiC. It should not be read as a view on the company's SiC exposure.",
+   "tone": "info",
+   "companies": [
+    "SONACOMS"
+   ],
+   "sources": [
+    {
+     "publisher": "Business Today",
+     "title": "Data Patterns, Radico Khaitan, Sona Comstar among top stock picks by Master Capital",
+     "url": "https://businesstoday.in/markets/trending-stocks/story/data-patterns-radico-khaitan-sona-comstar-among-top-stock-picks-by-master-capital-576714-2027-01-01",
+     "date": "2027-01-01"
+    }
+   ],
+   "added": "2027-01-02"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "L&T completes data centre business transfer to its subsidiary Vyoma.AI",
+   "text": "L&T completed the transfer of its data centre and cloud services business to wholly owned subsidiary Vyoma.AI for Rs 1,275 crore, and the sale of L&T Network Services to Vyoma for Rs 15.71 crore, according to the filing summary on Screener. When announced in August 2026, the consideration was Rs 1,400 crore and Rs 30 crore respectively. This is an intra-group restructuring with no stated link to L&T's SiC work.",
+   "tone": "info",
+   "companies": [
+    "LT"
+   ],
+   "sources": [
+    {
+     "publisher": "Screener (BSE filing summary)",
+     "title": "Larsen & Toubro: announcements",
+     "url": "https://www.screener.in/company/LT/",
+     "date": "2026-12-31"
+    },
+    {
+     "publisher": "InvestyWise",
+     "title": "Larsen & Toubro: Sells L&T Network Services, Transfers Data Center Business",
+     "url": "https://www.investywise.com/?p=104448",
+     "date": "2026-08-11"
+    }
+   ],
+   "added": "2027-01-02"
+  },
   {
    "date": "2026-12-31",
    "title": "Kaynes ends 2026 at Rs 2,311, down 42.4% for the year",

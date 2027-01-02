@@ -1,48 +1,101 @@
 {
- "updated": "2027-01-01T07:31+05:30",
+ "updated": "2027-01-02T07:48+05:30",
  "figures": [
   {
    "label": "Brent crude",
    "value": "$90.33/bbl",
    "as_of": "2026-12-31",
-   "note": "+7.1% on the day",
+   "note": "+7.1% on the day; last settlement, markets shut 1 January",
    "source": {
-    "publisher": "Reuters via Investing.com",
-    "url": "https://www.investing.com/news/commodities-news/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-on-riyadh-5108417"
+    "publisher": "VuFine",
+    "url": "https://vufine.com/oil-price-today-january-1-2027/"
    }
   },
   {
-   "label": "JKM Asian LNG",
+   "label": "Asian LNG (JKM)",
    "value": "$20.59/MMBtu",
    "as_of": "2027-01-01",
-   "note": "Indicative aggregator quote; $20.45 on 30 Dec",
+   "note": "Flat on the day; -25.00% over a month, +112.22% over a year",
    "source": {
-    "publisher": "OilPriceAPI",
-    "url": "https://www.oilpriceapi.com/commodities/jkm-lng"
+    "publisher": "Trading Economics",
+    "url": "https://tradingeconomics.com/commodity/liquefied-natural-gas-japan-korea"
    }
   },
   {
-   "label": "India domestic gas price",
-   "value": "$9.18/MMBtu",
-   "as_of": "2026-12-31",
-   "note": "For January 2027; December was $9.90",
+   "label": "Crude exports via Hormuz",
+   "value": "9.5 million bpd",
+   "as_of": "2026-12-29",
+   "note": "Week average; about 70% of pre-war level (Kpler)",
    "source": {
-    "publisher": "PPAC",
-    "url": "https://ppac.gov.in/"
-   }
-  },
-  {
-   "label": "Chambal Fertilisers (NSE)",
-   "value": "Rs 315.80",
-   "as_of": "2026-12-30",
-   "note": "-5.24% on the day",
-   "source": {
-    "publisher": "Value Research",
-    "url": "https://www.valueresearchonline.com/stocks/41544/chambal-fertilisers-and-chemicals-ltd/"
+    "publisher": "CNBC",
+    "url": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html"
    }
   }
  ],
  "items": [
+  {
+   "date": "2027-01-01",
+   "title": "Petronet renews force majeure on Qatar LNG and buyers including GAIL; shares fall up to 4%",
+   "text": "Petronet LNG renewed its force majeure notice to QatarEnergy and, in a 31 December filing, to GAIL, IOC and BPCL, citing continued disruption linked to regional hostilities; its shares fell up to 4% on Friday. Petronet imports 7.5 million tonnes a year from Qatar under a long-term contract, and QatarEnergy has already told it that 2027 supplies will be cut by a third. For new gas-based urea plants, this keeps imported-gas security a live risk.",
+   "tone": "bad",
+   "companies": [
+    "PETRONET",
+    "GAIL"
+   ],
+   "sources": [
+    {
+     "publisher": "Rigzone (Bloomberg)",
+     "title": "Petronet Renews Force Majeure",
+     "url": "https://www.rigzone.com/news/petronet_renews_force_majeure-01-jan-2027-185447-article",
+     "date": "2027-01-01"
+    },
+    {
+     "publisher": "Moneycontrol via TradingView",
+     "title": "Petronet LNG shares fall 4% on renewing force majeure for supplies to IOCL, BPCL and GAIL",
+     "url": "https://www.tradingview.com/news/moneycontrol:8fa5d00e9094b:0-petronet-lng-shares-fall-4-on-renewing-force-majeure-for-supplies-to-iocl-bpcl-and-gail/",
+     "date": "2027-01-01"
+    }
+   ],
+   "added": "2027-01-02"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "UK pulls embassy staff from Iran as Trump weighs renewed major strikes",
+   "text": "Britain temporarily withdrew its staff from Iran, and officials told The New York Times that Trump is considering a return to major combat operations, with no final decision made. Kpler data put crude exports through Hormuz at 9.5 million barrels a day in the week to 29 December, about 70% of the pre-war average. Escalation would be a risk to Gulf energy shipments to India, including the imported gas that urea production draws on.",
+   "tone": "watch",
+   "companies": [],
+   "sources": [
+    {
+     "publisher": "CNBC",
+     "title": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
+     "url": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html",
+     "date": "2027-01-01"
+    },
+    {
+     "publisher": "Global Oil Shock",
+     "title": "Brent Crude Price: $90.33 Last Close; UK Pulls Iran Staff",
+     "url": "https://globaloilshock.com/en/news/brent-crude-price-uk-withdraws-iran-staff-1-january-2027/",
+     "date": "2027-01-01"
+    }
+   ],
+   "added": "2027-01-02"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Reuters poll sees Brent averaging $82.33 in 2027, below the year-end close",
+   "text": "A Reuters poll of 29 economists and analysts, published on 31 December, forecast Brent to average $82.33 a barrel in 2027, down from $84.05 in the November poll and below that day's $90.33 settlement. It expects a surplus of about 2.5 million barrels a day. Softer oil would ease India's energy import bill, but this is a crude forecast and says nothing direct about the LNG price urea plants would pay.",
+   "tone": "info",
+   "companies": [],
+   "sources": [
+    {
+     "publisher": "Energy News Beat",
+     "title": "Reuters Poll Sees Brent Averaging $82.33 in 2027, but Oil Closed 2026 at $90.33",
+     "url": "https://energynewsbeat.co/crude-oil/reuters-poll-sees-brent-averaging-82-33-in-2027-but-oil-closed-2026-at-90-33/",
+     "date": "2027-01-01"
+    }
+   ],
+   "added": "2027-01-02"
+  },
   {
    "date": "2026-12-31",
    "title": "India's gas use fell 11% in November; fertiliser consumption down 10% amid costly LNG",

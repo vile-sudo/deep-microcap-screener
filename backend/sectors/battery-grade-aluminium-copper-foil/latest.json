@@ -1,38 +1,99 @@
 {
- "updated": "2027-01-01T07:02+05:30",
+ "updated": "2027-01-02T07:20+05:30",
  "figures": [
   {
-   "label": "LME copper, 3-month (official)",
-   "value": "$12,100/t",
-   "as_of": "2026-12-31",
-   "note": "+0.7% vs $12,016.50 on 30 Dec; cash $12,280",
-   "source": {
-    "publisher": "Westmetall",
-    "url": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Cu_cash&year=2026"
-   }
-  },
-  {
-   "label": "LME aluminium, 3-month (official)",
+   "label": "LME aluminium, three-month official",
    "value": "$2,465.50/t",
    "as_of": "2026-12-31",
-   "note": "-2.6% vs $2,532.00 on 30 Dec; cash $2,485",
+   "note": "Cash settlement $2,485.00/t",
    "source": {
     "publisher": "Westmetall",
-    "url": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Al_cash&year=2026"
+    "url": "https://www.westmetall.com/en/markdaten.php"
    }
   },
   {
    "label": "LME aluminium stocks",
    "value": "221,425 t",
    "as_of": "2026-12-31",
-   "note": "221,975 t on 30 Dec; 509,250 t on 2 Jan 2026",
+   "note": "Down 550 t",
    "source": {
     "publisher": "Westmetall",
-    "url": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Al_cash&year=2026"
+    "url": "https://www.westmetall.com/en/markdaten.php"
+   }
+  },
+  {
+   "label": "US copper futures, front month",
+   "value": "$6.031/lb",
+   "as_of": "2026-12-31",
+   "note": "+10% on the day after the US refined-copper tariff",
+   "source": {
+    "publisher": "CNBC",
+    "url": "https://cnbc.com/2026/12/31/copper-prices-trump-tariff.html"
    }
   }
  ],
  "items": [
+  {
+   "date": "2027-01-01",
+   "title": "China's export VAT rebate on listed battery products due to end from 1 January",
+   "text": "Under an announcement issued on 8 January 2026, China's rebate on listed battery products, including lithium-ion batteries, was set to go from 6% to nil on 1 January 2027, having been cut from 9% in April 2026. This could narrow the price advantage of Chinese cells over Indian cell makers, the future buyers of local foil (our inference); the pages we opened do not say whether copper or aluminium foil is on the list.",
+   "tone": "watch",
+   "companies": [
+    "OLAELEC",
+    "RELIANCE"
+   ],
+   "sources": [
+    {
+     "publisher": "Berg",
+     "title": "China's battery export rebate ends on 1 January: why the departure date matters",
+     "url": "https://berg-intl.com/insights/chinas-battery-export-rebate-ends-on-1-january-why-the-departure-date-matters",
+     "date": "2026-11-24"
+    },
+    {
+     "publisher": "Mysteel",
+     "title": "China's phase-out of export tax rebates on batteries: policy rationale, industry impacts, and strategic responses",
+     "url": "https://www.mysteel.net/analysis/5109808-chinas-phase-out-of-export-tax-rebates-on-batteries-policy-rationale-industry-impacts-and-strategic-responses",
+     "date": "2026-01-12"
+    }
+   ],
+   "added": "2027-01-02"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Emkay rates Hindalco Add with Rs 1,150 target; copper its preferred base metal for 2027",
+   "text": "In its 2027 metals outlook, Emkay rates Hindalco Add with a Rs 1,150 target (26.5% upside) and lists it as a preferred non-ferrous pick behind Vedanta Aluminium, citing diversified earnings, Novelis' recovery and hedging. It expects aluminium to trend toward $2,800, though it lowered its price assumptions for new Indonesian and restarting Middle East supply; the article's case for Hindalco does not rest on battery foil.",
+   "tone": "good",
+   "companies": [
+    "HINDALCO"
+   ],
+   "sources": [
+    {
+     "publisher": "Business Today",
+     "title": "Metals outlook for 2027: Why HEG, Graphite India, VAML, Jindal Steel are among Emkay's top picks",
+     "url": "https://www.businesstoday.in/markets/stocks/story/metals-outlook-for-2027-why-heg-graphite-india-vaml-jindal-steel-are-among-emkays-top-picks-576758-2027-01-01",
+     "date": "2027-01-01"
+    }
+   ],
+   "added": "2027-01-02"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Ola Electric's December e-scooter registrations fall 35% to 6,085 units",
+   "text": "Ola's registrations fell 35% year on year and 31% month on month, and its market share slipped to 3.3% from 9% a year earlier, while the electric two-wheeler market grew 75% to 1,83,139 units. Ola is also an ACC-PLI cell maker, so weak vehicle sales are worth watching for its cell demand and, further out, foil offtake (our inference).",
+   "tone": "watch",
+   "companies": [
+    "OLAELEC"
+   ],
+   "sources": [
+    {
+     "publisher": "Autocar Professional",
+     "title": "Electric-2W Retail Sales Surge 75% in December; TVS Retains Market Lead",
+     "url": "https://www.autocarpro.in/news/electric-2w-retail-sales-surge-75-percent-in-december-tvs-retains-market-lead-136949",
+     "date": "2027-01-01"
+    }
+   ],
+   "added": "2027-01-02"
+  },
   {
    "date": "2026-12-31",
    "title": "US puts 15% tariff on refined copper from 1 January; copper jumps and Hindalco gains",

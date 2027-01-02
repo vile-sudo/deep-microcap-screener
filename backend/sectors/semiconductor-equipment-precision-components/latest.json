@@ -1,48 +1,102 @@
 {
- "updated": "2027-01-01T07:42+05:30",
+ "updated": "2027-01-02T08:01+05:30",
  "figures": [
   {
-   "label": "Unimech Aerospace (NSE)",
-   "value": "Rs 1,936",
+   "label": "Philadelphia Semiconductor Index",
+   "value": "9,339.92",
    "as_of": "2026-12-31",
-   "note": "-0.90% on the day",
+   "note": "-1.60% on the day; +31.9% in 2026",
    "source": {
-    "publisher": "Screener.in",
-    "url": "https://www.screener.in/company/UNIMECH/consolidated/"
+    "publisher": "BigGo Finance",
+    "url": "https://finance.biggo.com/news/a6a0f680-1bda-4722-8e6b-2cf95d4fe4d2"
    }
   },
   {
-   "label": "Sansera Engineering (NSE)",
-   "value": "Rs 5,487",
-   "as_of": "2026-12-31",
-   "note": "-0.45% on the day",
+   "label": "Unimech Aerospace share price (NSE)",
+   "value": "Rs 1,956.50",
+   "as_of": "2027-01-01",
+   "note": "+1.06% on the day; +115.45% over 1 year",
    "source": {
-    "publisher": "Screener.in",
-    "url": "https://www.screener.in/company/SANSERA/consolidated/"
+    "publisher": "ICICI Direct",
+    "url": "https://www.icicidirect.com/stocks/unimech-aerospace-and-manufacturing-ltd-share-price"
    }
   },
   {
-   "label": "Applied Materials (US)",
-   "value": "$288.32",
-   "as_of": "2026-12-31",
-   "note": "-0.97% on the day",
+   "label": "Sansera Engineering share price (NSE)",
+   "value": "Rs 5,403.00",
+   "as_of": "2027-01-01",
+   "note": "-1.53% on the day",
    "source": {
-    "publisher": "JKN",
-    "url": "https://news.jkn.co.kr/editions/english/post/1217562"
+    "publisher": "Angel One",
+    "url": "https://www.angelone.in/stocks/sansera-engineering-ltd"
    }
   },
   {
-   "label": "Lam Research (US)",
-   "value": "$173.98",
-   "as_of": "2026-12-31",
-   "note": "-1.06% on the day",
+   "label": "South Korea chip exports (December)",
+   "value": "$74.45 billion",
+   "as_of": "2027-01-01",
+   "note": "+258% year on year",
    "source": {
-    "publisher": "JKN",
-    "url": "https://news.jkn.co.kr/editions/english/post/1217533"
+    "publisher": "Korea JoongAng Daily",
+    "url": "https://www.koreajoongangdaily.com/business/chip-boom-drives-korea-exports-to-record-1413-billion-in-december/13049874"
    }
   }
  ],
  "items": [
+  {
+   "date": "2027-01-01",
+   "title": "Korea's December chip exports jump 258% to a record $74.45 billion",
+   "text": "South Korea's semiconductor exports rose 258% from a year earlier to $74.45 billion in December, lifting total exports to a record $141.3 billion. It is a strong signal for the chip cycle behind fab tool spending, though it is not a direct measure of equipment orders or of business for Indian suppliers.",
+   "tone": "info",
+   "companies": [],
+   "sources": [
+    {
+     "publisher": "Korea JoongAng Daily",
+     "title": "South Korea exports hit record $141.3 billion in December on chip sales",
+     "url": "https://www.koreajoongangdaily.com/business/chip-boom-drives-korea-exports-to-record-1413-billion-in-december/13049874",
+     "date": "2027-01-01"
+    }
+   ],
+   "added": "2027-01-02"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Chinese advisers signal a measured first response to US chip curbs; rare earths are the lever to watch",
+   "text": "Chinese government advisers expect Beijing to answer the US law with small, calibrated steps first, holding its heaviest economic tools in reserve; no specific measure had been announced as of 31 December. The report says China's suspended October 2025 rare-earth rules are due to lapse on 10 January 2027. Any new rare-earth curbs would be a supply-chain risk to watch for equipment makers and their component vendors.",
+   "tone": "watch",
+   "companies": [],
+   "sources": [
+    {
+     "publisher": "Storm Media",
+     "title": "China Eyes Warning Shot, Not Knockout, Over US Chip Export Controls",
+     "url": "https://world.storm.mg/articles/1196227",
+     "date": "2026-12-31"
+    }
+   ],
+   "added": "2027-01-02"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "US chip index falls 1.6% to close 2026; up 31.9% for the year despite a 26% fourth-quarter drop",
+   "text": "The Philadelphia Semiconductor Index fell 151.43 points (1.60%) to 9,339.92 on 31 December. It gained 31.9% in 2026 despite a 26% drop in the fourth quarter, with the China chip ban and doubts over debt-funded AI spending weighing on the final session. The weak quarter is a sentiment risk for Indian stocks priced on semiconductor-equipment growth.",
+   "tone": "watch",
+   "companies": [],
+   "sources": [
+    {
+     "publisher": "BigGo Finance",
+     "title": "US Stocks End 2026 Lower for Fourth Straight Session",
+     "url": "https://finance.biggo.com/news/a6a0f680-1bda-4722-8e6b-2cf95d4fe4d2",
+     "date": "2026-12-31"
+    },
+    {
+     "publisher": "Yahoo Finance",
+     "title": "US stocks stumble to end 2026, down for fourth straight day",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-headed-weakest-since-144555348.html",
+     "date": "2026-12-31"
+    }
+   ],
+   "added": "2027-01-02"
+  },
   {
    "date": "2026-12-30",
    "title": "SK hynix orders EUR 6.53 bn of ASML DUV tools, with deliveries through 2028",

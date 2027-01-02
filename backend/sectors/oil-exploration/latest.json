@@ -1,48 +1,161 @@
 {
- "updated": "2027-01-01T07:33+05:30",
+ "updated": "2027-01-02T07:51+05:30",
  "figures": [
   {
-   "label": "Brent crude (March)",
+   "label": "Brent crude",
    "value": "$90.33/bbl",
    "as_of": "2026-12-31",
-   "note": "+7.13% on the day",
+   "note": "Settle, +7.1% on the day; before the new strikes on Iran",
    "source": {
-    "publisher": "Clash Report",
-    "url": "https://clashreport.com/focus/articles/brent-s-war-year-iran-conflict-drives-oil-to-a-118-35-closing-high-in-2026-g6qzx4a2ssa"
+    "publisher": "Yahoo News",
+    "url": "https://www.yahoo.com/news/world/articles/iran-expected-target-gulf-oil-010615270.html"
    }
   },
   {
-   "label": "WTI crude (February)",
+   "label": "WTI crude",
    "value": "$80.87/bbl",
    "as_of": "2026-12-31",
-   "note": "+5.91% on the day",
+   "note": "+5.9% on the day",
    "source": {
-    "publisher": "Wallstreetcn (via Longbridge)",
-    "url": "https://longbridge.com/en/news/310210433"
+    "publisher": "HDFC Sky",
+    "url": "https://hdfcsky.com/news/brent-crude-oil-price-today-january-1-2027-crude-surges-7percent-as-trump-mulls-fresh-iran-strikes-houthi-attacks-add-to-supply-concerns"
    }
   },
   {
-   "label": "India domestic gas price",
-   "value": "$9.18/MMBtu",
-   "as_of": "2026-12-31",
-   "note": "January 2027; $7.00 cap for ONGC/OIL nomination fields",
+   "label": "Domestic ATF",
+   "value": "Rs 95,327/kl",
+   "as_of": "2027-01-01",
+   "note": "Down from Rs 1,15,008",
    "source": {
-    "publisher": "PPAC",
-    "url": "https://ppac.gov.in/download.php?file=whatsnew/1798716163_Dom_Natural_Gas_Price_January_2027.pdf"
+    "publisher": "Punjab Kesari",
+    "url": "https://english.punjabkesari.com/india/omcs-cut-atf-price-by-rs-1968-per-litre-lpg-and-retail-fuel-rates-unchanged"
    }
   },
   {
-   "label": "2027 Brent consensus",
-   "value": "$82.33/bbl",
-   "as_of": "2026-12-31",
-   "note": "Reuters poll; November: $84.05",
+   "label": "Diesel export levy",
+   "value": "Nil",
+   "as_of": "2027-01-01",
+   "note": "Was Rs 0.50/litre",
    "source": {
-    "publisher": "Reuters (via Yahoo Finance)",
-    "url": "https://finance.yahoo.com/energy/articles/oil-prices-seen-easing-2027-111446632.html"
+    "publisher": "Millennium Post (PTI)",
+    "url": "https://www.millenniumpost.in/business/govt-cuts-windfall-tax-on-diesel-exports-to-nil-from-05-per-litre-689170"
    }
   }
  ],
  "items": [
+  {
+   "date": "2027-01-02",
+   "title": "Gulf energy risk rises as Saudi intercepts Iranian missiles after US strikes",
+   "text": "Saudi Arabia said it intercepted five ballistic missiles fired from Iran towards Al-Kharj, home to an airbase hosting US personnel. US intelligence reportedly expects Iran to target Gulf oil facilities, though no such attack had been verified, and Trump warned that if Iran attacks regional energy, Iranian targets would be \"simultaneously obliterated\". Damage to Gulf oil infrastructure would threaten India's energy supply beyond the existing Hormuz disruption.",
+   "tone": "watch",
+   "companies": [
+    "IOC",
+    "BPCL",
+    "HINDPETRO",
+    "RELIANCE",
+    "GAIL",
+    "PETRONET"
+   ],
+   "sources": [
+    {
+     "publisher": "Yahoo News",
+     "title": "Iran expected to target Gulf oil facilities after US strikes",
+     "url": "https://www.yahoo.com/news/world/articles/iran-expected-target-gulf-oil-010615270.html",
+     "date": "2027-01-02"
+    },
+    {
+     "publisher": "Middle East Eye",
+     "title": "Saudi defence ministry says five missiles launched from Iran intercepted",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-defence-ministry-says-five-missiles-launched-iran-intercepted",
+     "date": "2027-01-02"
+    }
+   ],
+   "added": "2027-01-02"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "US and Israel launch major new strikes on Iran with oil futures markets closed",
+   "text": "President Trump announced joint US-Israeli strikes that hit Iran in the early hours of 2 January local time; CNN, as cited by Yahoo Finance, reported they were expected to be the first wave of a multi-day operation, and Iran's state broadcaster said missiles were fired in response. US oil markets reopen on Sunday 3 January, while perpetual futures (not exchange settlements) showed Brent up more than 5% on Friday evening. A sustained spike would lift upstream realisations for ONGC and Oil India but raise India's import costs and squeeze fuel retailers.",
+   "tone": "watch",
+   "companies": [
+    "ONGC",
+    "OIL",
+    "IOC",
+    "BPCL",
+    "HINDPETRO"
+   ],
+   "sources": [
+    {
+     "publisher": "Yahoo Finance",
+     "title": "US and Israel launch major new round of strikes on Iran, raising prospect of renewed market disruption",
+     "url": "https://finance.yahoo.com/economy/article/us-and-israel-launch-major-new-round-of-strikes-on-iran-raising-prospect-of-renewed-market-disruption-234021853.html",
+     "date": "2027-01-01"
+    },
+    {
+     "publisher": "PBS News",
+     "title": "Iranian state media reports explosions in Tehran and other cities as U.S.-Iran tensions ratchet up",
+     "url": "https://www.pbs.org/newshour/world/iranian-state-media-reports-explosions-in-tehran-and-other-cities-as-u-s-iran-tensions-ratchet-up",
+     "date": "2027-01-01"
+    }
+   ],
+   "added": "2027-01-02"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "India scraps the remaining Rs 0.50 a litre windfall levy on diesel exports",
+   "text": "A finance ministry notification cut the special additional excise duty and road and infrastructure cess on diesel exports to nil from Rs 0.5 per litre, effective 1 January. Export duty on petrol and ATF was already nil, and domestic excise rates are unchanged. This is a small gain for diesel exporters such as Reliance; the rates are revised fortnightly.",
+   "tone": "good",
+   "companies": [
+    "RELIANCE"
+   ],
+   "sources": [
+    {
+     "publisher": "Millennium Post (PTI)",
+     "title": "Govt cuts windfall tax on diesel exports to nil from Rs 0.5 per litre",
+     "url": "https://www.millenniumpost.in/business/govt-cuts-windfall-tax-on-diesel-exports-to-nil-from-05-per-litre-689170",
+     "date": "2027-01-01"
+    }
+   ],
+   "added": "2027-01-02"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Oil marketers cut jet fuel by Rs 19.68 a litre; LPG, petrol and diesel unchanged",
+   "text": "State fuel retailers cut domestic ATF to Rs 95,327 per kilolitre from Rs 1,15,008, about 17%, the second monthly cut in a row. LPG, petrol and diesel prices were left unchanged. The cut lowers jet fuel realisations for IOC, BPCL and HPCL.",
+   "tone": "watch",
+   "companies": [
+    "IOC",
+    "BPCL",
+    "HINDPETRO"
+   ],
+   "sources": [
+    {
+     "publisher": "Punjab Kesari",
+     "title": "OMCs cut ATF price by Rs 19.68 per litre; LPG and retail fuel rates unchanged",
+     "url": "https://english.punjabkesari.com/india/omcs-cut-atf-price-by-rs-1968-per-litre-lpg-and-retail-fuel-rates-unchanged",
+     "date": "2027-01-01"
+    }
+   ],
+   "added": "2027-01-02"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Vedanta Oil and Gas shares jump as much as 9% after crude tops $90",
+   "text": "The stock hit a day high of Rs 25.86 and was at Rs 25.19, up 6.96%, at 12:53 pm on the NSE as crude rose above $90. It remains well below its 52-week high of Rs 47.60. The move points to the stock's sensitivity to crude prices.",
+   "tone": "good",
+   "companies": [
+    "VOGL"
+   ],
+   "sources": [
+    {
+     "publisher": "Equitypandit",
+     "title": "Vedanta Oil and Gas shares jump nearly 9% as crude tops $90",
+     "url": "https://www.equitypandit.com/vedanta-oil-and-gas-shares-jump-nearly-9-as-crude-tops-90/",
+     "date": "2027-01-01"
+    }
+   ],
+   "added": "2027-01-02"
+  },
   {
    "date": "2026-12-31",
    "title": "March Brent jumps 7.13% to $90.33 as Trump is reported to be weighing new strikes on Iran",
@@ -979,34 +1092,6 @@
     }
    ],
    "added": "2026-11-19"
-  },
-  {
-   "date": "2026-11-17",
-   "title": "Brent steady near $92-93 as record Hormuz tanker attacks offset rising Gulf exports",
-   "text": "Brent traded around $91.8 in early Asian hours and about $93 later on 17 November, with CNBC reporting UKMTO said a tanker was hit by a projectile in the Strait of Hormuz and Iran's navy claiming four tankers struck mines. A third US carrier has arrived in the Gulf and indirect US-Iran talks via Qatar have stalled, while OilPrice notes rising Middle East exports are capping prices. Brent in the low $90s, well below October's $117.64 high, is supportive of realisations for ONGC and Oil India but eases the import bill and OMC input costs.",
-   "tone": "watch",
-   "companies": [
-    "ONGC",
-    "OIL",
-    "IOC",
-    "BPCL",
-    "HINDPETRO"
-   ],
-   "sources": [
-    {
-     "publisher": "CNBC",
-     "title": "Iran escalates threats as third U.S. carrier arrives in Middle East, tanker struck in Hormuz",
-     "url": "https://cnbc.com/2026/11/17/iran-war-trump-hormuz-oil-.html",
-     "date": "2026-11-17"
-    },
-    {
-     "publisher": "OilPrice.com",
-     "title": "Brent Stuck Near $93 as Hormuz Tanker Attacks Offset Gulf Export Surge",
-     "url": "https://oilprice.com/Energy/Energy-General/Brent-Stuck-Near-93-as-Hormuz-Tanker-Attacks-Offset-Gulf-Export-Surge.html",
-     "date": "2026-11-17"
-    }
-   ],
-   "added": "2026-11-18"
   }
  ]
 }

@@ -1,48 +1,97 @@
 {
- "updated": "2027-01-01T07:29+05:30",
+ "updated": "2027-01-02T07:46+05:30",
  "figures": [
   {
-   "label": "PCBL Chemical share price",
-   "value": "Rs 224",
-   "as_of": "2026-12-31",
-   "note": "-3.43% on the day",
+   "label": "PCBL Chemical (NSE)",
+   "value": "Rs 225.37",
+   "as_of": "2027-01-01",
+   "note": "+0.68% on the day; 52-week low Rs 219.80",
    "source": {
-    "publisher": "Screener",
-    "url": "https://www.screener.in/company/PCBL/consolidated/"
+    "publisher": "Investing.com India",
+    "url": "https://in.investing.com/equities/phillips-carbon-black-ltd-historical-data"
    }
   },
   {
-   "label": "Acutaas Chemicals share price",
-   "value": "Rs 4,255",
-   "as_of": "2026-12-31",
-   "note": "+1.31% on the day",
+   "label": "Acutaas Chemicals (NSE)",
+   "value": "Rs 4,312.00",
+   "as_of": "2027-01-01",
+   "note": "+1.34% on the day",
    "source": {
-    "publisher": "Screener",
-    "url": "https://www.screener.in/company/ACUTAAS/consolidated/"
+    "publisher": "Dhan",
+    "url": "https://dhan.co/stocks/acutaas-chemicals-ltd-share-price/"
    }
   },
   {
-   "label": "Neogen Chemicals share price",
-   "value": "Rs 2,456",
-   "as_of": "2026-12-31",
-   "note": "-1.57% on the day",
+   "label": "Neogen Chemicals (NSE)",
+   "value": "Rs 2,380.30",
+   "as_of": "2027-01-01",
+   "note": "-3.09% on the day",
    "source": {
-    "publisher": "Screener",
-    "url": "https://www.screener.in/company/NEOGEN/consolidated/"
+    "publisher": "Dhan",
+    "url": "https://dhan.co/stocks/neogen-chemicals-ltd-share-price/"
    }
   },
   {
-   "label": "Himadri Speciality share price",
-   "value": "Rs 567",
-   "as_of": "2026-12-31",
-   "note": "+5.44% on the day",
+   "label": "China LFP battery electrolyte (SMM average)",
+   "value": "26,750 yuan/mt",
+   "as_of": "2026-12-24",
+   "note": "Stable in week of 21-24 Dec; VC additive prices still falling",
    "source": {
-    "publisher": "Screener",
-    "url": "https://www.screener.in/company/HSCL/consolidated/"
+    "publisher": "Shanghai Metals Market",
+    "url": "https://news.metal.com/newscontent/ZACZAOXY6MEI5OAFPULHVLUKBTHJOSIDRAQVUCI-electrolyte-prices-remained-stable-this-week-20261221-1224-smm-lithium-battery-electrolyte-market-weekly-review"
    }
   }
  ],
  "items": [
+  {
+   "date": "2027-01-01",
+   "title": "PCBL stays near its 52-week low as Acutaas gains 1.34% on first session of 2027",
+   "text": "PCBL closed at Rs 225.37 on 1 January, up about 0.68% from Rs 223.85 and close to its 52-week low of Rs 219.80. Acutaas was at Rs 4,312 at 3:59 pm, up 1.34%. We found no company-specific trigger, so we do not read these moves as a change in either ECMS-approved additive project.",
+   "tone": "watch",
+   "companies": [
+    "PCBL",
+    "ACUTAAS"
+   ],
+   "sources": [
+    {
+     "publisher": "Investing.com India",
+     "title": "PCBL Chemical historical data",
+     "url": "https://in.investing.com/equities/phillips-carbon-black-ltd-historical-data",
+     "date": "2027-01-01"
+    },
+    {
+     "publisher": "Dhan",
+     "title": "Acutaas Chemicals share price",
+     "url": "https://dhan.co/stocks/acutaas-chemicals-ltd-share-price/",
+     "date": "2027-01-01"
+    }
+   ],
+   "added": "2027-01-02"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Neogen falls 3.09% to Rs 2,380.30, a second straight decline",
+   "text": "Neogen Chemicals closed at Rs 2,380.30 on 1 January, down 3.09%, after a 1.57% fall on 31 December to Rs 2,456.20. We found no company-specific news explaining the move, so we do not attribute it to the electrolyte business.",
+   "tone": "watch",
+   "companies": [
+    "NEOGEN"
+   ],
+   "sources": [
+    {
+     "publisher": "Investing.com India",
+     "title": "Neogen Chemicals historical data",
+     "url": "https://in.investing.com/equities/neogen-chemicals-ltd-historical-data",
+     "date": "2027-01-01"
+    },
+    {
+     "publisher": "Dhan",
+     "title": "Neogen Chemicals share price",
+     "url": "https://dhan.co/stocks/neogen-chemicals-ltd-share-price/",
+     "date": "2027-01-01"
+    }
+   ],
+   "added": "2027-01-02"
+  },
   {
    "date": "2027-01-01",
    "title": "China's battery export VAT rebate ends today, as announced in January 2026",

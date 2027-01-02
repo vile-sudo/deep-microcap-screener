@@ -1,38 +1,101 @@
 {
- "updated": "2027-01-01T07:19+05:30",
+ "updated": "2027-01-02T07:35+05:30",
  "figures": [
   {
-   "label": "LME copper, cash (official)",
-   "value": "$12,280.00/t",
+   "label": "COMEX copper (front month)",
+   "value": "$6.031/lb",
    "as_of": "2026-12-31",
-   "note": "Three-month: $12,100.00/t",
+   "note": "+10% on the day; US price, London rose less",
    "source": {
-    "publisher": "Westmetall",
-    "url": "https://www.westmetall.com/en/markdaten.php"
+    "publisher": "CNBC",
+    "url": "https://cnbc.com/2026/12/31/copper-prices-trump-tariff.html"
    }
   },
   {
-   "label": "LME aluminium, cash (official)",
-   "value": "$2,485.00/t",
+   "label": "LME aluminium (3-month offer)",
+   "value": "$2,465.5/t",
    "as_of": "2026-12-31",
-   "note": "Three-month: $2,465.50/t",
+   "note": "-2.63% on the day",
    "source": {
-    "publisher": "Westmetall",
-    "url": "https://www.westmetall.com/en/markdaten.php"
+    "publisher": "AlCircle",
+    "url": "https://www.alcircle.com/news/lme-closes-2026-with-over-2-drop-in-aluminium-price-inventory-dips-to-221-975t-122601"
    }
   },
   {
-   "label": "KEI Industries, NSE close",
-   "value": "Rs 3,690",
-   "as_of": "2026-12-31",
-   "note": "+6.82% on the day",
+   "label": "Diamond Power share price (NSE)",
+   "value": "Rs 374.50",
+   "as_of": "2027-01-01",
+   "note": "-3.03% on the day",
    "source": {
-    "publisher": "EquityPandit",
-    "url": "https://www.equitypandit.com/kei-industries-shares-surge-8-as-copper-price-rally/"
+    "publisher": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/quote/DIACABS.NS/"
+   }
+  },
+  {
+   "label": "Polycab share price (NSE)",
+   "value": "Rs 7,286.50",
+   "as_of": "2026-12-31",
+   "note": "+7.96% on the day",
+   "source": {
+    "publisher": "Stockpil",
+    "url": "https://stockpil.com/copper-stocks-rise-us-tariff-polycab-hindustan-copper"
    }
   }
  ],
  "items": [
+  {
+   "date": "2027-01-02",
+   "title": "Motilal Oswal: copper surge may help cable makers' revenue, but price hikes could hit demand",
+   "text": "Motilal Oswal said the tariff-driven copper rise could improve the revenue outlook for Polycab, KEI and RR Kabel, as reported by InformalNewz. It expects distributors to rebuild trimmed inventories, which could lift volumes, especially in Q4 FY27, but said the durability of that recovery needs watching. Passing higher copper costs on to customers could weigh on short-term demand.",
+   "tone": "watch",
+   "companies": [
+    "POLYCAB",
+    "KEI"
+   ],
+   "sources": [
+    {
+     "publisher": "InformalNewz",
+     "title": "US 15% tariff on refined copper shakes Indian cable stocks",
+     "url": "https://www.informalnewz.com/us-15-tariff-on-refined-copper-shakes-indian-cable-stocks/",
+     "date": "2027-01-02"
+    }
+   ],
+   "added": "2027-01-02"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Cable stocks rally as US copper tariff drives up prices; Polycab closes up about 8%",
+   "text": "Polycab closed up 7.96% at Rs 7,286.50 and KEI up 6.47% at Rs 3,677.90 on the NSE after the US tariff on refined copper sent copper prices sharply higher. Finolex Cables (up 4.7%) and Universal Cables (up 3.8%) also gained in intraday trade. Costlier copper can lift billed values on pass-through contracts, but it is also a key input cost, and the rally does not reflect any development in XLPE compound localisation.",
+   "tone": "good",
+   "companies": [
+    "POLYCAB",
+    "KEI",
+    "FINCABLES",
+    "UNIVCABLES",
+    "APARINDS"
+   ],
+   "sources": [
+    {
+     "publisher": "Stockpil",
+     "title": "Copper stocks climb as US refined copper tariff takes effect",
+     "url": "https://stockpil.com/copper-stocks-rise-us-tariff-polycab-hindustan-copper",
+     "date": "2027-01-01"
+    },
+    {
+     "publisher": "Outlook Money",
+     "title": "Copper On MCX Surges Over 7%: Polycab, KEI Industries Shares Rally Up To 10% As MCX Copper Prices Rise",
+     "url": "https://www.outlookmoney.com/invest/copper-on-mcx-surges-over-7-per-cent-polycab-kei-industries-shares-rally-up-to-10-per-cent-as-mcx-copper-prices-rise",
+     "date": "2026-12-31"
+    },
+    {
+     "publisher": "CNBC-TV18 (via TradingView)",
+     "title": "Wire and cable stocks rise after copper price spike",
+     "url": "https://www.tradingview.com/news/cnbctv:9d7f81776094b:0/",
+     "date": "2026-12-31"
+    }
+   ],
+   "added": "2027-01-02"
+  },
   {
    "date": "2026-12-30",
    "title": "US sets 15% tariff on refined copper from 2027; London and Shanghai copper jump",

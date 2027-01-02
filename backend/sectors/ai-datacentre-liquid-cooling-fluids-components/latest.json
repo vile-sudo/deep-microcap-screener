@@ -1,38 +1,60 @@
 {
- "updated": "2027-01-01T06:59+05:30",
+ "updated": "2027-01-02T07:16+05:30",
  "figures": [
   {
-   "label": "MCX copper (early high)",
-   "value": "Rs 1,253.15/kg",
+   "label": "LME copper",
+   "value": "$12,750/t",
    "as_of": "2026-12-31",
-   "note": "vs previous close of Rs 1,149.70",
+   "note": "+6.21% at time of SMM report, not an official close; copper is a heat-exchanger ",
    "source": {
-    "publisher": "Upstox",
-    "url": "https://upstox.com/news/market-news/stocks/voltas-blue-star-amber-enterprises-shares-decline-up-to-6-here-s-why-ac-stocks-are-falling-on-dec-31/article-205892/"
+    "publisher": "Shanghai Metals Market",
+    "url": "https://news.metal.com/newscontent/U4DYJN5I4YEZ2XSUXN4WABQ5IEJMS46HWSJ3VCA-will-tariffs-rewrite-coppers-yearly-chart-comex-lme-and-shfe-copper-all-surge-on-the-last-trading-day"
    }
   },
   {
-   "label": "LME 3-month copper (intraday high)",
-   "value": "$12,962/t",
-   "as_of": "2026-12-31",
-   "note": "highest since 13 November",
+   "label": "Aeroflex share price",
+   "value": "Rs 508.15",
+   "as_of": "2027-01-01",
+   "note": "Aggregator close, not checked against NSE; below the Rs 524 preferential issue p",
    "source": {
-    "publisher": "TradingKey",
-    "url": "https://www.tradingkey.com/analysis/commodities/metal/262366097-copper-price-donald-trump-us-tariff-tradingkey"
+    "publisher": "Tickerstat",
+    "url": "https://tickerstat.com/AEROFLEX-NSE"
    }
   },
   {
-   "label": "Blue Star (intraday low)",
-   "value": "Rs 1,516",
-   "as_of": "2026-12-31",
-   "note": "down 5% at the low; not a closing price",
+   "label": "KRN Heat Exchanger share price",
+   "value": "Rs 1,031.70",
+   "as_of": "2027-01-01",
+   "note": "Aggregator close, not checked against NSE",
    "source": {
-    "publisher": "Upstox",
-    "url": "https://upstox.com/news/market-news/stocks/voltas-blue-star-amber-enterprises-shares-decline-up-to-6-here-s-why-ac-stocks-are-falling-on-dec-31/article-205892/"
+    "publisher": "Tickerstat",
+    "url": "https://tickerstat.com/KRN-NSE"
    }
   }
  ],
  "items": [
+  {
+   "date": "2027-01-01",
+   "title": "Adani restates $100 bn AI data-centre plan, with 3 GW of a 5 GW target by 2030",
+   "text": "In a New Year message, Gautam Adani restated a $100 billion pledge for green-powered AI data centres reaching 5 GW by 2035, with 3 GW by 2030. The pledge dates from February 2026, so this is a reaffirmation rather than new money. It supports the long-run demand case for cooling equipment in India, but the reports opened name no liquid-cooling order for the companies on this page.",
+   "tone": "info",
+   "companies": [],
+   "sources": [
+    {
+     "publisher": "Daily Excelsior (PTI)",
+     "title": "Adani bets Rs 2.5 lakh cr on N-Power, commits USD 100 bn to AI data centres in 5-pronged expansion",
+     "url": "https://www.dailyexcelsior.com/adani-bets-rs-2-5-lakh-cr-on-n-power-commits-usd-100-bn-to-ai-data-centres-in-5-pronged-expansion",
+     "date": "2027-01-02"
+    },
+    {
+     "publisher": "Startup Fortune",
+     "title": "Adani plans to sell AI compute and models, not just house them in India",
+     "url": "https://startupfortune.com/adani-plans-to-sell-ai-compute-and-models-not-just-house-them-in-india/",
+     "date": "2027-01-01"
+    }
+   ],
+   "added": "2027-01-02"
+  },
   {
    "date": "2026-12-31",
    "title": "Andhra Pradesh clears AirTrunk's 1,800 MW data-centre campuses worth Rs 1.03 lakh crore",

@@ -1,28 +1,96 @@
 {
- "updated": "2027-01-01T07:01+05:30",
+ "updated": "2027-01-02T07:18+05:30",
  "figures": [
   {
-   "label": "Aluminium (Trading Economics benchmark)",
-   "value": "$2,491.20/t",
+   "label": "LME aluminium three-month (offer)",
+   "value": "$2,465.5/t",
    "as_of": "2026-12-31",
-   "note": "-0.50% on the day; CFD-based quote, not the LME official price",
+   "note": "-2.63% on the day",
    "source": {
-    "publisher": "Trading Economics",
-    "url": "https://tradingeconomics.com/commodity/aluminum"
+    "publisher": "AL Circle",
+    "url": "https://www.alcircle.com/news/lme-closes-2026-with-over-2-drop-in-aluminium-price-inventory-dips-to-221-975t-122601"
    }
   },
   {
-   "label": "China spot aluminium (SMM A00)",
-   "value": "17,850 yuan/t",
+   "label": "LME aluminium cash (offer)",
+   "value": "$2,485/t",
    "as_of": "2026-12-31",
-   "note": "Down 22.2% from 22,940 yuan/t on 1 December",
+   "note": "-2.09% on the day",
    "source": {
-    "publisher": "Shanghai Metals Market (SMM)",
-    "url": "https://news.metal.com/newscontent/7CLKFJIJDPIARHPEASNGZZSHS6FY3JW2QHYIRMA-december-aluminum-prices-plunge-loss-pressure-gradually-emerges-smm-analysis"
+    "publisher": "AL Circle",
+    "url": "https://www.alcircle.com/news/lme-closes-2026-with-over-2-drop-in-aluminium-price-inventory-dips-to-221-975t-122601"
+   }
+  },
+  {
+   "label": "LME aluminium stocks",
+   "value": "221,975 t",
+   "as_of": "2026-12-31",
+   "note": "-0.6% on the day (opening stocks)",
+   "source": {
+    "publisher": "AL Circle",
+    "url": "https://www.alcircle.com/news/lme-closes-2026-with-over-2-drop-in-aluminium-price-inventory-dips-to-221-975t-122601"
    }
   }
  ],
  "items": [
+  {
+   "date": "2027-01-01",
+   "title": "Emkay trims aluminium price assumptions; rates Vedanta Aluminium Buy, Hindalco Add, NALCO Reduce",
+   "text": "In its 2027 metals outlook, Emkay lowered its aluminium price assumptions, citing new Indonesian capacity and the gradual restart of Middle East smelters, but still expects prices to trend towards $2,800/t. As reported by Business Today, it rates Vedanta Aluminium Buy (target Rs 550), Hindalco Add (Rs 1,150) and NALCO Reduce (Rs 360). These are the three smelter groups that drive most of the expected growth in Indian AlF3 demand.",
+   "tone": "watch",
+   "companies": [
+    "VAML",
+    "HINDALCO",
+    "NATIONALUM"
+   ],
+   "sources": [
+    {
+     "publisher": "Business Today",
+     "title": "Metals outlook for 2027: Why HEG, Graphite India, VAML, Jindal Steel are among Emkay's top picks",
+     "url": "https://www.businesstoday.in/markets/stocks/story/metals-outlook-for-2027-why-heg-graphite-india-vaml-jindal-steel-are-among-emkays-top-picks-576758-2027-01-01",
+     "date": "2027-01-01"
+    }
+   ],
+   "added": "2027-01-02"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "NALCO seeks nearly 2,000 acres in Andhra Pradesh for a proposed aluminium smelter",
+   "text": "Vizianagaram's district collector said on 31 December that NALCO has approached the state government for nearly 2,000 acres at Ramabhadrapuram for a proposed 0.5 million tpa primary aluminium smelter. At 14-20 kg of AlF3 per tonne of aluminium, a smelter of that size would use about 7,000-10,000 tpa (our arithmetic), which may overlap with NALCO expansion demand already counted on this page. The project is at an early stage, and as of 1 January the report found no NALCO announcement or BSE filing.",
+   "tone": "watch",
+   "companies": [
+    "NATIONALUM"
+   ],
+   "sources": [
+    {
+     "publisher": "Indian Masterminds",
+     "title": "NALCO Seeks Nearly 2,000 Acres of Land in Andhra Pradesh for Proposed Aluminium Plant in Vizianagaram",
+     "url": "https://indianmasterminds.com/news/nalco-seeks-2000-acres-land-aluminium-plant-andhra-pradesh-263185",
+     "date": "2027-01-01"
+    }
+   ],
+   "added": "2027-01-02"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "LME aluminium ends 2026 lower, with three-month offer at $2,465.5/t",
+   "text": "On 31 December the LME aluminium three-month offer fell to $2,465.5/t from $2,532/t and the cash offer fell to $2,485/t from $2,538/t. AL Circle cited expectations of improved supply and a potential 2027 surplus as adding to the pressure. Weaker metal prices squeeze Indian smelters' realisations and could sharpen their push for cheaper inputs, including AlF3.",
+   "tone": "bad",
+   "companies": [
+    "HINDALCO",
+    "VAML",
+    "NATIONALUM"
+   ],
+   "sources": [
+    {
+     "publisher": "AL Circle",
+     "title": "LME closes 2026 with over 2% drop in aluminium price, inventory dips to 221,975t",
+     "url": "https://www.alcircle.com/news/lme-closes-2026-with-over-2-drop-in-aluminium-price-inventory-dips-to-221-975t-122601",
+     "date": "2026-12-31"
+    }
+   ],
+   "added": "2027-01-02"
+  },
   {
    "date": "2026-12-31",
    "title": "SMM sees China AlF3 prices edging down in January as aluminium slumps",

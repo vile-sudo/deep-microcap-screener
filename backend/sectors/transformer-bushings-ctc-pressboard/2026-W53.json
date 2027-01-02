@@ -1,0 +1,896 @@
+{
+ "slug": "transformer-bushings-ctc-pressboard",
+ "name": "Transformer Bottleneck Components: Bushings, CTC Conductor & Pressboard",
+ "icon": "chip",
+ "edition": "2026-W53",
+ "updated": "2027-01-02",
+ "scope": "High-voltage bushings, continuously transposed conductor (CTC) and insulation pressboard for Indian transformers: what is short, who is adding capacity, who sells to outsiders, and when supply could catch up",
+ "summary": {
+  "one_line": "The clearest shortage is in 765 kV bushings, which are mostly imported. CTC is moving from shortage towards adequate supply, and most of the new capacity below 400 kV arrives between now and FY29.",
+  "key_points": [
+   "765 kV bushings are the tightest item: GE Vernova T&D India says lead times exceed 15-18 months and most of its supply comes from abroad (S16).",
+   "CTC demand estimates run from about 40,000 t in FY25 to 70,000-75,000 t in FY27-28 (S4) and 120,000-130,000 t by FY30 (S3). The FY27-28 figure was quoted by an analyst on KSH's call (S4). A broker separately puts current demand at 60,000-70,000 t and places about 120,000 t beyond 2030, later than KSH does (S5).",
+   "Yash Highvoltage is the only near-pure listed bushing maker in this report. Its order book was over Rs 760 crore at 30 September 2026 (S1), but its own RIP cores still need type tests and customer approvals (S2).",
+   "KSH International earned about Rs 1,01,400 EBITDA per tonne in Q2 FY27, above the roughly Rs 85,000 it calls sustainable (S3). Apar expects domestic CTC margins to fall as new capacity starts (S6).",
+   "TARIL's component plants have slipped. In July the targets were Q2 FY27 for CTC, Q3 for pressboard and Q4 for bushings (S9). In October, commercial operations for all three were put at Q1 FY28 (S11).",
+   "We could not confirm that Apar reached its planned 20,490 t of CTC capacity, which was due by Q3 FY26 (S8). Its latest call gave no CTC tonnage (S6).",
+   "Part of the theme is already priced in: KSH is up about 220% in a year at 51.6x earnings (S23) and Yash is up 171% at 53.8x (S24). TARIL is down 19% at 26.9x (S25)."
+  ],
+  "for_investors": [
+   {
+    "title": "Who benefits",
+    "tone": "good",
+    "points": [
+     "Merchant suppliers with approvals at high voltages: KSH's Supa plant is now approved by Power Grid for wires used in transformers up to 765 kV (S3).",
+     "Yash, which sells to outside transformer makers and utilities; RIP bushings were 86% of H1 FY27 revenue (S1).",
+     "Hitachi Energy India, whose Mysuru expansion doubles EHV pressboard capacity and targets customers in India and abroad (S14)."
+    ]
+   },
+   {
+    "title": "Who is hurt / risks",
+    "tone": "bad",
+    "points": [
+     "Merchant CTC suppliers, if new capacity arrives faster than transformer makers expand. Apar says customer expansions have been somewhat delayed (S6).",
+     "Bushing makers concentrated below 400 kV, where new Indian capacity could pressure prices (S1).",
+     "TARIL, if its plants slip again: management calls the bushing plant a large bottleneck (S9), and net working capital is about 154 days (S10)."
+    ]
+   },
+   {
+    "title": "What to watch",
+    "tone": "watch",
+    "points": [
+     "Yash: type-test results and commercial output of localised RIP bushings up to 245 kV, expected in Q4 FY27 (S2).",
+     "TARIL: confirmation that CTC trial runs took place in November-December 2026, and commercial output by Q4 FY27 (S10).",
+     "KSH: EBITDA per tonne as its CTC share moderates in H2 FY27, and firm volumes under the Hitachi framework agreement (S3).",
+     "Hitachi Energy India: completion of Mysuru by mid-2027 (S14)."
+    ]
+   }
+  ]
+ },
+ "kpis": [
+  {
+   "label": "765 kV bushing lead time",
+   "value": "over 15-18 months",
+   "sub": "GE Vernova T&D India, Q2 FY27 call (S16)"
+  },
+  {
+   "label": "India CTC demand",
+   "value": "120,000-130,000 t",
+   "sub": "KSH management estimate for FY30, excluding exports (S3)"
+  },
+  {
+   "label": "KSH EBITDA per tonne",
+   "value": "~Rs 1,01,400",
+   "sub": "Q2 FY27, all winding wire, not CTC alone (S3)"
+  },
+  {
+   "label": "Yash order book",
+   "value": "over Rs 760 crore",
+   "sub": "30 September 2026 (S1)"
+  },
+  {
+   "label": "TARIL component capex",
+   "value": "Rs 1,250 crore",
+   "sub": "three plants, commercial operations targeted Q1 FY28 (S11)"
+  },
+  {
+   "label": "Pressboard import share",
+   "value": "50-60%",
+   "sub": "of market value, 2026, IndexBox estimate (S18)"
+  }
+ ],
+ "sections": [
+  {
+   "id": "theme_explainer",
+   "title": "What the components do and what is short",
+   "subsections": [
+    {
+     "title": "Small parts that can stop a large machine",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "A bushing carries high-voltage current safely through the transformer's tank wall. It is a small share of the cost, but a transformer cannot ship without it (S1). Three types matter: oil-impregnated paper (OIP), resin-impregnated paper (RIP) and resin-impregnated fibre (RIF). RIP is dry and oil-free, and Yash says its RIP units are 30-40% lighter than OIP (S1)."
+      },
+      {
+       "type": "p",
+       "text": "CTC is a bundled copper conductor used in the windings. Apar says it performs better than paper-insulated copper conductor (PICC), and that the Central Electricity Authority is considering wider use (S6). Pressboard is the cellulose board that insulates and supports the windings."
+      },
+      {
+       "type": "table",
+       "caption": "Cost share and supply position by component",
+       "columns": [
+        "Component",
+        "Share of transformer cost",
+        "Supply position in India"
+       ],
+       "rows": [
+        [
+         "Bushings",
+         "5-8% of materials, per GE Vernova's global CEO (S17)",
+         "Tight at 765 kV, mostly imported (S16). Over 95% of RIP cores are imported, even for bushings assembled in India (S1)"
+        ],
+        [
+         "Copper conductor, including CTC",
+         "28-32% for a 100 MVA unit, per a broker IPO note (S22). CTC alone is not split out",
+         "Easing: imports ran at about 1,000 t a month when supply was short, and KSH expects them to fall (S4)"
+        ],
+        [
+         "Pressboard",
+         "No reliable figure found",
+         "Domestic output covers roughly 40-50% of demand, per IndexBox (S18)"
+        ]
+       ]
+      },
+      {
+       "type": "callout",
+       "tone": "info",
+       "text": "The evidence differs by voltage. The 765 kV bushing shortage is confirmed by a buyer (S16). We found no source that measures a shortage at 400 kV, at 145 kV and below, or in HVDC bushings, so we do not claim one."
+      }
+     ]
+    },
+    {
+     "title": "Demand against capacity",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "India CTC demand: who says what",
+       "columns": [
+        "Period",
+        "Estimate (t)",
+        "Source"
+       ],
+       "rows": [
+        [
+         "FY25",
+         "about 40,000",
+         "Analyst on KSH's Q4 FY26 call (S4)"
+        ],
+        [
+         "Mid-2026",
+         "60,000-70,000",
+         "BP Equities, after a KSH plant visit (S5)"
+        ],
+        [
+         "FY27-28",
+         "70,000-75,000",
+         "Analyst on KSH's Q4 FY26 call (S4)"
+        ],
+        [
+         "2030-2032",
+         "100,000-120,000",
+         "KSH management, Q4 FY26 call (S4)"
+        ],
+        [
+         "FY30",
+         "120,000-130,000",
+         "KSH management, Q2 FY27 call (S3)"
+        ],
+        [
+         "Beyond 2030",
+         "about 120,000",
+         "BP Equities (S5)"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "KSH raised and brought forward its long-term estimate between its Q4 FY26 and Q2 FY27 calls (S4) (S3). The broker's figures broadly support the near-term number, but they follow a KSH site visit, so they are not fully independent (S5). We found no government or industry-body estimate."
+      },
+      {
+       "type": "p",
+       "text": "CTC supply cannot be added up precisely because KSH does not disclose CTC volumes. At March 2026, specialised wire was about 65% of its 43,445 t capacity and CTC was more than half of that (S4). By our arithmetic, that implies at least about 14,000 t of CTC."
+      },
+      {
+       "type": "p",
+       "text": "For pressboard, IndexBox estimates 2026 demand at 45,000-55,000 t and domestic output at 18,000-25,000 t. It expects at least two new lines to add 10,000-15,000 t by 2028-29 (S18). These are modelled market estimates, not official statistics. We found no estimate of Indian bushing demand in units."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "policy_and_capex",
+   "title": "Policy, grid spending and new capacity",
+   "subsections": [
+    {
+     "title": "Grid demand and import rules",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "India added 1,13,013 MVA of transformation capacity in FY26, nearly 90% of target. The FY27 projection is 1,58,339 MVA. April-July 2026 additions were 35,670 MVA, about 66% of plan (S21). Demand is strong, but execution is behind schedule."
+      },
+      {
+       "type": "bullets",
+       "items": [
+        "Bushing imports: we found no ban or bushing-specific restriction. In January 2026 Apar's management said the government was allowing bushing imports while domestic capacity expands (S7).",
+        "Government tenders: bidders from countries sharing a land border with India must normally register first. Four Indian units of Chinese groups (TBEA, Nanjing Electric, New Northeast Electric and Taikai) received a two-year exemption from 24 June 2026 (S20). This concerns who may bid; it is not a general bushing import permit.",
+        "Cost of importing: duty and freight add about 18-20% to the cost of an imported bushing core, per a summary of Yash's call (S2)."
+       ]
+      },
+      {
+       "type": "callout",
+       "tone": "warn",
+       "text": "We did not find the original government orders on bushing imports. Treat the import position as reported by companies and trade press until an official circular is checked."
+      }
+     ]
+    },
+    {
+     "title": "Who is building what",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "Announced component capacity",
+       "columns": [
+        "Company",
+        "Project",
+        "Timing",
+        "Status and gaps"
+       ],
+       "rows": [
+        [
+         "Yash Highvoltage",
+         "Jarod, Vadodara: adds about 6,000 bushings a year, taking the total to about 15,000; designed for up to 550 kV (S1)",
+         "Originally March 2026 (S1). Localised 245 kV in Q4 FY27; 420 kV and 550 kV around Q4 FY28 or mid-FY28 (S2)",
+         "First invoice 30 September 2026, using imported cores (S1)"
+        ],
+        [
+         "CG Power",
+         "Nashik RIP bushings, 245-420 kV (S13)",
+         "No date found",
+         "Still being set up per the FY26 annual report; RIP developed in-house up to 145 kV (S13)"
+        ],
+        [
+         "CG Power",
+         "Nashik OIP bushings and instrument transformers up to 800 kV: Rs 300 crore, adding 4,236 equivalent units to reach about 11,436 (S12)",
+         "Reported as '3036 months', which we read as 30-36 months (S12)",
+         "Approved October 2026; bushings are not split from instrument transformers (S12)"
+        ],
+        [
+         "TARIL",
+         "RIP bushings: 3,000 units a year, then 6,000 (S9). October plan covers OIP, RIP and RIF up to 800 kV (S11)",
+         "Q4 FY27 (S9), now Q1 FY28 (S11)",
+         "Under construction since December 2025 (S11)"
+        ],
+        [
+         "TARIL",
+         "CTC: 8,000 t, then 24,000 t, per July (S9); 3,000 t per October coverage (S10) (S11)",
+         "Q2 FY27 (S9), then trials in November-December and commercial output by Q4 FY27 (S10)",
+         "The capacity figures conflict and we could not reconcile them"
+        ],
+        [
+         "TARIL",
+         "Pressboard: 5,000 t, then 10,000 t (S9)",
+         "Q3 FY27 (S9), now Q1 FY28 (S11)",
+         "No commissioning notice found"
+        ],
+        [
+         "Hitachi Energy India",
+         "Mysuru: Rs 300 crore, doubling EHV pressboard and laminated board (S14)",
+         "Mid-2027 (S14)",
+         "No later progress update found; tonnage not disclosed"
+        ],
+        [
+         "KSH International",
+         "Supa Phase 3: total winding wire from 57,845 t to about 72,200 t for up to Rs 185 crore (S3)",
+         "Q1 FY29 (S3)",
+         "Total capacity; CTC not split out"
+        ],
+        [
+         "Apar Industries",
+         "CTC from 7,350 t to 20,490 t for Rs 72.55 crore (S8)",
+         "Q3 FY26 (S8)",
+         "Completion not confirmed"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "TARIL's programme cost also moved. In July, management put it at about Rs 900-1,000 crore, with roughly Rs 500 crore of finance leasing (S9). In October the figure was Rs 1,250 crore, with no split by plant or funding plan (S11)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "listed_company_impact",
+   "title": "What it means for listed companies",
+   "subsections": [
+    {
+     "title": "Exposure, and who sells to outsiders",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "Genuine beneficiary or protecting own supply?",
+       "columns": [
+        "Company",
+        "Exposure to these components",
+        "Captive or merchant",
+        "Our reading"
+       ],
+       "rows": [
+        [
+         "Yash Highvoltage",
+         "Nearly all: RIP 86%, OIP 9%, high-current 2% of H1 FY27 revenue (S1)",
+         "Merchant",
+         "Direct beneficiary, with approval risk"
+        ],
+        [
+         "KSH International",
+         "About 75% of revenue from specialised wire, led by CTC; CTC alone not disclosed (S3)",
+         "Merchant; about 32% of Q2 revenue exported (S3)",
+         "Direct beneficiary, at above-normal margins"
+        ],
+        [
+         "Precision Wires",
+         "CTC and PICC together were 20% of FY24 revenue (S19)",
+         "Merchant",
+         "Partial beneficiary"
+        ],
+        [
+         "Apar Industries",
+         "CTC share not disclosed; sits inside a conductor division with Q2 revenue of Rs 3,753 crore (S6)",
+         "Merchant",
+         "Diluted beneficiary"
+        ],
+        [
+         "Hitachi Energy India",
+         "Pressboard share not disclosed",
+         "Serves Indian and export customers (S14)",
+         "Diluted; also a large transformer maker"
+        ],
+        [
+         "CG Power",
+         "Bushing share not disclosed; Q2 consolidated revenue was Rs 3,802 crore (S12)",
+         "Split not disclosed",
+         "Mainly supply security until the new lines are running"
+        ],
+        [
+         "TARIL",
+         "No material outside sales yet",
+         "Phase I all captive, Phase II 60-65% captive per July (S9); CTC about 60% captive per October (S10)",
+         "Mainly protecting its own supply and margin"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "TARIL estimates backward integration could add 200-300 basis points to margin, building through FY28 and FY29 (S10). It also cited Rs 800-1,000 crore of possible outside sales (S9). Both are management targets."
+      }
+     ]
+    },
+    {
+     "title": "Margins, utilisation and approvals",
+     "blocks": [
+      {
+       "type": "chart",
+       "title": "KSH International: EBITDA per tonne, all winding wire",
+       "unit": "Rs thousand per tonne",
+       "series": [
+        {
+         "name": "EBITDA per tonne",
+         "points": [
+          [
+           "Q2 FY26",
+           65.5
+          ],
+          [
+           "Q1 FY27",
+           93.0
+          ],
+          [
+           "Q2 FY27",
+           101.4
+          ]
+         ]
+        }
+       ],
+       "source": "Source: KSH International Q2 FY27 earnings call (S3)"
+      },
+      {
+       "type": "bullets",
+       "items": [
+        "KSH: utilisation was 76% overall and above 80% in specialised wire. A trial order covers two overseas HVDC transformers. The five-year Hitachi agreement has no final volumes yet (S3).",
+        "Apar: conductor utilisation was about 80%. Division EBITDA was Rs 48,241 a tonne in Q2 FY27, against Rs 39,363 a year earlier, and CTC margins are 'about similar'. Heavy rain at Silvassa cut CTC capacity by roughly 20 of 90 days (S6).",
+        "Precision Wires: CARE expected total capacity of about 60,000 t by June 2026, up from 49,000 t in September 2024 (S19). We found no separate CTC tonnage, per-tonne margin or 400 kV-plus approval.",
+        "Yash: EBITDA margin was 28.1% in H1 FY27. It supplies up to 245 kV today and says every Indian utility has approved it (S1). That does not cover bushings with its new in-house cores, which need fresh approval (S2)."
+       ]
+      },
+      {
+       "type": "callout",
+       "tone": "warn",
+       "text": "KSH and Apar per-tonne figures are not like for like: one covers all winding wire, the other a conductor division that is mostly other products."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "research_house_views",
+   "title": "What others say and what is priced in",
+   "subsections": [
+    {
+     "title": "Share prices and valuation",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "Re-rated versus lagging names, latest available on 1 January 2027",
+       "columns": [
+        "Company",
+        "One-year return",
+        "P/E",
+        "52-week range (Rs)"
+       ],
+       "rows": [
+        [
+         "KSH International",
+         "+220%",
+         "51.6x",
+         "330-1,198 (S23)"
+        ],
+        [
+         "Yash Highvoltage",
+         "+171%",
+         "53.8x",
+         "366-1,393 (S24)"
+        ],
+        [
+         "TARIL",
+         "-19%",
+         "26.9x",
+         "224-372 (S25)"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "We show only these three because they mark the two ends of the group. The dashboard carries current figures for the others. TARIL's lower multiple comes with real doubts: plant delays (S11), heavy working capital (S10) and an unresolved World Bank case (S26)."
+      }
+     ]
+    },
+    {
+     "title": "Coverage so far",
+     "blocks": [
+      {
+       "type": "bullets",
+       "items": [
+        "BP Equities (June 2026) says KSH, Apar and Precision Wires together hold nearly a majority of domestic supply (S5).",
+        "Value Educator (October 2026) likes Yash's order growth, but lists core ramp-up, type-test delay and new capacity below 400 kV as risks (S1).",
+        "KSH and Yash are well covered. By our reading, the less-discussed angles are Hitachi's merchant pressboard, where tonnage is undisclosed (S14), and CG Power's RIP plant, which has no public start date that we could find (S13)."
+       ]
+      },
+      {
+       "type": "callout",
+       "tone": "info",
+       "text": "'Still early' is not the same as cheap. In the lagging names, these components are either a small part of a large business or not yet in production."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "risks_and_catalysts",
+   "title": "Risks, surplus timing and catalysts",
+   "subsections": [
+    {
+     "title": "When shortage could turn to surplus",
+     "blocks": [
+      {
+       "type": "table",
+       "caption": "Our judgement on timing, based on announced projects",
+       "columns": [
+        "Component",
+        "When supply could catch up",
+        "Why"
+       ],
+       "rows": [
+        [
+         "CTC, lower voltages",
+         "FY28 onwards",
+         "Apar says much capacity has already started at its own plants and rivals' (S6); TARIL plans outside sales from Q1 FY28 (S10)"
+        ],
+        [
+         "CTC, 765 kV and HVDC",
+         "Later",
+         "KSH says new entrants need about 5-7 years to work up to these classes (S4)"
+        ],
+        [
+         "Bushings up to 245 kV",
+         "FY28-FY29",
+         "Yash (S2) and TARIL (S11) both start before CG Power's OIP expansion (S12)"
+        ],
+        [
+         "Bushings, 765 kV",
+         "Not before FY29 on current evidence",
+         "CG Power's 800 kV OIP capacity is 30-36 months away (S12); Yash will not attempt 765 kV until its plant is stable (S1). TARIL's 800 kV plan could bring this forward if approved (S11)"
+        ],
+        [
+         "Pressboard",
+         "2028-29 at the earliest",
+         "Imports would still be 40-45% of demand in 2035, per IndexBox (S18)"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "text": "What it could do to profits: if KSH's EBITDA per tonne fell from Rs 1,01,400 to the Rs 85,000 it calls sustainable (S3), profit per tonne would drop about 16% by our arithmetic. Volume growth of about 25-26%, which KSH expects for FY27 (S3), would offset that if it continued."
+      }
+     ]
+    },
+    {
+     "title": "Other risks",
+     "blocks": [
+      {
+       "type": "bullets",
+       "items": [
+        "Approvals: utilities can take 8-10 years to qualify a new bushing supplier, per Value Educator (S1).",
+        "Imported cores: Yash's Swiss partner supplies cores only until mid-2027 (S1), and Yash expects to keep importing for some time (S2).",
+        "Multinational supply: GE Vernova agreed in October 2026 to buy bushing maker Trench for $9 billion, closing expected in late 2027. It plans to move more of its bushing buying in-house (S17).",
+        "Working capital: TARIL's receivables were about Rs 1,053 crore at September 2026 (S10). Yash's receivables rose to Rs 69.5 crore from Rs 30.6 crore in March (S1).",
+        "Exports: Apar says shipments to some Middle East customers have been affected by the conflict there, and freight is absorbing the export premium (S6).",
+        "World Bank: TARIL was removed from the debarred list in November 2025, but the sanctions case continued, with a reply due by 12 January 2026 (S26). We found no final outcome.",
+        "Liquidity: Yash trades on the BSE SME platform (S1), where trading is typically thinner than on the main board."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Catalysts over the next 12 months",
+     "blocks": [
+      {
+       "type": "table",
+       "columns": [
+        "When",
+        "Event",
+        "Confirms the theme if",
+        "Weakens it if"
+       ],
+       "caption": "Dated checkpoints",
+       "rows": [
+        [
+         "January-March 2027",
+         "Yash localised 245 kV RIP (S2)",
+         "Type tests pass and customers approve",
+         "Output still relies on imported cores"
+        ],
+        [
+         "January-March 2027",
+         "TARIL commercial CTC (S10)",
+         "Commissioning is filed with a clear capacity",
+         "Another delay, or capacity stays unclear"
+        ],
+        [
+         "Next two result seasons",
+         "KSH margin and Hitachi volumes (S3)",
+         "EBITDA per tonne holds above Rs 85,000",
+         "It falls below that level"
+        ],
+        [
+         "April-June 2027",
+         "TARIL's three plants start (S11)",
+         "All three run on time",
+         "Bushings slip into late FY28"
+        ],
+        [
+         "Mid-2027",
+         "Hitachi Mysuru completion (S14)",
+         "On time, with outside orders",
+         "Delay, or output kept in-house"
+        ],
+        [
+         "Through 2027",
+         "765 kV bushing lead times (S16)",
+         "They stay above 15 months",
+         "They shorten quickly as imports or local supply rise"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "companies": [
+  {
+   "name": "Yash Highvoltage",
+   "nse": null,
+   "bse": "544310",
+   "bucket": "bushings",
+   "role": "Independent maker of OIP, RIP and high-current bushings, supplying up to 245 kV today (S1).",
+   "impact": "Most direct exposure to the bushing shortage, with an order book over Rs 760 crore (S1). The next step depends on type tests and approvals for its in-house cores (S2)."
+  },
+  {
+   "name": "CG Power and Industrial Solutions",
+   "nse": "CGPOWER",
+   "bse": "500093",
+   "bucket": "bushings",
+   "role": "Transformer and switchgear maker with its own bushings; RIP developed up to 145 kV and a 245-420 kV RIP plant being set up at Nashik (S13).",
+   "impact": "The Rs 300 crore OIP bushing and instrument transformer expansion is 30-36 months away (S12), so near-term profit depends on transformers and switchgear."
+  },
+  {
+   "name": "KSH International",
+   "nse": "KSHINTL",
+   "bse": null,
+   "bucket": "winding_conductors",
+   "role": "Merchant winding-wire maker with about 75% of revenue from specialised wire, led by CTC (S3).",
+   "impact": "Benefits from CTC demand and 765 kV approval, but Q2 EBITDA per tonne was above the level management calls sustainable (S3)."
+  },
+  {
+   "name": "Precision Wires India",
+   "nse": "PRECWIRE",
+   "bse": "523539",
+   "bucket": "winding_conductors",
+   "role": "Winding-wire maker; CTC and PICC were 20% of FY24 revenue (S19).",
+   "impact": "Partial exposure. CTC capacity is not separately disclosed in the sources we found, so the benefit is hard to measure."
+  },
+  {
+   "name": "Apar Industries",
+   "nse": "APARINDS",
+   "bse": "532259",
+   "bucket": "winding_conductors",
+   "role": "Conductor, cable and transformer-oil maker that planned to raise CTC capacity to 20,490 t (S8).",
+   "impact": "CTC demand is growing and US trial orders have arrived, but management expects domestic CTC margins to fall as capacity starts (S6)."
+  },
+  {
+   "name": "Hitachi Energy India",
+   "nse": "POWERINDIA",
+   "bse": "543187",
+   "bucket": "insulation_and_integrators",
+   "role": "Transformer and grid equipment maker that also produces EHV pressboard at Mysuru (S14).",
+   "impact": "Doubling pressboard capacity by mid-2027 should serve Indian and export buyers (S14); the share of its revenue is not disclosed."
+  },
+  {
+   "name": "Transformers and Rectifiers (India)",
+   "nse": "TARIL",
+   "bse": "532928",
+   "bucket": "insulation_and_integrators",
+   "role": "Transformer maker building its own CTC, pressboard and bushing plants for Rs 1,250 crore (S11).",
+   "impact": "Could gain 200-300 basis points of margin through FY29 (S10), but start dates have moved to Q1 FY28 (S11)."
+  },
+  {
+   "name": "GE Vernova T&D India",
+   "nse": "GVT&D",
+   "bse": null,
+   "bucket": "other",
+   "role": "Transformer maker and large bushing buyer; most of its 765 kV bushings come from abroad (S16).",
+   "impact": "Long bushing lead times delay its deliveries (S16). Its parent's purchase of Trench could improve supply after late 2027 (S17)."
+  },
+  {
+   "name": "Bharat Heavy Electricals",
+   "nse": "BHEL",
+   "bse": null,
+   "bucket": "insulation_and_integrators",
+   "role": "State-owned equipment maker; IndexBox estimates 8,000-10,000 t a year of pressboard capacity at Jhansi (S18).",
+   "impact": "An existing domestic pressboard source, though this is a third-party estimate and small against BHEL's wider business."
+  },
+  {
+   "name": "Quality Power Electrical Equipments",
+   "nse": "QPOWER",
+   "bse": null,
+   "bucket": "other",
+   "role": "Holds 50% of Sukrut Electric, which makes transformer tanks and fabrications; Yash holds the other 50% (S1).",
+   "impact": "Adjacent rather than direct: Sukrut made a Rs 55 lakh profit in H1 FY27 (S1), and we found no bushing, CTC or pressboard output."
+  }
+ ],
+ "sources": [
+  {
+   "id": "S1",
+   "publisher": "Value Educator",
+   "title": "Yash Highvoltage: Bushing Maker With Rs 760 Cr of Orders",
+   "url": "https://valueeducator.com/small-cap-stocks/yash-highvoltage-bushing-maker-order-book-rip-plant",
+   "date": "2026-10-22",
+   "kind": "research"
+  },
+  {
+   "id": "S2",
+   "publisher": "Multibagg AI",
+   "title": "Yash Highvoltage: Growth Meets a Larger Capacity Plan",
+   "url": "https://www.multibagg.ai/market-pulse/articles/yash-growth-capacity-24a81f1b-dbca-4b2f-85b2-60fa3b7085de",
+   "date": "2026-10-26",
+   "kind": "news"
+  },
+  {
+   "id": "S3",
+   "publisher": "KSH International (via StockAnalysis)",
+   "title": "Q2 FY27 earnings call transcript",
+   "url": "https://stockanalysis.com/quote/nse/KSHINTL/transcripts/742519-q2-26-27/",
+   "date": "2026-11-05",
+   "kind": "company"
+  },
+  {
+   "id": "S4",
+   "publisher": "KSH International (via StockAnalysis)",
+   "title": "Q4 FY26 earnings call transcript (dated by the exchange filing of the transcript)",
+   "url": "https://stockanalysis.com/quote/nse/KSHINTL/transcripts/720049-q4-25-26/",
+   "date": "2026-05-30",
+   "kind": "company"
+  },
+  {
+   "id": "S5",
+   "publisher": "BP Equities (StoxBox)",
+   "title": "KSH International Ltd Plant Visit Note",
+   "url": "https://stoxbox.in/core-investor-group/ksh-international-ltd-plant-visit-note/",
+   "date": "2026-06-24",
+   "kind": "research"
+  },
+  {
+   "id": "S6",
+   "publisher": "Apar Industries (via Gloom)",
+   "title": "Q2 FY27 earnings call transcript and summary",
+   "url": "https://gloom.sh/stocks/aparinds:nse/transcripts/q2-2027",
+   "date": "2026-10-29",
+   "kind": "company"
+  },
+  {
+   "id": "S7",
+   "publisher": "Apar Industries (via Gloom)",
+   "title": "Q3 FY26 earnings call transcript and summary",
+   "url": "https://gloom.sh/stocks/aparinds:nse/transcripts/q3-2026",
+   "date": "2026-01-29",
+   "kind": "company"
+  },
+  {
+   "id": "S8",
+   "publisher": "Business Upturn",
+   "title": "APAR Industries plans massive capacity expansion for CTC business, aims for 20,490 MT by Q3 FY26",
+   "url": "https://businessupturn.com/business/corporates/apar-industries-plans-massive-capacity-expansion-for-ctc-business-aims-for-20490-mt-by-q3-fy26/",
+   "date": "2024-11-18",
+   "kind": "news"
+  },
+  {
+   "id": "S9",
+   "publisher": "TARIL (via Gloom)",
+   "title": "Q1 FY27 earnings call transcript and summary",
+   "url": "https://gloom.sh/stocks/taril:nse/transcripts/q1-2027",
+   "date": "2026-07-21",
+   "kind": "company"
+  },
+  {
+   "id": "S10",
+   "publisher": "Multibagg AI",
+   "title": "TARIL Q2 FY27: Execution Improves, Capacity Expansion Nears Commissioning",
+   "url": "https://www.multibagg.ai/market-pulse/articles/taril-q2-fy27-00caf225-5eb4-4790-b413-bf46b6eb5683",
+   "date": "2026-10-21",
+   "kind": "news"
+  },
+  {
+   "id": "S11",
+   "publisher": "Multibagg AI",
+   "title": "TARIL Rs 1,250 Crore Gujarat Capex Targets FY28 Start",
+   "url": "https://www.multibagg.ai/market-pulse/articles/taril-gujarat-greenfield-capex-plans-cmvq9y97q00092cryt6lvk0xj",
+   "date": "2026-10-27",
+   "kind": "news"
+  },
+  {
+   "id": "S12",
+   "publisher": "GuruFocus (via Investing.com)",
+   "title": "CG Power Q2 2027 Earnings Call Highlights",
+   "url": "https://ca.investing.com/news/company-news/cg-power--industrial-solutions-ltd-bom500093-q2-2027-earnings-call-highlights-record--4901733",
+   "date": "2026-10-25",
+   "kind": "news"
+  },
+  {
+   "id": "S13",
+   "publisher": "CG Power and Industrial Solutions",
+   "title": "Annual Report 2025-26 (seen as search extract)",
+   "url": "https://nsearchives.nseindia.com/annual_reports/AR_29493_CGPOWER_2025_2026_A_11109518_30062026162136.pdf",
+   "date": "2026-06-30",
+   "kind": "company"
+  },
+  {
+   "id": "S14",
+   "publisher": "Outlook Business",
+   "title": "Hitachi Energy Invests Rs 300 Crore to Enhance Manufacturing Capability",
+   "url": "https://www.outlookbusiness.com/corporate/hitachi-energy-invests-300-crore-to-enhance-manufacturing-capability",
+   "date": "2025-08-29",
+   "kind": "news"
+  },
+  {
+   "id": "S16",
+   "publisher": "GE Vernova T&D India",
+   "title": "Q2 FY27 earnings call transcript, BSE filing (seen as search extract)",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/170d7102-71dd-4371-b34e-bddf860f22e2.pdf",
+   "date": "2026-11-05",
+   "kind": "company"
+  },
+  {
+   "id": "S17",
+   "publisher": "Nexi",
+   "title": "GE Vernova Pays $9 Billion for a 5% Part That Gates the Grid",
+   "url": "https://nexi.fund/ge-vernova-trench-grid-equipment-2026/",
+   "date": "2026-11-01",
+   "kind": "research"
+  },
+  {
+   "id": "S18",
+   "publisher": "IndexBox",
+   "title": "Transformer Insulation Pressboards Market in India",
+   "url": "https://www.indexbox.io/store/india-transformer-insulation-pressboards-market-analysis-forecast-size-trends-and-insights/",
+   "date": "2026-05-01",
+   "kind": "research"
+  },
+  {
+   "id": "S19",
+   "publisher": "CARE Ratings",
+   "title": "Precision Wires India Limited press release (seen as search extract)",
+   "url": "https://www.careratings.com/upload/CompanyFiles/PR/202501130142_Precision_Wires_India_Limited.pdf",
+   "date": "2025-01-13",
+   "kind": "primary"
+  },
+  {
+   "id": "S20",
+   "publisher": "T&D India",
+   "title": "Exemption from procurement guidelines granted to four Chinese electrical equipment manufacturers",
+   "url": "https://www.tndindia.com/exemption-from-procurement-guidelines-granted-to-four-chinese-electrical-equipment-manufacturers/",
+   "date": "2026-07-03",
+   "kind": "news"
+  },
+  {
+   "id": "S21",
+   "publisher": "T&D India",
+   "title": "Substation capacity addition in 4MFY27 meets two-thirds of target, PGCIL makes biggest contribution",
+   "url": "https://www.tndindia.com/substation-capacity-addition-in-4mfy27-meets-two-thirds-of-target-pgcil-makes-biggest-contribution/",
+   "date": "2026-08-20",
+   "kind": "news"
+  },
+  {
+   "id": "S22",
+   "publisher": "Bajaj Broking (via Chittorgarh)",
+   "title": "TMC Transformers India IPO note (seen as search extract; exact date not shown, dated here by the IPO period)",
+   "url": "https://www.chittorgarh.net/reports/ipo_notes/tmc-transformers-india-ltd_bajaj-broking-ltd_ipo-note_subscribe.pdf",
+   "date": "2026-12-04",
+   "kind": "research"
+  },
+  {
+   "id": "S23",
+   "publisher": "ICICI Direct",
+   "title": "KSH International share price (seen as search extract)",
+   "url": "https://www.icicidirect.com/stocks/ksh-international-ltd-share-price",
+   "date": "2027-01-01",
+   "kind": "other"
+  },
+  {
+   "id": "S24",
+   "publisher": "Screener.in",
+   "title": "Yash Highvoltage Ltd",
+   "url": "https://www.screener.in/company/544310/",
+   "date": "2027-01-01",
+   "kind": "other"
+  },
+  {
+   "id": "S25",
+   "publisher": "Screener.in",
+   "title": "Transformers & Rectifiers India Ltd",
+   "url": "https://www.screener.in/company/TARIL/consolidated/",
+   "date": "2027-01-01",
+   "kind": "other"
+  },
+  {
+   "id": "S26",
+   "publisher": "Business Today",
+   "title": "Transformers & Rectifiers shares rise 10% as World Bank lifts debarment, extends sanctions case deadline",
+   "url": "https://www.businesstoday.in/markets/stocks/story/transformers-rectifiers-shares-rise-world-bank-lifts-debarment-502173-2025-11-14",
+   "date": "2025-11-14",
+   "kind": "news"
+  }
+ ],
+ "method": "First edition, researched on 2 January 2027 from web searches and page reads. Several primary filings on BSE and NSE could not be opened, so company facts often come from call transcripts on third-party sites or from secondary summaries; automated transcripts can contain errors. Sources marked 'seen as search extract' were read only as search results. Conflicts between sources are shown rather than resolved. Surplus timing, the captive-versus-merchant readings and items described as our arithmetic are our own judgement. The numbers.json file mentioned in the brief was not in the folder, so the few share-price figures come from public pages. Ten companies qualify; the niche is narrow, and the last three are adjacent or only lightly evidenced.",
+ "bucket_labels": {
+  "bushings": [
+   "Bushing makers",
+   "Making or building capacity for high-voltage transformer bushings"
+  ],
+  "winding_conductors": [
+   "CTC and winding conductor",
+   "Continuously transposed conductor suppliers to transformer makers"
+  ],
+  "insulation_and_integrators": [
+   "Pressboard and integrators",
+   "Insulation pressboard capacity and transformer makers bringing components in-house"
+  ],
+  "other": [
+   "Other",
+   ""
+  ]
+ },
+ "kind": "theme"
+}

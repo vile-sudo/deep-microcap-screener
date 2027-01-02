@@ -1,48 +1,98 @@
 {
- "updated": "2027-01-01T07:15+05:30",
+ "updated": "2027-01-02T07:30+05:30",
  "figures": [
   {
-   "label": "Jay Bee Laminations",
-   "value": "₹50.8",
-   "as_of": "2026-12-31",
-   "note": "-2.31% on the day; Screener low ₹50.0",
-   "source": {
-    "publisher": "Screener",
-    "url": "https://www.screener.in/company/JAYBEE/"
-   }
-  },
-  {
-   "label": "Vilas Transcore",
-   "value": "₹282",
-   "as_of": "2026-12-31",
-   "note": "+2.54% on the day",
+   "label": "Vilas Transcore share price",
+   "value": "Rs 277",
+   "as_of": "2027-01-01",
+   "note": "-1.89% on the day; Screener high/low Rs 495 / Rs 262",
    "source": {
     "publisher": "Screener",
     "url": "https://www.screener.in/company/VILAS/"
    }
   },
   {
-   "label": "MCX copper",
-   "value": "₹1,218.65/kg",
-   "as_of": "2026-12-31",
-   "note": "+6% after US tariff order",
+   "label": "Jay Bee Laminations share price",
+   "value": "Rs 51.0",
+   "as_of": "2027-01-01",
+   "note": "+0.39% on the day; Screener high/low Rs 125 / Rs 50.0",
    "source": {
-    "publisher": "Gujarat Samachar",
-    "url": "https://english.gujaratsamachar.com/news/business/us-copper-tariff-triggers-global-price-rally-mcx-copper-jumps-6percent-indian-metal-and-cable-stocks-surge-39958144044"
+    "publisher": "Screener",
+    "url": "https://www.screener.in/company/JAYBEE/"
    }
   },
   {
-   "label": "JSW Steel",
-   "value": "₹1,307",
-   "as_of": "2026-12-31",
-   "note": "+1.58% on the day",
+   "label": "India power consumption, December",
+   "value": "147.20 BU",
+   "as_of": "2027-01-01",
+   "note": "+7.4% year on year",
    "source": {
-    "publisher": "Screener",
-    "url": "https://www.screener.in/company/JSWSTEEL/consolidated/"
+    "publisher": "The Pioneer (PTI)",
+    "url": "https://dailypioneer.com/business/indias-power-consumption-rises-74-to-1472-billion-units-in-december"
+   }
+  },
+  {
+   "label": "Peak power demand, December",
+   "value": "253.06 GW",
+   "as_of": "2027-01-01",
+   "note": "vs 241.20 GW in December 2025",
+   "source": {
+    "publisher": "The Pioneer (PTI)",
+    "url": "https://dailypioneer.com/business/indias-power-consumption-rises-74-to-1472-billion-units-in-december"
    }
   }
  ],
  "items": [
+  {
+   "date": "2027-01-01",
+   "title": "December power use up 7.4% to 147.20 BU; peak demand at 253.06 GW",
+   "text": "India's power consumption rose 7.4% year on year to 147.20 billion units in December, from 137.04 billion units, and peak demand reached 253.06 GW against 241.20 GW a year earlier (PTI). The ministry expects demand to reach 300 GW in summer 2027. Rising load supports the case for grid and transformer investment, and so for CRGO demand, though one month of data says nothing directly about orders.",
+   "tone": "good",
+   "companies": [],
+   "sources": [
+    {
+     "publisher": "The Pioneer (PTI)",
+     "title": "India's power consumption rises 7.4% to 147.2 billion units in December",
+     "url": "https://dailypioneer.com/business/indias-power-consumption-rises-74-to-1472-billion-units-in-december",
+     "date": "2027-01-01"
+    }
+   ],
+   "added": "2027-01-02"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "ICICI Direct names BHEL among its January 2027 picks, target Rs 605",
+   "text": "ICICI Direct Research included BHEL among its large-cap picks for January 2027 with a target price of Rs 605. The rationale reported is for the list as a whole (domestic capex recovery, manufacturing diversification and better demand visibility), not CRGO or transformers specifically.",
+   "tone": "good",
+   "companies": [
+    "BHEL"
+   ],
+   "sources": [
+    {
+     "publisher": "Business Today",
+     "title": "BHEL, Lenskart, LG India, BEML, Adani Power, NAM India, PGEL among top picks for up to 47% upside",
+     "url": "https://www.businesstoday.in/markets/trending-stocks/story/bhel-lenskart-lg-india-beml-adani-power-nam-india-pgel-among-top-picks-for-up-to-47-upside-576753-2027-01-01",
+     "date": "2027-01-01"
+    }
+   ],
+   "added": "2027-01-02"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "POWERGRID takes over Humnabad transmission SPV with 1,500 MVA substation in scope",
+   "text": "POWERGRID was reported to have acquired Humnabad Power Transmission Ltd for about Rs 6.26 crore, after quoting an annual transmission charge of Rs 243.34 crore in competitive bidding. The Karnataka project includes a 3x500 MVA, 400/220 kV substation and associated lines. It adds to the transformer pipeline that drives demand for CRGO cores; the report names no transformer supplier.",
+   "tone": "info",
+   "companies": [],
+   "sources": [
+    {
+     "publisher": "Indian Masterminds",
+     "title": "POWERGRID Acquires Humnabad Power Transmission SPV for Rs 6.26 Crore to Develop Karnataka Transmission Project",
+     "url": "https://indianmasterminds.com/news/powergrid-acquires-humnabad-power-transmission-spv-karnataka-project-262960/",
+     "date": "2026-12-31"
+    }
+   ],
+   "added": "2027-01-02"
+  },
   {
    "date": "2026-12-30",
    "title": "US copper tariff order lifts MCX copper 6%, a cost watch for transformer makers",

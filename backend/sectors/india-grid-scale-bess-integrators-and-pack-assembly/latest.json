@@ -1,28 +1,126 @@
 {
- "updated": "2027-01-01T07:24+05:30",
+ "updated": "2027-01-02T07:40+05:30",
  "figures": [
   {
-   "label": "Battery-grade lithium carbonate (SMM average)",
-   "value": "$13,288.64/t",
+   "label": "Lithium carbonate, China battery-grade spot (SMM)",
+   "value": "88,400 yuan/t",
    "as_of": "2026-12-31",
-   "note": "+1.20% on the previous assessment",
+   "note": "-3.3% on the week",
    "source": {
     "publisher": "Shanghai Metals Market",
-    "url": "https://www.metal.com/lithium"
+    "url": "https://news.metal.com/newscontent/SQLPBRIEZACVFOEEJS4ISYGSOIAOZAZ6USZGZBQ-lithium-carbonate-output-hits-phase-low-inventory-keeps-falling-price-elasticity-expected"
    }
   },
   {
-   "label": "SECI ESS-IV standalone BESS tariff (lowest)",
-   "value": "Rs 7.66/kWh",
+   "label": "Lithium carbonate, most-traded China futures",
+   "value": "87,080 yuan/t",
    "as_of": "2026-12-31",
-   "note": "800 MW/3,200 MWh auction; date is that of the report",
+   "note": "+1.5% on the week",
    "source": {
-    "publisher": "Renewable Watch",
-    "url": "https://renewablewatch.in/news/seci-auctions-3200-mwh-bess-12968907"
+    "publisher": "Shanghai Metals Market",
+    "url": "https://news.metal.com/newscontent/SQLPBRIEZACVFOEEJS4ISYGSOIAOZAZ6USZGZBQ-lithium-carbonate-output-hits-phase-low-inventory-keeps-falling-price-elasticity-expected"
+   }
+  },
+  {
+   "label": "Pace Digitek share price",
+   "value": "Rs 158",
+   "as_of": "2027-01-01",
+   "note": "+1.49% on the day (close)",
+   "source": {
+    "publisher": "Screener",
+    "url": "https://www.screener.in/company/PACEDIGITK/consolidated/"
+   }
+  },
+  {
+   "label": "Waaree Energies share price",
+   "value": "Rs 1,881",
+   "as_of": "2027-01-01",
+   "note": "+3.01% on the day (close)",
+   "source": {
+    "publisher": "Screener",
+    "url": "https://www.screener.in/company/WAAREEENER/consolidated/"
    }
   }
  ],
  "items": [
+  {
+   "date": "2026-12-31",
+   "title": "MNRE sanctions PM Surya Sarovar: 5 GW floating solar with at least two hours of storage",
+   "text": "The scheme was sanctioned on 31 December and MNRE has issued implementation guidelines, with a Rs 5,070 crore outlay and central assistance of Rs 1 crore per MW commissioned. Each project needs at least two hours of co-located storage (batteries or pumped hydro), about 10 GWh in total, with capacity allocation running to 2030-31. The Cabinet approved the scheme on 31 July; the guidelines open a route for storage-linked EPC work, though not all of the storage need be batteries.",
+   "tone": "good",
+   "companies": [],
+   "sources": [
+    {
+     "publisher": "Angel One",
+     "title": "PM Surya Sarovar Yojana: What Is the Plan for 5,000 MW of Floating Solar Capacity?",
+     "url": "https://www.angelone.in/news/economy/pm-surya-sarovar-yojana-what-is-the-plan-for-5-000-mw-of-floating-solar-capacity",
+     "date": "2027-01-01"
+    },
+    {
+     "publisher": "pv magazine India",
+     "title": "India's solar and energy storage sectors enter a new growth phase",
+     "url": "https://www.pv-magazine-india.com/2026/12/31/indias-solar-and-energy-storage-sectors-enter-a-new-growth-phase/",
+     "date": "2026-12-31"
+    }
+   ],
+   "added": "2027-01-02"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "China lithium carbonate ends 2026 at 88,400 yuan/t, down 3.3% on the week",
+   "text": "SMM's battery-grade spot average fell 3,000 yuan from the previous Friday to 88,400 yuan/t, about 26% below its 119,500 yuan level at the start of 2026, while the most-traded futures contract rose 1.5% on the week to 87,080 yuan. Lower lithium could ease cell costs for Indian integrators that import cells, but China's battery export VAT rebate also ends on 1 January, so landed prices may not follow.",
+   "tone": "watch",
+   "companies": [],
+   "sources": [
+    {
+     "publisher": "Shanghai Metals Market",
+     "title": "Lithium carbonate output hits phase low; inventory keeps falling, price elasticity expected",
+     "url": "https://news.metal.com/newscontent/SQLPBRIEZACVFOEEJS4ISYGSOIAOZAZ6USZGZBQ-lithium-carbonate-output-hits-phase-low-inventory-keeps-falling-price-elasticity-expected",
+     "date": "2026-12-31"
+    }
+   ],
+   "added": "2027-01-02"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Smaller firms pick up Rajasthan discom battery storage projects",
+   "text": "GK Energy received a letter of intent from Jodhpur Vidyut Vitran Nigam for decentralised BESS worth Rs 188.44 crore including GST, on a 15-year build-own-operate model with nine months to execute. Lord's Mark Industries entered the sector with letters of intent from Ajmer Vidyut Vitran Nigam for 2 MW/8 MWh at an average tariff of Rs 5.64 lakh per MW per month. Neither is in our company list, but both show smaller firms competing for distributed storage.",
+   "tone": "watch",
+   "companies": [],
+   "sources": [
+    {
+     "publisher": "Whalesbook",
+     "title": "GK Energy Wins Rs 188 Crore Order for Battery Storage Projects",
+     "url": "https://www.whalesbook.com/corporate-news/English/energy/GK-Energy-Wins-Rs-188-Crore-Order-for-Battery-Storage-Projects/6b366136c6c6dccbb9334d61",
+     "date": "2026-12-31"
+    },
+    {
+     "publisher": "Bhaskar Live",
+     "title": "Lord's Mark Industries Enters the Battery Energy Storage Sector with a 2 MW / 8 MWh Win in Rajasthan",
+     "url": "https://bhaskarlive.in/business/lords-mark-industries-enters-the-battery-energy-storage-sector-with-a-2-mw-8-mwh-win-in-rajasthan-2185859",
+     "date": "2026-12-31"
+    }
+   ],
+   "added": "2027-01-02"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Oriana Power receives second tranche for sale of two solar-plus-BESS subsidiaries",
+   "text": "Oriana disclosed receipt of the second tranche of consideration for divesting its T Guj (70 MWp solar, 30 MWh BESS) and T Current (40 MWp, 20 MWh BESS) projects. The announcement listing does not give the tranche amount or say the sale is complete.",
+   "tone": "info",
+   "companies": [
+    "ORIANA"
+   ],
+   "sources": [
+    {
+     "publisher": "Screener",
+     "title": "Oriana Power Ltd: company page and exchange announcements",
+     "url": "https://www.screener.in/company/ORIANA/consolidated/",
+     "date": "2026-12-31"
+    }
+   ],
+   "added": "2027-01-02"
+  },
   {
    "date": "2026-12-31",
    "title": "Draft storage VGF rules would require 40% Indian content but allow imported cells",

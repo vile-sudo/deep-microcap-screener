@@ -1,38 +1,75 @@
 {
- "updated": "2027-01-01T07:28+05:30",
+ "updated": "2027-01-02T07:44+05:30",
  "figures": [
   {
-   "label": "Lithium carbonate, battery grade (China spot, SMM)",
+   "label": "China battery-grade lithium carbonate (SMM spot)",
    "value": "88,400 yuan/t",
    "as_of": "2026-12-31",
-   "note": "-3.3% on the week",
+   "note": "-3.3% vs prior Friday",
    "source": {
     "publisher": "Shanghai Metals Market",
     "url": "https://news.metal.com/newscontent/SQLPBRIEZACVFOEEJS4ISYGSOIAOZAZ6USZGZBQ-lithium-carbonate-output-hits-phase-low-inventory-keeps-falling-price-elasticity-expected"
    }
   },
   {
-   "label": "Lithium carbonate futures (China, most-traded)",
-   "value": "87,080 yuan/t",
+   "label": "Ola Electric December e2W registrations",
+   "value": "5,759 units",
    "as_of": "2026-12-31",
-   "note": "+1.5% on the week",
+   "note": "-34.6% vs November; Vahan data at midday 31 Dec",
    "source": {
-    "publisher": "Shanghai Metals Market",
-    "url": "https://news.metal.com/newscontent/SQLPBRIEZACVFOEEJS4ISYGSOIAOZAZ6USZGZBQ-lithium-carbonate-output-hits-phase-low-inventory-keeps-falling-price-elasticity-expected"
+    "publisher": "Inc42",
+    "url": "https://inc42.com/buzz/electric-two-wheeler-registrations-fall-21-in-dec-ola-electric-slips-to-eighth-spot/"
    }
   },
   {
-   "label": "China battery export VAT rebate",
-   "value": "0%",
+   "label": "Ola Electric share price",
+   "value": "Rs 27.11",
    "as_of": "2027-01-01",
-   "note": "was 6% until 31 Dec 2026",
+   "note": "-0.18% on the day; -26.39% over one year",
    "source": {
-    "publisher": "Berg Insights",
-    "url": "https://berg-intl.com/insights/chinas-battery-export-rebate-ends-on-1-january-why-the-departure-date-matters"
+    "publisher": "Business Today",
+    "url": "https://www.businesstoday.in/markets/stocks/story/ola-electric-shares-fall-26-in-a-year-what-could-drive-a-turnaround-in-2027-576768-2027-01-01"
    }
   }
  ],
  "items": [
+  {
+   "date": "2027-01-01",
+   "title": "Emkay names HEG and Graphite India as preferred graphite electrode plays for 2027",
+   "text": "Emkay has Buy ratings on HEG (target Rs 875) and Graphite India (target Rs 1,150, stated upside 49.1%). The call rests on a graphite electrode upcycle, with volume growth and cost efficiencies cited for Graphite India, rather than on battery anode material. The article's stated 50.8% upside for HEG does not match the Rs 331.45 price in its own ticker, possibly because of HEG's demerger, so the basis of that target needs checking.",
+   "tone": "good",
+   "companies": [
+    "HEG",
+    "GRAPHITE"
+   ],
+   "sources": [
+    {
+     "publisher": "Business Today",
+     "title": "Metals outlook for 2027: Why HEG, Graphite India, VAML, Jindal Steel are among Emkay's top picks",
+     "url": "https://www.businesstoday.in/markets/stocks/story/metals-outlook-for-2027-why-heg-graphite-india-vaml-jindal-steel-are-among-emkays-top-picks-576758-2027-01-01",
+     "date": "2027-01-01"
+    }
+   ],
+   "added": "2027-01-02"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "HEG Advanced Materials restates September quarter with graphite as discontinued operations",
+   "text": "In the revised Q2 FY27 consolidated results, continuing operations, which exclude the graphite undertaking being demerged, had revenue of Rs 429.94 crore and profit after tax of Rs 208.89 crore, helped by Rs 116.65 crore of other income. Discontinued graphite operations had revenue of Rs 526.45 crore, and total profit after tax was Rs 306.07 crore. Investors tracking HEG as an anode-materials name should note that its continuing numbers no longer include graphite electrodes.",
+   "tone": "info",
+   "companies": [
+    "HEG"
+   ],
+   "sources": [
+    {
+     "publisher": "Tulsian AI",
+     "title": "HEG Advanced Materials Revises Q2 FY27 Consolidated Results",
+     "url": "https://news.tulsian.ai/news/company-results/heg-advanced-materials-revises-q2-fy27-consolidated-results.html",
+     "date": "2027-01-01"
+    }
+   ],
+   "added": "2027-01-02"
+  },
   {
    "date": "2027-01-01",
    "title": "China's VAT export rebate on battery products ends today",
@@ -57,6 +94,24 @@
     }
    ],
    "added": "2027-01-01"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Ola Electric slips to eighth as December e-scooter registrations fall 34.6%",
+   "text": "Vahan data read at midday on 31 December showed Ola at 5,759 registrations for December, down 34.6% from 8,805 in November, with market share at 3.2% against 3.9%; the overall electric two-wheeler market fell 21.2% month on month. The month was not quite complete at that reading. Ola makes its own cells, so weaker scooter volumes matter for how quickly domestic cell output, and demand for cell materials, can ramp.",
+   "tone": "bad",
+   "companies": [
+    "OLAELEC"
+   ],
+   "sources": [
+    {
+     "publisher": "Inc42",
+     "title": "Electric Two-Wheeler Registrations Fall 21% In Dec, Ola Electric Slips To Eighth Spot",
+     "url": "https://inc42.com/buzz/electric-two-wheeler-registrations-fall-21-in-dec-ola-electric-slips-to-eighth-spot/",
+     "date": "2026-12-31"
+    }
+   ],
+   "added": "2027-01-02"
   },
   {
    "date": "2026-12-31",

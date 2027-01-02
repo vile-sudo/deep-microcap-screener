@@ -1,0 +1,49 @@
+{
+ "slug": "transformer-bushings-ctc-pressboard",
+ "name": "Transformer Bottleneck Components: Bushings, CTC Conductor & Pressboard",
+ "icon": "chip",
+ "scope": "High-voltage bushings, continuously transposed conductor (CTC) and insulation pressboard that can hold up transformer deliveries, with Indian makers adding capacity (TARIL and CG Power announced in Oct 2026); a component sub-leg of Power & Transmission and only PARTLY undiscovered, as KSH (~+220% in 1 year), Yash (~2.9x its 52-week low) and Precision Wires (~+63% in 1 year to mid-Dec) have already re-rated, while TARIL (~-8% in 1 year) and CG Power (~-15% to -21% in 6 months) have not.",
+ "questions": [
+  "What do bushings (OIP, RIP, RIF), CTC and pressboard do in a transformer, what share of transformer cost is each, and which voltage classes (up to 145 kV, 220-400 kV, 765-800 kV, HVDC) are actually short in India today?",
+  "How large is Indian demand versus qualified domestic capacity and imports for each component through FY30? Test management and third-party figures (e.g. KSH's 70,000-75,000 t CTC demand estimate for FY27-28) against independent sources, and check the current rules on importing bushings.",
+  "Bushings: verify capacity, voltage class, timelines and utility/OEM approvals for Yash Highvoltage's Vadodara plant and 550 kV plan, CG Power's Nashik 245-420 kV RIP facility and ~Rs 300 crore OIP bushing/instrument transformer approval, and TARIL's bushing plant.",
+  "Conductors: what CTC capacity do KSH International, Precision Wires and Apar have now and plan to add, what utilisation and margins do they earn, which approvals do they hold, and did Apar reach its planned 20,490 t CTC capacity?",
+  "Insulation and integration: what is the status of Hitachi Energy India's Rs 300 crore Mysuru pressboard expansion (due mid-2027) and of TARIL's Rs 1,250 crore CTC, pressboard and bushing programme, including slippage from earlier commissioning targets?",
+  "For each company, what share of revenue and profit comes from these components, how much new capacity is captive versus merchant, and who is a genuine beneficiary rather than only protecting its own transformer supply?",
+  "How much is already priced in? Compare stock performance, valuations and broker, blog and media coverage to date (e.g. existing 'CTC bottleneck' and bushing-maker write-ups), and identify which names are still early.",
+  "When could supply turn to surplus, given simultaneous additions by these companies, unlisted and multinational makers and transformer OEMs integrating backwards, and what would that do to merchant suppliers' pricing?",
+  "What are the other risks: slow type-testing and utility approval, imported bushing cores and raw materials, copper price and working capital, grid capex or export-order slowdown, TARIL's World Bank matter, and SME-platform liquidity at Yash?",
+  "Which catalysts in the next 12 months would confirm or break the theme: plant commissionings, 400 kV+ approvals, order books, export contracts, import-policy changes and quarterly margins?"
+ ],
+ "bucket_labels": {
+  "bushings": [
+   "Bushing makers",
+   "Making or building capacity for high-voltage transformer bushings"
+  ],
+  "winding_conductors": [
+   "CTC and winding conductor",
+   "Continuously transposed conductor suppliers to transformer makers"
+  ],
+  "insulation_and_integrators": [
+   "Pressboard and integrators",
+   "Insulation pressboard capacity and transformer makers bringing components in-house"
+  ]
+ },
+ "universe": {
+  "bushings": [
+   "YASHHV",
+   "CGPOWER"
+  ],
+  "winding_conductors": [
+   "KSHINTL",
+   "PRECWIRE",
+   "APARINDS"
+  ],
+  "insulation_and_integrators": [
+   "POWERINDIA",
+   "TARIL"
+  ]
+ },
+ "refresh": "weekly",
+ "kind": "theme"
+}

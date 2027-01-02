@@ -1,11 +1,11 @@
 {
- "updated": "2027-01-01T07:51+05:30",
+ "updated": "2027-01-02T08:09+05:30",
  "figures": [
   {
-   "label": "China battery-grade lithium carbonate (SMM spot avg)",
+   "label": "China battery-grade lithium carbonate (SMM spot average)",
    "value": "88,400 yuan/t",
    "as_of": "2026-12-31",
-   "note": "down 3,000 yuan/t (3.3%) from previous Friday",
+   "note": "-3.3% on the week",
    "source": {
     "publisher": "Shanghai Metals Market",
     "url": "https://news.metal.com/newscontent/SQLPBRIEZACVFOEEJS4ISYGSOIAOZAZ6USZGZBQ-lithium-carbonate-output-hits-phase-low-inventory-keeps-falling-price-elasticity-expected"
@@ -13,26 +13,48 @@
   },
   {
    "label": "Tata Chemicals share price",
-   "value": "₹638.25",
-   "as_of": "2026-12-31",
-   "note": "+2.57% on the day",
+   "value": "₹626",
+   "as_of": "2027-01-01",
+   "note": "-1.86% on the day (close)",
    "source": {
-    "publisher": "INDmoney",
-    "url": "https://www.indmoney.com/stocks/tata-chemicals-ltd-share-price"
+    "publisher": "Screener",
+    "url": "https://www.screener.in/company/TATACHEM/consolidated/"
    }
   },
   {
    "label": "KPIT Technologies share price",
-   "value": "₹528.00",
-   "as_of": "2026-12-31",
-   "note": "-0.72% on the day",
+   "value": "₹531",
+   "as_of": "2027-01-01",
+   "note": "+0.54% on the day (close)",
    "source": {
-    "publisher": "Tickertape",
-    "url": "https://www.tickertape.in/stocks/kpit-technologies-KPIE"
+    "publisher": "Screener",
+    "url": "https://www.screener.in/company/KPITTECH/consolidated/"
    }
   }
  ],
  "items": [
+  {
+   "date": "2027-01-01",
+   "title": "2027 air-cargo rules add new sodium-ion battery provisions from 1 January",
+   "text": "The 68th edition of IATA's Dangerous Goods Regulations applies from 1 January 2027, adding UN 3564 for sodium-ion batteries installed in a cargo transport unit and a new classification paragraph and special provision (A235) for hybrid lithium-ion/sodium-ion batteries. Sodium-ion is also added to a number of battery packing instructions. For India this is a compliance point for anyone air-freighting sodium-ion cells or packs; it is not a demand or earnings event for the listed names.",
+   "tone": "info",
+   "companies": [],
+   "sources": [
+    {
+     "publisher": "DGM One",
+     "title": "Dangerous Goods Regulation Changes for 2027: What Shippers Need to Know by 1 January",
+     "url": "https://www.dgmone.com/resources/dangerous-goods-regulation-changes-2027",
+     "date": "2026-12-28"
+    },
+    {
+     "publisher": "Aero DG",
+     "title": "IATA DGR 68th Edition (2027): What Changes for Shippers",
+     "url": "https://aero-dg.ca/blog/iata-dgr-68th-edition-2027-changes-for-shippers",
+     "date": "2026-12-20"
+    }
+   ],
+   "added": "2027-01-02"
+  },
   {
    "date": "2027-01-01",
    "title": "China's VAT export rebate on battery products ends from 1 January",
